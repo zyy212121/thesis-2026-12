@@ -1,0 +1,2089 @@
+% !TeX root = ../../../graduate.tex
+%% 第四章
+
+\chapter{固体发动机内部颗粒各向异性辐射输运研究}\label{chap:anisotropic_radiation}
+\label{chap:ffpinn-rte}\chaptermark{固体发动机内部颗粒各向异性辐射输运研究}
+\section{引言}
+
+固体发动机燃烧室内产生的高温颗粒会持续向绝热层和喷管内壁辐射能量。氧化铝颗粒的前向散射使较多能量保留在原传播方向附近，随着燃烧室至喷管喉部的颗粒空间分布与光学厚度变化，前向散射强度也会相应发生变化，进而影响不同壁面位置接收的辐射热流。现有发动机内部辐射热环境计算多采用离散坐标法（Discrete-Ordinates Method, DOM），并在角向散射处理中采用各向同性散射假设或 Henyey--Greenstein（HG）相函数近似，在颗粒辐射物性计算中采用单一特征波长近似完整 Planck 光谱加权\cite{ref071,ref167}。这些处理会影响散射能量的角向分布和等效吸收、散射参数的计算结果，其对壁面辐射热流的影响及适用范围需要进一步评估。
+
+评估的方法建立在对辐射输运模型的建立和求解上。发动机工作过程中的流场和热状态随时间变化，但辐射传播的特征时间尺度远小于流动与热状态演化的时间尺度，因此求解辐射输运方程（Radiative Transfer Equation, RTE）时通常忽略辐射强度的瞬态项，采用准稳态近似，参与性颗粒介质中的辐射强度 \(I(\mathbf{x},\boldsymbol{\omega})\) 满足
+
+\begin{equation}
+	\boldsymbol{\omega}\cdot\nabla I(\mathbf{x},\boldsymbol{\omega})
+	+(\kappa+\sigma_s)I(\mathbf{x},\boldsymbol{\omega})
+	=\kappa I_b(\mathbf{x})
+	+\frac{\sigma_s}{4\pi}\int_{4\pi}
+	\Phi(\boldsymbol{\omega}'\rightarrow\boldsymbol{\omega})
+	I(\mathbf{x},\boldsymbol{\omega}')\,\mathrm{d}\Omega',
+	\label{eq:ch4-rte}
+\end{equation}
+
+式中，\(\mathbf{x}\) 为空间位置；\(\boldsymbol{\omega}\) 和 \(\boldsymbol{\omega}'\) 分别为当前传播方向和入射方向的单位矢量；\(I\) 为波长积分后的辐射强度，\(I_b\) 为当地颗粒温度对应的黑体辐射强度；\(\kappa\) 和 \(\sigma_s\) 分别为颗粒介质的吸收系数与散射系数；\(\Phi(\boldsymbol{\omega}'\rightarrow\boldsymbol{\omega})\) 为散射相函数，描述沿入射方向 \(\boldsymbol{\omega}'\) 传播的辐射经一次散射后在出射方向 \(\boldsymbol{\omega}\) 上的角向分布，各向同性散射取 \(\Phi=1\)，各向异性散射可采用 Mie 散射理论给出的相函数或 HG 近似相函数；\(\mathrm{d}\Omega'\) 为入射方向的微元立体角。左侧依次表示沿方向 \(\boldsymbol{\omega}\) 的辐射输运和介质消光，右侧依次表示颗粒热发射与其他方向散射进入当前传播方向的辐射。壁面净辐射热流由方向强度在半球上的投影积分获得：
+
+\begin{equation}
+	q_r(\mathbf{x}_b)
+	=\int_{\boldsymbol{\omega}\cdot\mathbf{n}<0}
+	|\boldsymbol{\omega}\cdot\mathbf{n}|I\,\mathrm{d}\Omega
+	-\int_{\boldsymbol{\omega}\cdot\mathbf{n}>0}
+	|\boldsymbol{\omega}\cdot\mathbf{n}|I\,\mathrm{d}\Omega .
+	\label{eq:ch4-wall-flux-intro}
+\end{equation}
+式中，\(\mathbf{x}_b\) 为壁面位置，\(\mathbf{n}\) 为由壁面指向辐射介质的单位法向量，\(\mathrm{d}\Omega\) 为微元立体角；\(q_r\) 以进入壁面的净辐射热流为正。
+
+本章采用 Martin\cite{ref189} 公布的含铝固体推进剂缩比发动机试验工况及压强、壁温和辐射热流等实验数据，建立辐射热环境验证基准。辐射物性方面，基于 Mie 散射理论及 Planck 光谱加权计算颗粒吸收、散射物性及完整各向异性相函数，并考察 Wien 特征波长近似；辐射输运求解方面，采用离散坐标法求解 RTE，并通过空间与角度离散无关性、能量守恒及实测辐射热流对比验证各向异性辐射输运计算结果。在此基础上，以经实验验证的各向异性计算结果为基准，分析各向同性近似偏差与光学厚度的关系及颗粒空间分布对该关系的影响，比较不同发动机结构区域中的散射各向异性影响，并评价 HG 相函数近似引入的壁面辐射热流偏差。
+
+在定量评估固体发动机内散射各向异性影响并明确各向同性近似适用范围后，进一步针对 DOM 在强前向散射条件下源迭代收敛速度降低的问题，提出带角域 Fourier 特征编码的物理信息神经网络（Fourier Feature Physics-Informed Neural Networks,FF-PINNs），提高网络对各向异性辐射输运的表达能力。验证方面，采用一维角向振荡辐射算例和二维前向散射辐射算例验证了 FF-PINNs，并进一步在缩比发动机非均匀两相流场中与 DOM 对比了角向辐射强度、入射辐射 \(G\) 的空间分布及计算效率。
+
+\section{固体发动机内部颗粒各向异性辐射输运模型与验证}
+\label{sec:ch4-engine-anisotropic-radiation}
+
+本节首先建立固体发动机氧化铝颗粒各向异性辐射输运模型，采用等效球形颗粒的 Mie 散射理论解及其 Planck 光谱加权结果给定基准辐射物性。然后依据 Martin\cite{ref189} 的缩比固体发动机实验工况设置计算域和边界条件，采用离散坐标法求解辐射输运方程，开展空间与角度离散无关性及辐射能量守恒检验，并与实测壁面辐射热流对比，检验基于 Mie 散射理论及其 Planck 光谱加权结果建立的各向异性辐射输运模型在该工况下的适用性，最终建立固体发动机各向异性辐射输运分析基准。
+
+\subsection{颗粒辐射物性计算与近似处理}
+\label{subsec:ch4-anisotropic-properties}
+现有固体发动机颗粒辐射研究通常采用基于等效球形颗粒的 Mie 散射理论计算氧化铝/铝颗粒的辐射特性，并将其用于辐射输运方程或工程辐射传热模型\cite{ref071,ref152,ref165}。为降低物性计算开销，Wien 特征波长近似以峰值波长处的物性代替完整光谱加权结果，Henyey--Greenstein（HG）相函数则简化散射角分布的表示与计算。本节以Mie 散射理论给出的光谱物性及其 Planck 光谱加权结果为基准，分别评估两类近似的物性偏差与角向分布偏差，初步分析其在固体发动机颗粒辐射计算中的适用性。
+
+\subsubsection{Mie 散射理论与 Planck 光谱加权}
+
+颗粒的等效灰体辐射物性由 Mie 散射理论计算的光谱物性经 Planck 光谱加权得到。对于给定的颗粒直径 $D$、颗粒温度 $T$ 和波长 $\lambda$，Mie 散射理论计算所需的氧化铝复折射率表示为\cite{ref057,ref162}
+\begin{equation}
+	m(\lambda,T)=n(\lambda,T)-\mathrm{i}k(\lambda,T),
+\end{equation}
+式中，\(n\) 和 \(k\) 分别为折射指数和吸收指数；\(n(\lambda,T)\) 采用 Dombrovsky 关联式，\(k(\lambda,T)\) 采用 Bakhir 关联式。
+
+Dombrovsky 折射指数关联式由基准色散关系和温度修正因子组成\cite{ref178}：
+\begin{equation}
+	\begin{aligned}
+		n_0(\lambda)
+		&=\left[
+		1+\lambda^2\left(
+		\frac{1.024}{\lambda^2-0.003776}
+		+\frac{1.058}{\lambda^2-0.01225}
+		+\frac{5.281}{\lambda^2-321.4}
+		\right)
+		\right]^{1/2},\\
+		n(\lambda,T)
+		&=n_0(\lambda)\left[1+2.02\times10^{-5}(T-473)\right].
+	\end{aligned}
+\label{eq:ch4-dombrovsky-index-correlation}
+\end{equation}
+式中，\(n_0(\lambda)\) 为基准色散函数。Bakhir 吸收指数关联式为\cite{ref179}
+\begin{equation}
+	k(\lambda,T)
+	=0.002\left(1+0.7\lambda+0.06\lambda^2\right)
+	\exp\left[1.847\times10^{-3}(T-2950)\right].
+\label{eq:ch4-bakhir-absorption-correlation}
+\end{equation}
+上述经验关联式中的 \(\lambda\) 和 \(T\) 的量纲分别是 \(\upmu\mathrm{m}\) 和 \(\mathrm{K}\) ，\(n_0\)、\(n\) 和 \(k\) 均为无量纲量。
+
+Mie 散射理论中的尺度参数定义为
+\begin{equation}
+	x=\frac{\pi D}{\lambda}.
+\end{equation}
+由尺度参数 \(x\) 和复折射率 \(m\) 可得到 Mie 级数系数 \(a_j\) 和 \(b_j\)，光谱散射效率因子和消光效率因子分别为
+\begin{equation}
+	Q_{\mathrm{sca},\lambda}
+	=\frac{2}{x^2}\sum_{j=1}^{\infty}(2j+1)
+	\left(|a_j|^2+|b_j|^2\right),
+\end{equation}
+\begin{equation}
+	Q_{\mathrm{ext},\lambda}
+	=\frac{2}{x^2}\sum_{j=1}^{\infty}(2j+1)
+	\operatorname{Re}(a_j+b_j).
+\end{equation}
+光谱吸收效率因子为
+\begin{equation}
+	Q_{\mathrm{abs},\lambda}
+	=Q_{\mathrm{ext},\lambda}-Q_{\mathrm{sca},\lambda}.
+\end{equation}
+
+Mie 散射理论中的光谱散射相函数由散射振幅函数计算。对于非偏振入射辐射，有
+\begin{equation}
+	\Phi_{\lambda}(\theta)
+	=\frac{2\left[|S_1(\theta)|^2+|S_2(\theta)|^2\right]}
+	{x^2Q_{\mathrm{sca},\lambda}},
+\end{equation}
+式中，\(S_1(\theta)\) 和 \(S_2(\theta)\) 为 Mie 散射理论中的散射振幅函数，\(\theta\) 为散射角。该相函数满足归一化条件
+\begin{equation}
+	\int_{4\pi}\Phi_{\lambda}(\theta)\,\mathrm{d}\Omega=4\pi .
+\end{equation}
+
+为获得适用于灰体辐射传热计算的等效辐射特性，需要对光谱参数进行 Planck 光谱加权波长积分。单颗粒的等效灰体吸收效率因子和散射效率因子分别定义为
+\begin{equation}
+	Q_{\mathrm{abs}}(D,T)
+	=\frac{\int_{0}^{\infty}Q_{\mathrm{abs},\lambda}(D,T)
+		I_{b,\lambda}(T)\,\mathrm{d}\lambda}
+	{\int_{0}^{\infty}I_{b,\lambda}(T)\,\mathrm{d}\lambda},
+\end{equation}
+\begin{equation}
+	Q_{\mathrm{sca}}(D,T)
+	=\frac{\int_{0}^{\infty}Q_{\mathrm{sca},\lambda}(D,T)
+		I_{b,\lambda}(T)\,\mathrm{d}\lambda}
+	{\int_{0}^{\infty}I_{b,\lambda}(T)\,\mathrm{d}\lambda},
+\end{equation}
+式中，\(I_{b,\lambda}(T)\) 为黑体光谱辐射强度。等效灰体散射相函数按散射贡献加权：
+\begin{equation}
+	\Phi(\theta;D,T)
+	=\frac{\int_{0}^{\infty}Q_{\mathrm{sca},\lambda}(D,T)
+		\Phi_{\lambda}(\theta;D,T)I_{b,\lambda}(T)\,\mathrm{d}\lambda}
+	{\int_{0}^{\infty}Q_{\mathrm{sca},\lambda}(D,T)
+		I_{b,\lambda}(T)\,\mathrm{d}\lambda}.
+\end{equation}
+
+散射方向分布的一阶矩由不对称因子表示：
+\begin{equation}
+	g=\frac{1}{4\pi}\int_{4\pi}\Phi(\theta)\cos\theta\,\mathrm{d}\Omega .
+	\label{eq:ch4-asymmetry-factor}
+\end{equation}
+\(g=0\) 表示散射相函数的一阶角矩为零，各向同性散射是其中的特例；\(g>0\) 表示前向散射占优，\(g<0\) 表示后向散射占优。由相函数的光谱加权定义可得
+\begin{equation}
+	g(D,T)=\frac{\int_0^{\infty}Q_{\mathrm{sca},\lambda}(D,T)g_{\lambda}(D,T)I_{b,\lambda}(T)\,\mathrm{d}\lambda}{\int_0^{\infty}Q_{\mathrm{sca},\lambda}(D,T)I_{b,\lambda}(T)\,\mathrm{d}\lambda},
+\label{eq:ch4-spectral-asymmetry-average}
+\end{equation}
+其中，\(g_{\lambda}\) 为光谱相函数的一阶角矩。后文的 HG 相函数采用该等效不对称因子。
+
+当颗粒间距远大于特征波长时，独立散射近似允许将颗粒云的辐射截面表示为单颗粒截面的叠加。取颗粒体积分数 \(\varepsilon_s=0.01\) 和代表粒径 \(D=100~\upmu\mathrm{m}\) 估计颗粒间距量级，有
+\begin{equation}
+	\ell\sim D\left(\frac{\pi}{6\varepsilon_s}\right)^{1/3},
+	\qquad h_p=\ell-D,
+\label{eq:ch4-particle-separation-estimate}
+\end{equation}
+其中，\(h_p\) 为颗粒表面间距的特征尺度。计算得到 \(\ell\approx374~\upmu\mathrm{m}\)，\(h_p\approx274~\upmu\mathrm{m}\)。在本文考察的 \(T=1000\)--\(3650~\mathrm{K}\) 温度范围内，Wien 峰值波长为 \(0.79\)--\(2.90~\upmu\mathrm{m}\)，颗粒表面间距约为峰值波长的 \(94\)--\(346\) 倍。上述尺度关系为本章采用独立散射近似提供依据。
+
+对于具有粒径分布的氧化铝颗粒云，满足独立散射时，设颗粒数密度为 \(N_p\)，归一化数目粒径分布函数记为 \(f_D(D)\)，满足 \(\int_0^{\infty}f_D(D)\,\mathrm{d}D=1\)，则颗粒云的吸收系数与散射系数分别为
+\begin{equation}
+	C_{\mathrm{abs},p}
+	=N_p\int_{0}^{\infty}\frac{\pi D^2}{4}f_D(D)
+	Q_{\mathrm{abs}}(D,T)\,\mathrm{d}D,
+\end{equation}
+\begin{equation}
+	C_{\mathrm{sca},p}
+	=N_p\int_{0}^{\infty}\frac{\pi D^2}{4}f_D(D)
+	Q_{\mathrm{sca}}(D,T)\,\mathrm{d}D.
+\end{equation}
+颗粒云的消光系数为
+\begin{equation}
+	\beta_p=C_{\mathrm{abs},p}+C_{\mathrm{sca},p}.
+\end{equation}
+
+颗粒云相函数为
+\begin{equation}
+	\Phi_p(\theta;T)=\frac{\int_0^{\infty}D^2 f_D(D)Q_{\mathrm{sca}}(D,T)\Phi(\theta;D,T)\,\mathrm{d}D}{\int_0^{\infty}D^2 f_D(D)Q_{\mathrm{sca}}(D,T)\,\mathrm{d}D}.
+\label{eq:ch4-particle-cloud-phase-function}
+\end{equation}
+
+\subsubsection{Wien 特征波长近似的物性偏差}
+
+完整 Planck 光谱加权需要在多个波长点计算颗粒辐射物性。工程计算常采用 Wien 位移定律确定的单一特征波长（即黑体最大光谱辐射力对应的波长）降低光谱计算量。本节以完整光谱加权结果为基准，评价特征波长近似的辐射物性偏差及粒径--温度适用范围。Wien 特征波长为 \(\lambda_{\mathrm{Wien}}=b/T\)，对应温度 \(T\) 下黑体光谱辐射力的峰值波长，其中 \(b=2898~\upmu\mathrm{m\cdot K}\)，相应近似写为
+\begin{equation}
+	\langle Q\rangle_{\mathrm{Planck}}(D,T)
+	=\frac{\int Q(\lambda,D)I_{b,\lambda}(T)\,\mathrm{d}\lambda}
+	{\int I_{b,\lambda}(T)\,\mathrm{d}\lambda}
+	\longrightarrow
+	Q\bigl(\lambda_{\mathrm{Wien}}=b/T,D\bigr).
+	\label{eq:ch4-wien-approx}
+\end{equation}
+该式中的 \(Q\) 分别取吸收效率因子和散射效率因子；不对称因子的 Wien 近似取峰值波长处的 \(g_{\lambda}\)，并与前述散射贡献加权所得的 \(g\) 比较。
+
+若完整光谱使用 \(N_{\lambda}\) 个波长点，每个波长的 Mie 级数截断阶数为 \(L_{\mathrm{Mie}}\)，吸收与散射效率的计算量为
+\(\mathcal{O}(N_{\lambda}L_{\mathrm{Mie}})\)。Wien 近似只在
+\(\lambda_{\mathrm{Wien}}\) 处计算一次 Mie 系数，计算量降为
+\(\mathcal{O}(L_{\mathrm{Mie}})\)，在线计算量约降低
+\(N_{\lambda}\) 倍。
+
+该近似的适用性主要由粒径与 Planck 峰值波长的相对尺度决定。在固体发动机典型热环境
+\(T=1000\)--\(3650~\mathrm{K}\) 内，
+\(\lambda_{\max}=b/T\) 由
+\(2.90~\upmu\mathrm{m}\) 变至
+\(0.79~\upmu\mathrm{m}\)。当 \(D\gg\lambda_{\max}\) 时，颗粒光学响应在主要辐射波段内较平滑，单一波长能够较好表征光谱平均；当 \(D\) 接近
+\(\lambda_{\max}\) 时，Mie 共振引起的光谱起伏会放大 Wien 近似偏差。该偏差可以通过逐粒径、逐温度的物性对比量化。
+
+图~\ref{fig:ch4-qabs-wien}--图~\ref{fig:ch4-g-wien} 给出了六种代表粒径下，基于 Mie 散射理论、分别采用 Planck 光谱加权和 Wien 波长近似得到的
+\(Q_{\mathrm{abs}}\)、\(Q_{\mathrm{sca}}\) 和 \(g\) 随温度的变化。其中，Planck 光谱加权在 \(0.5\)--\(8.0~\upmu\mathrm{m}\) 波段内采用 \(8000\) 个对数均匀分布的波长点进行积分。随粒径增大，Wien 近似与 Planck 加权之间的偏差逐渐减小。在小粒径端
+\(D=10~\upmu\mathrm{m}\)，\(Q_{\mathrm{abs}}\)、
+\(Q_{\mathrm{sca}}\) 和 \(g\) 的相对偏差分别约为
+\(15\%\)、\(7.3\%\) 和 \(7.5\%\)；在大粒径端
+\(D=300~\upmu\mathrm{m}\)，偏差分别降至约
+\(1.2\%\)、\(0.7\%\) 和 \(0.5\%\)。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig15-p1.pdf}{content/figures/chapter4/hover/fig15-p1.tex}
+        \caption{\(D=10~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig15-p2.pdf}{content/figures/chapter4/hover/fig15-p2.tex}
+        \caption{\(D=20.5~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig15-p3.pdf}{content/figures/chapter4/hover/fig15-p3.tex}
+        \caption{\(D=41.9~\upmu\mathrm{m}\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig15-p4.pdf}{content/figures/chapter4/hover/fig15-p4.tex}
+        \caption{\(D=71.6~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig15-p5.pdf}{content/figures/chapter4/hover/fig15-p5.tex}
+        \caption{\(D=147~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig15-p6.pdf}{content/figures/chapter4/hover/fig15-p6.tex}
+        \caption{\(D=300~\upmu\mathrm{m}\)}
+    \end{subfigure}
+    \caption{Planck 加权与 Wien 波长近似的吸收效率因子 \(Q_{\mathrm{abs}}\) 对比}
+    \label{fig:ch4-qabs-wien}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig16-p1.pdf}{content/figures/chapter4/hover/fig16-p1.tex}
+        \caption{\(D=10~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig16-p2.pdf}{content/figures/chapter4/hover/fig16-p2.tex}
+        \caption{\(D=20.5~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig16-p3.pdf}{content/figures/chapter4/hover/fig16-p3.tex}
+        \caption{\(D=41.9~\upmu\mathrm{m}\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig16-p4.pdf}{content/figures/chapter4/hover/fig16-p4.tex}
+        \caption{\(D=71.6~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig16-p5.pdf}{content/figures/chapter4/hover/fig16-p5.tex}
+        \caption{\(D=147~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig16-p6.pdf}{content/figures/chapter4/hover/fig16-p6.tex}
+        \caption{\(D=300~\upmu\mathrm{m}\)}
+    \end{subfigure}
+    \caption{Planck 加权与 Wien 波长近似的散射效率因子 \(Q_{\mathrm{sca}}\) 对比}
+    \label{fig:ch4-qsca-wien}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig17-p1.pdf}{content/figures/chapter4/hover/fig17-p1.tex}
+        \caption{\(D=10~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig17-p2.pdf}{content/figures/chapter4/hover/fig17-p2.tex}
+        \caption{\(D=20.5~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig17-p3.pdf}{content/figures/chapter4/hover/fig17-p3.tex}
+        \caption{\(D=41.9~\upmu\mathrm{m}\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig17-p4.pdf}{content/figures/chapter4/hover/fig17-p4.tex}
+        \caption{\(D=71.6~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig17-p5.pdf}{content/figures/chapter4/hover/fig17-p5.tex}
+        \caption{\(D=147~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig17-p6.pdf}{content/figures/chapter4/hover/fig17-p6.tex}
+        \caption{\(D=300~\upmu\mathrm{m}\)}
+    \end{subfigure}
+    \caption{Planck 加权与 Wien 波长近似的不对称因子 \(g\) 对比}
+    \label{fig:ch4-g-wien}
+\end{figure}
+
+图~\ref{fig:ch4-wien-error-map} 以粒径--温度热图形式给出了 Wien 波长与完整 Planck 光谱积分下氧化铝辐射特性
+\(Q_{\mathrm{abs}}\)、\(Q_{\mathrm{sca}}\) 和 \(g\) 的相对偏差分布。图中标出了
+\(|\varepsilon|\leq5\%\) 和
+\(|\varepsilon|\leq10\%\) 两条允许偏差边界，其右上侧对应满足相应偏差阈值的粒径--温度区域。这里 \(\varepsilon=(X_{\mathrm{Wien}}-X_{\mathrm{Planck}})/X_{\mathrm{Planck}}\)，\(X\) 分别取 \(Q_{\mathrm{abs}}\)、\(Q_{\mathrm{sca}}\) 和 \(g\)。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.92\linewidth]{content/figures/chapter4/fig18.pdf}
+    \caption{Wien 波长近似相对偏差的粒径--温度分布}
+    \label{fig:ch4-wien-error-map}
+\end{figure}
+
+对三项物性的两种允许偏差边界分别进行三次多项式拟合，得到六条边界函数：
+\begin{equation}
+	D_{\mathrm{safe}}(T)
+	=\exp(c_0\tau^3+c_1\tau^2+c_2\tau+c_3),
+	\qquad \tau=(T-2000)/1000 .
+	\label{eq:ch4-safe-boundary}
+\end{equation}
+拟合范围为 \(T=1000\)--\(3650~\mathrm{K}\)、\(D=10\)--\(300~\upmu\mathrm{m}\)，系数列于表~\ref{tab:ch4-wien-safe-boundaries}。式中 \(T\) 以 \(\mathrm{K}\) 计，\(D_{\mathrm{safe}}\) 以 \(\upmu\mathrm{m}\) 计。在本文采用的氧化铝光学模型及上述拟合范围内，当 \(D\geq D_{\mathrm{safe}}(T)\) 时，相应辐射物性的 Wien 近似相对偏差不超过给定阈值。给定允许偏差后，可由该边界选择采用单波长物性计算的粒径--温度区间。
+
+\begin{table}[!ht]
+    \centering
+    \caption{Wien 近似允许偏差边界函数的拟合系数}
+    \label{tab:ch4-wien-safe-boundaries}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ccrrrr@{}}
+        \toprule
+        物理量 & 阈值 & \(c_0\) & \(c_1\) & \(c_2\) & \(c_3\)\\
+        \midrule
+        \(Q_{\mathrm{abs}}\) & \(5\%\)  & \(-0.4044\) & \(0.0501\) & \(-0.3190\) & \(4.4222\)\\
+        \(Q_{\mathrm{abs}}\) & \(10\%\) & \(0.1755\)  & \(0.0740\) & \(-1.0081\) & \(3.8518\)\\
+        \(Q_{\mathrm{sca}}\) & \(5\%\)  & \(-0.2710\) & \(0.2677\) & \(0.0313\)  & \(3.7413\)\\
+        \(Q_{\mathrm{sca}}\) & \(10\%\) & \(0.0014\)  & \(0.1030\) & \(-0.2228\) & \(2.9453\)\\
+        \(g\) & \(5\%\)  & \(-0.1021\) & \(0.2686\) & \(-0.3428\) & \(3.3256\)\\
+        \(g\) & \(10\%\) & \(-0.1008\) & \(0.1388\) & \(0.0243\)  & \(2.8600\)\\
+        \bottomrule
+    \end{tabular*}
+\end{table}
+
+\subsubsection{HG 相函数的角向近似}
+
+完整 Mie 相函数包含前向峰宽度、侧向振荡和后向散射等角向结构。工程计算常采用仅由不对称因子 \(g\) 控制的 Henyey--Greenstein（HG）相函数进行近似\cite{ref071,ref185,ref184}：
+\begin{equation}
+	\Phi_{\mathrm{HG}}(\theta)
+	=\frac{1-g^2}{\left(1+g^2-2g\cos\theta\right)^{3/2}} .
+	\label{eq:ch4-hg-phase}
+\end{equation}
+
+式中，\(g\) 取 Planck 加权 Mie 相函数对应的不对称因子 \(g_{\mathrm{Mie}}\)，散射角余弦记为 \(\mu=\cos\theta\)。完整 Mie 相函数由散射振幅函数构造，HG 相函数通过单参数解析式生成，可降低相函数预计算和存储成本。将 \(g_{\mathrm{Mie}}\) 代入式~\eqref{eq:ch4-hg-phase}，得到图~\ref{fig:ch4-phase-hg} 所示的相函数形状对比。
+
+HG 相函数与完整 Mie 相函数的偏差主要体现在大粒径的前向方向
+\(\mu\to1\)。HG 的连续近似系统性低估 Mie 相函数的尖锐前向峰，且偏差随粒径增大而加剧；在
+\(D=300~\upmu\mathrm{m}\) 时，\(\mu=1\) 处 Mie 相函数约为 HG 相函数的 42 倍。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig19-p1.pdf}{content/figures/chapter4/hover/fig19-p1.tex}
+        \caption{\(D=10~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig19-p2.pdf}{content/figures/chapter4/hover/fig19-p2.tex}
+        \caption{\(D=20.5~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig19-p3.pdf}{content/figures/chapter4/hover/fig19-p3.tex}
+        \caption{\(D=41.9~\upmu\mathrm{m}\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig19-p4.pdf}{content/figures/chapter4/hover/fig19-p4.tex}
+        \caption{\(D=71.6~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig19-p5.pdf}{content/figures/chapter4/hover/fig19-p5.tex}
+        \caption{\(D=147~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig19-p6.pdf}{content/figures/chapter4/hover/fig19-p6.tex}
+        \caption{\(D=300~\upmu\mathrm{m}\)}
+    \end{subfigure}
+    \caption{\(T=3600~\mathrm{K}\) 时 Mie 相函数与 HG 相函数对比}
+    \label{fig:ch4-phase-hg}
+\end{figure}
+
+图~\ref{fig:ch4-phase-hg} 中的前向峰差异反映了 HG 近似对高阶角向结构的简化，粒径越大，Mie 相函数的前向峰越尖锐，而 HG 相函数给出的前向峰更低、更宽。 \(300~\upmu\mathrm{m}\) 时，两者在正前方的峰值相差约 42 倍。HG 近似保留的是 Mie 相函数的一阶角矩，即散射角余弦的平均值。它把原本集中在极小角度内的前向散射分散到更宽的角度范围。本节仅从散射相函数形状角度给出初步分析，HG相函数在辐射输运和热环境预测中产生的实际偏差仍有待于具体案例进行评估，具体见第~\ref{subsec:ch4-hg-heatflux}~节。
+
+\subsection{各向异性辐射输运的离散坐标求解方法}
+\label{chap:ffpinn-DOM}
+
+给定气固两相流场及颗粒辐射物性后，采用离散坐标法求解式~\eqref{eq:ch4-rte}。各辐射求解时刻采用当前颗粒场和边界条件，求解对应的准稳态辐射场。求解过程包括角空间离散和物理空间离散：角空间离散首先将连续传播方向及散射积分转化为有限个方向上的离散积分，然后再在物理空间对各方向的辐射输运方程进行有限体积离散。
+
+角空间离散为 \(N_{\Omega}\) 个方向
+\(\{\boldsymbol{\omega}_m\}_{m=1}^{N_{\Omega}}\)，相应求积权重为
+\(\{w_m\}_{m=1}^{N_{\Omega}}\)。极角和方位角均采用中点求积，权重满足
+\begin{equation}
+	\sum_{m=1}^{N_{\Omega}}w_m=4\pi .
+\end{equation}
+
+对于第 \(m\) 个传播方向，式~\eqref{eq:ch4-rte} 中的入散射积分离散为
+\begin{equation}
+	\int_{4\pi}
+	\Phi(\boldsymbol{\omega}'\rightarrow\boldsymbol{\omega}_m)
+	I(\mathbf{x},\boldsymbol{\omega}')\,\mathrm{d}\Omega'
+	\approx
+	\sum_{n=1}^{N_{\Omega}}
+	w_n\Phi_{nm}I_n(\mathbf{x}),
+	\label{eq:ch4-do-scattering}
+\end{equation}
+式中，
+\(I_n(\mathbf{x})=I(\mathbf{x},\boldsymbol{\omega}_n)\)为辐射强度，
+\(\Phi_{nm}=\Phi(\boldsymbol{\omega}_n\rightarrow\boldsymbol{\omega}_m)\)为散射相函数。
+
+为保证离散后的散射能量守恒，相函数在实际离散角网格上按每个入射方向进行归一化，使
+\begin{equation}
+	\sum_{m=1}^{N_{\Omega}}w_m\Phi_{nm}=4\pi ,
+	\qquad n=1,\ldots,N_{\Omega}.
+	\label{eq:ch4-phase-normalization}
+\end{equation}
+第 \(m\) 个离散方向上的辐射输运方程写为
+\begin{equation}
+	\boldsymbol{\omega}_m\cdot\nabla I_m
+	+(\kappa+\sigma_s)I_m
+	=
+	\kappa I_b
+	+\frac{\sigma_s}{4\pi}
+	\sum_{n=1}^{N_{\Omega}}
+	w_n\Phi_{nm}I_n .
+	\label{eq:ch4-do-rte}
+\end{equation}
+
+式~\eqref{eq:ch4-do-rte} 中每个离散方向均对应一个标量输运方程。空间离散复用两相流计算所采用的有限体积网格，\(I_m\) 为该方向的辐射强度，面通量采用一阶迎风格式确定。
+
+吸收项和出散射项在当前方向方程中隐式处理，入散射项由上一轮各方向辐射强度构造，并通过源迭代更新，直至辐射场收敛。
+
+离散方向辐射强度求得后，入射辐射和辐射热流矢量分别由角度求积得到
+\begin{equation}
+	G(\mathbf{x})
+	=
+	\sum_{m=1}^{N_{\Omega}}
+	w_m I_m(\mathbf{x}),
+	\qquad
+	\mathbf{q}_{\mathrm{rad}}(\mathbf{x})
+	=
+	\sum_{m=1}^{N_{\Omega}}
+	w_m I_m(\mathbf{x})\boldsymbol{\omega}_m .
+	\label{eq:ch4-G-qrad-dom}
+\end{equation}
+
+相应地，式~\eqref{eq:ch4-wall-flux-intro} 给出的壁面净辐射热流在离散角空间中计算为
+\begin{equation}
+	q_r(\mathbf{x}_b)
+	=
+	\sum_{\boldsymbol{\omega}_m\cdot\mathbf{n}<0}
+	w_m
+	|\boldsymbol{\omega}_m\cdot\mathbf{n}|
+	I_m(\mathbf{x}_b)
+	-
+	\sum_{\boldsymbol{\omega}_m\cdot\mathbf{n}>0}
+	w_m
+	|\boldsymbol{\omega}_m\cdot\mathbf{n}|
+	I_m(\mathbf{x}_b).
+	\label{eq:ch4-wall-flux-dom}
+\end{equation}
+
+式中，壁面法向 \(\mathbf{n}\) 指向辐射介质，净热流以进入壁面为正。
+
+后续各向同性散射对照计算仅将离散相函数设置为
+\(\Phi_{nm}=1\)，吸收系数、散射系数、空间网格、角度求积和边界条件均保持不变，以单独考察散射方向性对辐射输运结果的影响。
+
+\subsection{缩比发动机实验装置与测试工况}
+\label{subsec:ch4-martin-experiment}
+
+数值计算基准采用 Martin\cite{ref189} 公布的缩比固体发动机热环境实验。该装置由推进剂段、流动过渡段、仪器测量段、绝热材料试验段和水冷喷管组成，如图~\ref{fig:experimental-platform} 所示。推进剂段采用 TP-H1148 含铝端燃药柱，长时间试验的点火持续时间约为 \(21~\mathrm{s}\)；流动过渡段将推进剂下游的轴对称流动转换为平面流动；测量段兼顾辐射、对流、表面温度及烧蚀量测量。本章采用其中的辐射热流数据进行验证，并依据公开的表面温度历程设置随时间变化的壁面温度边界，如图~\ref{fig:martin-pressure-temperature} 所示。排除压强和热环境快速变化的升压段和工作结束段，实验验证选取的稳定工作区间为 \(3.7\)--\(20.0~\mathrm{s}\)。该区间内实测燃烧室压强由约 \(4~\mathrm{MPa}\) 升至 \(6~\mathrm{MPa}\)，壁面温度最高约为 \(1200~\mathrm{K}\)。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=13.5cm,height=9cm,keepaspectratio]{content/figures/chapter4/fig4-1-engine-cn.pdf}
+    \caption{缩比固体发动机实验装置示意图}
+    \label{fig:experimental-platform}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/martin_chamber_pressure-redrawn.pdf}{content/figures/chapter4/hover/martin_chamber_pressure-redrawn.tex}
+        \caption{燃烧室压强}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/martin_wall_temperature-redrawn.pdf}{content/figures/chapter4/hover/martin_wall_temperature-redrawn.tex}
+        \caption{壁面温度}
+    \end{subfigure}
+    \caption{缩比固体发动机燃烧室压强与壁面温度随时间的变化\cite{ref189}}
+    \label{fig:martin-pressure-temperature}
+\end{figure}
+
+表~\ref{tab:ch4-martin-test-cases} 给出了公开重复试验的工作状态。ABLMAT-33、ABLMAT-34、ABLMAT-36 和 ABLMAT-37 的公开曲线用于第~\ref{subsec:ch4-experiment-comparison}~节的稳定工作阶段比较。ABLMAT-35 仅前 \(7~\mathrm{s}\) 被视为可靠，无法覆盖所选稳定工作区间；ABLMAT-38 未安装辐射热流计。 表中 \(T_{\infty}\) 为 Martin 根据各次试验平均燃烧室压强，使用 NASA CEA 计算的 TP-H1148 推进剂绝热火焰温度，并作为燃烧产物流的自由流温度\cite{ref189}。
+
+\begin{table}[!ht]
+    \centering
+    \caption{Martin 长时间试验工况及辐射热流数据可用性\cite{ref189}}
+    \label{tab:ch4-martin-test-cases}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}crrrl@{}}
+        \toprule
+        试验编号 & 持续时间 / s & 平均压强 / MPa & \(T_{\infty}\) / K & 辐射热流数据状态\\
+        \midrule
+        ABLMAT-33 & 20.9 & 5.14 & 3599 & 可用；试后窗口有轻微粉尘\\
+        ABLMAT-34 & 22.4 & 4.21 & 3576 & 可用；试后窗口有轻微粉尘\\
+        ABLMAT-35 & 20.3 & 5.50 & 3607 & 仅前 \(7~\mathrm{s}\) 可靠；约 \(16~\mathrm{s}\) 后窗口明显遮蔽\\
+        ABLMAT-36 & 22.2 & 4.33 & 3580 & 可用；窗口全程保持清洁\\
+        ABLMAT-37 & 20.9 & 5.15 & 3599 & 可用；窗口全程保持清洁\\
+        ABLMAT-38 & 21.9 & 4.55 & 3585 & 未安装辐射热流计\\
+        \bottomrule
+    \end{tabular*}
+\end{table}
+
+辐射热流计安装结构见图~\ref{fig:martin-radiometer-dual-jet}。该装置嵌入仪器测量段壁面，以窄视角测量入射辐射热流。核心元件为 Schmidt--Boelter 型热流传感器，其输出电压与入射热流近似成正比；感受面涂覆吸收率约为 0.94 的黑色涂层，并压装在铜质辐射热流计本体内。铜质本体兼作热沉，用于限制长时间测量中的传感器温升和响应漂移。距传感器后方约 \(2~\mathrm{cm}\) 处设置 K 型热电偶，用于监测辐射热流计本体温度。公开报告的平均辐射测量不确定度为 \(\pm3.2\%\)，响应时间为 \(167~\mathrm{ms}\)\cite{ref189}。
+
+传感器与燃烧产物流之间设置凹入式蓝宝石窗口。蓝宝石在约 \(0.4\)--\(4~\upmu\mathrm{m}\) 波段内的光谱透射率约为 0.84，并承受燃烧室压差。窗口夹持件朝向传感器的内表面并采用低反射处理，以减小辐射热流计内部发射和反射引入的附加信号。
+
+图~\ref{fig:martin-radiometer-dual-jet} 所示屏蔽气体由发动机外部高压气源供给，经减压调节器和临界流量孔板进入辐射热流计。该气路与推进剂燃气通道和喷管水冷系统相互独立，其作用是限制高温燃气进入测量口，并阻止氧化铝液滴和细颗粒覆盖蓝宝石窗口。
+
+屏蔽气作用于辐射热流计窗口及邻近流场，喷流也会扰动下游近壁热环境。本文采用图~\ref{fig:martin-shield-gas-pressure} 所示稳定工作阶段约 \(9~\mathrm{MPa}\) 的代表供气压强设置冷气注入边界，计算测量口附近的冷气流场与颗粒分布。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{minipage}[t]{0.49\textwidth}
+        \vspace{0pt}
+        \centering
+        \includegraphics[width=\linewidth,height=0.79\linewidth,keepaspectratio]{content/figures/chapter4/martin-radiometer-dual-jet-cn.pdf}
+        \caption{辐射热流计安装结构及双射流屏蔽气流路示意图\cite{ref189}}
+        \label{fig:martin-radiometer-dual-jet}
+    \end{minipage}\hfill%
+    \begin{minipage}[t]{0.49\textwidth}
+        \vspace{0pt}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/martin-shield-pressure-redrawn.pdf}{content/figures/chapter4/hover/martin-shield-pressure-redrawn.tex}
+        \caption{Martin 实验中冷气气体注入压强随时间的变化\cite{ref189}}
+        \label{fig:martin-shield-gas-pressure}
+    \end{minipage}%
+\end{figure}
+
+\subsection{计算设置与数值检验}
+\label{subsec:ch4-computational-model-checks}
+
+\subsubsection{计算域、边界条件与流场求解}
+
+两相流数值模拟基于\chapref{chap:conservative_wall}建立的数值框架进行，输出气相速度、压强和温度以及颗粒速度、温度和体积浓度分布。颗粒场经第~\ref{subsec:ch4-anisotropic-properties}~节所述的 Mie 散射理论及 Planck 光谱加权方法转换为吸收系数、散射系数和相函数，再由第~\ref{chap:ffpinn-DOM}~节的有限体积 DOM 求解准稳态辐射场。
+
+计算域依据图~\ref{fig:experimental-platform} 所示发动机内流道建立，包括流动过渡段、仪器测量段、试验段和喷管。辐射热流取样位置与实验辐射热流计孔径中心对应。屏蔽气入口设置于辐射热流计窗口附近。
+
+依据 Martin 的实验设置\cite{ref189}，推进剂燃面温度取
+\(3600~\mathrm{K}\)，主壁面温度按公开壁温历程给定。壁面、燃面和出口的吸收率及发射率采用固体发动机颗粒辐射模拟中的典型设置\cite{ref071}：燃面发射率取 0.95；发动机内壁视为发射率 0.9 的不透明漫反射灰体，传感器表面取0.94；出口羽流视为不透明、无反射物体，喷管出口发射率取 1。实验对比基准采用表~\ref{tab:ch4-martin-test-cases} 中的试验数据，并排除 ABLMAT-35 的窗口沉积失效数据。
+
+\subsubsection{两相流场网格敏感性分析}
+
+壁面法向网格敏感性检查采用三种网格方案，单元数分别为 \(3348\)、\(4770\)和 \(7170\)。本文主要关注直接影响气相对颗粒阻力与传热以及近壁辐射源项分布的近壁区域，主要进行对近壁面网格尺度的加密，重点提高传感器附近及壁面法向速度边界层和热边界层的分辨率。为隔离轴向离散差异对近壁加密评估的干扰，三种网格方案保持相同的轴向划分。图~\ref{fig:ch4-grid-independence-profiles} 给出了传感器截面上沿壁面法向提取的速度和温度分布。3348网格数与其余两种网格方案存在明显差异，而4770和7170的速度、温度分布基本一致，说明继续加密4770网格数对传感器附近边界层统计量的影响较小。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig02-redrawn.pdf}{content/figures/chapter4/hover/fig02-redrawn.tex}
+        \caption{速度}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig03-redrawn.pdf}{content/figures/chapter4/hover/fig03-redrawn.tex}
+        \caption{温度}
+    \end{subfigure}
+    \caption{三种网格方案下传感器截面壁面法向速度和温度分布对比}
+    \label{fig:ch4-grid-independence-profiles}
+\end{figure}
+
+对喷管收敛段、喉部及下游扩张段的轴向离散在4770网格数方案基础上进行进一步局部网格加密，同样构造粗、中、细三套网格，单元数量分别为4770、5565、6360。图~\ref{fig:ch4-mainstream-grid} 给出了不同网格下主流区温度和速度沿轴向的变化，图~\ref{fig:ch4-nearwall-grid} 给出了近壁位置的相应结果。与4770相比，5565和6360的流场结果呈现收敛趋势。喉部上游区域中，5565和6360的温度相对差异小于 \(1\%\)，速度相对差异小于 \(6\%\)，速度差异主要集中于喉部附近。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/m1-redrawn.pdf}{content/figures/chapter4/hover/m1-redrawn.tex}
+        \caption{温度}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/m2-redrawn.pdf}{content/figures/chapter4/hover/m2-redrawn.tex}
+        \caption{速度}
+    \end{subfigure}
+    \caption{喷管轴线主流区温度和速度分布的网格敏感性对比，图中标出了 \(Ma=1\) 对应的喉部位置}
+    \label{fig:ch4-mainstream-grid}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/m3-redrawn.pdf}{content/figures/chapter4/hover/m3-redrawn.tex}
+        \caption{温度}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/m4-redrawn.pdf}{content/figures/chapter4/hover/m4-redrawn.tex}
+        \caption{速度}
+    \end{subfigure}
+    \caption{喷管轴向近壁温度和速度分布的网格敏感性对比，图中标出了 \(Ma=1\) 对应的喉部位置}
+    \label{fig:ch4-nearwall-grid}
+\end{figure}
+
+\subsubsection{辐射输运空间与角度离散无关性分析}
+
+为进一步评估网格分辨率对辐射输运结果的影响，分别沿传感器截面的壁面法向和喷管轴线提取不同网格下的入射辐射 \(G\)。如图~\ref{fig:ch4-grid-G-profile}所示，3348网格数下大部分壁面法向位置上预测了较高的 \(G\)，而4770和7170给出的 \(G(z)\) 分布总体一致。以7170为参考，4770与7170在传感器截面上的入射辐射平均相对差异约为 \(2.71\%\)。
+
+喷管轴向分布如图~\ref{fig:ch4-G-axis-location}所示。三套网格预测的轴向趋势相似：\(G\) 在喉部上游总体下降，随喉部临近网格差异增大，在喉部附近和下游降至较低水平。以6360网格数为参考，5565与6360轴向 \(G\) 分布在喉部上游的平均相对差异约为 \(0.66\%\)，在完整收敛段、喉部和扩张段范围内约为 \(3.18\%\)。上述定量结果说明，6360网格数方案可满足后续辐射输运分析的精度要求，并基本排除网格离散对辐射热流计算结果的影响。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig04-redrawn.pdf}{content/figures/chapter4/hover/fig04-redrawn.tex}
+        \caption{传感器截面}
+        \label{fig:ch4-grid-G-profile}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/G_axis_location-redrawn.pdf}{content/figures/chapter4/hover/G_axis_location-redrawn.tex}
+        \caption{喷管轴向}
+        \label{fig:ch4-G-axis-location}
+    \end{subfigure}
+    \caption{不同空间网格下入射辐射 \(G\) 的分布对比}
+\end{figure}
+
+随后在确定的空间离散上比较
+\(N_{\Omega}=72\)、\(128\)、\(200\) 和 \(288\) 个离散方向的区别，检验角度离散无关性。由图~\ref{fig:ch4-angular-G-profile} 可见，随离散方向数增加，\(G(z)\) 分布快速收敛。以
+\(N_{\Omega}=288\) 为参考，\(N_{\Omega}=72\)、\(128\) 和
+\(200\) 时的平均相对差异分别约为
+\(0.79\%\)、\(0.28\%\) 和 \(0.071\%\)，最大相对差异分别约为
+\(1.10\%\)、\(0.38\%\) 和 \(0.099\%\)。\(N_{\Omega}=128\) 时传感器截面入射辐射的角度离散误差已较小，\(N_{\Omega}\geq200\) 时可近似忽略。后续基准计算统一采用 \(N_{\Omega}=128\)，以降低强前向散射条件下的角度截断误差。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter4/plots/fig05-redrawn.pdf}{content/figures/chapter4/hover/fig05-redrawn.tex}
+    \caption{6360个网格上传感器截面入射辐射 \(G\) 的角度离散无关性}
+    \label{fig:ch4-angular-G-profile}
+\end{figure}
+
+\subsubsection{辐射能量守恒检验}
+
+在6360网格数和 \(N_{\Omega}=128\) 个离散方向下，对离散坐标解进行辐射能量守恒检查。全局守恒通过比较体积分辐射源项
+\begin{equation}
+	Q_{\mathrm{volume}}
+	=\int_V\kappa\left(G-4\sigma_{\mathrm{SB}}T_p^4\right)\,\mathrm{d}V
+	\label{eq:ch4-radiation-volume-balance}
+\end{equation}
+与边界积分辐射热流
+\begin{equation}
+	Q_{\mathrm{boundary}}
+	=\int_{\partial V}\mathbf{q}_{\mathrm{rad}}\cdot\mathbf{n}_{\mathrm{out}}\,\mathrm{d}A
+	\label{eq:ch4-radiation-boundary-balance}
+\end{equation}
+进行评估。式中，\(\mathbf{n}_{\mathrm{out}}\) 为计算域边界的外法向单位矢量，\(Q_{\mathrm{volume}}\) 取介质净吸收为正，\(Q_{\mathrm{boundary}}\) 取边界净流出为正。对于守恒的辐射解，
+\(Q_{\mathrm{volume}}+Q_{\mathrm{boundary}}\) 应趋近于零。表中相对守恒误差按
+\begin{equation}
+	\varepsilon_E=\frac{|Q_{\mathrm{volume}}+Q_{\mathrm{boundary}}|}{\max\bigl(|Q_{\mathrm{volume}}|,|Q_{\mathrm{boundary}}|\bigr)}\times100\%
+\label{eq:ch4-global-energy-relative-error}
+\end{equation}
+计算。局部控制体残差定义为
+\begin{equation}
+	R_{\mathrm{local}}
+	=\nabla\cdot\mathbf{q}_{\mathrm{rad}}
+	+\kappa G-4\kappa\sigma_{\mathrm{SB}}T_p^4
+	\label{eq:ch4-radiation-local-residual}
+\end{equation}
+式中，\(\nabla\cdot\mathbf{q}_{\mathrm{rad}}\) 由控制体表面的离散方向通量计算。为消除局部源项量级对残差尺度的影响，定义归一化残差
+\begin{equation}
+	R_{\mathrm{norm}}
+	=\frac{R_{\mathrm{local}}}
+	{|\nabla\cdot\mathbf{q}_{\mathrm{rad}}|
+		+|\kappa G|
+		+|4\kappa\sigma_{\mathrm{SB}}T_p^4|+\epsilon}.
+	\label{eq:ch4-radiation-normalized-residual}
+\end{equation}
+其中，\(\epsilon\) 为与分母同量纲的小正数，用于防止零源项单元出现除零。表中的 \(P95\) 和 \(P99\) 分别表示全部控制体残差绝对值的第95和第99百分位数。
+
+由表~\ref{tab:ch4-radiation-conservation} 可知，净体积源项为
+\(-66340.338~\mathrm{W}\)，边界辐射热流为
+\(66351.028~\mathrm{W}\)，剩余全局不平衡量为
+\(10.690~\mathrm{W}\)，对应相对守恒误差
+\(0.0161\%\)。局部控制体平衡中，
+\(P99(|R_{\mathrm{norm}}|)=0.0262\%\)，最大归一化残差为
+\(0.0684\%\)。在网格单元数为 6360、离散方向数为 128 的条件下，DOM 辐射解在全局积分和局部控制体两个层面均满足能量闭合。
+
+\begin{table}[!ht]
+    \centering
+    \caption{DOM 解的辐射能量守恒性检查}
+    \label{tab:ch4-radiation-conservation}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrl@{}}
+        \toprule
+        层级 & 物理量 & 数值 & 单位\\
+        \midrule
+        全局 & \(Q_{\mathrm{volume}}\) & \(-66340.338\) & W\\
+        全局 & \(Q_{\mathrm{boundary}}\) & \(66351.028\) & W\\
+        全局 & \(Q_{\mathrm{volume}}+Q_{\mathrm{boundary}}\) & \(10.690\) & W\\
+        全局 & 相对守恒误差 & \(0.0161\) & \%\\
+        局部 & \(P95(|R_{\mathrm{norm}}|)\) & \(0.0194\) & \%\\
+        局部 & \(P99(|R_{\mathrm{norm}}|)\) & \(0.0262\) & \%\\
+        局部 & \(\max|R_{\mathrm{norm}}|\) & \(0.0684\) & \%\\
+        \bottomrule
+    \end{tabular*}
+\end{table}
+
+\subsection{壁面辐射热流的实验验证}
+\label{subsec:ch4-experiment-comparison}
+
+采用\chapref{chap:conservative_wall}建立的两相流输运模型计算瞬态两相流场。在辐射耦合时刻，冻结流场及边界条件，采用完整 Mie 相函数求解准稳态各向异性辐射输运，由式~\eqref{eq:ch4-do-rte} 求解各离散方向的辐射强度，再由式~\eqref{eq:ch4-wall-flux-dom} 计算壁面净辐射热流。DOM 采用迎风有限体积离散和逐方向源迭代，源迭代松弛因子为 0.7，外层最大相对变化阈值为 \(10^{-5}\)，线性求解容差为 \(10^{-10}\)。
+
+图~\ref{fig:ch4-experiment-reproduction} 比较了公开的试验辐射热流与本文各向异性 DOM 计算结果。四条实测曲线根据 Martin\cite{ref189} 的研究中公布的归一化辐射热流时序结果整理，分别对应 ABLMAT-33、ABLMAT-34、ABLMAT-36 和 ABLMAT-37。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter4/plots/martin-heat-flux-redrawn.pdf}{content/figures/chapter4/hover/martin-heat-flux-redrawn.tex}
+    \caption{Martin 实测辐射热流曲线与本文各向异性 DOM 计算结果对比\cite{ref189}}
+    \label{fig:ch4-experiment-reproduction}
+\end{figure}
+
+各向异性计算值位于四次试验稳定工作阶段的主要分布范围内，并接近实测曲线中值。该对比支持本文颗粒辐射物性计算及各向异性辐射输运模型在该缩比发动机工况下的适用性。可将该辐射输运模型作为基准，进一步改变散射相函数、颗粒粒径和两相流输运，分析工程近似和颗粒分布对壁面辐射热流的影响。
+
+\section{固体发动机各向异性辐射特性分析}
+\label{subsec:ch4-isotropic-optical-thickness}
+
+本节以第~\ref{sec:ch4-engine-anisotropic-radiation}~节经实验对比检验的采用完整 Mie 相函数的各向异性辐射输运模型为基准，在相同颗粒场及边界条件下比较不同散射处理。分析各向同性近似相对基准的壁面辐射热流偏差与光学厚度、颗粒空间分布的关系，比较不同发动机结构区域中的影响程度，并评价 HG 相函数近似的壁面热流偏差。
+
+\subsection{光学厚度对各向同性近似偏差的影响}
+
+为考察各向同性近似偏差与光学厚度的关系，对 \(30\)--\(300~\upmu\mathrm{m}\) 范围内的颗粒开展粒径分析。各粒径工况均采用第~\ref{subsec:ch4-computational-model-checks}~节的空间离散和两相流求解方法进行瞬态计算至 \(10~\mathrm{s}\)，提取并冻结该时刻的颗粒温度和体积浓度分布，分别求解各向异性与各向同性准稳态辐射场。同一粒径工况中的两种散射计算共用颗粒场、吸收与散射系数及边界条件，二者的差值用于评价相函数处理的影响；跨粒径比较同时包含由粒径变化引起的辐射物性变化和两相流输运、耦合、颗粒场分布变化。
+
+图~\ref{fig:ch4-gasinj-tau-error} 给出了传感器径向截面上各向同性近似偏差 \(\varepsilon_{\mathrm{iso}}\) 和光学厚度 \(\tau_{\mathrm{ext}}\) 随粒径的变化。以同一工况下采用完整 Mie 相函数得到的各向异性辐射热流为参照，定义
+\begin{equation}
+	\varepsilon_{\mathrm{iso}}
+	=\frac{q_{r,\mathrm{ani}}-q_{r,\mathrm{iso}}}
+	{q_{r,\mathrm{ani}}}\times100\% ,
+\end{equation}
+式中，\(q_{r,\mathrm{ani}}\) 和 \(q_{r,\mathrm{iso}}\) 分别为考虑各向异性散射和采用各向同性散射近似得到的壁面辐射热流；\(\varepsilon_{\mathrm{iso}}>0\) 表示各向同性计算值低于各向异性基准值。径向视线光学厚度定义为
+\begin{equation}
+	\tau_{\mathrm{ext}}(x)
+	=\int_{0}^{z_{\mathrm{wall}}(x)}
+	\beta_{\mathrm{ext}}(x,z)\,\mathrm{d}z,
+	\qquad
+	\beta_{\mathrm{ext}}=\beta_{\mathrm{abs}}+\beta_{\mathrm{sca}} .
+\end{equation}
+式中，\(x\) 为轴向位置，\(z\) 为径向坐标，\(z_{\mathrm{wall}}(x)\) 为对应位置的壁面径向坐标；局部吸收系数和散射系数按第~\ref{subsec:ch4-anisotropic-properties}~节给出的颗粒云辐射物性计算方法确定。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter4/plots/fig08-redrawn.pdf}{content/figures/chapter4/hover/fig08-redrawn.tex}
+    \caption{传感器截面各向同性近似偏差和光学厚度}
+    \label{fig:ch4-gasinj-tau-error}
+\end{figure}
+
+在所考察的粒径范围内，\(q_{r,\mathrm{iso}}\) 始终低于 \(q_{r,\mathrm{ani}}\)，说明各向同性散射近似低估了壁面辐射热流。冷却壁面与高温主流区之间存在显著温差，壁面接收的辐射主要来自高温主流区沿径向的入射，辐射强度场具有明确的方向性。各向同性散射更强地弛豫该方向峰值，使入射壁面的辐射强度被过度平滑；各向异性散射保留了更多原始传播方向信息，给出更高的壁面辐射热流。
+
+传感器截面上的 \(\tau_{\mathrm{ext}}\) 与 \(\varepsilon_{\mathrm{iso}}\) 随粒径呈现相近的变化趋势。粒径由 \(30~\upmu\mathrm{m}\) 增至 \(100~\upmu\mathrm{m}\) 时，两者均显著下降，随后下降速度基本同步放缓。不同粒径工况下的 \(\varepsilon_{\mathrm{iso}}\) 与 \(\tau_{\mathrm{ext}}\) 具有较强的线性相关性，说明光学厚度可作为估计该截面各向同性近似偏差的一阶判据。
+
+沿发动机轴向比较各粒径工况中的 \(\varepsilon_{\mathrm{iso}}\) 与 \(\tau_{\mathrm{ext}}\)，可考察上述近似线性相关关系在不同空间位置的适用情况。图~\ref{fig:ch4-axis-large} 和图~\ref{fig:ch4-axis-small} 分别给出了 \(140\)--\(300~\upmu\mathrm{m}\) 大粒径范围和 \(30\)--\(100~\upmu\mathrm{m}\) 小粒径范围内的轴向分布。大粒径工况中，两者随轴向位置保持较强的近似线性变化关系；小粒径工况中，两者的关系随粒径减小逐渐偏离线性。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row1-p1.pdf}{content/figures/chapter4/hover/fig09-row1-p1.tex}
+        \caption{\(D=140~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row1-p2.pdf}{content/figures/chapter4/hover/fig09-row1-p2.tex}
+        \caption{\(D=160~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row1-p3.pdf}{content/figures/chapter4/hover/fig09-row1-p3.tex}
+        \caption{\(D=180~\upmu\mathrm{m}\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row2-p1.pdf}{content/figures/chapter4/hover/fig09-row2-p1.tex}
+        \caption{\(D=200~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row2-p2.pdf}{content/figures/chapter4/hover/fig09-row2-p2.tex}
+        \caption{\(D=220~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row2-p3.pdf}{content/figures/chapter4/hover/fig09-row2-p3.tex}
+        \caption{\(D=240~\upmu\mathrm{m}\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row3-p1.pdf}{content/figures/chapter4/hover/fig09-row3-p1.tex}
+        \caption{\(D=260~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row3-p2.pdf}{content/figures/chapter4/hover/fig09-row3-p2.tex}
+        \caption{\(D=280~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig09-row3-p3.pdf}{content/figures/chapter4/hover/fig09-row3-p3.tex}
+        \caption{\(D=300~\upmu\mathrm{m}\)}
+    \end{subfigure}
+    \caption{大粒径下轴向各向同性近似偏差与光学厚度}
+    \label{fig:ch4-axis-large}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig10-row1-p1.pdf}{content/figures/chapter4/hover/fig10-row1-p1.tex}
+        \caption{\(D=30~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig10-row1-p2.pdf}{content/figures/chapter4/hover/fig10-row1-p2.tex}
+        \caption{\(D=40~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig10-row1-p3.pdf}{content/figures/chapter4/hover/fig10-row1-p3.tex}
+        \caption{\(D=50~\upmu\mathrm{m}\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig10-row2-p1.pdf}{content/figures/chapter4/hover/fig10-row2-p1.tex}
+        \caption{\(D=60~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig10-row2-p2.pdf}{content/figures/chapter4/hover/fig10-row2-p2.tex}
+        \caption{\(D=70~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig10-row2-p3.pdf}{content/figures/chapter4/hover/fig10-row2-p3.tex}
+        \caption{\(D=80~\upmu\mathrm{m}\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig10-row3-p1.pdf}{content/figures/chapter4/hover/fig10-row3-p1.tex}
+        \caption{\(D=90~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.332\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig10-row3-p2.pdf}{content/figures/chapter4/hover/fig10-row3-p2.tex}
+        \caption{\(D=100~\upmu\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill%
+    \makebox[0.332\textwidth]{}% Empty third grid cell.
+    \caption{小粒径下轴向各向同性近似偏差与光学厚度}
+    \label{fig:ch4-axis-small}
+\end{figure}
+
+小粒径工况中的线性偏离源于不同区域内颗粒径向分布的变化。图~\ref{fig:ch4-radial-epss} 给出了不同粒径下过渡段、试验段和喉部上游收敛段的径向颗粒体积分数分布，三个位置的轴向坐标分别约为 \(98\)、\(225\) 和 \(452~\mathrm{mm}\)，各区域位置参见图~\ref{fig:experimental-platform}。径向坐标经过归一化，0 和 1 分别表示轴线和壁面。\(D=30~\upmu\mathrm{m}\) 的小颗粒惯性较低、气固松弛时间较短，在过渡段更容易受壁面边界层剪切作用而在近壁富集，近壁浓度远高于主流区。在试验段，传感器附近的屏蔽气喷注削弱了近壁颗粒富集，喷注区域内的颗粒体积分数显著降低并接近零。喉部上游的收敛结构再次造成近壁颗粒富集，但气体加速使边界层变薄，富集程度远弱于过渡段。
+
+相比之下，\(D=300~\upmu\mathrm{m}\) 的大颗粒在三个截面的主流区内均呈较平缓的径向分布。过渡段近壁仍有颗粒富集，但其相对主流区的增幅远小于小颗粒工况；试验段近壁颗粒体积分数有所降低，但未接近零；喉部上游收敛段的体积分数整体较高，沿径向仅缓慢增加。大颗粒惯性较大，对局部气流变化的响应较弱，屏蔽气喷注引起的近壁颗粒稀释也较弱。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig11-redrawn.pdf}{content/figures/chapter4/hover/fig11-redrawn.tex}
+        \caption{\(D=30~\upmu\mathrm{m}\)}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig12-redrawn.pdf}{content/figures/chapter4/hover/fig12-redrawn.tex}
+        \caption{\(D=300~\upmu\mathrm{m}\)}
+    \end{subfigure}
+    \caption{不同粒径下颗粒体积分数的径向分布}
+    \label{fig:ch4-radial-epss}
+\end{figure}
+
+小颗粒在试验段上游、试验段内部和喷管喉部上游形成了不同的径向体积分数分布模态，相应的径向消光系数分布及视线光学厚度也随之变化，使各向同性近似偏差在轴向比较中偏离与光学厚度的简单线性关系。大颗粒惯性较大，受壁面剪切和屏蔽气喷注的影响较弱，其径向体积分数和消光系数的分布模态沿轴向更一致，近似偏差随光学厚度近似线性变化。
+
+喉部上游收敛段内，大、小颗粒的体积分数总体均由轴线向壁面略微增加，径向分布模态差异较小。图~\ref{fig:ch4-conv-tau-error} 给出了该区域中 \(\varepsilon_{\mathrm{iso}}\) 与 \(\tau_{\mathrm{ext}}\) 随粒径的变化。在这一径向分布模态相近的区域内，两者在不同粒径工况下仍保持近似线性关系，证明光学厚度对各向同性近似偏差能够起到主导作用。
+
+基于 Mie 散射理论计算的氧化铝颗粒辐射物性可用于解释上述近似线性关系。图~\ref{fig:Q_sca_Q_abs_vs_d} 给出了固体发动机典型氧化铝参数范围内的散射效率因子和吸收效率因子\cite{ref071}。在忽略边界逃逸的均匀介质估计下，可利用散射与吸收相对强度估计辐射被吸收前的特征散射次数：
+\begin{equation}
+	N_{\mathrm{sca}}\sim
+	\frac{\beta_{\mathrm{sca}}}{\beta_{\mathrm{abs}}}
+	=\frac{Q_{\mathrm{sca}}}{Q_{\mathrm{abs}}}.
+\end{equation}
+
+\begin{figure}[!ht]
+    \centering
+    \begin{minipage}[t]{0.49\textwidth}
+        \vspace{0pt}
+        \raggedright
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig13-redrawn.pdf}{content/figures/chapter4/hover/fig13-redrawn.tex}\par
+        \centering
+        \caption{收敛段各向同性近似偏差和光学厚度}
+        \label{fig:ch4-conv-tau-error}
+    \end{minipage}\hfill%
+    \begin{minipage}[t]{0.49\textwidth}
+        \vspace{0pt}
+        \raggedleft
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/efficiency-factors-redrawn.pdf}{content/figures/chapter4/hover/efficiency-factors-redrawn.tex}\par
+        \centering
+        \caption{固体发动机氧化铝颗粒的效率因子范围}
+        \label{fig:Q_sca_Q_abs_vs_d}
+    \end{minipage}%
+\end{figure}
+
+在图~\ref{fig:Q_sca_Q_abs_vs_d} 范围内，氧化铝颗粒的
+\(Q_{\mathrm{sca}}/Q_{\mathrm{abs}}\) 为
+\(1.3\)--\(11.3\)；当粒径大于
+\(30~\upmu\mathrm{m}\)、温度高于
+\(3000~\mathrm{K}\) 时，该比值主要位于
+\(1.3\)--\(2.0\)，对应的特征散射次数约为 \(1\)--\(2\) 次，其物理意义为光子在被吸收前仅经历 \(1\)--\(2\)次散射。多次散射与有限次散射的光路对比如图~\ref{fig:ch4-scattering-path-comparison}~所示，在光子被吸收前的有限次散射过程中，散射主峰方向来不及发生明显改变。各向异性散射的影响随着光学厚度的增加而增加，但散射主峰方向几乎不随光学厚度变化发生改变，其与各向同性散射造成的方向差异随之增大，各向同性近似偏差与视线光学厚度因而呈近似线性关系。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.82\textwidth]{content/figures/chapter4/scattering-path-comparison.pdf}
+    \caption{多次散射和有限次散射的光路对比}
+    \label{fig:ch4-scattering-path-comparison}
+\end{figure}
+
+\subsection{发动机不同结构区域的各向异性影响}
+
+燃烧室内的固体推进剂燃烧产物温度通常高于 \(3000~\mathrm{K}\)，单光子的辐射输运以有限次散射为主，各向异性影响难以忽略。燃烧室后封头、过渡段和喷管收敛段具有较高的颗粒温度及光学厚度，各向同性散射会过度削弱指向壁面的辐射强度。进入喷管喉部后，气体内能向动能转化并随气--粒弛豫降低颗粒温度，同时气流加速和下游扩张共同降低颗粒浓度，导致光学厚度快速下降，各向异性影响随之减弱。
+
+本节的计算对象为使用 TP-H1148 含铝固体推进剂的缩比实验发动机，其铝含量约为 \(16\,\mathrm{wt}\%\)，燃烧产物温度约为 \(3600~\mathrm{K}\)。计算采用 \(4\)--\(6~\mathrm{MPa}\) 实测压强与实测壁温历程，并使用实测辐射热流对计算结果进行了验证（第~\ref{subsec:ch4-experiment-comparison}~节）。在此基础上，基于数值仿真考察颗粒粒径范围为 \(30\)--\(300~\upmu\mathrm{m}\) 的各向异性辐射输运，图~\ref{fig:ch4-axis-small} 和图~\ref{fig:ch4-axis-large} 中，各向同性计算相对同一工况下采用完整 Mie 相函数得到的各向异性壁面热流偏差，在燃烧室约为 \(8\%\)--\(14\%\)，在喉部上游收敛段约为 \(9\%\)--\(18\%\)；较小偏差对应较大颗粒，较大偏差对应较小颗粒。喉部及下游扩张段的偏差显著降低，大颗粒条件下通常低于 \(1\%\)，小颗粒条件下局部位置可达约 \(3\%\)，仍远低于过渡段和试验段。
+
+\subsection{HG 相函数近似的壁面辐射热流偏差}
+\label{subsec:ch4-hg-heatflux}
+
+采用 HG 相函数替代完整 Mie 相函数，对前述 \(30\)--\(300~\upmu\mathrm{m}\) 粒径工况进行辐射输运计算。HG 相函数取与 Mie 散射理论给出的完整相函数相同的不对称因子 \(g_{\mathrm{Mie}}\)，吸收与散射系数、颗粒场、边界条件和相应角度离散设置保持不变。图~\ref{fig:ch4-heatflux-grid} 给出了各向同性散射、HG 相函数和完整 Mie 相函数对应的燃烧室内传感器位置净壁面辐射热流。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig20-row1-p1.pdf}{content/figures/chapter4/hover/fig20-row1-p1.tex}
+        \caption{32 个方向（4×8）}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig20-row1-p2.pdf}{content/figures/chapter4/hover/fig20-row1-p2.tex}
+        \caption{128 个方向（8×16）}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig20-row1-p3.pdf}{content/figures/chapter4/hover/fig20-row1-p3.tex}
+        \caption{288 个方向（12×24）}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig20-row2-p1.pdf}{content/figures/chapter4/hover/fig20-row2-p1.tex}
+        \caption{360 个方向（15×24）}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig20-row2-p2.pdf}{content/figures/chapter4/hover/fig20-row2-p2.tex}
+        \caption{512 个方向（16×32）}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/fig20-row2-p3.pdf}{content/figures/chapter4/hover/fig20-row2-p3.tex}
+        \caption{1024 个方向（16×64）}
+    \end{subfigure}
+    \caption{不同粒径和角分辨率下，各向同性散射、HG 相函数与 Mie 相函数对应的净壁面辐射热流对比}
+    \label{fig:ch4-heatflux-grid}
+\end{figure}
+
+随角分辨率提高，各向同性近似和 HG 相函数近似相对完整 Mie 相函数的净壁面热流偏差逐渐增大并趋于收敛。离散方向数达到 288 后，偏差变化减小，288 与 1024 个离散方向的结果基本一致。HG 净壁面热流偏差随粒径增大略有下降，与第~\ref{subsec:ch4-anisotropic-properties}~节中随粒径增大的相函数前向峰值差异相比呈现相反趋势。
+
+为解释该趋势，对 RTE 中的散射项取一阶角矩。定义辐射热流矢量
+\begin{equation}
+\mathbf{q}_r=\int_{4\pi}I(\boldsymbol{\omega})\boldsymbol{\omega}\,\mathrm{d}\Omega ,
+\label{eq:ch4-radiative-flux-moment-definition}
+\end{equation}
+利用相函数的一阶角矩关系，散射项的一阶角矩可写为：
+\begin{equation}
+	\int_{4\pi}
+	\boldsymbol{\omega}
+	\left[
+	\frac{\sigma_s}{4\pi}
+	\int_{4\pi}
+	\Phi(\boldsymbol{\omega}'\!\rightarrow\!\boldsymbol{\omega})
+	I(\boldsymbol{\omega}')\,\mathrm{d}\Omega'
+	-\sigma_s I(\boldsymbol{\omega})
+	\right]
+	\,\mathrm{d}\Omega
+	=
+	\underbrace{\sigma_s g\,\mathbf{q}_r}_{\text{入散射}}
+	-
+	\underbrace{\sigma_s\mathbf{q}_r}_{\text{出散射}}
+	=
+	-\sigma_s(1-g)\mathbf{q}_r .
+	\label{eq:ch4-scattering-first-moment}
+\end{equation}
+
+式~\eqref{eq:ch4-scattering-first-moment} 表明，入散射与出散射对一阶方向输运产生部分抵消，其未抵消部分由 \(\sigma_s(1-g)\) 控制。随着 \(g\rightarrow1\)，两项趋于完全抵消。因此，当 HG 与完整 Mie 相函数具有相同的不对称因子和一阶散射输运强度时，前向峰值差异对一阶方向输运的影响被入散射与出散射对消，而壁面热流计算还进一步进行角度积分，使局部高阶角向差异进一步平滑。
+
+如图~\ref{fig:ch4-heatflux-grid} 所示，在本文所考察的固体发动机辐射热环境
+\(T=1000\)--\(3650~\mathrm{K}\)、
+\(D=30\)--\(300~\upmu\mathrm{m}\) 内，以采用 Mie 散射理论给出的完整相函数计算的壁面热流为基准，HG 近似所得壁面热流的偏差总体较均匀，幅值不超过 \(2\%\)，但HG 相函数将相函数构造的角向计算量由 \(\mathcal{O}(N_{\Omega}L_{\mathrm{Mie}})\) 降为 \(\mathcal{O}(N_{\Omega})\)，显著降低了由Mie级数的截断阶数引入的额外计算量。
+
+\section{面向各向异性辐射快速预示的FF-PINNs方法与验证}\label{sec:ch4-pinn-limit}\label{sec:ch4-numerical}
+
+DOM 基于源迭代求解，过程中需要用上一轮各传播方向的辐射强度更新入散射源项。颗粒前向散射增强后，辐射能在相邻两轮迭代中的传播方向变化很小，散射源项更新幅度减弱，达到稳定解所需的迭代次数随之增加，求解效率也随之显著降低。Coelho\cite{ref060}、Korkin 等\cite{ref063}以及 Budak 等\cite{ref064}均报道了 DOM 在强各向异性散射条件下源迭代收敛速度降低、角度离散要求增高等局限性。基于以上背景，本节建立不依赖源迭代的基于物理信息神经网络的连续角域辐射输运求解方法，以提高强各向异性散射条件下辐射场的预示效率。
+
+\subsection{辐射输运的物理信息神经网络求解框架}\label{subsec:ch4-pinn-framework}
+
+物理信息神经网络（PINNs） 将 RTE 和壁面条件写入训练误差，在空间与方向采样点上计算连续辐射强度场。对于求解 RTE，PINNs 相较传统离散方法具有如下特点：
+
+（1）不需要显式求解由空间离散和角度离散形成的大规模线性系统，可避开前述 DOM 源迭代收敛速度降低的问题；
+
+（2）空间域采用连续函数表示，可避免传统有限体积方法在低阶离散下的截断误差积累；
+
+（3）角度域的连续表示天然消除了 DOM 中的离散射线效应；
+
+（4）在高维输入场景下，神经网络表示能够避免传统全张量离散引发的维数灾难\cite{ref086}。
+
+空间坐标 \(\boldsymbol{x}\) 与角度变量 \(\boldsymbol{\omega}\) 共同作为输入，多层感知机（Multilayer Perceptron, MLP）参数记为 \(\theta\)。PINNs由控制方程和边界条件共同定义训练目标，并构成如下损失函数
+
+\begin{equation}
+	\mathcal{L}(\theta)
+	=
+	\frac{1}{N_{\mathrm{PDE}}}
+	\sum_{i=1}^{N_{\mathrm{PDE}}}
+	\sigma_{\mathrm{PDE}}
+	\left|
+	F_{\mathrm{RTE}}\!\left(
+	I_{\theta}(\boldsymbol{x}_i,\boldsymbol{\omega}_i)
+	\right)
+	\right|^2
+	+
+	\frac{\lambda_{\mathrm{BC}}}{N_{\mathrm{BC}}}
+	\sum_{j=1}^{N_{\mathrm{BC}}}
+	\sigma_{\mathrm{BC}}
+	\left|
+	F_{\mathrm{BC}}\!\left(
+	I_{\theta}(\boldsymbol{x}_{b,j},\boldsymbol{\omega}_j)
+	\right)
+	\right|^2
+	\label{eq:ch4-loss}
+\end{equation}
+其中，内部残差项为
+\begin{equation}
+	\begin{aligned}
+		F_{\mathrm{RTE}}
+		&\!\left(
+		I_{\theta}(\boldsymbol{x}_i,\boldsymbol{\omega}_m)
+		\right)
+		=
+		\boldsymbol{\omega}_m\cdot\nabla
+		I_{\theta}(\boldsymbol{x}_i,\boldsymbol{\omega}_m)
+		+
+		(\kappa_i+\sigma_{s,i})
+		I_{\theta}(\boldsymbol{x}_i,\boldsymbol{\omega}_m) \\
+		&\quad
+		-
+		\kappa_i I_{b,i}
+		-
+		\frac{\sigma_{s,i}}{4\pi}
+		\int_{4\pi}
+		\Phi(\boldsymbol{\omega},\boldsymbol{\omega}_m)
+		I_{\theta}(\boldsymbol{x}_i,\boldsymbol{\omega})
+		\,\mathrm d\Omega,
+	\end{aligned}
+	\label{eq:ch4-loss-rte}
+\end{equation}
+边界残差项为
+\begin{equation}
+	\begin{aligned}
+		F_{\mathrm{BC}}
+		&\!\left(
+		I_{\theta}(\boldsymbol{x}_{b,j},\boldsymbol{\omega}_m)
+		\right)
+		=
+		I_{\theta}(\boldsymbol{x}_{b,j},\boldsymbol{\omega}_m)
+		-
+		\varepsilon_b I_{b,b}(\boldsymbol{x}_{b,j}) \\
+		&\quad
+		-
+		\frac{1-\varepsilon_b}{\pi}
+		\int_{\boldsymbol{\omega}\cdot\boldsymbol{n}<0}
+		\left|\boldsymbol{\omega}\cdot\boldsymbol{n}\right|
+		I_{\theta}(\boldsymbol{x}_{b,j},\boldsymbol{\omega})
+		\,\mathrm d\Omega,
+		\qquad
+		\boldsymbol{\omega}_m\cdot\boldsymbol{n}>0.
+	\end{aligned}
+	\label{eq:ch4-loss-bc}
+\end{equation}
+这里，\(I_\theta\) 表示参数为 \(\theta\) 的神经网络输出辐射强度，\(N_{\mathrm{PDE}}\) 和 \(N_{\mathrm{BC}}\) 分别表示内部配点和边界配点的数量，\(\lambda_{\mathrm{BC}}\) 为边界残差权重，\(\sigma_{\mathrm{PDE}}\) 和 \(\sigma_{\mathrm{BC}}\) 分别为内部残差项和边界残差项的归一化权重。配点通常由归一化区域 \([0,1]\) 上的 Sobol 低差异序列生成，并以拟蒙特卡罗积分方式近似式~\eqref{eq:ch4-loss} 中的积分残差。
+
+边界辐射热流由 DOM 对离散方向辐射强度的加权求和，改为对 PINN 给出的连续方向辐射强度函数积分
+\begin{equation}
+	q_{r,n}^{\mathrm{PINN}}(\boldsymbol{x}_w)
+	=\int_{4\pi}I_{\theta}(\boldsymbol{x}_w,\boldsymbol{\omega})
+	\left(\boldsymbol{\omega}\cdot\boldsymbol{n}_w\right)\,\mathrm{d}\Omega,
+\end{equation}
+式中，\(\boldsymbol{x}_w\) 为壁面位置，\(\boldsymbol{n}_w\) 为壁面单位法向量。
+
+\subsection{PINNs 的角向谱偏置分析}\label{subsec:ch4-ntk}
+
+PINNs 通过优化网络参数求解连续辐射强度场，避免了 DOM 的源迭代求解。但网络对角向局部辐射峰的学习还受多层感知机频谱响应的影响。Jacot等\cite{ref106}及后续研究\cite{ref107,ref108}采用神经切线核（Neural Tangent Kernel, NTK）描述宽网络的训练动力学。在网络层宽趋于无穷大、学习率足够小的条件下，NTK 可近似保持不变，网络训练可通过核方法分析\cite{ref109}。以下比较函数值约束与微分约束下的拟合行为，再由训练误差的模态演化分析 RTE 中空间方向与角度方向的差异，并从机理上推导角向谱偏置现象。
+
+为说明核带宽对函数逼近的影响，考虑训练样本对 \((x_i,y_i)\) 及核函数 \(k(x_i,x_j)\)。采用归一化核加权形式时，任意输入 \(x\) 的预测值为
+\begin{equation}
+	\hat{y}(x)
+	=
+	\sum_{i=1}^{n}
+	\widetilde{K}(x_i,x)\,y_i,
+	\qquad
+	\widetilde{K}(x_i,x)
+	=
+	\frac{k(x_i,x)}
+	{\sum_{j=1}^{n}k(x_j,x)},
+	\label{eq:ch4-kernelreg}
+\end{equation}
+核带宽决定不同训练点对预测值的影响范围，可用于比较局部快速变化特征与平缓特征的逼近行为。
+
+以函数值为监督的 MLP 拟合如下目标函数：
+\begin{equation}
+	y(x)=\cos(\pi x)(1-x),
+	\qquad x\in[-1,1].
+	\label{eq:ch4-general-target}
+\end{equation}
+在区间 \([-1,1]\) 内取 10 个等距配点构成训练集，如图~\ref{fig:ch4-general-dataset} 所示。损失函数为
+\begin{equation}
+	\mathcal{L}(\theta)
+	=
+	\sum_x
+	\left|
+	\hat{y}(x,\theta)-\cos(\pi x)(1-x)
+	\right|^2.
+	\label{eq:ch4-general-loss}
+\end{equation}
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter4/plots/4-4-redrawn.pdf}{content/figures/chapter4/hover/4-4-redrawn.tex}
+    \caption{一般 MLP 一维训练集示意图}
+    \label{fig:ch4-general-dataset}
+\end{figure}
+
+采用高斯核表示回归核，其带宽由标准差 \(\sigma\) 控制：
+\begin{equation}
+	K_h(x-x_i)
+	=
+	\exp\left(
+	-\frac{(x-x_i)^2}{2\sigma^2}
+	\right).
+	\label{eq:ch4-gauss-kernel}
+\end{equation}
+图~\ref{fig:ch4-gausskernel} 给出了不同 \(\sigma\) 下的高斯核，图~\ref{fig:ch4-general-bandwidth} 给出了相应的拟合结果。\(\sigma\) 较小时，单个配点的影响范围较窄，局部快速变化特征得到更多保留；\(\sigma\) 过小则会出现过拟合，配点处的误差较小，但配点之间的预测偏离目标函数。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{minipage}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-5-redrawn.pdf}{content/figures/chapter4/hover/4-5-redrawn.tex}
+        \captionof{figure}{高斯核带宽示意图}
+        \label{fig:ch4-gausskernel}
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-6-redrawn.pdf}{content/figures/chapter4/hover/4-6-redrawn.tex}
+        \captionof{figure}{不同核带宽下的MLP训练结果}
+        \label{fig:ch4-general-bandwidth}
+    \end{minipage}
+\end{figure}
+
+进一步，为比较微分约束下的拟合行为，考虑常微分方程残差
+\begin{equation}
+	F(x)=100\frac{\mathrm dy}{\mathrm dx}+y-10\mathrm e^{2x}.
+	\label{eq:ch4-ode}
+\end{equation}
+当 \(F(x)=0\) 时，通解为
+\begin{equation}
+	y(x)=C\mathrm e^{-x/100}+\frac{10}{201}\mathrm e^{2x}.
+	\label{eq:ch4-ode-sol}
+\end{equation}
+定义域取 \([-1,1]\)，给定条件 \(y(0)=-3\)，得到
+\begin{equation}
+	y(x)
+	=
+	\left(-3-\frac{10}{201}\right)\mathrm e^{-x/100}
+	+
+	\frac{10}{201}\mathrm e^{2x}.
+	\label{eq:ch4-ode-sol-bc}
+\end{equation}
+在上述条件约束下，PINNs 的方程残差损失项写为
+\begin{equation}
+	\mathcal{L}(\theta)
+	=
+	\sum_x
+	\left|
+	F(x,\theta)
+	\right|^2.
+	\label{eq:ch4-pinn-loss-ode}
+\end{equation}
+图~\ref{fig:ch4-pinn-analytic} 和图~\ref{fig:ch4-pinn-bandwidth} 分别给出解析解、配点及不同核带宽下的训练结果。在该微分约束算例中，较大的 \(\sigma\) 得到的解更接近解析解，较小的 \(\sigma\) 则出现明显过拟合。与函数值拟合相比，微分约束改变了模型对核带宽的响应。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{minipage}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-7-redrawn.pdf}{content/figures/chapter4/hover/4-7-redrawn.tex}
+        \captionof{figure}{解析解及配点分布}
+        \label{fig:ch4-pinn-analytic}
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-8-redrawn.pdf}{content/figures/chapter4/hover/4-8-redrawn.tex}
+        \captionof{figure}{PINNs 在不同核带宽下的训练结果}
+        \label{fig:ch4-pinn-bandwidth}
+    \end{minipage}
+\end{figure}
+
+上述拟合差异可通过 NTK 的训练动力学分析。对于以函数值为监督的一般 MLP，记网络输出为 \(f(x;\theta)=\hat{y}(x;\theta)\)，损失函数为
+\begin{equation}
+	L
+	=
+	\frac{1}{2}
+	\sum_{i=1}^{n}
+	\left(
+	f(x_i;\theta)-y_i
+	\right)^2.
+	\label{eq:ch4-mlp-loss}
+\end{equation}
+在梯度流训练下，参数演化满足
+\begin{equation}
+	\frac{\mathrm d\theta}{\mathrm dt}
+	=
+	-\nabla_{\theta}L
+	=
+	-
+	\sum_{i=1}^{n}
+	\left(
+	f(x_i;\theta)-y_i
+	\right)
+	\frac{\partial f(x_i;\theta)}{\partial\theta}.
+	\label{eq:ch4-mlp-gd}
+\end{equation}
+由链式法则，训练点处网络输出的演化为
+\begin{equation}
+	\frac{\mathrm d\hat{y}(x_i;\theta)}{\mathrm dt}
+	=
+	-
+	\sum_{j=1}^{n}
+	\left(
+	\hat{y}(x_j;\theta)-y_j
+	\right)
+	\left\langle
+	\frac{\partial f(x_i;\theta)}{\partial\theta},
+	\frac{\partial f(x_j;\theta)}{\partial\theta}
+	\right\rangle.
+	\label{eq:ch4-ntk-dynamic}
+\end{equation}
+其中，参数梯度的内积构成神经切线核：
+\begin{equation}
+	\Theta_{ij}
+	=
+	\left\langle
+	\frac{\partial f(x_i;\theta)}{\partial\theta},
+	\frac{\partial f(x_j;\theta)}{\partial\theta}
+	\right\rangle.
+	\label{eq:ch4-ntk}
+\end{equation}
+在无限宽网络近似下，由这些核元素构成的矩阵记为 \(K_{\mathrm{NTK}}\)，训练过程中可将其视为固定矩阵\cite{ref106}。设训练点输出向量为 \(\mathbf{y}_{\mathrm{train}}^{(t)}\)，目标值向量为 \(\mathbf{y}\)，学习率为 \(\eta\)，则梯度下降给出近似递推关系
+\begin{equation}
+	\mathbf{y}_{\mathrm{train}}^{(t+1)}-\mathbf{y}
+	\approx
+	\left(
+	\mathbf{I}-\eta K_{\mathrm{NTK}}
+	\right)
+	\left(
+	\mathbf{y}_{\mathrm{train}}^{(t)}-\mathbf{y}
+	\right).
+	\label{eq:ch4-ntk-iter}
+\end{equation}
+在小步长近似下，误差演化可写为
+\begin{equation}
+	\mathbf{y}_{\mathrm{train}}^{(t)}-\mathbf{y}
+	\approx
+	\exp\left(-\eta K_{\mathrm{NTK}}t\right)
+	\left(
+	\mathbf{y}_{\mathrm{train}}^{(0)}-\mathbf{y}
+	\right).
+	\label{eq:ch4-ntk-exp}
+\end{equation}
+\(K_{\mathrm{NTK}}\) 为半正定矩阵，可作正交特征分解。设其特征值为 \(\lambda_i\)，对应模态的误差按 \(\exp(-\eta\lambda_i t)\) 衰减。较大特征值对应的模态收敛较快，较小特征值对应的模态收敛较慢。普通 MLP 的平缓、低频模态通常对应较大的核特征值，局部快速变化的高频模态对应较小的核特征值，训练中因而表现出优先学习低频成分的谱偏置\cite{ref108,ref110}。
+
+对含有微分约束的 PINNs，考虑一般残差
+\begin{equation}
+	F(x,\theta)
+	=
+	a\frac{\partial y(x,\theta)}{\partial x}
+	+
+	b\,y(x,\theta)
+	+
+	c(x),
+	\label{eq:ch4-F}
+\end{equation}
+其中 \(a\)、\(b\) 为常数，\(c(x)\) 为给定函数。残差损失为
+\begin{equation}
+	\mathcal{L}(\theta)
+	=
+	\frac{1}{2}
+	\sum_{i=1}^{n}
+	\left|
+	F(x_i,\theta)
+	\right|^2.
+	\label{eq:ch4-pinn-loss-general}
+\end{equation}
+在梯度流下，残差向量 \(\mathbf{F}\) 满足
+\begin{equation}
+	\frac{\mathrm d\mathbf{F}^{(t)}}{\mathrm dt}
+	=
+	-\mathbf{H}\mathbf{F}^{(t)},
+	\label{eq:ch4-Hdyn}
+\end{equation}
+其中
+\begin{equation}
+	H_{ij}
+	=
+	\left\langle
+	\nabla_{\theta}F(x_i,\theta),
+	\nabla_{\theta}F(x_j,\theta)
+	\right\rangle.
+	\label{eq:ch4-Hij}
+\end{equation}
+将式~\eqref{eq:ch4-F} 代入，并对核函数的两个输入分别求导，可得
+\begin{equation}
+	\begin{aligned}
+		H_{ij}
+		&=\left(a\partial_{x_i}+b\right)
+		\left(a\partial_{x_j}+b\right)
+		K_{\mathrm{NTK}}(x_i,x_j)\\
+		&=a^2\partial_{x_i}\partial_{x_j}K_{\mathrm{NTK}}(x_i,x_j)
+		\\
+		&\quad +ab\left(\partial_{x_i}+\partial_{x_j}\right)K_{\mathrm{NTK}}(x_i,x_j)
+		+b^2K_{\mathrm{NTK}}(x_i,x_j).
+	\end{aligned}
+	\label{eq:ch4-Hkernel-expanded}
+\end{equation}
+若以 \(K_{\mathrm{NTK}}^{\prime}\) 表示对两个输入求一阶导数后的对称平均项，以 \(K_{\mathrm{NTK}}^{\prime\prime}\) 表示混合二阶导数项，则可简记为
+\begin{equation}
+	\mathbf{H}
+	=
+	a^2 K_{\mathrm{NTK}}^{\prime\prime}
+	+
+	2ab K_{\mathrm{NTK}}^{\prime}
+	+
+	b^2 K_{\mathrm{NTK}}.
+	\label{eq:ch4-Hkernel}
+\end{equation}
+微分约束使残差核包含对相应输入变量求导的核项，改变了不同频率模态的训练权重。微分操作在频域中引入频率因子，使快速变化模态相对于仅含函数值约束时获得更高的权重。这一作用与图~\ref{fig:ch4-pinn-bandwidth} 常微分方程算例中较宽核带宽仍能逼近解析解的结果相符。
+
+在 RTE 的内部残差式~\eqref{eq:ch4-loss-rte} 中，\(\boldsymbol{\omega}\cdot\nabla I_{\theta}\) 对空间坐标施加微分约束，角度方向之间则由散射积分耦合。残差中含有空间导数，但不含对传播方向 \(\boldsymbol{\omega}\) 的导数。空间微分所引入的核导数项因此作用于空间方向，角度方向则仍保留普通 MLP 的低频学习倾向。强前向散射形成的窄角向辐射峰包含快速变化成分，这些成分在标准网络中学习较慢，预测的角向分布容易被平滑。提高角向局部辐射峰的表达能力，需要调节网络在角度输入上的核频谱。
+
+\subsection{角向辐射峰的傅里叶特征编码}\label{subsec:ch4-ffpinn}
+
+氧化铝颗粒强前向散射形成的窄角向辐射峰包含快速变化成分，标准 PINNs 对这些成分的学习速率与相应的 NTK 特征值有关。Tancik 等\cite{ref110}通过对MLP输入坐标施加 Fourier 特征编码调节核带宽，改善了网络对快速变化函数的拟合。本文在PINNs求解RTE时的角度输入前加入 Fourier 特征映射，以提高网络对窄角向辐射峰的表达能力：
+
+\begin{equation}
+	\gamma(\boldsymbol{\omega})
+	=
+	\left[
+	\frac{1}{1^p}\cos(2\pi b_1^{\mathrm T}\boldsymbol{\omega}),
+	\frac{1}{1^p}\sin(2\pi b_1^{\mathrm T}\boldsymbol{\omega}),
+	\ldots,
+	\frac{1}{j^p}\cos(2\pi b_j^{\mathrm T}\boldsymbol{\omega}),
+	\frac{1}{j^p}\sin(2\pi b_j^{\mathrm T}\boldsymbol{\omega})
+	\right]^{\mathrm T},
+	\label{eq:ch4-fourier}
+\end{equation}
+
+式中，\(b_j\) 为特征频率，\(p\) 控制高频分量权重。将式~\eqref{eq:ch4-fourier} 中的特征向量代入 NTK，角度输入对应的核可写为
+\begin{equation}
+	k_{\mathrm{NTK}}\bigl(\gamma(\boldsymbol{\omega}_1),\gamma(\boldsymbol{\omega}_2)\bigr)
+	=
+	h_{\mathrm{NTK}}
+	\left(
+	\sum_{j=1}^{m}
+	\frac{1}{j^{2p}}
+	\cos\bigl(
+	2\pi b_j^{\mathrm T}(\boldsymbol{\omega}_1-\boldsymbol{\omega}_2)
+	\bigr)
+	\right),
+	\label{eq:ch4-stationary}
+\end{equation}
+其中，\(m\) 为所采用的频率数，\(h_{\mathrm{NTK}}\) 表示网络结构所对应的核映射。编码向量的内积仅依赖于 \(\boldsymbol{\omega}_1-\boldsymbol{\omega}_2\)，相应角度核具有平移不变性。频率 \(b_j\) 的分布及权重 \(j^{-2p}\) 共同决定角度核的频谱，使网络能够通过输入编码调节不同角向变化尺度的学习权重。扩大频率覆盖范围可增强对局部快速变化的表达，高频衰减指数 \(p\) 用于调节高频分量的贡献。
+
+编码后的网络记为 FF-PINNs，其空间输入、RTE 残差、边界条件和训练流程与标准 PINNs 相同。网络结构见图~\ref{fig:ch4-ffpinn-arch}。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[height=9.00cm,width=13.5cm,keepaspectratio]{content/figures/chapter4/ffpinn-architecture.pdf}
+    \caption{用于 RTE 的 FF-PINN 结构示意图}
+    \label{fig:ch4-ffpinn-arch}
+\end{figure}
+
+\subsection{一维角向振荡辐射算例验证}\label{subsec:ch4-1d}
+
+为清晰比较 PINNs 与 FF-PINNs 在角向辐射局部能量集中问题中的差异，首先构建一个相对简单的一维解析算例。该算例由式~\eqref{eq:ch4-rte} 的一维简化形式控制：
+\begin{equation}
+	\mu\frac{\partial I(z,\mu)}{\partial z}
+	=
+	-\kappa I(z,\mu)+\kappa B(T(z))
+	\label{eq:ch4-1d-rte}
+\end{equation}
+其中，\(\kappa=1.0\)，角度变量 \(\theta\in[0,2\pi]\)，\(\mu=\cos\theta\)，空间变量 \(z\in[0,1]\)。介质源项为
+\begin{equation}
+	B(T(z))=\frac{\sigma_b T(z)^4}{\pi}
+	\label{eq:ch4-B}
+\end{equation}
+其中 \(\sigma_b\) 为 Stefan--Boltzmann 常数。通过在左右边界上施加正弦波动辐射强度，将尖锐振荡的角向分量引入辐射场中：
+\begin{equation}
+	I(0,\mu)
+	=
+	\frac{\sigma_b T_0^4}{\pi}
+	\left[
+	1+0.5\sin(10\pi\mu)
+	\right],
+	\qquad \mu>0
+	\label{eq:ch4-1d-bc-left}
+\end{equation}
+\begin{equation}
+	I(1,\mu)
+	=
+	\frac{\sigma_b T_L^4}{\pi}
+	\left[
+	1+0.5\sin\!\bigl(10\pi|\mu|\bigr)
+	\right],
+	\qquad \mu<0
+	\label{eq:ch4-1d-bc-right}
+\end{equation}
+其中边界温度分别取 \(T_0=120~\mathrm{K}\) 和 \(T_L=800~\mathrm{K}\)。该问题是一阶线性偏微分方程，其解析解可表示为
+\begin{equation}
+	I(z,\mu)=
+	\begin{cases}
+		B(T)
+		+
+		\bigl[
+		I(0,\mu)-B(T(0))
+		\bigr]
+		\exp\left(-\kappa z/\mu\right),
+		& \mu>0,\\[6pt]
+		B(T)
+		+
+		\bigl[
+		I(1,\mu)-B(T(1))
+		\bigr]
+		\exp\left(-\kappa(1-z)/|\mu|\right),
+		& \mu<0.
+	\end{cases}
+	\label{eq:ch4-1d-analytic}
+\end{equation}
+
+该一维算例在空间域和角度域中的解析辐射强度分布如图~\ref{fig:ch4-1d} 所示。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.61\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-10-q.pdf}{content/figures/chapter4/hover/4-10-q.tex}
+        \caption{空间域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.365\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-10-J.pdf}{content/figures/chapter4/hover/4-10-J.tex}
+        \caption{角度域}
+    \end{subfigure}
+    \caption{空间域（左）和角度域（右）中的解析辐射强度分布}
+    \label{fig:ch4-1d}
+\end{figure}
+
+标准 PINNs 与 FF-PINNs 分别用于求解式~\eqref{eq:ch4-1d-rte}，空间域 \([0,1]\) 采用 400 个配点离散，角度域 \([0,2\pi]\) 采用 100 个点离散。两个网络采用相同的学习率与边界损失权重。FF-PINNs 使用 50 个线性间隔用于表达尖锐变化的 Fourier 特征（\(b_j=j,\ j_{\max}=50\)），高频衰减指数取 \(p=2.0\)。
+
+图~\ref{fig:ch4-pinn-1d-convergence} 展示了标准 PINNs 随训练步 $t$ 变化的收敛行为。可以观察到，当训练步 \(t=1\times10^4\) 时，空间域中的解迅速收敛到相对准确的结果，但角度域中的尖锐变化特征几乎尚未学到；当 \(t=2\times10^4\) 时，PINNs 开始集中学习角向辐射尖峰，但这一过程会导致空间域误差明显增大；当 \(t=3\times10^4\) 时，两个域中的残差逐渐收敛，但对角向辐射尖峰的学习仍然较差，约 \(30^\circ\) 附近以及 \(90^\circ\sim180^\circ\) 范围内的尖锐变化特征被明显平滑化，其余尖锐变化特征的捕捉精度也较低。
+
+\begin{figure}[!ht]
+    \centering
+    \noindent\makebox[\textwidth][c]{%
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-12a-q.pdf}{content/figures/chapter4/hover/4-12a-q.tex}
+        \caption{\(t=1\times10^4\)，空间域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[0.598\linewidth]{content/figures/chapter4/plots/4-12a-J.pdf}{content/figures/chapter4/hover/4-12a-J.tex}
+        \caption{\(t=1\times10^4\)，角度域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-12b-q.pdf}{content/figures/chapter4/hover/4-12b-q.tex}
+        \caption{\(t=2\times10^4\)，空间域}
+    \end{subfigure}%
+    }
+\figurerow
+    \noindent\makebox[\textwidth][c]{%
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[0.598\linewidth]{content/figures/chapter4/plots/4-12b-J.pdf}{content/figures/chapter4/hover/4-12b-J.tex}
+        \caption{\(t=2\times10^4\)，角度域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-12c-q.pdf}{content/figures/chapter4/hover/4-12c-q.tex}
+        \caption{\(t=3\times10^4\)，空间域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[0.598\linewidth]{content/figures/chapter4/plots/4-12c-J.pdf}{content/figures/chapter4/hover/4-12c-J.tex}
+        \caption{\(t=3\times10^4\)，角度域}
+    \end{subfigure}%
+    }
+    \caption{标准 PINN 在一维算例中的收敛过程}
+    \label{fig:ch4-pinn-1d-convergence}
+\end{figure}
+
+相比之下，图~\ref{fig:ch4-ffpinn-1d-convergence} 展示了 FF-PINNs 的收敛过程。在 \(t=1\times10^4\) 时，FF-PINNs 首先专注于学习角度域中的尖锐变化特征。尽管此时每个尖锐变化分量都存在明显过拟合，但网络已基本掌握了辐射强度在角度方向上的周期性和频率特性，而空间域预测仍较差。随着训练继续进行，两个域中的残差均呈现出明显的收敛趋势；到 \(t=3\times10^4\) 时，FF-PINNs 在两个域中的残差均显著低于 PINNs。尤其是在角度域中，除在 \(90^\circ\) 附近相对平坦区域存在轻微过拟合外，几乎所有角向辐射的局部能量集中特征都得到了精确表达。
+
+\begin{figure}[!ht]
+    \centering
+    \noindent\makebox[\textwidth][c]{%
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-13a-q.pdf}{content/figures/chapter4/hover/4-13a-q.tex}
+        \caption{\(t=1\times10^4\)，空间域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[0.598\linewidth]{content/figures/chapter4/plots/4-13a-J.pdf}{content/figures/chapter4/hover/4-13a-J.tex}
+        \caption{\(t=1\times10^4\)，角度域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-13b-q.pdf}{content/figures/chapter4/hover/4-13b-q.tex}
+        \caption{\(t=2\times10^4\)，空间域}
+    \end{subfigure}%
+    }
+\figurerow
+    \noindent\makebox[\textwidth][c]{%
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[0.598\linewidth]{content/figures/chapter4/plots/4-13b-J.pdf}{content/figures/chapter4/hover/4-13b-J.tex}
+        \caption{\(t=2\times10^4\)，角度域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-13c-q.pdf}{content/figures/chapter4/hover/4-13c-q.tex}
+        \caption{\(t=3\times10^4\)，空间域}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[0.598\linewidth]{content/figures/chapter4/plots/4-13c-J.pdf}{content/figures/chapter4/hover/4-13c-J.tex}
+        \caption{\(t=3\times10^4\)，角度域}
+    \end{subfigure}%
+    }
+    \caption{FF-PINN 在一维算例中的收敛过程}
+    \label{fig:ch4-ffpinn-1d-convergence}
+\end{figure}
+
+图~\ref{fig:ch4-1d-contour-compare} 比较了解析解、PINNs 与 FF-PINNs 在空间--角度域中的辐射强度等值线图。FF-PINNs 与解析解整体吻合良好，仅在 \(\pi/2\) 附近存在轻微过拟合；相比之下，PINNs 在 \(30^\circ\) 附近以及 \(90^\circ\sim180^\circ\) 范围内的局部尖峰处表现出显著误差。以解析解为基准，FF-PINNs 的相对 \(L_1\) 误差为 3.9\%，低于标准 PINNs 的 13.0\%。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=16cm,height=9.00cm,keepaspectratio]{content/figures/chapter4/4-14.pdf}
+    \caption{一维算例计算结果比较：（a）解析解；（b）FF-PINNs；（c）PINNs}
+    \label{fig:ch4-1d-contour-compare}
+\end{figure}
+
+一维结果表明，FF-PINNs 能够得到标准 PINNs 未能解析的角向辐射峰，并保持空间方向解与解析解一致。
+
+\subsection{二维前向散射辐射算例验证}\label{subsec:ch4-2d}
+
+与人为构造的周期性入射不同，固体发动机喷管收敛段具有强前向散射特征，其角向辐射能量集中在一个狭窄角扇区内，而非覆盖整个角度范围；其主辐射方向总体由燃烧室指向喷管出口。为此，将真实喷管场景简化为二维前向散射管道模型，如图~\ref{fig:ch4-2d-setup} 所示。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.72\textwidth]{content/figures/chapter4/4-19.pdf}
+    \caption{简化的二维前向散射辐射场模型}
+    \label{fig:ch4-2d-setup}
+\end{figure}
+
+计算区域为 \(0.01~\mathrm{m}\times0.003~\mathrm{m}\) 的二维矩形区域。辐射从左侧壁面入射，右侧出口出射，壁面温度为 \(3000~\mathrm{K}\)，漫反射吸收率为 0.95，辐射具有明显方向主导，在 \(0\) 到 \(\pi\) 角度范围内，辐射强度远高于 \(\pi\) 到 \(2\pi\) 范围内的强度。区域内部辐射介质以及上下漫反射壁面的温度均取为 \(1000~\mathrm{K}\)，上下壁面发射率取 0.9。介质假设为均匀介质，吸收系数取 \(\kappa=8~\mathrm{m}^{-1}\)，散射系数取 \(\sigma_s=10~\mathrm{m}^{-1}\)，这些数值与发动机内稀疏颗粒流的典型量级一致\cite{ref071}。通过增加 Henyey--Greenstein 相函数中的前向散射因子 \(g\)，可以进一步增强窄角域内的辐射能量集中程度。
+
+图~\ref{fig:ch4-2d-anisotropy} 给出了采用 DOM 在 \(g=0\)、0.5 和 0.9 条件下计算得到的角强度分布，其中在三个径向位置进行采样：\((0.0025,0.00075)\)、\((0.0025,0.0015)\) 和 \((0.0025,0.00225)\)。在所有情况下，最强辐射均位于 \([0,\pi]\) 区间内，并形成尖锐的单峰能量集中。当采样点位于轴线下方时，峰值出现在 \([0,\pi/2]\) 区间；当采样点位于轴线上方时，峰值移动到 \([\pi/2,\pi]\) 区间，表明辐射存在明显向轴线汇聚的趋势，这与文献\cite{ref051,ref052,ref053,ref054} 报道的发动机辐射特征一致。当 \(g=0.5\) 时，前向散射较弱，分布与 \(g=0\) 时差别不大；当 \(g=0.9\) 时，峰值强度约提高 15\%，角向辐射峰带宽明显收窄。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-20-p1.pdf}{content/figures/chapter4/hover/4-20-p1.tex}
+        \caption{\(g=0\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-20-p2.pdf}{content/figures/chapter4/hover/4-20-p2.tex}
+        \caption{\(g=0.5\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-20-p3.pdf}{content/figures/chapter4/hover/4-20-p3.tex}
+        \caption{\(g=0.9\)}
+    \end{subfigure}
+    \caption{不同前向散射因子下三个采样点的角强度各向异性分布}
+    \label{fig:ch4-2d-anisotropy}
+\end{figure}
+
+图~\ref{fig:ch4-do-residual} 给出了 DOM 源迭代的相对残差。当 \(g=0\) 和 \(g=0.5\) 时，两条残差曲线接近；\(g=0.9\) 时收敛速度降低；\(g=0.95\) 时收敛速度急剧降低，经过 2200 步仍未收敛。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter4/plots/4-21-redrawn.pdf}{content/figures/chapter4/hover/4-21-redrawn.tex}
+    \caption{DOM 求解器在不同前向散射因子下的相对残差演化}
+    \label{fig:ch4-do-residual}
+\end{figure}
+
+对比算例取 \(g=0.9\)，分别采用 DOM、标准 PINNs 和 FF-PINNs 求解。FF-PINNs 设置线性频率和高斯随机频率两种采样（式~\eqref{eq:ch4-fourier}）方式：线性采样取 \(b_j=j\)、\(j=1,\ldots,n\)，其中 \(n=4\)；高斯采样取 \(b_j\sim\mathcal{N}(0,\sigma^2)\)，其中 \(\sigma=8\)。两种采样方式的高频衰减指数均取 \(p=2\)，其余网络结构、配点和训练参数与标准 PINNs 相同。
+
+图~\ref{fig:ch4-2d-cloud} 展示了 DOM、标准 PINNs 以及采用线性频率和高斯随机频率采样的 FF-PINNs 的计算云图。标准 PINNs 低估了计算域内的入射辐射，其预测的角向辐射强度分布接近各向同性，未能表示强前向散射形成的局部峰值。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=16cm,height=9.00cm,keepaspectratio]{content/figures/chapter4/4-22.pdf}
+    \caption{二维算例计算结果云图比较}
+    \label{fig:ch4-2d-cloud}
+\end{figure}
+
+图~\ref{fig:ch4-2d-sample} 比较了三个位置的方向辐射强度。线性频率和高斯频率 FF-PINNs 均得到 \([0,\pi]\) 内的前向辐射峰，峰值位置与 DOM 一致；标准 PINNs 给出的角度分布明显偏低且过度平滑。线性频率结果在三个位置均保持连续峰形，峰宽及峰外低强度区与 DOM 接近。高斯频率结果在峰内出现多处尖跳，且不同采样位置的峰值波动更大。对于该局部窄峰型辐射场，线性频率采样的角向强度更稳定。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-23-p1.pdf}{content/figures/chapter4/hover/4-23-p1.tex}
+        \caption{\(y=0.00075~\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-23-p2.pdf}{content/figures/chapter4/hover/4-23-p2.tex}
+        \caption{\(y=0.0015~\mathrm{m}\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-23-p3.pdf}{content/figures/chapter4/hover/4-23-p3.tex}
+        \caption{\(y=0.00225~\mathrm{m}\)}
+    \end{subfigure}
+    \caption{二维算例中不同位置的角辐射强度比较}
+    \label{fig:ch4-2d-sample}
+\end{figure}
+
+以 DOM 结果为基准，采用 Pearson 相关系数评价三种物理信息神经网络预测曲线与基准曲线的形状一致性，结果列于表~\ref{tab:ch4-2d-correlation}。在三个采样位置，分别计算预测角辐射强度与参考值之间的相关系数；再将三个位置的预测值与参考值分别合并，计算综合相关系数。
+
+\begin{table}[!ht]
+    \centering
+    \caption{不同物理信息神经网络预测结果与 DOM 基准的 Pearson 相关系数}
+    \label{tab:ch4-2d-correlation}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}cccc@{}}
+        \toprule
+        采样位置 & 标准 PINNs & 线性频率 FF-PINNs & 高斯频率 FF-PINNs \\
+        \midrule
+        \(y=0.00075~\mathrm{m}\) & 0.234 & 0.941 & 0.756 \\
+        \(y=0.00150~\mathrm{m}\) & -0.055 & 0.972 & 0.729 \\
+        \(y=0.00225~\mathrm{m}\) & -0.224 & 0.948 & 0.828 \\
+        三个位置综合 & 0.012 & 0.954 & 0.768 \\
+        \bottomrule
+    \end{tabular*}
+\end{table}
+
+线性频率 FF-PINNs 在三个位置的相关系数均高于 0.94，综合相关系数为 0.954，角辐射峰的位置和整体形状与 DOM 基准一致。高斯频率 FF-PINNs 的综合相关系数为 0.768，峰区局部振荡降低了曲线相关性。标准 PINNs 的综合相关系数为 0.012，未能恢复强前向散射形成的角向分布。
+
+图~\ref{fig:ch4-inout-flux} 展示了各边界的出射与入射热流绝对值，图~\ref{fig:ch4-pinn-angle} 展示了标准 PINNs 在不同轴向位置的方向辐射强度。标准 PINNs 把入口附近的辐射强度快速压低，并在反向角度范围内维持近似各向同性的弱辐射，进入计算域深处的辐射能量明显偏少，以维持整体RTE输运残差的平衡。该结果解释了图~\ref{fig:ch4-2d-cloud} 中入射辐射整体偏低的现象。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-23a-redrawn.pdf}{content/figures/chapter4/hover/4-23a-redrawn.tex}
+        \caption{出射热流}
+        \label{fig:ch4-outgoing-flux}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/4-23b-redrawn.pdf}{content/figures/chapter4/hover/4-23b-redrawn.tex}
+        \caption{入射热流}
+        \label{fig:ch4-incoming-flux}
+    \end{subfigure}
+    \caption{二维算例中边界出射与入射热流比较}
+    \label{fig:ch4-inout-flux}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter4/plots/4-25-redrawn.pdf}{content/figures/chapter4/hover/4-25-redrawn.tex}
+    \caption{标准 PINNs 在不同轴向位置的角辐射强度分布}
+    \label{fig:ch4-pinn-angle}
+\end{figure}
+
+表~\ref{tab:ch4-conserve} 展示了二维算例中不同方法的守恒性检查结果（厚度取 \(0.001~\mathrm{m}\)），包括在其他方面存在严重精度问题的 PINNs 方法。从守恒性检验结果可以看出，PINNs 的谱偏置现象在物理上是自洽的。这表明，增加配点数量或调整权重并不能提高 PINNs 捕捉高频特征的能力，因为物理约束已经得到了较好的满足。在没有傅里叶位置编码或微分项干预的情况下，仅依靠物理约束不足以使MLP有效学习与小特征值相关的前向散射高频特征。
+
+\begin{table}[!ht]
+    \centering
+    \caption{二维算例中不同方法的守恒性检验}
+    \label{tab:ch4-conserve}
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{
+        >{\centering\arraybackslash}m{\dimexpr0.34\textwidth-2\tabcolsep\relax}
+        >{\centering\arraybackslash}m{\dimexpr0.22\textwidth-2\tabcolsep\relax}
+        >{\centering\arraybackslash}m{\dimexpr0.22\textwidth-2\tabcolsep\relax}
+        >{\centering\arraybackslash}m{\dimexpr0.22\textwidth-2\tabcolsep\relax}
+        }
+        \toprule
+        方法 & \(Q_{\mathrm{net}}\) / W & \(Q_{\mathrm{vol}}\) / W & 相对误差 / \% \\
+        \midrule
+        DOM & -0.270019 & -0.269314 & -0.261 \\
+        FF-PINNs（线性采样） & -0.304809 & -0.304737 & -0.024 \\
+        FF-PINNs（高斯采样） & -0.256570 & -0.256535 & -0.014 \\
+        PINNs & -0.037706 & -0.037694 & -0.029 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+一维与二维数值测试表明，DOM 在强前向散射下收敛效率急剧下降；FF-PINNs 能够解析局部角向辐射峰，线性采样频率的计算结果和DOM吻合；标准 PINNs 则可能受到谱偏置影响，收敛到低强度、平滑的各向同性方向分布。
+
+\begingroup
+
+\section{FF-PINNs和DOM在各向异性辐射输运中的对比验证}
+\label{sec:ch4-real-ffpinn-dom}
+
+本节以第~\ref{subsec:ch4-experiment-comparison}~节中缩比发动机实验装置工作时间为\(3.7~\mathrm{s}\)时的两相流场为背景，对比FF-PINNs与DOM对真实非均匀介质中各向异性辐射输运的预测结果。两种方法采用相同的背景流场和辐射介质物性，即在RTE的方程系数上完全相同。对比分为训练方向上的局部强度分布、角积分量入射辐射的空间分布、区域和全局误差以及计算效率四个方面。FF-PINNs使用NVIDIA RTX 4090计算，DOM使用Intel Core i9-14900HK计算，并使用8核心沿极角坐标并行。
+
+\subsection{计算设置与评价指标}
+\label{subsec:ch4-real-settings}
+
+测试对比中，为了使DOM计算在8核心并行下负载均衡，两种方法均采用32个方位角与8个极角组成的256个离散方向。令极角索引为\(i=0,\ldots,7\)，方位角索引为\(j=0,\ldots,31\)，则
+\begin{equation}
+	\theta_i=\frac{(i+1/2)\pi}{8},\qquad
+	\varphi_j=\frac{2\pi(j+1/2)}{32},\qquad
+	m=32i+j .
+	\label{eq:ch4-real-angle-index}
+\end{equation}
+传播方向为\(\boldsymbol{\omega}_{ij}=(\sin\theta_i\cos\varphi_j,\sin\theta_i\sin\varphi_j,\cos\theta_i)\)，其中极角相对于计算域轴向定义。角权重与\(\sin\theta_i\)成正比，并归一化为\(\sum_m w_m=4\pi\)。
+
+FF-PINNs使用4个隐藏层、每层128个神经元的全连接网络，隐藏层采用\(\tanh\)激活，输出层采用Softplus保证强度非负。空间坐标按各轴范围归一化，方向余弦保留原始输入，并叠加一组\(\sin(2\pi\omega_k)\)、\(\cos(2\pi\omega_k)\)的Fourier特征。FF-PINNs的空间配点取全部有限体积离散的单元中心与边界面中心，以保证离散与DOM完全相同。
+
+以DOM为参考，区域\(\mathcal{B}\)内辐射强度的相对\(L_1\)误差定义为
+\begin{equation}
+	E_{I,\mathcal{B}}=
+	\frac{\displaystyle\sum_{K\in\mathcal{B}}V_K\sum_m w_m
+		|I^{\mathrm{FF}}_{K,m}-I^{\mathrm{DOM}}_{K,m}|}
+	{\displaystyle\sum_{K\in\mathcal{B}}V_K\sum_m w_m|I^{\mathrm{DOM}}_{K,m}|} .
+	\label{eq:ch4-real-l1}
+\end{equation}
+单元角向误差由式~\eqref{eq:ch4-real-l1} 去掉空间求和得到，其百分数形式见式~\eqref{eq:ch4-cell-angular-l1}；\(G\)的误差则先按相同角权重计算\(G_K=\sum_mw_mI_{K,m}\)，再对单元体积加权。
+
+\subsection{角向强度与入射辐射分布}
+\label{subsec:ch4-real-fields}
+
+图~\ref{fig:ch4-real-training-loss} 展示了FF-PINNs计算过程中的残差下降情况。可以看出，初期残差快速下降，在约\(2\times10^4\)次更新时，训练残差下降到\(2.0\times10^{-3}\)。后期下降速率显著降低，但仍保持近似对数线性的稳定下降趋势。
+
+在本节采用的 \(256\) 个离散方向下，DOM 的其余求解设置与第~\ref{subsec:ch4-experiment-comparison}~节相同，达到收敛的计算时间约为 \(15~\mathrm{min}\)。FF-PINNs 的训练损失曲线如图~\ref{fig:ch4-real-training-loss} 所示。在约 \(30\times10^4\) 次更新后的计算时间约为 \(30~\mathrm{min}\)；训练至 \(5\times10^4\) 次更新时，耗时不超过 \(5~\mathrm{min}\)，此时残差和预测误差已相对稳定，后续训练的改进相对初期较小。为评价有限计算时间内的快速预示效果，本节统一取 \(5\times10^4\) 次更新的结果进行分析。该阶段训练残差约为 \(1.0\times10^{-3}\)。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter4/plots/FFPINN-training-loss-redrawn.pdf}{content/figures/chapter4/hover/FFPINN-training-loss-redrawn.tex}
+    \caption{FF-PINNs在256个方向上的训练残差演化}
+    \label{fig:ch4-real-training-loss}
+\end{figure}
+
+图~\ref{fig:ch4-real-angle-contraction} 至图~\ref{fig:ch4-real-angle-nozzle} 分别展示入口收敛段、平行流道和喷管组件的9个单元在256个训练方向上，DOM、FF-PINNs的强度分布对比和相对误差。单元为对应区域轴向坐标范围内随机采样。图中角向曲线的横坐标为方向编号\(m=0,\ldots,255\)，每连续32点对应同一极角下方位角递增的分布；不同极角组之间断开，共8个极角组递增，对应0--255的方向编号。
+
+\begin{figuregrid}[0.0001fil]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row1-p1.pdf}{content/figures/chapter4/hover/bin1-row1-p1.tex}
+        \caption{单元 722，\(L_1=4.5\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row1-p2.pdf}{content/figures/chapter4/hover/bin1-row1-p2.tex}
+        \caption{单元 702，\(L_1=4.0\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row1-p3.pdf}{content/figures/chapter4/hover/bin1-row1-p3.tex}
+        \caption{单元 661，\(L_1=3.2\%\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row2-p1.pdf}{content/figures/chapter4/hover/bin1-row2-p1.tex}
+        \caption{单元 672，\(L_1=4.2\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row2-p2.pdf}{content/figures/chapter4/hover/bin1-row2-p2.tex}
+        \caption{单元 425，\(L_1=4.4\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row2-p3.pdf}{content/figures/chapter4/hover/bin1-row2-p3.tex}
+        \caption{单元 570，\(L_1=4.8\%\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row3-p1.pdf}{content/figures/chapter4/hover/bin1-row3-p1.tex}
+        \caption{单元 38，\(L_1=8.9\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row3-p2.pdf}{content/figures/chapter4/hover/bin1-row3-p2.tex}
+        \caption{单元 191，\(L_1=6.2\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin1-row3-p3.pdf}{content/figures/chapter4/hover/bin1-row3-p3.tex}
+        \caption{单元 322，\(L_1=3.6\%\)}
+    \end{subfigure}
+    \caption{入口收敛段随机单元的角向辐射强度对比}
+    \label{fig:ch4-real-angle-contraction}
+\end{figuregrid}
+
+\begin{figuregrid}[0.0001fil]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row1-p1.pdf}{content/figures/chapter4/hover/bin2-row1-p1.tex}
+        \caption{单元 1248，\(L_1=4.0\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row1-p2.pdf}{content/figures/chapter4/hover/bin2-row1-p2.tex}
+        \caption{单元 1117，\(L_1=4.8\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row1-p3.pdf}{content/figures/chapter4/hover/bin2-row1-p3.tex}
+        \caption{单元 1108，\(L_1=4.9\%\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row2-p1.pdf}{content/figures/chapter4/hover/bin2-row2-p1.tex}
+        \caption{单元 1220，\(L_1=5.0\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row2-p2.pdf}{content/figures/chapter4/hover/bin2-row2-p2.tex}
+        \caption{单元 821，\(L_1=4.4\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row2-p3.pdf}{content/figures/chapter4/hover/bin2-row2-p3.tex}
+        \caption{单元 1098，\(L_1=4.5\%\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row3-p1.pdf}{content/figures/chapter4/hover/bin2-row3-p1.tex}
+        \caption{单元 1217，\(L_1=5.0\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row3-p2.pdf}{content/figures/chapter4/hover/bin2-row3-p2.tex}
+        \caption{单元 1348，\(L_1=7.2\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin2-row3-p3.pdf}{content/figures/chapter4/hover/bin2-row3-p3.tex}
+        \caption{单元 1089，\(L_1=4.5\%\)}
+    \end{subfigure}
+    \caption{平行流道随机单元的角向辐射强度对比}
+    \label{fig:ch4-real-angle-channel}
+\end{figuregrid}
+
+\begin{figuregrid}[0.0001fil]
+    \centering
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row1-p1.pdf}{content/figures/chapter4/hover/bin3-row1-p1.tex}
+        \caption{单元 1896，\(L_1=4.1\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row1-p2.pdf}{content/figures/chapter4/hover/bin3-row1-p2.tex}
+        \caption{单元 1927，\(L_1=4.4\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row1-p3.pdf}{content/figures/chapter4/hover/bin3-row1-p3.tex}
+        \caption{单元 1926，\(L_1=4.2\%\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row2-p1.pdf}{content/figures/chapter4/hover/bin3-row2-p1.tex}
+        \caption{单元 1901，\(L_1=4.8\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row2-p2.pdf}{content/figures/chapter4/hover/bin3-row2-p2.tex}
+        \caption{单元 1895，\(L_1=4.5\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row2-p3.pdf}{content/figures/chapter4/hover/bin3-row2-p3.tex}
+        \caption{单元 1929，\(L_1=4.6\%\)}
+    \end{subfigure}
+\figurerow
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row3-p1.pdf}{content/figures/chapter4/hover/bin3-row3-p1.tex}
+        \caption{单元 1900，\(L_1=4.2\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row3-p2.pdf}{content/figures/chapter4/hover/bin3-row3-p2.tex}
+        \caption{单元 2007，\(L_1=7.9\%\)}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.325\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter4/plots/bin3-row3-p3.pdf}{content/figures/chapter4/hover/bin3-row3-p3.tex}
+        \caption{单元 2245，\(L_1=6.4\%\)}
+    \end{subfigure}
+    \caption{喷管组件随机单元的角向辐射强度对比}
+    \label{fig:ch4-real-angle-nozzle}
+\end{figuregrid}
+
+随机采样单元中，FF-PINNs与DOM的主要峰值方向、峰谷交替及不同极角组之间的强度变化趋势基本一致，定义角向相对\(L_1\)误差为：
+\begin{equation}
+	E_K=\frac{\displaystyle\sum_m w_m\left|I^{\mathrm{FF}}_{K,m}-I^{\mathrm{DOM}}_{K,m}\right|}
+	{\displaystyle\sum_m w_m\left|I^{\mathrm{DOM}}_{K,m}\right|}\times100\%.
+	\label{eq:ch4-cell-angular-l1}
+\end{equation}
+
+多数单元的角向相对\(L_1\)误差约为\(3\%\)至\(5\%\)。部分快速变化位置的FF-PINNs曲线比DOM更尖锐，表明Fourier连续角域特征网络能够表示局部较快的角向变化。大部分可见误差集中在相对平滑区域。
+
+图~\ref{fig:ch4-real-G-cloud} 给出了DOM和FF-PINNs入射辐射\(G\)的空间分布云图。表~\ref{tab:ch4-real-errors} 给出了各区域FF-PINNs计算结果相对DOM的L1误差以及方程残差，其中方程残差为将所得到的解重新代入DOM迎风有限体积方程后的求解结果。
+
+\begin{figuregrid}
+    \centering
+    \includegraphics[width=\textwidth]{content/figures/chapter4/G_DO_FFPINN_section.pdf}
+    \caption{DOM与FF-PINNs的入射辐射\(G\)云图对比}
+    \label{fig:ch4-real-G-cloud}
+\end{figuregrid}
+
+\begin{table}[!ht]
+    \centering
+    \caption{最终结果的全区域相对误差与同算子离散方程残差}
+    \label{tab:ch4-real-errors}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccc@{}}
+        \toprule
+        区域 & \(E_G/\%\) & \(R_{\mathrm{FV}}\)：DOM & \(R_{\mathrm{FV}}\)：FF-PINNs \\
+        \midrule
+        入口收敛段 & 1.54 & \(3.77\times10^{-6}\) & \(7.36\times10^{-4}\) \\
+        平行流道 & 2.61 & \(5.20\times10^{-6}\) & \(1.85\times10^{-3}\) \\
+        喷管组件 & 4.32 & \(7.02\times10^{-6}\) & \(1.96\times10^{-3}\) \\
+        \bottomrule
+    \end{tabular*}
+\end{table}
+
+FF-PINNs和DOM的计算结果分布模态和数值量级高度吻合。表~\ref{tab:ch4-real-errors} 中，DOM 的同算子离散方程残差低于 \(10^{-5}\)；FF-PINNs 在 \(5\times10^4\) 次更新时的相应残差为 \(7.36\times10^{-4}\)--\(1.96\times10^{-3}\)，入射辐射 \(G\) 相对 DOM 的区域误差不超过 \(5\%\)。从入口收敛段到平行流道和喷管组件，FF-PINNs 的相对误差及同算子离散方程残差依次增大。由于源迭代和神经网络训练均针对全局计算，不管是线性矩阵的特征方向还是损失函数的下降方向，都对高辐射强度更敏感，从喉部指向喷管扩张段，入射辐射逐渐降低，因此残差和相对误差都对应增大。
+
+\endgroup
+
+\section{小结}\label{sec:ch4-summary}
+
+本章研究固体发动机氧化铝颗粒各向异性辐射输运，并针对强前向散射下 DOM 源迭代收敛缓慢的问题构建了基于角向Fourier特征的 FF-PINNs辐射快速预示方法。主要结论如下。
+
+（1）燃烧室、过渡段和喷管收敛段的颗粒温度及光学厚度较高，各向同性近似低估壁面辐射热流；喉部和扩张段的颗粒浓度与光学厚度降低，各向异性影响减弱。在 TP-H1148 推进剂缩比发动机 \(4\)--\(6~\mathrm{MPa}\) 工况、\(30\)--\(300~\upmu\mathrm{m}\) 粒径范围内，相对同一工况下采用完整 Mie 相函数得到的各向异性结果，DOM预示的燃烧室各向同性近似偏差约为 \(8\%\)--\(14\%\)，喉部上游收敛段约为 \(9\%\)--\(18\%\)，粒径越小，偏差越大。
+
+（2）采用Wien 特征波长近似使颗粒辐射物性的在线计算量约降低 \(N_{\lambda}\) 倍。在 \(T=1000\)--\(3650~\mathrm{K}\)、\(D=10\)--\(300~\upmu\mathrm{m}\) 范围内，所给粒径--温度边界可按物性偏差阈值5\%或10\%选择单波长计算区间。HG 相函数将相函数构造的角向计算量由 \(\mathcal{O}(N_{\Omega}L_{\mathrm{Mie}})\) 降为 \(\mathcal{O}(N_{\Omega})\)；在所考察的发动机工况下，取相同不对称因子，壁面辐射热流相对采用完整 Mie 相函数所得结果的偏差不超过 \(2\%\)。
+
+（3）FF-PINNs 通过角域 Fourier 特征编码减弱角向谱偏置，改善了局部角向辐射峰的表达。在缩比发动机非均匀两相流场中，FF-PINNs 更新 \(5\times10^4\) 次后，以 DOM 为基准，随机采样单元的角向强度相对 \(L_1\) 误差约为 \(3\%\)--\(5\%\)，入口收敛段、平行流道和喷管组件的入射辐射 \(G\) 相对误差分别为 \(1.54\%\)、\(2.61\%\) 和 \(4.32\%\)。在全局相对误差水平控制在 \(5\%\) 以内的前提下，基于同代顶级桌面 GPU 和 CPU 进行同案例计算，FF-PINNs 在 NVIDIA RTX 4090 上用时不超过 \(5~\mathrm{min}\)，DOM 在 Intel Core i9-14900HK 上 \(8\) 核并行用时约为 \(15~\mathrm{min}\)。

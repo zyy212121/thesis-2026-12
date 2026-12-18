@@ -1,0 +1,18 @@
+% !TeX program = xelatex
+% 学位论文入口文件：TeXstudio 按 F5，或命令行执行 latexmk -xelatex graduate.tex
+\documentclass[
+    degree = phd,          % 学位类型：phd | master
+    academic = true,       % 学术学位（true）或专业学位（false）
+    blindreview = true,   % 盲审模式：隐藏作者、导师信息及致谢
+    colorcover = true,     % 彩色封面（仅硕博有效）
+    listfigures = false,   % 生成图目录和表目录（仅硕博有效）
+    bibstyle = 2025,       % 参考文献标准：2015 | 2025
+    bibindent = firstline, % 参考文献缩进：firstline | none | hanging
+]{nwputhesis}
+
+\usepackage{thesis-extra} % 正文补充设置（浮动体、宫格图、线图悬停、章引用）
+
+% 只编译部分章节时取消下一行注释；交叉引用仍能解析到其余各章
+% \includeonly{content/thesis/graduate/chapter4}
+
+\input{content/thesis/graduate/thesis-body}

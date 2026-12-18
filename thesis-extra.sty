@@ -1,0 +1,151 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{thesis-extra}[2026/12/17 正文补充设置：浮动体、宫格图、线图悬停、章引用]
+% 模板 nwputhesis 的文件未作改动，所有补充设置都集中在本文件。
+
+\RequirePackage{upgreek}      % \upmu 等直立希腊字母
+\RequirePackage{trimclip}     % 个别线图的左侧裁切
+\RequirePackage{refcount}     % \chapref 取章号
+\RequirePackage{placeins}     % \FloatBarrier
+\RequirePackage{flafter}      % 图表不会排到其源码位置（即首次引用）之前
+\RequirePackage{thesis-hover} % 线图悬停读数
+
+\makeatletter
+%% ---------------------------------------------------------------- 浮动体参数
+% 放宽默认限制，让正文填满页面，避免大图独占半空页面
+\setcounter{topnumber}{9}
+\setcounter{bottomnumber}{9}
+\setcounter{totalnumber}{20}
+\renewcommand{\topfraction}{0.98}
+\renewcommand{\bottomfraction}{0.98}
+\renewcommand{\textfraction}{0.02}
+\renewcommand{\floatpagefraction}{0.90}
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{\floatsep}
+% 图、表标题换行时悬挂缩进：编号单独在左，续行与标题文字对齐；子图标题仍居中
+\captionsetup[figure]{format=hang}
+\captionsetup[table]{format=hang}
+\captionsetup[subfigure]{format=plain,justification=centering}
+\setlength{\emergencystretch}{3em}
+
+%% ---------------------------------------------------------------- 四级标题
+% 模板中 \subsubsection 为接排（runin），标题后没有分隔，会与正文连成一句。
+% 这里保留模板的字体、编号与缩进，只让标题独立成行。
+\titleformat{\subsubsection}[hang]{\nwpuSubsubsectionFont}{(\arabic{subsubsection})}{0pt}{}{}
+\titlespacing{\subsubsection}{2em}{0pt}{0pt}
+
+%% ---------------------------------------------------------------- 表格
+% 模板只为 tabular 与 tabularx 设置五号字，这里补上 tabular*
+\AddToHook{env/tabular*/begin}{\fontsize{\nwpuFontPointWuhao}{\nwpuGraduateTableLineHeight}\selectfont}
+
+%% ---------------------------------------------------------------- 章引用
+% \chapref{标签}：输出“第三章”这样的汉字章号，可点击，随章号自动更新
+\newcommand{\ThesisChapterNumeral}[1]{%
+  \ifcase\getrefnumber{#1} ？\or 一\or 二\or 三\or 四\or 五\or 六\or 七\or 八\or 九\or 十\else\ref*{#1}\fi}
+\newcommand{\chapref}[1]{\hyperref[#1]{第\ThesisChapterNumeral{#1}章}}
+
+%% ---------------------------------------------------------------- 宫格图
+% figuregrid ：随文排放、可在行间换页的多行图，图题放在最后一行之后。
+% \begin{figuregrid}[1fil] ：换页时把页底余量均匀分到各行之间。
+% \figurerow[间距] ：行分隔。在普通 figure 中同样可用，此时只是换行。
+\newcommand{\figurerow}[1][\medskipamount]{\par\nointerlineskip\vskip#1\relax}
+\newsavebox\ThesisGridBox
+\newskip\ThesisGridStretch
+\newcommand{\ThesisGridOpen}{%
+  \setbox\ThesisGridBox=\vbox\bgroup
+    \hsize\columnwidth\@parboxrestore\@floatboxreset\@setnobreak}
+\newcommand{\ThesisGridRow}[1][\medskipamount]{%
+    \par\egroup
+  \box\ThesisGridBox
+  \penalty\z@
+  \nointerlineskip\vskip#1\relax\vskip\ThesisGridStretch
+  \ThesisGridOpen
+    \ifx\ThesisGridHref\@undefined\else
+      \let\hc@currentHref\ThesisGridHref
+      \def\caption@makecurrentHref##1{\global\@capstartfalse\global\let\@currentHref\hc@currentHref}%
+      \let\caption@makeanchor\@firstofone
+    \fi
+    \ignorespaces}
+\newenvironment{figuregrid}[1][0pt]{%
+  \par
+  \ifx\@deferlist\@empty\else
+    \PackageWarning{thesis-extra}{随文宫格图之前还有未排出的浮动图，图号可能乱序；
+      请把本图改为 figure[!ht]，或调整前一幅图的位置}%
+  \fi
+  \begingroup
+  \caption@settype{figure}%
+  \let\figurerow\ThesisGridRow
+  \ThesisGridStretch=0pt plus #1\relax
+  \vskip\intextsep
+  \ThesisGridOpen
+    \caption@setanchor
+    \global\let\ThesisGridHref\hc@currentHref
+    \ignorespaces
+}{%
+    \par\egroup
+  \box\ThesisGridBox
+  \vskip\intextsep
+  \endgroup
+}
+
+%% ---------------------------------------------------------------- 线图统一坐标框
+% 各章线图按登记表放置，使同类图的坐标框大小、位置一致。登记表键为图片路径。
+%   \ThesisUnifiedRegister{图}{横移}{纵移}{缩放}{高宽比}{占行宽比例}
+%   \CFrameRegistration{图}{横移}{纵移}{缩放}
+%   \ThesisUnifiedSetTrim{图}{左裁切比例}   \ThesisUnifiedSetClip{图}
+\newlength{\ThesisUnifiedPlotWidth}
+\newlength{\ThesisUnifiedLeftTrim}
+\newlength{\ThesisPlotWidth}
+\newcommand{\ThesisUnifiedRegister}[6]{%
+  \expandafter\gdef\csname thesis@unified@#1\endcsname{{#2}{#3}{#4}{#5}{#6}}}
+\newcommand{\CFrameRegistration}[4]{%
+  \expandafter\gdef\csname thesis@frame@#1\endcsname{{#2}{#3}{#4}}}
+\newcommand{\ThesisUnifiedSetTrim}[2]{%
+  \expandafter\gdef\csname thesis@unified@lefttrim@#1\endcsname{#2}}
+\newcommand{\ThesisUnifiedSetClip}[1]{%
+  \expandafter\gdef\csname thesis@mssclip@#1\endcsname{1}}
+\NewCommandCopy\ThesisPlotOriginal\CHoverGraphic
+\newcommand{\ThesisUnifiedVisible}[3]{%
+  \ifcsname thesis@mssclip@#2\endcsname
+    \hspace{5pt}%
+    \clipbox{5pt 0pt 0pt 0pt}{\ThesisPlotOriginal[#1]{#2}{#3}}%
+  \else\ifcsname thesis@unified@lefttrim@#2\endcsname
+    \setlength{\ThesisUnifiedLeftTrim}{\csname thesis@unified@lefttrim@#2\endcsname\ThesisUnifiedPlotWidth}%
+    \hspace{\ThesisUnifiedLeftTrim}%
+    \edef\ThesisUnifiedClipSpec{\the\ThesisUnifiedLeftTrim\space 0pt 0pt 0pt}%
+    \expandafter\clipbox\expandafter{\ThesisUnifiedClipSpec}{\ThesisPlotOriginal[#1]{#2}{#3}}%
+  \else
+    \ThesisPlotOriginal[#1]{#2}{#3}%
+  \fi\fi}
+\newcommand{\ThesisUnifiedPlaced}[7]{%
+  \setlength{\ThesisUnifiedPlotWidth}{#5\linewidth}%
+  \makebox[\ThesisUnifiedPlotWidth][l]{\hspace{#1\ThesisUnifiedPlotWidth}%
+    \raisebox{#2\ThesisUnifiedPlotWidth}[#4\ThesisUnifiedPlotWidth][0pt]{%
+      \ThesisUnifiedVisible{#3\ThesisUnifiedPlotWidth}{#6}{#7}}}}
+\newcommand{\ThesisPlotFramed}[5]{%
+  \makebox[\ThesisPlotWidth][l]{\hspace{#1\ThesisPlotWidth}%
+    \raisebox{#2\ThesisPlotWidth}[0.7967251418\ThesisPlotWidth][0pt]{%
+      \ThesisPlotOriginal[#3\ThesisPlotWidth]{#4}{#5}}}}
+\RenewDocumentCommand{\CHoverGraphic}{O{\linewidth}mm}{%
+  \begingroup
+  \ifcsname thesis@unified@#2\endcsname
+    \expandafter\expandafter\expandafter\ThesisUnifiedPlaced
+      \csname thesis@unified@#2\endcsname{#2}{#3}%
+  \else\ifcsname thesis@frame@#2\endcsname
+    \setlength{\ThesisPlotWidth}{#1}%
+    \expandafter\expandafter\expandafter\ThesisPlotFramed
+      \csname thesis@frame@#2\endcsname{#2}{#3}%
+  \else
+    \ThesisPlotOriginal[#1]{#2}{#3}%
+  \fi\fi
+  \endgroup}
+\makeatother
+
+\newcommand{\ThesisLoadPlotRegister}[1]{%
+  \IfFileExists{content/figures/chapter#1/plot-register.tex}{\input{content/figures/chapter#1/plot-register.tex}}{}}
+\ThesisLoadPlotRegister{1}
+\ThesisLoadPlotRegister{2}
+\ThesisLoadPlotRegister{3}
+\ThesisLoadPlotRegister{4}
+\ThesisLoadPlotRegister{5}
+\ThesisLoadPlotRegister{6}
+\ThesisLoadPlotRegister{7}

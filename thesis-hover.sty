@@ -1,0 +1,42 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{thesis-hover}[2026/10/11 Native no-JavaScript plot readouts]
+\RequirePackage{iftex}
+\RequirePackage{graphicx}
+\RequirePackage{tikz}
+\newcounter{CHoverAnnotation}
+% This document owns its AcroForm. Do not combine with another Form environment.
+\AtBeginDocument{%
+  \special{pdf:obj @chhoverfields []}%
+  \special{pdf:obj @chhoverform << /Fields @chhoverfields /NeedAppearances false >>}%
+  \special{pdf:put @catalog << /AcroForm @chhoverform >>}%
+}
+% Argument is an already-encoded PDF UTF-16BE hex string, including FEFF.
+% Annotation flags match pdfcomment's tooltip; no actions and no JavaScript.
+\newcommand{\CHoverBoxSized}[2]{%
+  \stepcounter{CHoverAnnotation}%
+  \leavevmode
+  \special{pdf:ann @chhover\arabic{CHoverAnnotation} width #1bp height #1bp depth 0bp
+    << /Type /Annot /Subtype /Widget /FT /Btn /Ff 65536 /F 768
+       /T (f\arabic{CHoverAnnotation}) /TU <#2>
+       /H /N /BS << /W 0 >> /C [] /P @thispage >>}%
+  \special{pdf:put @chhoverfields @chhover\arabic{CHoverAnnotation}}%
+  \phantom{\rule{#1bp}{#1bp}}%
+}
+\newcommand{\CHoverBox}[1]{\CHoverBoxSized{8}{#1}}
+% A point in normalized image coordinates, bottom-left origin.
+\newcommand{\CHoverPoint}[3]{%
+  \node[overlay,inner sep=0pt,outer sep=0pt,anchor=center] at (#1,#2) {\CHoverBox{#3}};%
+}
+\newcommand{\CHoverPointSized}[4]{%
+  \node[overlay,inner sep=0pt,outer sep=0pt,anchor=center] at (#1,#2) {\CHoverBoxSized{#3}{#4}};%
+}
+% Width, image path, generated overlay path. The image alone defines the box.
+\newcommand{\CHoverGraphic}[3][\linewidth]{%
+  \begin{tikzpicture}
+    \node[anchor=south west,inner sep=0pt,outer sep=0pt] (chplot) at (0,0)
+      {\includegraphics[width=#1]{#2}};
+    \begin{scope}[x={(chplot.south east)},y={(chplot.north west)}]
+      \input{#3}%
+    \end{scope}
+  \end{tikzpicture}%
+}

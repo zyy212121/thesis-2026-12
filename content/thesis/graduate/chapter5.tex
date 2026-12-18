@@ -1,0 +1,526 @@
+% !TeX root = ../../../graduate.tex
+%% 第五章
+
+\chapter{高温氧化铝颗粒壁面碰撞跨尺度传热模型与验证}\label{chap:deposition_heattransfer}
+
+\section{引言}
+\label{sec:ch5-introduction}
+
+\chapref{chap:thermal_measurement}的实验结果表明，颗粒在近壁面的运动和传热对含铝固体发动机壁面热载荷具有明显贡献。\chapref{chap:conservative_wall}建立的颗粒输运方法已经能够在考虑颗粒碰撞效应的情况下，获得颗粒到达壁面时的位置、速度、粒径和温度。但颗粒撞击壁面以后仍需要解析有限时间尺度下的接触运动、相变和热交换过程，仅由撞壁瞬间的颗粒状态还不能确定其在壁面的有限接触和传热行为。
+
+现有两相流颗粒壁面模型通常将撞壁视为集总热容体的瞬时边界事件，根据给定条件将颗粒处理为反弹、逃逸或沉积。对于颗粒输运计算，这种处理主要面向撞壁后的宏观运动状态和质量分布。对于高温熔融颗粒传热，这种描述则过于简化：颗粒撞击低温壁面后会经历铺展和回缩，随后发生反弹或黏附；接触过程中，颗粒--壁面接触面积不断变化，颗粒内部同时发生非均匀导热和凝固；同时，近壁面的有限接触颗粒还可能通过气--粒弛豫和壁面遮挡改变辐射和对流热环境。现有的集总热容瞬时接触模型无法正确描述这一微观物理过程。
+
+单液滴实验已经对上述微观物理过程进行了较系统的研究。已有模型通常采用 Weber 数、Reynolds 数和 Ohnesorge 数描述撞击后的铺展和回缩，并通过实验确定的经验关系区分反弹和黏附状态；针对高温液滴撞击冷壁，也已有研究测量了铺展、降温和凝固过程。这些结果能够为单颗粒接触模型提供物理关系，但由于对单颗粒同时求解微观运动、传热、相变过程非常昂贵，相关计算研究目前仍局限于微观单颗粒尺度，无法与工程宏观颗粒群传热行为进行跨尺度连接。
+
+本章基于\chapref{chap:conservative_wall}建立的两相流数值框架，建立高温氧化铝颗粒撞壁后的有限接触运动与传热模型。首先，针对固体发动机低 Weber 数颗粒撞壁特性，在最大铺展关系中引入与接触角有关的界面自由能修正；然后，结合铺展与毛细回缩特征时间及弱撞击下的轴向毛细惯性修正，构造连续的接触面积历程；最后沿液滴厚度方向求解内部非均匀导热和相变，并建立径向环钉扎模型，通过径向冻结足迹描述凝固对接触线的钉扎。
+
+在固体发动机领域，本章首次在用于宏观颗粒群输运的颗粒--壁面模型中，显式解析颗粒撞壁后有限接触期间的铺展、回缩、内部非均匀导热和相变凝固，并使凝固状态参与接触过程的演化，突破了现有模型将粘性液滴撞壁等同为凝固颗粒撞壁集总热容瞬时事件的局限，建立了单颗粒微观物理与宏观颗粒群壁面传热之间的跨尺度连接，实现了高温氧化铝液滴跨尺度微观解析传热。
+
+验证方面，采用 Li 等\cite{ref137}的氧化铝液滴撞击室温石墨壁实验检验低 Weber 数下的最大铺展关系，并选取其中两组反弹工况检验圆钝液滴的铺展、回缩和离壁历程；采用 Liu 等\cite{ref102}的液滴撞击光滑玻璃实验对照较高 Weber 数下的最大铺展关系；采用 Goutier 等\cite{GoutierEtAl2011SplatDiagnostics}的熔融氧化铝液滴撞击不锈钢壁实验，检验薄片状液滴的铺展与回缩，以及凝固对回缩的限制。
+
+\section{有限接触铺展过程}\label{sec:ch5-finite-contact-spreading}
+
+有限接触是指，颗粒在与壁面碰撞过程中，发生有限时间尺度下的接触和运动；与之对应的，现有的颗粒--壁面接触通常采用瞬时接触处理：颗粒质点在接触瞬间改变速度，并远离壁面运动或发生沉积（从计算域中删除）。
+
+在有限时间尺度下，颗粒会发生铺展、回缩、沉积，考虑液滴的非线性密度、粘性、表面张力甚至相变时，该过程还会和传热过程发生双向耦合。因此，建立正确的有限接触铺展模型是建立颗粒与壁面正确传热模型的基础。
+
+\subsection{最大铺展模型}
+
+采用 Weber 数和Reynolds 数描述颗粒撞击状态。对于直径为 $D$、法向撞击速度为 $U_n$ 的熔融颗粒，定义
+\begin{equation}
+	We(T)=\frac{\rho_l(T)U_n^2D}{\sigma(T)},\qquad
+	Re(T)=\frac{\rho_l(T)U_nD}{\mu_l(T)}
+	\label{eq:ch5-sommerfeld-definition}
+\end{equation}
+
+其中，$\rho_l$、$\mu_l$ 和 $\sigma$ 分别为液态颗粒的密度、动力黏度和表面张力。引入 Ohnesorge 数表征黏性作用相对于惯性和表面张力作用的强弱
+\begin{equation}
+	Oh=\frac{\sqrt{We}}{Re}=\frac{\mu_l}{\sqrt{\rho_l\sigma D}}
+	\label{eq:ch5-ohnesorge-definition}
+\end{equation}
+
+Liu 等人\cite{ref102}在常温常压下开展了不同Weber数和Ohnesorge数的液滴撞击平板实验，以考察无量纲参数表征的液滴最大铺展规律。实验介质包括纯水、不同质量分数的甘油--水混合液及硅油。液滴的表面张力和动力黏度分别用表面张力仪和旋转黏度计测量，密度由实测质量和体积计算。实验采用注射泵向钝头针供液，液滴从针端脱落后自由下落并撞击平均粗糙度约为 $0.5~\mathrm{nm}$ 的平玻璃。通过改变下落高度调节撞击速度，实际撞击速度由高速图像测得。实验覆盖的参数范围为：\(1\mathrm{mPa\cdot s}\le\mu_l\le1216\mathrm{mPa\cdot s}\)，\(0.20\mathrm{m/s}\le U_n\le4.52\mathrm{m/s}\)，\(2\le We\le1194\)，\(0.5\le Re\le13476\)，\(0.002\le Oh\le2.738\)。
+
+实验采用 LED 背光，从侧面以每秒 $10\,000$ 帧记录液滴形貌，空间分辨率为 $19.2~\mathrm{\mu m}$/像素。实验后对图像进行二值化和尺寸提取。典型实验过程如图~\ref{fig:ch5-liu-impact-sequence} 所示。令$D$ 为液滴撞壁前的直径，$U_n$ 为撞壁前的法向速度；$D_m$ 为铺展过程中液滴外轮廓的最大横向直径，最大铺展比定义为 $\beta_{\max}=D_m/D$。结合图像二值化误差和三次重复测量，作者估计最大铺展比的测量误差约为 $5\%$。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=\linewidth]{content/figures/chapter5/ch5-liu-impact-sequence.pdf}
+    \caption{相同撞击速度下三种甘油--水液滴的形貌序列\cite{ref102}}
+    \label{fig:ch5-liu-impact-sequence}
+\end{figure}
+
+假定黏性耗散主要发生在厚度为 $\delta$ 的近壁剪切层内。以毛细振荡时间 $t_{\mathrm{osc}}$ 估计动量扩散距离，得到
+\begin{equation}
+	t_{\mathrm{osc}}\sim\left(\frac{\rho_l D^3}{\sigma}\right)^{1/2},
+	\qquad
+	\delta\sim\left(\frac{\mu_l}{\rho_l}t_{\mathrm{osc}}\right)^{1/2}
+	\sim D\,Oh^{1/2}.
+	\label{eq:ch5-liu-shear-layer}
+\end{equation}
+在此基础上，取剪切层内径向速度差的量级 $V_s\sim U_n$，则单位体积耗散率约为 $\mu_l(V_s/\delta)^2$。乘以耗散体积 $D_m^2\delta$ 和达到最大铺展所需的时间 $t_m\sim D_m/(2U_n)$，可得
+\begin{equation}
+	E_\mu
+	\sim \mu_l\left(\frac{V_s}{\delta}\right)^2 D_m^2\delta\,t_m
+	\sim \frac{\mu_l U_n D_m^3}{\delta}.
+	\label{eq:ch5-liu-viscous-dissipation}
+\end{equation}
+当表面能变化可忽略时，以初始动能估计总黏性耗散量，即 $\rho_l D^3 U_n^2\sim E_\mu$。代入式~\eqref{eq:ch5-liu-viscous-dissipation}，并利用式~\eqref{eq:ch5-liu-shear-layer} 整理，得
+\begin{equation}
+	\beta_{\max}^{3}
+	=\left(\frac{D_m}{D}\right)^3
+	\sim \frac{\rho_l U_n D}{\mu_l}\frac{\delta}{D}
+	\sim Re\,Oh^{1/2}.
+	\label{eq:ch5-liu-spreading-cubic}
+\end{equation}
+将式~\eqref{eq:ch5-liu-spreading-cubic} 两边平方，再代入式~\eqref{eq:ch5-ohnesorge-definition} 中的 $Oh=\sqrt{We}/Re$，得到
+\begin{equation}
+	\beta_{\max}^{6}\sim Re^2 Oh=\frac{We}{Oh}.
+	\label{eq:ch5-liu-spreading-sixth}
+\end{equation}
+
+基于上述经验模型，Liu等根据实验数据拟合得到了具体的半经验最大铺展关系
+\begin{equation}
+  \beta_{\max}=0.61\left(23.3+\frac{We}{Oh}\right)^{1/6}
+  \label{eq:ch5-liu-spread-baseline}
+\end{equation}
+图~\ref{fig:ch5-liu-spreading-data} 给出了这一关系与 Liu 等人的实验及其他文献实验的比较。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter5/plots/ch5-liu-spreading-a.pdf}{content/figures/chapter5/hover/ch5-liu-spreading-a.tex}
+        \caption{Liu 等人的实验数据}
+        \label{fig:ch5-liu-spreading-experiments}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter5/plots/ch5-liu-spreading-b.pdf}{content/figures/chapter5/hover/ch5-liu-spreading-b.tex}
+        \caption{其他文献的实验数据}
+        \label{fig:ch5-liu-spreading-literature}
+    \end{subfigure}
+    \caption{最大铺展比与 $We/Oh$ 的关系}
+    \label{fig:ch5-liu-spreading-data}
+\end{figure}
+
+\subsection{基于接触角度的表面能修正}
+
+尽管Liu 等人\cite{ref102}的模型在光滑玻璃表面上取得了较好的拟合结果，但在不同的液滴和壁面组合上仍可能存在外推偏差。
+
+壁面粗糙度的影响复杂且难以准确量化。本节我们仍然只考虑光滑表面，不同壁面主要通过接触角度和与其相关的表面能来影响铺展模型。为了将式~\eqref{eq:ch5-liu-spread-baseline} 进一步外推至光滑壁面普适模型，在其基础上恢复接触角相关的表面自由能项。
+
+将撞壁前直径为 $D$ 的液滴视为球体，并将其最大铺展形态近似为直径 $D_m=\beta D$、厚度为 $h$ 的圆盘，其中 $\beta$ 为待求的铺展比。由体积守恒 $\pi D^3/6=\pi D_m^2 h/4$，得 $h=2D/(3\beta^2)$。撞壁前的液--气界面面积为 $\pi D^2$；铺展后，液--气界面包括圆盘顶面和侧面，面积分别为 $\pi D_m^2/4$ 和 $\pi D_m h$。圆盘底部的同等面积上，原有固--气界面被固--液界面取代。因此，铺展前后的界面自由能之差为
+\begin{equation}
+  \Delta E_s=\sigma\left(\frac{\pi D_m^2}{4}+\pi D_m h-\pi D^2\right)
+  +(\sigma_{\mathrm{sl}}-\sigma_{\mathrm{sv}})\frac{\pi D_m^2}{4},
+\end{equation}
+其中，$\sigma$ 为液--气表面张力，$\sigma_{\mathrm{sl}}$ 和 $\sigma_{\mathrm{sv}}$ 分别为固--液与固--气界面自由能密度，$\theta_c$ 为从液相一侧量取的壁面接触角。对理想光滑、均匀表面，采用 Young 方程\cite{deGennesEtAl2004Wetting} $\sigma_{\mathrm{sl}}-\sigma_{\mathrm{sv}}=-\sigma\cos\theta_c$。将该关系及圆盘厚度代入，再用初始液--气表面能 $\pi\sigma D^2$ 归一化，定义 $\Phi=\Delta E_s/(\pi\sigma D^2)$，得到
+\begin{equation}
+	\Phi(\beta,\theta_c)=\frac{2}{3\beta}+\frac{\beta^2}{4}(1-\cos\theta_c)-1
+	\label{eq:ch5-surface-energy-function}
+\end{equation}
+式~\eqref{eq:ch5-surface-energy-function} 右端三项依次表示圆盘侧面的液--气表面能、顶面液--气表面能与底面润湿自由能变化之和，以及所扣除的初始球面表面能。接触角越大，在同一铺展比下形成相同润湿面积所需的界面自由能增量越大。
+
+为将式~\eqref{eq:ch5-surface-energy-function} 给出的界面自由能变化计入铺展模型，先将液滴的初始法向动能写为
+\begin{equation}
+  E_k=\frac{1}{2}\left(\rho_l\frac{\pi D^3}{6}\right)U_n^2
+     =\frac{\pi\sigma D^2}{12}\,We.
+\end{equation}
+由 $\Delta E_s=\pi\sigma D^2\Phi(\beta,\theta_c)$，扣除界面自由能变化后的能量为
+\begin{equation}
+  E_k-\Delta E_s
+  =\frac{\pi\sigma D^2}{12}
+   \left[We-12\Phi(\beta,\theta_c)\right].
+\end{equation}
+将扣除界面自由能后的能量 $E_k-\Delta E_s$ 除以初始动能所用的能量尺度 $\pi\sigma D^2/12$，得到 $We-12\Phi(\beta,\theta_c)$。以此替代式~\eqref{eq:ch5-liu-spread-baseline} 中的 $We$，得到
+\begin{equation*}
+  \beta=0.61\left[
+    23.3+\frac{We-12\Phi(\beta,\theta_c)}{Oh}
+  \right]^{1/6}.
+\end{equation*}
+该式为隐式关系。消去系数并移项，得到求解最大铺展比 $\beta_{\max}$ 的隐式方程
+\begin{equation}
+  Oh\left[\left(\frac{\beta}{0.61}\right)^6-23.3\right]
+  -We+12\Phi(\beta,\theta_c)=0.
+  \label{eq:ch5-finite-contact-beta-root}
+\end{equation}
+
+从式~\eqref{eq:ch5-finite-contact-beta-root} 可以看出，当界面自由能项相对于惯性项可忽略时，该式连续退化为原始 Liu 关系；在低 $We$ 区域，接触角则通过能量平衡直接约束最大铺展，从而体现出不同壁面的铺展差异。
+
+\subsection{有限接触铺展验证}
+
+为检验有限接触铺展模型，采用 Li 等\cite{ref137}的高温氧化铝--石墨壁面碰撞实验，结合Liu等\cite{ref102}公布的数据作为不同壁面对照。Li 等的实验以抛光的室温石墨为撞击壁面，使用加压挤出熔融氧化铝棒生成氧化铝液滴，通过不同压力可以控制液滴撞壁的速度和直径，从而控制Weber数。采用 Phantom Flex 4K 高速相机记录液滴侧视轮廓，采集分辨率为 $2048\times304$ 像素，帧率为 $6600$ 帧/s。相机位置和拍摄距离固定，滴径与速度由图像分析测得，测量不确定度不超过 $4.3\%$。根据撞壁前的初始直径和铺展过程中测得的最大直径，计算最大铺展比。液滴的典型撞击--铺展--回缩--反弹过程如图~\ref{fig:ch5-li2023-rebound-process} 所示。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.68\linewidth]{content/figures/chapter5/ch5-li2023-rebound-process.pdf}
+    \caption{氧化铝液滴撞壁后的铺展、回缩与反弹\cite{ref137}}
+    \label{fig:ch5-li2023-rebound-process}
+\end{figure}
+
+计算结果和实测结果的对比如图~\ref{fig:ch5-spreading-correction} 所示，%
+\begin{figure}[!b]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter5/plots/ch5-spreading-validation-a-rev.pdf}{content/figures/chapter5/hover/ch5-spreading-validation-a-rev.tex}
+        \caption{不同文献的实验数据与模型对比}
+        \label{fig:ch5-spreading-correction-we-oh}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter5/plots/ch5-spreading-validation-b-we.pdf}{content/figures/chapter5/hover/ch5-spreading-validation-b-we.tex}
+        \caption{低 $We$ 工况下与 Li 等人\cite{ref137}实验的对比}
+        \label{fig:ch5-spreading-correction-oh}
+    \end{subfigure}
+    \captionsetup{justification=centering}
+    \caption{表面能修正对最大铺展关系的影响}
+    \label{fig:ch5-spreading-correction}
+\end{figure}%
+Li 等人共测量了21个不同Weber数的液滴碰撞过程，实验覆盖 $We=1.70$--$10.44$ 范围，其表面能不可忽略，因此可以体现出不同壁面接触角下的颗粒--壁面撞击运动特性。可以看出，计算结果在高Weber数下与Liu公布的实验数据吻合良好，证明高Weber数撞击减轻了由接触角和表面能主导的不同液滴--壁面影响。但在低Weber数下，Liu关系在 21 个工况上的平均偏差为 $+0.1427$；恢复表面自由能后，相应指标降低至$-0.0182$，降幅超过85\%。该实验结果证明，所提出的表面能修正撞击模型能够在低Weber数撞击条件下覆盖由不同的液滴--壁面组合引入的不同壁面接触角和表面能影响。
+
+\section{微观颗粒壁面接触与传热模型}\label{sec:ch5-heattransfer-model}
+
+在明确了颗粒在壁面的最大铺展后，可以进一步基于最大铺展系数和液滴球谐模态分解解析颗粒在壁面的铺展、回缩过程，进而建立有限时间尺度下的传热模型以及由传热引起的相变和钉扎模型。
+
+\subsection{有限时间尺度下的颗粒运动模态分解}
+
+根据最大铺展模型，颗粒的最大接触面积为$A_{\max}=\pi\beta_{\max}^2D^2/4$。铺展时间按照法向惯性尺度取
+\begin{equation}
+	t_s=\frac{\beta_{\max}D}{2U_n}
+	\label{eq:ch5-spread-time}
+\end{equation}
+不考虑相变时，液滴达到最大铺展后，径向惯性逐渐衰减，增大的表面自由能驱动液滴向低变形状态恢复，液体黏性则持续耗散这一恢复运动的机械能。Rayleigh--Lamb 理论\cite{Lamb1932Hydrodynamics}将自由液滴的界面变形分解为球谐模态，其中 $l=2$ 是保持液滴体积不变的最低阶形变模态，对应液滴在扁平形态与近球形形态之间的主导恢复运动。对于半径为 $R$ 的液滴，该模态的毛细固有频率和黏性衰减率为
+\begin{equation}
+	\omega_l^2=\frac{l(l-1)(l+2)\sigma}{\rho_lR^3},\qquad
+	\gamma_l=\frac{(l-1)(2l+1)\mu_l}{\rho_lR^2}
+	\label{eq:ch5-rayleigh-lamb-general}
+\end{equation}
+取 $l=2$ 和 $R=D/2$，记 $t$ 为自首次撞壁起的时间，$\tau=t-t_s$ 为自最大铺展起的时间，以 $a(\tau)$ 表示归一化形变幅值，可得
+
+\begin{equation}
+	\frac{\mathrm{d}^2a}{\mathrm{d}\tau^2}
+	+2\gamma\frac{\mathrm{d}a}{\mathrm{d}\tau}
+	+\omega_0^2a=0,\qquad
+	\omega_0=8\sqrt{\frac{\sigma}{\rho_lD^3}},\qquad
+	\gamma=\frac{20\mu_l}{\rho_lD^2}
+	\label{eq:ch5-rayleigh-lamb-mode}
+\end{equation}
+最大铺展时，$\tau=0$， $a(0)=1$ 且 $\dot a(0)=0$。在 $\omega_0>\gamma$ 的欠阻尼条件下，阻尼频率为 $\omega_d=\sqrt{\omega_0^2-\gamma^2}$，形变幅值写为
+
+\begin{equation}
+	a(\tau)=\exp(-\gamma \tau)\left[\cos(\omega_d \tau)+\frac{\gamma}{\omega_d}\sin(\omega_d \tau)\right]
+	\label{eq:ch5-rayleigh-lamb-amplitude}
+\end{equation}
+将液滴第一次恢复至零形变状态 $a(t_r)=0$ 作为毛细回缩终点，可得基准回缩时间，并进一步确定总接触时间和最大铺展时刻比例
+\begin{equation}
+	t_r=\frac{\pi-\operatorname{atan2}(\omega_d,\gamma)}{\omega_d},\qquad
+	t_c=t_s+t_r,\qquad \lambda=\frac{t_s}{t_c}
+	\label{eq:ch5-contact-duration}
+\end{equation}
+其中，$t_r$ 由液滴直径、密度、表面张力和动力黏度共同确定。Rayleigh--Lamb 模态在此用于给出最大铺展后由毛细恢复与黏性耗散共同控制的回缩时间尺度。
+
+欠阻尼条件根据式~\eqref{eq:ch5-rayleigh-lamb-mode} 所示二阶振荡方程的特征根判别。为使 $\omega_d$ 为实数，并使形变幅值 $a(\tau)$ 以振荡形式第一次到达零点，必须满足 $\omega_0^2-\gamma^2>0$。将式~\eqref{eq:ch5-ohnesorge-definition} 代入 $\gamma/\omega_0$ 可得
+\begin{equation}
+	\frac{\gamma}{\omega_0}
+	=\frac{5}{2}\frac{\mu_l}{\sqrt{\rho_l\sigma D}}
+	=2.5Oh
+	\label{eq:ch5-rayleigh-lamb-damping-ratio}
+\end{equation}
+因而当前回缩时间公式的数学成立条件为 $Oh<0.4$。固体发动机凝聚相产物的典型粒径大致落在 $1$--$1000~\upmu\mathrm{m}$ 范围内，例如岳等测得残余氧化物颗粒约为 $20$--$30~\upmu\mathrm{m}$\cite{ref059}，刘等观测到球形铝团聚体约为 $100$--$400~\upmu\mathrm{m}$\cite{ref001}；按氧化铝液滴物性，粒径大于 $0.72~\upmu\mathrm{m}$ 时 $Oh\leq0.34$ 且随粒径增大而减小。因此，式~\eqref{eq:ch5-contact-duration} 的数学适用条件可以覆盖固体发动机的粒径范围。
+以接触时间 $t_c$ 为基准，令归一化接触年龄 $\vartheta=t/t_c$，无相变时的基准接触面积采用非对称的铺展--回缩历程
+\begin{equation}
+	\frac{A_{\mathrm{kin}}}{A_{\max}}=
+	\begin{cases}
+		x(2-x),&x=\vartheta/\lambda,\quad 0\le\vartheta\le\lambda,\\
+		\cos^2(\pi y/2),&y=(\vartheta-\lambda)/(1-\lambda),\quad \lambda<\vartheta<1,\\
+		0,&\vartheta\ge1
+	\end{cases}
+	\label{eq:ch5-finite-contact-area-history}
+\end{equation}
+该形式使面积在 $t=t_s$ 达到 $A_{\max}$，并保证最大铺展点处面积及其一阶时间导数连续。
+式~\eqref{eq:ch5-finite-contact-area-history} 在 $t_s$ 和 $t_r$ 两个物理时间尺度约束下构造运动学闭合，用于将液滴的铺展与回缩过程转换为连续的壁面接触面积历史。
+
+将式~\eqref{eq:ch5-finite-contact-beta-root} 写为 $G(\beta)=We$。
+令 $v=Oh/0.61^6$、$s_c=3(1-\cos\theta_c)$，则
+\begin{equation}
+  G(\beta)=v\beta^6+s_c\beta^2+\frac{8}{\beta}-12-23.3Oh .
+\end{equation}
+对于给定的 $Oh>0$ 和接触角 $\theta_c$，
+$G''(\beta)=30v\beta^4+2s_c+16/\beta^3>0$。
+由于 $G(\beta)$ 在 $\beta\to0^+$ 和 $\beta\to\infty$ 时均趋于正无穷，
+其唯一极小点 $\beta_*$ 由
+\begin{equation}
+  3v\beta_*^7+s_c\beta_*^3=4
+\end{equation}
+确定。记 $We_*=G(\beta_*)$，对应的临界足迹面积为
+$A_*=\pi D^2\beta_*^2/4$。
+当原方程存在正根时，仍取其上根为 $\beta_{\max}$。
+当 $0\leq We<We_*$ 时，原能量方程无正根，
+对该区间的峰值通过球冠模型闭合。
+
+取与撞壁前液滴等体积 $V_p=\pi D^3/6$、接触角为 $\theta_c$ 的平衡球冠，令 $c=\cos\theta_c$，其曲率半径和底面润湿面积分别为
+\begin{equation}
+	R_c=\left[\frac{3V_p}{\pi(2-3c+c^3)}\right]^{1/3},\qquad
+	A_e=\pi R_c^2(1-c^2)
+	\label{eq:ch5-capillary-equilibrium-contact-area}
+\end{equation}
+以 $A_e$ 作为零撞速参考。
+在固定体积下，球冠的表面自由能在平衡足迹处取极小值，
+其小幅增量的领先项与 $(A-A_e)^2$ 成正比。
+若进入该形变的法向撞击动能比例在弱撞击区近似恒定，
+则面积偏移的幅值与 $|U_n|$ 成正比。
+利用 $We\propto U_n^2$，并以临界点的 $A_*$ 确定偏移幅度，
+得到无正根区的峰值足迹闭合
+\begin{equation}
+  A_{\max}=A_e+(A_*-A_e)\sqrt{\frac{We}{We_*}},
+  \qquad
+  \beta_{\max}=\sqrt{\frac{4A_{\max}}{\pi D^2}},
+  \qquad 0\leq We<We_* .
+  \label{eq:ch5-subcritical-peak-footprint}
+\end{equation}
+
+弱撞击下液滴未充分展成薄片，而是呈现圆钝形态。此时，在相同的表面张力释放能量下，更多能量进入轴向运动，液滴回缩中的轴向变形会抑制径向收缩速率\cite{MolacekBush2012QuasiStatic}。为修正式~\eqref{eq:ch5-finite-contact-area-history} 中由于轴向变形导致的回缩延迟，令铺展与回缩时间分别由薄片运动和圆钝液滴振荡的速率加权得到。取最大接触半径 $a_m=\beta_{\max}D/2$、等效厚度 $h_e=(\pi D^3/6)/A_{\max}$，并定义
+
+\begin{equation}
+  \lambda_h=\frac{h_e}{a_m}=\frac{4}{3\beta_{\max}^{3}},
+  \qquad
+  w=\frac{\lambda_h^2}{\lambda_h^2+(\pi/16)^2}.
+  \label{eq:ch5-retraction-aspect-ratio}
+\end{equation}
+其中 $\pi/16$ 为无黏四极振荡的四分之一周期与直径毛细时间
+$t_D=\sqrt{\rho_l D^3/\sigma}$ 的比值\cite{RichardClanetQuere2002ContactTime}。
+由原方程上根或式~\eqref{eq:ch5-subcritical-peak-footprint} 得到的
+峰值足迹 $A_{\max}$，均用于确定最大接触半径 $a_m$、等效厚度 $h_e$
+及权重 $w$。薄片分量的铺展速率为 $1/t_{s,f}=|U_n|/a_m$，
+回缩时间 $t_{r,f}$ 取原径向模型的回缩时间。
+当 $|U_n|\to0$ 且峰值足迹趋于有限的正值时，薄片分量的铺展速率趋于零，
+铺展速率由圆钝分量给出。记圆钝分量的铺展与回缩时间分别为
+$t_{s,c}$ 和 $t_{r,c}$，则
+
+\begin{equation}
+  \frac{1}{t_j^\ast}=\frac{1-w}{t_{j,f}}+\frac{w}{t_{j,c}},
+  \quad j\in\{s,r\},
+  \qquad
+  t_c^\ast=t_s^\ast+t_r^\ast .
+  \label{eq:ch5-retraction-time-correction}
+\end{equation}
+
+圆钝液滴用同体积球冠估算径向有效质量 $M_r$，以最大铺展处的表面能曲率 $K$ 表示毛细刚度。由阻尼振荡半周期确定总时长，再按径向铺展与径向、轴向回缩的路径长度分配两段时间
+
+\begin{equation}
+  \begin{gathered}
+  h_c^3+3a_m^2h_c=D^3,\qquad
+  M_r=\rho_l\!\int_{\text{球冠}}\!\left(\frac{r}{a_m}\right)^2\,\mathrm{d}V,
+  \qquad
+  K=2\pi\sigma\left(1-\cos\theta_e+2\lambda_h\right),\\
+  \zeta=\frac{c_\mu}{2\sqrt{KM_r}},\qquad
+  T_c=\frac{\pi}{\sqrt{K/M_r}\sqrt{1-\zeta^2}},\qquad
+  t_{s,c}=\frac{a_m}{2a_m+h_c}T_c,\qquad
+  t_{r,c}=T_c-t_{s,c}.
+  \end{gathered}
+\end{equation}
+其中 $\theta_e$ 为平衡接触角，$c_\mu$ 为接触线附近液体的楔流阻力系数。壁面冷却通过液体黏度升高和液相率降低增大 $c_\mu$，从而延长圆钝液滴的形变时间。上式给出欠阻尼半周期，临界及过阻尼时取振幅衰减至接触终止阈值的时间。
+
+回缩段取 $u=\cos[\pi(t-t_s^\ast)/(2t_r^\ast)]$，
+其中 $t_s^\ast\leq t\leq t_c^\ast$，$u$ 由 $1$ 单调减至 $0$。
+薄片极限取归一化接触面积 $u^2$。
+圆钝极限借用球面压入关系 $a^2=2R\delta-\delta^2$ 的二次形式，
+构造归一化面积函数 $u(1-\epsilon u)/(1-\epsilon)$，
+其中 $\epsilon=(1-h_e/D)/2$ 为由峰值足迹确定的几何形状参数。
+将 $u^2$ 与该面积函数分别赋予权重 $u$ 和 $1-u$，
+得到圆钝极限的回缩面积。再用 $1-w$ 和 $w$ 对薄片极限与圆钝极限
+的面积加权，得
+
+\begin{equation}
+  \frac{A_{\mathrm{kin}}}{A_{\max}}
+  =(1-w)u^2
+  +w\,\frac{u[1-(1+\epsilon)u+u^2]}{1-\epsilon},
+  \qquad
+  \epsilon=\frac{1-h_e/D}{2}.
+  \label{eq:ch5-retraction-area-correction}
+\end{equation}
+当液滴展成薄片时，$w$ 趋于零，式~\eqref{eq:ch5-retraction-time-correction} 和式~\eqref{eq:ch5-retraction-area-correction} 恢复原径向计时与式~\eqref{eq:ch5-finite-contact-area-history} 的回缩面积关系。
+
+\subsection{颗粒导热与凝固模型}\label{subsec:ch5-internal-conduction}
+
+解析了有限接触颗粒的运动过程后，就可以进一步建立传热学和颗粒运动的耦合。为解析颗粒内部的温度梯度及冷壁凝固，针对每个接触颗粒沿壁面法向建立一维拉格朗日焓模型。由颗粒体积 $V_i$ 和当前有效接触面积 $A_i(t)$ 定义等效厚度
+\begin{equation}
+	H_i(t)=\frac{V_i}{A_i(t)}
+	\label{eq:ch5-equivalent-thickness}
+\end{equation}
+由于NVIDIA WARP包含32个线程，为方便束内线程分配，将每个颗粒划分为 $N_h=8$ 个等质量节点，$\Delta x_i=H_i/N_h$。节点随铺展和回缩引起的厚度变化共同伸缩，第一个节点代表壁面接触层，最后一个节点代表自由表面层。
+
+每个节点保存单位质量焓 $h_j$。令固相线和液相线分别为 $T_s=T_m-\Delta T_m/2$ 和 $T_l=T_m+\Delta T_m/2$，糊状区表观比热为
+\begin{equation}
+	c_{p,m}=\frac{c_{p,s}+c_{p,l}(T_m)}{2}+\frac{L}{\Delta T_m}
+	\label{eq:ch5-mushy-cp}
+\end{equation}
+据此建立分段焓--温度关系并恢复固相率 $f_s$，节点导热率采用 $k=f_sk_s+(1-f_s)k_l$。氧化铝液态密度、表面张力和黏度采用温度相关物性\cite{ref004}，熔点和液态焓尺度采用已有热物性测量研究结果\cite{ParadisEtAl2004AluminaThermophysics}。
+
+相邻节点之间的导热率采用调和平均。壁面侧串联颗粒半节点热阻、未解析微接触界面热阻和壁体瞬态半无限体热阻。基于最大铺展模型，将最大接触面积由中心向外划分为 8 个等面积同心区域，最内侧为圆盘，其余为环带，统称径向环。对第 $r$ 个已润湿径向环，局部热导为
+\begin{equation}
+	G_{w,r}=\frac{A_r^{\mathrm{wet}}}{\Delta x_i/(2k_{i,0})+R_{\mathrm{int}}+\sqrt{\pi t_{\mathrm{loc},r}}/e_w},
+	\qquad e_w=\sqrt{k_w\rho_wc_{p,w}}
+	\label{eq:ch5-wall-conductance}
+\end{equation}
+其中，$t_{\mathrm{loc},r}$ 是第 $r$ 个径向环首次润湿后的局部接触年龄，$A_r^{\mathrm{wet}}$ 是该环当前的实际润湿面积；$R_{\mathrm{int}}$ 是界面热阻，用于解析单颗粒尺度下局部微接触与气隙对接触热导的影响。
+
+\looseness=1
+内部节点采用隐式一维导热离散，8 个节点形成三对角方程组；每个颗粒时间步内通过非线性迭代更新温度相关物性、焓和固相率。GPU 上一个接触颗粒的 8 个厚度节点由 8 个线程协同处理，并采用并行循环消元求解。径向环同步记录不同接触历史下的凝固历史，只有由撞击中心向外连续达到凝固阈值的区域才形成有效冻结足迹，其历史最大面积用于钉扎接触线。Dhiman 等人\cite{DhimanEtAl2007SplatMorphology}的实验分析表明，当凝固层厚度约占液膜厚度的 $0.1$--$0.3$ 时即可显著限制径向运动，本研究取钉扎阈值 $f_{\mathrm{pin}}=0.25$。颗粒内部导热离散、界面串联热阻及径向冻结足迹的对应关系如图~\ref{fig:ch5-particle-contact-heat-model} 所示。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=13.5cm,keepaspectratio]{content/figures/chapter5/particle-contact-heat-model-eta-accepted.pdf}
+    \caption{颗粒内部八节点导热与径向凝固钉扎模型示意图}
+    \label{fig:ch5-particle-contact-heat-model}
+\end{figure}
+
+\section{高温氧化铝液滴有限接触模型验证}
+
+\looseness=1
+固体发动机壁面热环境随工作阶段变化，覆盖较宽的温度范围。稳态运行时，热防护结构的工作温度约为2000$K$左右\cite{LiEtAl2018EPDMAblation}，但在启动时的壁面热环境建立阶段，壁温则较低。此时撞壁液滴向壁面迅速传热，其近壁液层可能发生凝固，形成对接触线的钉扎，进而限制铺展与回缩。为验证模型对不同壁温条件下液滴有限接触行为的描述能力，本节分别采用热壁和冷壁撞击实验开展对比：热壁验证主要考察模型描述铺展与回缩历程，冷壁验证则重点考察凝固钉扎对该历程的影响。
+
+\looseness=1
+需要明确的是，“冷壁”和“热壁”并非由绝对温度直接决定，而是取决于颗粒有限接触过程中是否发生凝固和接触线钉扎。对于低速、小粒径、低Weber数液滴，颗粒有限接触时间和面积小，传热效率低，因此更难发生凝固。在本节的有限接触验证中，热壁验证的壁面温度甚至低于冷壁验证，但实验高分辨率相机的拍摄图片能够证明，热壁案例由于接触面积和接触时间较小，有限接触过程中没有发生明显液滴相变和凝固。
+
+\subsection{热壁验证}
+
+选取 Li 等\cite{ref137}实验中的两组氧化铝液滴反弹工况，液滴的铺展、回缩和反弹过程见图~\ref{fig:ch5-li2023-rebound-process}。第一颗液滴的初始直径为 $0.61~\mathrm{mm}$，法向撞击速度为 $1.57~\mathrm{m/s}$，$We=5.89$，$Re=55.7$；第二颗液滴的初始直径为 $1.22~\mathrm{mm}$，法向撞击速度为 $0.97~\mathrm{m/s}$，$We=5.63$，$Re=71.9$。两颗液滴的温度均约为 $2110\,^{\circ}\mathrm{C}$，抛光石墨壁面在实验期间基本保持室温。
+
+图~\ref{fig:ch5-li2023-image-processing-first}和\subref{fig:ch5-li2023-image-processing-second}分别给出了第一颗和第二颗液滴各时刻的侧视图像及液滴主体的二值区域。用颜色阈值和最大连通域提取发光轮廓，以撞壁前液滴的水平跨度像素数 $n_0$ 为基准；接触期间沿壁面估读接触宽度的像素数 $n_{\mathrm{c}}$，铺展因子为 $\beta=n_{\mathrm{c}}/n_0$。两颗液滴均发生了铺展、回缩和离壁，未见明显凝固和钉扎，离壁时间分别为 $0.90~\mathrm{ms}$ 和 $1.50~\mathrm{ms}$。液滴未与壁面接触时，铺展因子记为零。
+
+\begin{figuregrid}[0.0001fil]
+    \centering
+    \includegraphics[page=1,width=\linewidth]{content/figures/chapter5/ch5-fig57-rows-clean.pdf}
+\figurerow[\smallskipamount]
+    \begin{subfigure}{\linewidth}
+        \centering
+        \includegraphics[page=2,width=\linewidth]{content/figures/chapter5/ch5-fig57-rows-clean.pdf}
+        \caption{第一颗液滴：速度（$1.57~\mathrm{m/s}$），粒径（$0.61~\mathrm{mm}$），离壁时间（$0.90~\mathrm{ms}$）}
+        \label{fig:ch5-li2023-image-processing-first}
+    \end{subfigure}
+\figurerow[\smallskipamount]
+    \includegraphics[page=3,width=\linewidth]{content/figures/chapter5/ch5-fig57-rows-clean.pdf}
+\figurerow[\smallskipamount]
+    \includegraphics[page=4,width=\linewidth]{content/figures/chapter5/ch5-fig57-rows-clean.pdf}
+\figurerow[\smallskipamount]
+    \begin{subfigure}{\linewidth}
+        \centering
+        \includegraphics[page=5,width=\linewidth]{content/figures/chapter5/ch5-fig57-rows-clean.pdf}
+        \caption{第二颗液滴：速度（$0.97~\mathrm{m/s}$），粒径（$1.22~\mathrm{mm}$），离壁时间（$1.50~\mathrm{ms}$）}
+        \label{fig:ch5-li2023-image-processing-second}
+    \end{subfigure}
+    \caption{Li 等人\cite{ref137}单滴撞击图像的二值分割与铺展因子提取}
+    \label{fig:ch5-li2023-image-processing}
+\end{figuregrid}
+
+图~\ref{fig:ch5-li2023-inertia-comparison} 显示了加入轴向毛细惯性修正前后的液滴铺展历程对比、图像处理得到的实测液滴铺展历程以及计算得到的液滴底面温度。对于铺展历程可以看出，第一颗入射较快的液滴在加入毛细惯性修正前能够正确计算铺展过程，但是高估了回缩速率，而第二颗入射速度较慢的液滴尽管离壁时间能够吻合，但最大铺展时刻却明显晚于实测值。加入毛细惯性修正后，第一颗液滴的最大铺展系数误差为3.21\%，第二颗液滴为3.63\%，铺展历程均能与实测值吻合。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter5/plots/ch5-li-inertia-first.pdf}{content/figures/chapter5/hover/ch5-li-inertia-first-hover.tex}
+        \caption{第一颗液滴}
+        \label{fig:ch5-li2023-inertia-comparison-first}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter5/plots/ch5-li-inertia-second.pdf}{content/figures/chapter5/hover/ch5-li-inertia-second-hover.tex}
+        \caption{第二颗液滴}
+        \label{fig:ch5-li2023-inertia-comparison-second}
+    \end{subfigure}
+    \caption{Li 等人\cite{ref137}实验工况下的液滴铺展历程与底面平均温度}
+    \label{fig:ch5-li2023-inertia-comparison}
+\end{figure}
+
+这两颗液滴都对应高厚宽比的圆钝模型，第一颗液滴入射惯性较高，毛细轴向运动主要影响回缩阶段，而第二颗液滴由于入射惯性较低，毛细轴向运动限制了铺展，同时加速了回缩，因此尽管修正前的总离壁时间能够与实测值对应，但是铺展过程存在较大差异。
+
+图~\ref{fig:ch5-li2023-temperature-profiles} 显示了液滴铺展和回缩过程中的厚宽比和温度剖面。厚宽比方面，计算过程中的厚宽比基本和高速摄影图像吻合，只在离壁前的最后一帧出现了较大误差。近离壁时，圆钝几何项相对于薄片项成为接触面积的主导项。此时以总液滴体积除以接触面积得到的等效厚度由于分母趋近于0而体现出病态误差，但由于此时接近离壁，该误差对整个颗粒有限接触和传热过程影响不大。
+
+\begin{figuregrid}[0.0001fil]
+    \centering
+    \includegraphics[page=1,width=\linewidth]{content/figures/chapter5/ch5-li-profile-compact-rows.pdf}
+\figurerow[\smallskipamount]
+    \begin{subfigure}{\linewidth}
+        \centering
+        \includegraphics[page=2,width=\linewidth]{content/figures/chapter5/ch5-li-profile-compact-rows.pdf}
+        \caption{第一颗液滴}
+    \end{subfigure}
+\figurerow[\smallskipamount]
+    \includegraphics[page=3,width=\linewidth]{content/figures/chapter5/ch5-li-profile-compact-rows.pdf}
+\figurerow[\smallskipamount]
+    \includegraphics[page=4,width=\linewidth]{content/figures/chapter5/ch5-li-profile-compact-rows.pdf}
+\figurerow[\smallskipamount]
+    \begin{subfigure}{\linewidth}
+        \centering
+        \includegraphics[page=5,width=\linewidth]{content/figures/chapter5/ch5-li-profile-compact-rows.pdf}
+        \caption{第二颗液滴}
+    \end{subfigure}
+    \par\smallskip
+    \includegraphics[width=\linewidth]{content/figures/chapter5/ch5-li-profile-colorbar.pdf}
+    \caption{Li 等人\cite{ref137}实验工况下的液滴形貌与计算温度剖面对比}
+    \label{fig:ch5-li2023-temperature-profiles}
+\end{figuregrid}
+
+温度方面，结合图~\ref{fig:ch5-li2023-inertia-comparison} 的右y轴可以看出第一颗液滴在近离壁时期底面温度低于了氧化铝熔点（$2327~\mathrm{K}$），从图~\ref{fig:ch5-li2023-image-processing-first}的倒数第二帧可以看出，第一颗液滴的离壁区域出现了明显接触锐角，该现象与部分凝固现象吻合，但由于凝固部分未达到接触线阈值，未出现凝固钉扎。第二颗液滴则全程高于氧化铝熔点，未出现相变现象。从图~\ref{fig:ch5-li2023-image-processing-second}的最后两帧可以看出，离壁液滴的轮廓圆润，从图像未能看出凝固趋势。总的来说，颗粒接触过程中的传热计算结果能够与液滴铺展形貌吻合。
+
+\subsection{冷壁验证}
+\label{subsec:ch5-single-drop-validation}
+
+为了验证模型描述相变凝固钉扎作用对颗粒回缩影响的能力，采用 Goutier 等人\cite{GoutierEtAl2011SplatDiagnostics}的毫米尺度熔融氧化铝液滴冷壁撞击实验验证有限接触、铺展--回缩、颗粒内部导热和凝固模型。液滴初始直径为 $D_0=5~\mathrm{mm}$，法向速度为 $U_n=10~\mathrm{m/s}$，撞击颗粒温度约为 $2373.15~\mathrm{K}$，壁面为 $200\,^{\circ}\mathrm{C}$ 镜面抛光 304L 不锈钢。在这个案例中，液滴撞击后首先发生液态铺展、回缩和同步壁面传热，回缩过程中，壁面接触环逐渐冷却凝固，最终形成钉扎，限制颗粒的进一步回缩。
+
+原始论文给出了撞击后由高速摄影机拍摄的 $0$、$1$、$2$、$3$、$4$、$5$ 和 $10~\mathrm{ms}$ 的液滴形貌，如图~\ref{fig:ch5-single-drop-segmentation} 所示。从图~\ref{fig:ch5-single-drop-segmentation} 中的颗粒形貌可以看出，由于颗粒入射速度较高，颗粒接触壁面迅速铺展为薄片状，厚宽比趋近于0。将图像栅格化后在 HSV 空间提取发光主体，并通过连通域和主体液膜边界识别排除外围喷溅和细液丝，以初始直径的像素跨度归一化得到实验铺展因子。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=13.5cm,keepaspectratio]{content/figures/chapter5/Goutier_Table1_200C_HSV_segmentation_replay.pdf}
+    \vspace{0.5em}
+    \includegraphics[width=13.5cm,keepaspectratio]{content/figures/chapter5/Goutier_Table1_200C_BINARY_MASK_with_TRUE_pixel_grid_all_frames.pdf}
+    \caption{Goutier 等人\cite{GoutierEtAl2011SplatDiagnostics}单滴撞击图像的 HSV 分割与二值像素区域}
+    \label{fig:ch5-single-drop-segmentation}
+\end{figure}
+
+图~\ref{fig:drop-comparison} 比较了计算与实验的铺展因子，以及液滴底面温度变化。计算结果中，轴向惯性修正前后的计算结果几乎完全重合，说明轴向惯性修正对于高铺展比薄片状颗粒几乎没有影响，有限接触过程由径向运动控制。计算最大铺展因子约为 $4.65$，由实验图像提取的最大值约为 $4.50$，两者相差约 $3.4\%$；计算最大铺展时刻约为 $1.2~\mathrm{ms}$，位于实验图像的 $1$--$2~\mathrm{ms}$ 采样区间。最大铺展后，实验主体液膜在 $3$--$10~\mathrm{ms}$ 内的铺展因子约为 $3.65$--$3.83$，表明回缩过程中发生了凝固钉扎。计算结果逐渐回落至约 $3.6$--$3.7$，随后保持稳定。计算得到的最大铺展程度和回缩后的主体液膜尺度与实验吻合，铺展后回缩及后期尺度稳定钉扎的过程也与实验形貌变化相符。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter5/plots/ch5-goutier-spreading-before-after-k.pdf}{content/figures/chapter5/hover/ch5-goutier-spreading-before-after-k-hover.tex}
+    \caption[熔融氧化铝液滴撞击冷壁过程的铺展因子与底面温度历史]{熔融氧化铝液滴撞壁过程的铺展因子与底面温度历史}
+    \label{fig:drop-comparison}
+\end{figure}
+
+由图~\ref{fig:drop-comparison} 右轴的温度曲线可见，接触后 $0.5~\mathrm{ms}$ 时，液滴底面温度已低于凝固温度，但接触线直到约 $3.2~\mathrm{ms}$ 才受到钉扎限制。图~\ref{fig:ch5-goutier-temperature-thickness} 展示了有限接触过程中液滴的温度分布与厚度变化。液滴铺展后呈薄片状，为清楚显示厚度方向的温度梯度，图中将铺展后的厚度放大了 $10$ 倍。与图~\ref{fig:drop-comparison} 中的温度曲线一致，接触后 $1~\mathrm{ms}$ 时，液滴底面已明显低于凝固温度。图~\ref{fig:ch5-goutier-pinning-history} 给出了各径向环的历史最大等效固化厚度比例，红色虚线表示历史冻结足迹的边界。$1~\mathrm{ms}$ 时，各环的固化厚度比例均低于钉扎阈值 $0.25$；$2~\mathrm{ms}$ 时，部分中部环已达到阈值，但最内侧环仍未达标，尚未形成从中心向外连续的冻结足迹。$3~\mathrm{ms}$ 时，冻结足迹已经形成，但回缩接触线仍在其外侧。约 $3.2~\mathrm{ms}$ 时，接触线回缩至冻结足迹边界并被钉扎；图示 $3.299~\mathrm{ms}$ 的接触线已停止回缩。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.92\linewidth]{content/figures/chapter5/fig5-10-goutier-side.png}
+    \caption{Goutier等\cite{GoutierEtAl2011SplatDiagnostics} 实验工况下液滴的温度剖面与厚度演化（侧视图）}
+    \label{fig:ch5-goutier-temperature-thickness}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=\linewidth]{content/figures/chapter5/goutier-pinning-clear.pdf}
+    \caption{Goutier等\cite{GoutierEtAl2011SplatDiagnostics} 实验工况下液滴径向固化厚度与凝固钉扎演化（俯视图）}
+    \label{fig:ch5-goutier-pinning-history}
+\end{figure}
+
+\subsection{实验验证总结}
+
+本节的实验验证覆盖了不同相变程度、不同厚宽比、不同壁面凝固特征的多种颗粒有限接触工况。热壁颗粒有限接触过程中，颗粒由于入射动量较低，具有典型的高厚宽比特征，有限接触过程偏离径向回缩，对实验结果的计算复现表明，所提出的轴向惯性修正可以恢复轴向运动对有限接触铺展和回缩过程的影响；冷壁颗粒有限接触过程中，颗粒入射动量大幅度提高，颗粒铺展呈现薄片状，厚宽比趋近于0，这种情况下惯性修正作用自适应消失。基于凝固厚度阈值的接触线钉扎准确的复现了冷壁有限接触过程中凝固对回缩的限制作用。在上述这些验证案例中，最大铺展因子计算结果相对实验结果的误差不超过3.7\%，计算铺展过程和实测铺展过程高度吻合，各个特征时间--最大铺展、离壁、凝固钉扎等--均在实验所记录的图像采样时间分辨率内。
+
+\section{小结}\label{sec:ch5-summary}
+
+本章针对高温氧化铝颗粒撞击壁面后有限时间尺度下的接触运动和传热过程开展研究。基于\chapref{chap:conservative_wall}建立的 GPU--Riemann--UGKP 两相流输运框架，建立了包含最大铺展、铺展--回缩运动、内部非均匀导热与凝固钉扎的颗粒--壁面跨尺度接触和传热模型，在固体发动机领域首次在宏观颗粒群输运中显式解析了颗粒撞壁有限接触期间微观运动与传热的双向耦合过程。主要结论如下。
+
+（1）针对高温液滴撞击后的有限接触运动，在 Liu 等\cite{ref102}最大铺展关系的基础上引入接触角相关的表面自由能项，建立了适用于全 Weber 数条件的光滑普适壁面最大铺展模型。与 Li 等\cite{ref137}的 21 组高温氧化铝液滴撞击实验对比表明，修正后最大铺展因子的平均偏差由 $+0.1427$ 降低至 $-0.0182$，降幅超过85\%，并在高 Weber 数区域与实验数据保持一致。
+
+（2）在最大铺展模型基础上，结合基于法向惯性尺度的铺展时间和 Rayleigh--Lamb 毛细回缩时间，构造了连续的非对称铺展--回缩接触面积历程，使颗粒能够在有限接触过程中连续计算接触年龄和接触面积状态；对于入射速度极低且铺展模型无正根的情况，建立基于接触角的球冠平衡接触模型，解析低速轻微接触过程。
+针对弱撞击下未充分铺展成薄片的液滴，考虑了轴向惯性运动对颗粒铺展和回缩的影响，引入阻尼毛细振荡特征时间修正铺展与回缩时间，基于球面压入几何的形状项修正回缩接触面积，并以最大铺展时的厚宽比确定薄片极限和圆钝极限的混合权重。
+
+（3）在解析颗粒有限接触运动的基础上，建立了有限接触过程中的微观颗粒传热和凝固钉扎模型，将有限接触运动和传热行为耦合。颗粒内部沿壁面法向采用八节点一维拉格朗日焓模型计算非均匀导热和固液相变，在此基础上提出径向环模型，通过径向冻结足迹描述凝固对接触线回缩的限制。
+
+（4）与 Li 等\cite{ref137}的两组不同Weber数和Re数熔融氧化铝液滴热壁低速撞击实验对比，两组计算的最大铺展和离壁时刻均落在实验观测历史区间内，最大铺展因子的相对误差分别为 $3.21\%$ 和 $3.63\%$。与 Goutier 等人\cite{GoutierEtAl2011SplatDiagnostics}的熔融氧化铝高速冷壁撞击实验结果对比显示，最大铺展因子的相对误差为 $3.4\%$，最大铺展、凝固钉扎等典型时刻均落在实验观测历史区间内。实验结果表明，所提出的低速修正能够正确描述圆钝液滴毛细惯性对有限接触的影响，同时在薄片液滴有限接触过程中自适应退化；所提出的接触线凝固钉扎模型能够准确描述颗粒凝固对有限接触的限制和锁定效应。

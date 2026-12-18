@@ -1,0 +1,38 @@
+% !TeX root = ../../../graduate.tex
+%% 摘要
+
+% 基金资助，需要时取消注释
+% \nwputhesissetup{
+%     funding = {本研究得到某某基金（编号：   ）资助。},
+%     funding* = {The present work is supported by the XXX（Project No.xxx）.},
+% }
+
+% 中文摘要
+\begin{abstract}
+含铝固体发动机工作时产生大量高温氧化铝颗粒，颗粒撞击壁面形成的增强热载荷是绝热结构烧蚀和喷管型面破坏的重要诱因。准确预示这一热载荷的困难在于尺度割裂：决定传热的铺展、回缩与凝固发生在单个颗粒与壁面的短暂接触中，而工程关心的壁面热流由百万量级颗粒的输运、碰撞和辐射共同形成。现有方法将颗粒撞壁简化为瞬时反弹或沉积删除，接触传热过程随之丢失；颗粒集中撞壁区又缺乏瞬态热流数据，模型难以检验。为此，本文以颗粒与壁面的有限时间接触为纽带，将单颗粒接触、颗粒群输运与发动机壁面热响应统一于同一计算框架，并以实验加以检验。
+
+为获得颗粒撞壁传热的直接证据，研制了石墨量热仪，建立了具有先验误差界的瞬态热流反演方法，测得了含铝推进剂燃气中颗粒集中撞壁区的热流历程。结果显示，颗粒撞壁后热流迅速升至约$2.9~\mathrm{MW/m^2}$，随后降至$1.5$--$1.7~\mathrm{MW/m^2}$并趋于稳定。热流为何在颗粒持续撞击下反而下降，是传统瞬时接触模型难以回答的问题。
+
+针对这一问题，建立了颗粒--壁面有限接触跨尺度传热模型，在固体发动机领域首次于宏观颗粒群输运中显式解析颗粒撞壁后的铺展、回缩、非均匀导热与凝固，并计入颗粒间的接触遮挡、透镜导热及沉积与脱附。为使该模型能够用于工程尺度，发展了考虑颗粒碰撞的GPU并行两相流计算方法，提出与颗粒计算生命周期协同的数据调度算法和稠密单元自适应分块算法，前者使计算效率较无调度架构提高约$71\%$，后者使两相流传热喷管工程案例的计算效率提高达$20$倍，实现了单GPU上百万至千万颗粒规模的高效计算。针对同时存在的颗粒辐射，阐明了散射方向性的影响，指出各向同性简化会使燃烧室至喷管收敛段的壁面辐射热流被低估约$8\%$--$18\%$，并提出傅里叶特征物理信息神经网络，实现了各向异性辐射的快速求解。
+
+计算再现了实验中热流先升后降的过程，石墨内部测点温度的平均相对误差不超过$3.63\%$，并由此揭示了其成因：近壁颗粒间的碰撞使后续颗粒撞壁速度降低约$39\%$，先到颗粒又占据接触面积，二者共同削弱了后续颗粒的传热。颗粒沉积由此表现出双重作用：沉积颗粒自身向壁面传热，同时阻隔后续高温颗粒的直接接触，使换热转为效率更低的透镜导热，总体上对壁面起到热保护作用。将该方法用于跨声速喷管，进一步阐明了收敛段以颗粒碰撞换热为主、喉部及扩张段以对流换热为主的分区特征，以及燃烧室压强和颗粒浓度的影响规律。
+
+本文将颗粒撞壁由经验化的边界处理发展为可解析、可验证的有限时间传热过程，建立了从单颗粒接触到发动机热环境的定量联系，可为固体发动机热载荷预示与热防护设计提供方法和数据支撑。
+
+\keywordslist{固体发动机, 计算传热学, 计算流体力学, 气固两相流, 跨尺度传热}
+\end{abstract}
+
+% 英文摘要
+\begin{engabstract}
+Aluminized solid rocket motors generate large quantities of high-temperature alumina particles, and the enhanced heat load caused by their impingement on the walls is a major contributor to insulation ablation and nozzle contour damage. The difficulty of accurately predicting this heat load lies in a separation of scales: the spreading, recoil and solidification that govern heat transfer occur during the brief contact between an individual particle and the wall, whereas the wall heat flux of engineering interest results from the transport, collision and radiation of millions of particles. Existing methods reduce particle impingement to instantaneous rebound or deposition with particle removal, so the contact heat transfer process is lost; meanwhile, transient heat flux data in regions of concentrated impingement are scarce, making the models difficult to validate. This dissertation therefore takes the finite-time contact between particles and the wall as the link that unifies single-particle contact, particle-cloud transport and the thermal response of the motor wall within one computational framework, which is then tested against experiments.
+
+To obtain direct evidence of particle impingement heat transfer, a graphite calorimeter was developed, a transient heat flux inversion method with an a priori error bound was established, and the heat flux history in a region of concentrated particle impingement was measured in aluminized propellant combustion gas. The heat flux rises rapidly to about $2.9~\mathrm{MW/m^2}$ after particle impingement, then decreases to $1.5$--$1.7~\mathrm{MW/m^2}$ and stabilizes. Why the heat flux decreases while particles continue to strike the wall is a question that conventional instantaneous-contact models can hardly answer.
+
+To address this question, a multiscale finite-contact heat transfer model for particle--wall interaction was established. For the first time in the field of solid rocket motors, the spreading, recoil, non-uniform heat conduction and solidification of impinging particles are explicitly resolved within macroscopic particle-cloud transport, with contact shielding among particles, fluid-lens heat conduction, deposition and detachment also taken into account. To make the model applicable at the engineering scale, a GPU-parallel two-phase flow method that accounts for interparticle collisions was developed, together with a data scheduling algorithm coordinated with the life cycle of particle computation and an adaptive partitioning algorithm for dense cells. The former improves computational efficiency by about $71\%$ over an unscheduled architecture, and the latter improves the computational efficiency of an engineering case of two-phase nozzle heat transfer by up to $20$ times, enabling efficient computation with millions to tens of millions of particles on a single GPU. For the accompanying particle radiation, the influence of scattering directionality was clarified: the isotropic simplification underestimates the wall radiative heat flux from the combustion chamber to the nozzle convergent section by about $8\%$--$18\%$. A Fourier-feature physics-informed neural network was further proposed for the rapid solution of anisotropic radiative transfer.
+
+The computations reproduce the measured rise and subsequent decrease of the heat flux, with mean relative errors of no more than $3.63\%$ in the temperatures at the measuring points inside the graphite, and reveal the underlying cause: near-wall interparticle collisions reduce the impact velocity of subsequent particles by about $39\%$, while earlier particles occupy the contact area, and the two effects jointly weaken the heat transfer from subsequent particles. Particle deposition thus plays a dual role. Deposited particles themselves transfer heat to the wall, but they also block direct contact by subsequent high-temperature particles and shift the heat transfer to the less efficient fluid-lens conduction, providing overall thermal protection for the wall. Application of the method to a transonic nozzle further clarifies the regional characteristics of the wall heat flux, which is dominated by particle impingement in the convergent section and by convection in the throat and divergent section, as well as the effects of chamber pressure and particle concentration.
+
+This dissertation advances the treatment of particle impingement from an empirical boundary condition to a finite-time heat transfer process that can be resolved and validated, and establishes a quantitative connection between single-particle contact and the motor thermal environment. It provides methods and data to support heat load prediction and thermal protection design for solid rocket motors.
+
+\engkeywordslist{Solid rocket motor, Computational heat transfer, Computational fluid dynamics, Gas--solid two-phase flow, Multiscale heat transfer}
+\end{engabstract}

@@ -1,0 +1,22 @@
+% !TeX root = ../../../graduate.tex
+%% 学位论文评阅人和答辩委员会名单（当前留空，名单确定后填写）
+
+\begingroup
+% 盲审模式下本页留空，不显示 ***；非盲审模式显示下面填写的内容
+\renewcommand{\blindreview}[1]{\ifblindreview{}{#1}}
+\makeCommitteePage{
+    % 评阅人留空。填写示例：
+    %     \expert{XXX}{教授}{西北工业大学} % 明评
+    %     \fullBlindReview{2}              % 全盲评阅，参数为评阅人数量
+    \reviewers{}
+    % 前三个参数为答辩日期的年、月、日
+    \committee{\hspace{3em}}{\hspace{1.5em}}{\hspace{1.5em}}{
+        \defenseChair{}{}{}
+        \committeeMember{}{}{}
+        \committeeMember{}{}{}
+        \committeeMember{}{}{}
+        \committeeMember{}{}{}
+        \defenseSecretary{}{}{}
+    }
+}
+\endgroup

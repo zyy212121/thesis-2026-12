@@ -1,0 +1,943 @@
+% !TeX root = ../../../graduate.tex
+%% 第六章
+
+\chapter{固体发动机热环境计算与分析}\label{chap:cht-validation}
+\chaptermark{固体发动机热环境计算与分析}
+\section{引言}\label{sec:ch6-intro}
+
+\chapref{chap:conservative_wall}建立了考虑颗粒碰撞的两相流输运方法，\chapref{chap:anisotropic_radiation}和\chapref{chap:deposition_heattransfer}分别研究了颗粒各向异性辐射输运与颗粒撞壁有限接触传热。在此基础上，需要将颗粒输运及各传热模型进行跨尺度结合，进一步评估其对发动机壁面热环境的综合预测能力。本章综合考虑辐射、对流和颗粒碰撞增强换热等传热机制，引入流固共轭传热分析，通过热环境实验数据验证所提出的两相流跨尺度传热计算方法，并在此基础上分析固体发动机两相流条件下喷管热环境的影响因素。
+
+本章首先采用 Kamps 等人\cite{Kamps2020GraphiteNozzleErosion}的 MSS-7 固体发动机热环境实验，计算燃气与石墨喷管之间的共轭传热，并结合石墨喷管内部测温结果，检验纯气相条件下发动机燃气跨声速对流换热与固体导热计算的准确性。随后，我们对\chapref{chap:anisotropic_radiation}和\chapref{chap:deposition_heattransfer}建立的颗粒传热机制进行了跨尺度整合，并在\chapref{chap:conservative_wall}两相流求解框架的基础上构筑了两相流跨尺度传热计算方法。进一步基于该方法，针对\chapref{chap:thermal_measurement}建立的颗粒碰撞增强换热实验装置，开展两相流与石墨量热仪内部的共轭传热计算，结合实验测得的内部温度及反演热流，评估并进一步分析颗粒碰撞增强换热条件下的热环境计算结果。两项实验分别从纯气相换热和颗粒参与的综合传热两个方面，为本章方法的应用提供验证依据。
+
+在此基础上，利用经实验验证的两相流跨尺度传热计算方法，对固体发动机喷管热环境开展计算分析。考察发动机典型工作范围内的颗粒--壁面耦合方式、工作压强和颗粒含量对喷管壁面热流及其分布的影响，为喷管热环境预估和热防护设计提供参考。
+
+\section{MSS--7固体发动机热环境实验与计算验证}\label{sec:ch6-pure-gas-cht}
+
+本节面向湍流气相对流以及边界层剪切换热下的流固耦合共轭传热问题，选取喷管喉部为研究对象，使用 Kamps\cite{Kamps2020GraphiteNozzleErosion} 报告的固体发动机试车过程中喉部内埋的温度测点数据为基准，进行纯气相流固耦合共轭传热数值模拟。数值模拟的目标是验证纯气相状态下 GPU--Riemann--UGKP 的湍流黏性方程和共轭传热的预测精度，并进一步对现有的经验换热公式进行评估。
+
+\subsection{喷管喉部对流热环境测试实验}\label{subsec:ch6-kamps-test}
+
+MSS-7 是以液氧为氧化剂、高密度聚乙烯（HDPE）为燃料的混合固体推进火箭试验，发动机实物见图~\ref{fig:ch6-mss7-kamps-real}。发动机喷管采用 G347 各向同性石墨，几何结构和主要尺寸如图~\ref{fig:ch6-kamps2} 所示：燃烧室直径为 $130~\mathrm{mm}$，出口直径为 $52.8~\mathrm{mm}$，收敛段半角为 $30^{\circ}$，初始喉径为 $23.6~\mathrm{mm}$\cite{Kamps2020GraphiteNozzleErosion}。
+
+MSS-7 的设计推力约为 $2~\mathrm{kN}$，目标当量比为 $1.4$--$1.6$，设计燃烧时间超过 $20~\mathrm{s}$。为测量喷管喉部石墨内部的瞬态温度，实验在喉部同一轴向截面埋设两支内部热电偶 Tn1 和 Tn2，分别由喉壁沿径向向石墨内部埋入 $10~\mathrm{mm}$ 和 $30~\mathrm{mm}$。测点位置见图~\ref{fig:ch6-kamps2}。
+
+实验过程中，点火约 $15~\mathrm{s}$ 后，氧化剂喷注器烧穿，燃烧室压力和氧化剂流量随之出现明显振荡。近喉部热电偶 Tn1 约在 $15~\mathrm{s}$ 因过热失效，Tn2 的记录持续至试验结束\cite{Kamps2020GraphiteNozzleErosion}。实验过程实测的燃烧室压力、热电偶温度和喉部半径随时间变化曲线见图~\ref{fig:ch6-mss7-kamps}。图中的喉径历程进行了非缩小修正，以避免得到非物理的负喉部烧蚀率。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=5.67cm,keepaspectratio]{content/figures/chapter6/kamp.pdf}
+        \captionsetup{skip=7.3pt}
+        \caption{Kamps 等的真实发动机工作与热环境测量实验\cite{Kamps2020GraphiteNozzleErosion}}
+        \label{fig:ch6-mss7-kamps-real}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=5.00cm,keepaspectratio]{content/figures/chapter6/s33_kamps_geometry.pdf}
+        \captionsetup{skip=-2.7pt}
+        \caption{喉部温度测点位置示意图}
+        \label{fig:ch6-kamps2}
+    \end{minipage}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.33\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/mss7_chamber_pressure-redrawn.pdf}{content/figures/chapter6/hover/mss7_chamber_pressure-redrawn.tex}
+        \captionsetup{skip=4.3pt}
+        \caption{MSS--7 燃烧室压力}
+    \end{subfigure}%
+    \hfill%
+    \begin{subfigure}[b]{0.33\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/mss7_temperature-redrawn.pdf}{content/figures/chapter6/hover/mss7_temperature-redrawn.tex}
+        \captionsetup{skip=4.3pt}
+        \caption{MSS--7 内部固体测点温度}
+    \end{subfigure}%
+    \hfill%
+    \begin{subfigure}[b]{0.33\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/mss7_throat_radius-redrawn.pdf}{content/figures/chapter6/hover/mss7_throat_radius-redrawn.tex}
+        \captionsetup{skip=4.3pt}
+        \caption{MSS--7 处理后喉部半径}
+    \end{subfigure}
+    \caption{Kamps~\cite{Kamps2020GraphiteNozzleErosion}中 MSS--7 实测数据}
+    \label{fig:ch6-mss7-kamps}
+\end{figure}
+
+\subsection{计算域、共轭传热热物性和湍流黏性}\label{subsec:ch6-cht-domain-properties}
+
+计算域依据图~\ref{fig:ch6-kamps2} 所示喷管和喉部测温结构建立。计算时域覆盖实验中喉部尚未发生明显退移的$1.0$--$4.5\ \mathrm{s}$阶段，期间保持流体--固体界面几何固定。流体域包括燃烧室、收敛段、喉部和扩张段，固体域为包覆流道的石墨喷管。流体域与固体域在喷管内壁采用节点一致的共形界面，保证两侧温度和热流的直接传递。
+
+计算域及网格如图~\ref{fig:ch6-mss7-cht-mesh} 所示。建模为整体环形坐标下的1/36轴对称区域，流体域壁面法向划分$28$层，共包含$4592$个单元；石墨域沿厚度方向划分$42$层，共包含$6888$个单元。两区域合计$11480$个单元，气固界面包含$164$对一一对应的网格面。流体网格向喷管喉部加密，整体网格同时向气固界面加密，以分别描述近壁速度与温度梯度、喉部临界截面附近的跨声速流动以及石墨内部的瞬态导热过程。
+
+根据HDPE（高密度聚乙烯）推进剂燃烧产物特性\cite{Greatrix2011ScaleEffects,Trache2019AmideCompounds,Carlotti2019IntrusiveTechnique}，气相采用理想气体状态方程，根据原文描述，定压比热容取$1722\ \mathrm{J/(kg\,K)}$，气体常数取$287\ \mathrm{J/(kg\,K)}$，比热比为$1.2$；动力黏度取$9.2915\times10^{-5}\ \mathrm{Pa\,s}$，分子普朗特数取$0.4$，由此得到气相导热系数约为$0.400\ \mathrm{W/(m\,K)}$。G347 石墨密度取$1850\ \mathrm{kg/m^3}$，比热容和导热系数考虑温度依赖性，沿用原文符号体系分别表示为
+\begin{equation}
+	c_{p,\mathrm{s}}(T)=651\ln T-2877,
+	\qquad
+	\lambda_{\mathrm{s}}(T)=3712T^{-0.6}
+	\label{eq:ch6-mss7-graphite-properties}
+\end{equation}
+其中，$c_{p,\mathrm{s}}$和$\lambda_{\mathrm{s}}$的单位分别为$\mathrm{J/(kg\,K)}$和$\mathrm{W/(m\,K)}$。共轭传热计算在气固界面满足温度连续和法向热流连续
+\begin{equation}
+    T_{\mathrm{g},\mathrm{w}}=T_{\mathrm{s},\mathrm{w}},
+    \qquad
+    q_{\mathrm{w}}=-\lambda_{\mathrm{g}}
+    \frac{\partial T_{\mathrm{g}}}{\partial n}
+    =\lambda_{\mathrm{s}}(T_{\mathrm{s},\mathrm{w}})
+    \frac{\partial T_{\mathrm{s}}}{\partial n}
+    \label{eq:ch6-cht-interface}
+\end{equation}
+其中，下标$\mathrm{g}$、$\mathrm{s}$和$\mathrm{w}$分别表示气相、固相和气固界面；$n$为由气相指向固相的统一法向，两侧温度梯度均在界面处取值，$q_{\mathrm{w}}$以流入固相为正。气相壁面热流作为石墨瞬态导热方程的界面边界条件；固体外壁及轴向端面采用绝热边界。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=12.5cm,keepaspectratio]{content/figures/chapter6/chtregion.pdf}
+    \captionsetup{skip=3.1pt}
+    \caption{MSS--7 喷管流体域、石墨域及共轭传热界面网格}
+    \label{fig:ch6-mss7-cht-mesh}
+\end{figure}
+
+入口压力采用图~\ref{fig:ch6-mss7-kamps} 所示实测随时间变化的燃烧室压力，入口温度取$3200\ \mathrm{K}$；出口采用以$101325\ \mathrm{Pa}$为远场压力的波传递边界，固壁速度满足无滑移条件。气相守恒方程采用单元中心有限体积离散，单元面两侧状态采用 MUSCL 线性重构，并使用 Barth--Jespersen 限制器限制重构梯度。无黏界面通量采用兼具较低数值耗散和较弱喉后振荡的 SLAU2.2 格式，其密度梯度方向修正能够增强激波横向耦合并抑制跨声速流动中的非物理起伏~\cite{Chakravarthy2014SLAU22}；黏性通量由面上速度梯度和温度梯度计算。气相守恒量采用一阶显式 Euler 时间推进，最大对流 Courant 数为$0.5$。
+
+湍流黏性采用剪切应力输运（shear stress transport，SST）$k$--$\omega$模型~\cite{Menter1994SST}。近壁动量传递由 Spalding 速度壁面律计算~\cite{Spalding1961WallLaw}，取冯·卡门常数$\kappa=0.41$和壁面常数$E=9.8$；近壁热量传递采用 Jayatilleke 温度壁面律~\cite{Jayatilleke1969ThermalWallFunction}，湍流普朗特数取$0.85$。该处理根据首层单元速度、密度和壁面法向距离求得摩擦速度及湍流黏性，并以相同的壁面状态计算气固界面对流热流，使动量壁面函数和温度壁面函数共享一致的近壁尺度。计算过程中，作为湍流模型和壁面方程在工程对流传热中的效果对比，同样提供了基于层流边界层和无修正边界傅里叶导热的计算结果。
+
+图~\ref{fig:ch6-mss7-wall-yplus} 给出了充分发展流场的壁面$y^+$分布。全部$164$个界面单元的$y^+$位于$32.94$--$89.05$，中位数为$61.96$，均处于$30\leq y^+\leq100$的壁面函数适用区间。收敛段、喉部和扩张段内的局部加速及密度变化造成$y^+$沿轴向变化，但首层单元仍整体避开黏性底层，同时未进入过高$y^+$区域，网格分辨率与所采用的 Spalding--Jayatilleke 壁面处理相匹配。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter6/plots/ch5-mss7-wall-yplus-redrawn.pdf}{content/figures/chapter6/hover/ch5-mss7-wall-yplus-redrawn.tex}
+    \captionsetup{skip=0.9pt}
+    \caption{MSS--7 喷管壁面首层单元的轴向$y^+$分布}
+    \label{fig:ch6-mss7-wall-yplus}
+\end{figure}
+
+\subsection{结果与分析}\label{subsec:ch6-pure-gas-results}
+
+图~\ref{fig:ch6-cht-laminar-sst} 比较了两个内部固体测点的温度历史和数值模拟结果，对比对象包括实测温度、湍流壁面模型、层流计算结果、基于rhoPimpleFoam的OpenFOAM 10 原生共轭传热结果和基于Bartz公式计算的边界对流换热结果。原生 CHT 与当前 GPU--Riemann--UGKP 湍流壁面模型得到的两个固体内部测点温度历史几乎重合。以实测值为基准，原生 CHT 在全时间段内的相对 $L_1$ 和 $L_2$ 误差分别为：Tn1 测点 $4.181\%$ 和 $4.547\%$，Tn2 测点 $1.237\%$ 和 $1.629\%$；现有 GPU--Riemann--UGKP 湍流壁面模型在全时间段内的相对 $L_1$ 和 $L_2$ 误差分别为：Tn1 测点$3.928\%$和$4.390\%$，Tn2 测点$1.238\%$和$1.608\%$，说明现有方法能够较好地复现实测温度历史，并和成熟求解方案结果几乎完全一致。相反，层流结果的温度历史显著偏低，证明忽略湍流会显著降低近壁对流换热，从而严重低估固体内部的温升。Bartz 公式对应的固体温度明显高于实测值，$4.5~\mathrm{s}$ 时 Tn1 达到 $1208.3~\mathrm{K}$，相较实测的 $845.0~\mathrm{K}$ 高出约 $43.0\%$，表明 Bartz 公式会明显高估喷管喉部的对流换热。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/MSS7_internal_temperature_comparison-tn1-redrawn.pdf}{content/figures/chapter6/hover/MSS7_internal_temperature_comparison-tn1-redrawn.tex}
+        \captionsetup{skip=5.5pt}
+        \caption{内部测点 1（Tn1）}
+    \end{subfigure}%
+    \hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/MSS7_internal_temperature_comparison-tn2-redrawn.pdf}{content/figures/chapter6/hover/MSS7_internal_temperature_comparison-tn2-redrawn.tex}
+        \captionsetup{skip=5.5pt}
+        \caption{内部测点 2（Tn2）}
+    \end{subfigure}
+    \captionsetup{skip=6.2pt}
+    \caption{两个内部固体测点的计算和实测温度对比}
+    \label{fig:ch6-cht-laminar-sst}
+\end{figure}
+
+图~\ref{fig:ch6-mss7-wall-heat-flux-comparison} 给出了沿壁面轴向坐标的湍流壁面模型热流与Bartz公式热流对比。Bartz公式给出的平均值约为湍流壁面模型热流的$2.0$倍；在喉部热流峰值附近，Bartz公式的峰值约为$2.61$倍。已有喷管试验与相关式比较研究也给出了Bartz预测偏高的明确证据。Smith根据Back\cite{Back1964ConvectiveHeatTransferNozzle}等人的加热空气收缩--扩张喷管试验指出，在燃烧室压力为$75$--$250~\mathrm{psia}$（$0.52$--$1.72~\mathrm{MPa}$）时，Bartz相关式预测的换热系数约比实验值高$50\%$；Smith根据Kolozsi\cite{Back1964ConvectiveHeatTransferNozzle,Kolozsi1958NozzleHeatTransfer}在停滞压力为$225$和$370~\mathrm{psia}$（$1.55$和$2.55~\mathrm{MPa}$）的加热空气收缩--扩张喷管试验进一步指出，Bartz相关式在喉部的换热系数约高估$45\%$。Smith对平均燃烧室压力为$220$、$410$和$742~\mathrm{psia}$（$1.52$、$2.83$和$5.12~\mathrm{MPa}$）的固体推进剂发动机喷管试验也指出，收敛段和喉部实测换热系数总体低于Bartz的预测\cite{Smith1969BartzNozzleComparison}。Hahm和Kang对两类火箭喷管进行数值与实验对比后指出，Bartz公式得到的换热系数总体偏高，并将偏差与喷管内强加速引起的边界层层流化、湍流模型和网格构成联系起来\cite{Hahm2012BartzComparison}。相关研究与本文的计算结果均可以证明，Bartz预估的热流会对喷管热环境进行显著的高估。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter6/plots/MSS7_1p1s_wall_heat_flux_comparison-redrawn.pdf}{content/figures/chapter6/hover/MSS7_1p1s_wall_heat_flux_comparison-redrawn.tex}
+    \captionsetup{skip=1.2pt}
+    \caption{MSS--7喷管壁面Bartz公式热流与湍流壁面模型热流对比}
+    \label{fig:ch6-mss7-wall-heat-flux-comparison}
+\end{figure}
+
+\section{两相流颗粒群跨尺度传热模型}\label{sec:ch6-particle-ensemble-heat-transfer}
+
+\chapref{chap:deposition_heattransfer}建立并验证了单颗液滴撞壁后的铺展、回缩及接触传热模型。本章对\chapref{chap:deposition_heattransfer}的单颗粒模型进行宏观跨尺度连接，并进一步构成图~\ref{fig:ch3-program-architecture} 中的颗粒壁面传热算子模块。在颗粒群输运和撞壁过程中，正在有限接触的颗粒会占用壁面接触面积，从而形成遮挡，阻止后续颗粒进一步接触壁面；除直接有限接触颗粒传热外，仍在运动的近壁颗粒还可通过颗粒与壁面之间的薄气隙进行流体透镜传热(fluid lens)\cite{RoustaLessani2020NearWall,HobbsEtAl2020InterstitialGas}；此外，颗粒还会依据入射Weber数和Reynolds数在壁面由有限接触转入沉积\cite{ref137}，这些沉积会长期向壁面传热，同时进一步限制后续颗粒有限接触面积；近壁面的颗粒碰撞还会撬动颗粒和壁面的粘接\cite{BanariEtAl2021CollisionResuspension}，影响有限接触和传热过程，或使沉积颗粒发生质量守恒脱附。
+
+\subsection{有限接触层的保护作用}\label{subsec:ch6-contact-layer}
+
+颗粒群宏观撞击与单颗粒微观撞击时的理想化光滑平面不同：先到的颗粒正在铺展、回缩，或已经沉积在壁面上，它们在壁面上铺成一层不连续的接触层。后到的颗粒可能落在裸露的壁面或已有颗粒上，后者无法与壁面直接接触。同时，被颗粒覆盖的那部分壁面也不再直接面对高温燃气和辐射。
+
+壁面上第 $f$ 个边界面元的面积为 $A_f$。将该面元上所有贴壁颗粒占据的面积相加，定义占用分数
+\begin{equation}
+  \varphi_f = \frac{1}{A_f}\sum_{p\in f} N_p A_p ,
+  \qquad
+  N_p = \frac{m_p}{\rho_p\,\pi d_p^3/6},
+  \label{eq:ch6-occupied-fraction}
+\end{equation}
+其中 $m_p$ 为离散颗粒包的质量，$N_p$ 为它代表的物理颗粒数，$A_p$ 为单个物理颗粒与壁面的接触面积。$\varphi_f$ 会随新颗粒的铺展、有限接触的结束以及沉积颗粒的脱附而变化。
+
+颗粒撞到面元 $f$ 时，以概率描述判断撞击点落在裸露区还是覆盖区：撞击颗粒能够与壁面建立接触的概率为
+
+\begin{equation}
+  P_{\mathrm{acc}} =
+  \begin{cases}
+    \Phi(\varphi_f), & \text{液相颗粒},\\
+    1-\varphi_f, & \text{固相颗粒}.
+  \end{cases}
+  \label{eq:ch6-acceptance}
+\end{equation}
+
+由于液态和固态颗粒与壁面接触所需的裸露面积不同（图~\ref{fig:ch6-contact-layer} 左），其所需的临界覆盖率不同。已凝固的固相颗粒只需在一个裸露点上与壁面相碰，其自身在宏观尺度上不需要连续的接触面积，因此接收概率等于裸露面积分数 $1-\varphi_f$。液相颗粒则需要在壁面上铺开一块足迹，这块足迹不能与已有的接触斑重叠。采用随机顺序吸附（random sequential adsorption, RSA）描述该过程，参照 Schaaf 和 Talbot\cite{SchaafTalbot1989RSA} 的形式，以等径圆盘 RSA 模拟拟合得到
+\begin{equation}
+  \begin{aligned}
+    \Phi(\varphi) &= (1-x)^3\left(1+0.812x+0.437282x^2+0.980x^3-2.196485x^4\right),\\
+    x &= \min\!\left(\frac{\varphi}{\varphi_J},1\right),
+  \end{aligned}
+  \label{eq:ch6-rsa-available}
+\end{equation}
+式中，$\varphi_J=0.547$为RSA液相阻塞极限\cite{Talbot2000RSA}。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.48\linewidth,trim=4bp 5bp 4bp 5bp,clip]{content/figures/chapter6/fig_ch6_contact_layer_impact.pdf}\hfill%
+    \includegraphics[width=0.48\linewidth,trim=4bp 5bp 4bp 5bp,clip]{content/figures/chapter6/fig_ch6_contact_layer_shielding.pdf}
+    \captionsetup{skip=6.1pt}
+    \caption{有限接触层的保护作用：左，后续颗粒的撞壁结局；右，接触层对壁面换热的遮挡}
+    \label{fig:ch6-contact-layer}
+\end{figure}
+
+落在覆盖区的固体或液态颗粒失去相对壁面的速度，不与壁面接触换热，留在流场中，由气相曳力、颗粒间碰撞、湍流色散力等带离壁面，同时持续参与气-粒温度弛豫和辐射导热等多种宏观传热形式。
+
+若液相颗粒到达面元的速率以铺展面积计为 $\Gamma$（单位时间到达颗粒的铺展面积之和除以 $A_f$），在不考虑脱附时，覆盖率满足
+\begin{equation}
+  \frac{\mathrm{d}\varphi_f}{\mathrm{d}t} = \Gamma\,\Phi(\varphi_f).
+  \label{eq:ch6-langmuir}
+\end{equation}
+当壁面初始裸露且入射速率 $\Gamma$ 恒定时，覆盖率初期近似按 $\varphi_f\approx\Gamma t$ 线性增长；接近阻塞极限时，$\varphi_J-\varphi_f\propto(\Gamma t)^{-1/2}$，覆盖率增长逐渐放缓。
+
+接触层不仅挡住后续颗粒，也挡住了气相和辐射（图~\ref{fig:ch6-contact-layer} 右）。覆盖区内的壁面只通过接触颗粒导热获得热量；气相对流和辐射只能作用在裸露区上：
+\begin{equation}
+  q_{\mathrm{gas},f}^{\mathrm{eff}} = (1-\varphi_f)\,q_{\mathrm{gas},f},
+  \qquad
+  \varepsilon_f^{\mathrm{eff}} = (1-\varphi_f)\,\varepsilon_f ,
+  \label{eq:ch6-bare-exchange}
+\end{equation}
+式中 $q_{\mathrm{gas},f}$ 为无颗粒覆盖时气相对壁面的对流热流，$\varepsilon_f$ 为壁面发射率。能量守恒角度上，落在覆盖区上的这部分气相和辐射热量先加热接触颗粒，再经颗粒与壁面的接触传入壁面。
+
+\subsection{颗粒透镜传热}\label{subsec:ch6-particle-lens-heat}
+
+第~\ref{subsec:ch6-contact-layer}~节讨论的是已经与壁面接触的颗粒。流场中还有大量正在运动、尚未接触壁面的近壁颗粒，它们与壁面之间隔着一层很薄的气隙，这些气隙尺度远小于网格尺度，因此该尺度的传热不会被气--粒热弛豫和气体对流、颗粒辐射所解析。气隙越薄，导热热阻越小；当颗粒距壁面只有零点几个半径时，经由气隙的导热已不可忽略\cite{RoustaLessani2020NearWall,HobbsEtAl2020InterstitialGas}。这一传热通道通常称为流体透镜（fluid lens）传热。
+
+如图~\ref{fig:ch6-particle-lens} 左所示，半径为 $R$ 的颗粒中心距壁面的高度为 $h$，颗粒表面与壁面的最小间隙为 $h-R$。以颗粒中心为球心、$\lambda R$ 为半径作一球面，称为透镜边界，其内的气体视为参与颗粒与壁面之间导热的气层。取 $\lambda=1.4$\cite{LiuDeenTang2021BedToWall}。
+当透镜边界与壁面相交，即
+\begin{equation}
+  h < \lambda R
+  \label{eq:ch6-lens-criterion}
+\end{equation}
+解析透镜传热。透镜在壁面上截出的圆半径为
+\begin{equation}
+  r_L = \sqrt{\lambda^2R^2 - h^2}.
+  \label{eq:ch6-lens-radius}
+\end{equation}
+在 $0\le r\le r_L$ 范围内，距透镜轴线 $r$ 处颗粒下表面与壁面之间的气隙厚度为
+\begin{equation}
+  \delta(r) = h - \sqrt{R^2 - r^2}.
+  \label{eq:ch6-lens-gap}
+\end{equation}
+气隙在轴线处最薄，$\delta_0=\delta(0)=h-R$；在透镜边缘最厚，
+\begin{equation}
+  \delta_1=\delta(r_L)=h-\sqrt{h^2-(\lambda^2-1)R^2}.
+  \label{eq:ch6-lens-gap-edge}
+\end{equation}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[trim=2.5bp 13.5bp 1.5bp 5.5bp,clip,height=4.5cm]{content/figures/chapter6/fig_ch6_particle_lens.pdf}%
+    \hspace{0.5cm}%
+    \includegraphics[trim=8bp 4.5bp 23bp 4.5bp,clip,height=4.5cm]{content/figures/chapter6/fig_ch6_lens_footprint.pdf}
+    \captionsetup{skip=6.3pt}
+    \caption{颗粒透镜传热：左，透镜几何；右，透镜在壁面面元上的投影}
+    \label{fig:ch6-particle-lens}
+\end{figure}
+
+由于气隙厚度远小于颗粒半径，将气隙沿径向划分为一系列同心薄环，每个薄环内的导热视为沿壁面法向的一维导热，各薄环相互并联。宽度为 $\mathrm{d}r$ 的薄环热导为 $k_g\,2\pi r\,\mathrm{d}r/\delta(r)$，其中 $k_g$ 为颗粒所在网格单元的气体导热系数。对整个透镜积分得到颗粒与壁面之间的透镜热导
+\begin{equation}
+  G = \int_0^{r_L}\frac{2\pi k_g\,r}{\delta(r)}\,\mathrm{d}r .
+  \label{eq:ch6-lens-integral}
+\end{equation}
+令 $u=\delta(r)=h-\sqrt{R^2-r^2}$，则 $r\,\mathrm{d}r=(h-u)\,\mathrm{d}u$，积分限变为 $\delta_0$ 到 $\delta_1$，于是
+\begin{equation}
+  G = 2\pi k_g\int_{\delta_0}^{\delta_1}\frac{h-u}{u}\,\mathrm{d}u
+    = 2\pi k_g\left[h\ln\frac{\delta_1}{\delta_0}-\left(\delta_1-\delta_0\right)\right].
+  \label{eq:ch6-lens-conductance}
+\end{equation}
+式~\eqref{eq:ch6-lens-conductance} 中对数项来自轴线附近的最薄气隙，是透镜热导的主要部分；颗粒越靠近壁面，$\delta_0$ 越小，$G$ 越大。
+
+当 $\delta_0\to0$ 时，式~\eqref{eq:ch6-lens-conductance} 按对数发散。实际上，气隙厚度小到与气体分子平均自由程相当时，气体分子在两表面之间几乎不发生碰撞，连续介质的傅里叶导热不再成立，气隙导热不会继续增大。因此式~\eqref{eq:ch6-lens-conductance} 中的 $\delta_0$ 取间隙与分子平均自由程中的较大者：
+\begin{equation}
+  \delta_0 = \max\!\left(h-R,\ \ell\right),
+  \qquad
+  \ell = \mu_g\sqrt{\frac{\pi}{2\,p\,\rho_g}} = \frac{\mu_g}{p}\sqrt{\frac{\pi R_g T_g}{2}},
+  \label{eq:ch6-lens-mfp}
+\end{equation}
+其中 $\mu_g$、$p$、$\rho_g$、$T_g$ 和 $R_g$ 分别为当地气体的动力黏度、压力、密度、温度和气体常数。
+
+氧化铝颗粒内部导热远快于气隙导热，颗粒温度可视为均匀，按集总热容处理。设单个物理颗粒质量为 $m$，比焓为 $h_p$，透镜热导为 $G$，则
+\begin{equation}
+  m\frac{\mathrm{d}h_p}{\mathrm{d}t} = G\left(T_w - T_p\right),
+  \label{eq:ch6-lens-lumped}
+\end{equation}
+其中 $T_w$ 为壁面温度，$T_p$ 为颗粒温度。记颗粒由 $T_p$ 变化到 $T_w$ 所需的比焓变化为 $\Delta h_{\mathrm{eq}}=h_p(T_w)-h_p(T_p)$，它包含颗粒跨越凝固温度时的潜热。以 $\Delta h_{\mathrm{eq}}/(T_w-T_p)$ 作为时间步内的等效比热，在时间步 $\Delta t$ 内积分式~\eqref{eq:ch6-lens-lumped}，颗粒比焓的变化为
+\begin{equation}
+  \Delta h_p = \Delta h_{\mathrm{eq}}\left[1-\exp\!\left(-\frac{\Delta t}{\tau_L}\right)\right],
+  \qquad
+  \tau_L = \frac{m\,\Delta h_{\mathrm{eq}}}{G\left(T_w-T_p\right)} .
+  \label{eq:ch6-lens-heat}
+\end{equation}
+$\tau_L$ 为透镜传热的弛豫时间。$\Delta t\ll\tau_L$ 时，式~\eqref{eq:ch6-lens-heat} 退化为恒定热流 $G(T_w-T_p)\Delta t/m$；$\Delta t\gg\tau_L$ 时，颗粒温度趋于壁温。颗粒失去的热量全部进入壁面，计算颗粒 $p$ 向面元 $f$ 传入的热量为
+\begin{equation}
+  Q_{w,p} = -\,m_p\,\Delta h_p ,
+  \label{eq:ch6-lens-wall-heat}
+\end{equation}
+其中 $m_p$ 为颗粒包代表的质量。
+
+透镜传热依赖颗粒与裸露壁面之间的气隙，因此同样受到有限接触覆盖壁面的影响。遮挡以面积分数统计地计入，如图~\ref{fig:ch6-particle-lens} 右所示。此外，一个面元上同时存在多个近壁颗粒时，它们的透镜投影总面积不能超过面元可用面积，即同一块壁面不能被多个透镜重复利用。综合两方面，面元 $f$ 上各颗粒的透镜热导统一乘以面积因子
+\begin{equation}
+  s_f = \left(1-\varphi_f\right)\min\!\left(1,\ \frac{A_f}{\sum_{p\in f}N_p\,\pi R_p^2}\right),
+  \label{eq:ch6-lens-area-scale}
+\end{equation}
+在式~\eqref{eq:ch6-lens-heat} 中以 $s_fG$ 代替 $G$。式中 $\varphi_f$ 为式~\eqref{eq:ch6-occupied-fraction} 定义的占用分数，求和遍历该面元上满足式~\eqref{eq:ch6-lens-criterion} 的运动颗粒，$N_p\pi R_p^2$ 为颗粒包 $p$ 所代表全部物理颗粒的投影面积。
+
+透镜传热只对仍在流场中运动的液态或固态颗粒计算。正在有限接触或已经沉积的颗粒通过接触面直接导热（见第~\ref{subsec:ch6-contact-layer}~节和第~\ref{subsec:ch6-conservative-deposition}~节），不再计入透镜传热。透镜热流是固体颗粒的主导直接传热形式。
+
+\subsection{颗粒的守恒沉积与脱附}\label{subsec:ch6-conservative-deposition}
+
+Mundo 等\cite{MundoSommerfeldTropea1995DropletWall}在液滴撞壁研究中引入了由法向撞击 Weber 数和 Reynolds 数组成的 Sommerfeld 数。此后，该判据长期用于氧化铝液滴撞壁实验、聚合物热喷涂和等离子喷涂模拟中的反弹、沉积与飞溅区分\cite{EscureVardelleFauchais2003AluminaImpact,AlamaraEtAl2011SplatTaxonomy,ZhuEtAl2023PlasmaSpray}，在固体发动机领域也被广泛引入研究实践\cite{LiuEtAl2018AluminaImpactModes,LiuDongEtAl2023TwoPhaseWallHeat}。
+
+采用 Sommerfeld 数 $K$ 表征液滴的撞壁状态，并以临界值 $K_{\mathrm{cr}}$ 区分反弹和沉积：
+\begin{equation}
+  K = We^{1/2}Re^{1/4},
+  \qquad
+  We = \frac{\rho_l v_n^2 d_p}{\sigma},
+  \qquad
+  Re = \frac{\rho_l v_n d_p}{\mu_l},
+  \qquad
+  \begin{cases}
+    K < K_{\mathrm{cr}}, & \text{反弹},\\
+    K \geq K_{\mathrm{cr}}, & \text{沉积},
+  \end{cases}
+  \label{eq:ch6-sommerfeld}
+\end{equation}
+式中 $v_n$ 为颗粒相对壁面的法向撞击速度，$d_p$ 为颗粒直径，$\rho_l$、$\sigma$ 和 $\mu_l$ 为撞击时颗粒温度下液态氧化铝的密度、表面张力和黏度。判据只作用于有限接触过程中的液态或部分凝固颗粒，颗粒在壁面上的状态转换如图~\ref{fig:ch6-deposition-cycle} 所示。无论判为反弹还是沉积，颗粒都先经历有限接触过程，在铺展和回缩中与壁面接触传热。判为反弹的颗粒在接触结束后以反弹速度离开壁面；判为沉积的颗粒在回缩阶段接触面积减小到平衡接触面积时停止回缩，转入长期沉积。这个过程中，颗粒接受碰撞脉动能作为脱附能。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.96\textwidth]{content/figures/chapter6/fig_ch6_deposition_cycle.pdf}
+    \captionsetup{skip=-0.4pt}
+    \caption{颗粒在壁面上的状态转换}
+    \label{fig:ch6-deposition-cycle}
+\end{figure}
+
+转入长期沉积的颗粒在表面张力作用下收缩为贴壁的球冠，如图~\ref{fig:ch6-deposit-cap} 所示。球冠与壁面的夹角为接触角 $\theta_c$，体积等于原颗粒体积 $\pi d_p^3/6$，由此确定球冠半径 $R_c$ 和接触圆半径 $a$：
+\begin{equation}
+  R_c = d_p\left[\frac{1}{2\left(2-3\cos\theta_c+\cos^3\theta_c\right)}\right]^{1/3},
+  \qquad
+  a = R_c\sin\theta_c,
+  \qquad
+  A_{\mathrm{eq}} = \pi a^2 .
+  \label{eq:ch6-deposit-cap}
+\end{equation}
+
+若有限接触期间已有部分液膜在壁面上凝固，凝固区不能回缩，沉积接触面积不小于凝固面积 $A_s$：
+\begin{equation}
+  A_{\mathrm{dep}} = \max\!\left[\min\!\left(A_{\mathrm{eq}},\ A_{\max}\right),\ A_s\right].
+  \label{eq:ch6-deposit-area}
+\end{equation}
+$A_{\mathrm{dep}}$ 即式~\eqref{eq:ch6-occupied-fraction} 中沉积颗粒的接触面积 $A_p$。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.46\textwidth]{content/figures/chapter6/fig_ch6_deposit_cap.pdf}
+    \captionsetup{skip=-0.8pt}
+    \caption{沉积颗粒的球冠形态}
+    \label{fig:ch6-deposit-cap}
+\end{figure}
+
+现有的颗粒沉积处理方法将沉积颗粒从流场中删除，只在后处理中统计其质量和热量。这样，沉积颗粒既不再占据近壁空间，也不再参与后续气流和自由颗粒的弛豫，对流场的贡献完全被屏蔽。本文的沉积颗粒仍保留为原离散颗粒，质量不变，速度取壁面速度（适应烧蚀或移动壁面，固定壁面取0），位置固定在所附着的壁面面元上。它与流场中的其他颗粒一样：
+\begin{itemize}
+  \item 计入所在网格的颗粒体积分数，与后到的颗粒发生碰撞，并参与颗粒堆积压力的计算；
+  \item 以 $N_pA_{\mathrm{dep}}$ 计入面元的占用分数 $\varphi_f$，按第~\ref{subsec:ch6-contact-layer}~节阻挡后续颗粒接触壁面，并遮挡该部分壁面的气相对流和辐射；
+  \item 继续与周围气体对流换热，参与辐射传热；
+  \item 通过接触面积 $A_{\mathrm{dep}}$和有限接触导热模型向壁面导热。
+\end{itemize}
+
+近壁颗粒之间的碰撞会把机械能传给沉积颗粒，撬动它与壁面的黏接\cite{BanariEtAl2021CollisionResuspension}。颗粒碰撞模型中，同一网格内的颗粒在每个时间步从当地碰撞速度分布中抽取碰撞后的速度。沉积颗粒同样参与抽样，记其抽到的速度为 $\boldsymbol{u}^*$，当地颗粒平均速度为 $\bar{\boldsymbol{u}}$，则这次碰撞传给沉积颗粒的脉动比动能为
+\begin{equation}
+  e = \frac{1}{2}\left|\boldsymbol{u}^*-\bar{\boldsymbol{u}}\right|^2 .
+  \label{eq:ch6-fluctuation-energy}
+\end{equation}
+
+将沉积颗粒从壁面拉开需要克服黏附功。按 Young--Dupr\'{e} 关系，单位接触面积的黏附功为 $W_A=\sigma\left(1+\cos\theta_c\right)$。接触面积为 $A$ 的物理颗粒（质量 $m$）脱附所需的比能为
+\begin{equation}
+  e_A = \frac{W_A A}{m} = \frac{\sigma\left(1+\cos\theta_c\right)A}{m}.
+  \label{eq:ch6-adhesion-energy}
+\end{equation}
+
+脉动能只有一部分用于破坏黏接，以脱附能效率 $C_{\mathrm{adh}}$ 表示。当 $C_{\mathrm{adh}}e\geq e_A$ 时，颗粒脱附；否则这部分能量只破坏一部分接触面积，按单位面积黏附功折算为
+\begin{equation}
+  \Delta A = \frac{C_{\mathrm{adh}}\,m\,e}{W_A},
+  \qquad
+  A \leftarrow A - \Delta A .
+  \label{eq:ch6-adhesion-damage}
+\end{equation}
+接触面积的损伤逐次累积，每次损伤相应减小颗粒的接触传热面积和对壁面的占用。有限接触中的颗粒同样受到这一损伤，损伤可能使其提前结束铺展过程离开壁面。
+
+脱附颗粒克服黏附功后剩余的脉动能决定其离壁速度：
+\begin{equation}
+  \boldsymbol{u} = \bar{\boldsymbol{u}} + \sqrt{1-\frac{e_A}{C_{\mathrm{adh}}\,e}}\;\left(\boldsymbol{u}^*-\bar{\boldsymbol{u}}\right).
+  \label{eq:ch6-release-velocity}
+\end{equation}
+若该速度指向壁面，则将其法向分量反向，颗粒离开壁面。由于碰撞脱附的能量传递效率有待于进一步建模，我们设置了一个经验参数$C_{\mathrm{adh}}$ 来宏观拟合脱附影响，$C_{\mathrm{adh}}=0$ 时颗粒不发生碰撞脱附；$C_{\mathrm{adh}}=1$ 时全部脉动能用于破坏黏接。
+
+Li 等\cite{ref137}测得的氧化铝液滴在石墨壁面上的反弹与黏附结果见图~\ref{fig:ch6-li2023-sommerfeld}。该实验的转捩位于 $K\approx7.3$。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter6/plots/ch6-li2023-sommerfeld.pdf}{content/figures/chapter6/hover/ch6-li2023-sommerfeld-hover.tex}
+    \captionsetup{skip=1.9pt}
+    \caption{石墨壁面上氧化铝液滴的反弹与黏附转捩}
+    \label{fig:ch6-li2023-sommerfeld}
+\end{figure}
+
+\subsection{颗粒--壁面传热算子总结}
+
+本节基于\chapref{chap:deposition_heattransfer}的微观尺度液态颗粒有限接触运动和传热模型，进一步对其在颗粒群中的应用以及与其他宏观传热效应的耦合进行了建模。这些颗粒壁面传热模型对应\chapref{chap:conservative_wall}图~\ref{fig:ch3-program-architecture} 中的传热和辐射算子，而传热学应用则在\chapref{chap:conservative_wall}的两相流应用上基于这些传热和辐射算子进行扩展构筑。总的来说，按照尺度逐渐由宏观向微观缩小，颗粒对壁面的传热主要包括辐射、气--粒弛豫（影响气相边界层对流）、透镜传热、有限接触导热四种形式，其示意如图~\ref{fig:ch6-near-wall-heat-scales} 所示。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.96\textwidth]{content/figures/chapter6/fig_ch6_near_wall_heat_scales.pdf}
+    \captionsetup{skip=1.0pt}
+    \caption{颗粒--壁面传热的不同尺度}
+    \label{fig:ch6-near-wall-heat-scales}
+\end{figure}
+
+\section{颗粒碰撞增强换热实验装置热环境计算验证}\label{sec:ch6-particle-impact-validation}
+
+本节面向颗粒参与条件下的流固共轭传热问题，选取\chapref{chap:thermal_measurement}的高温高压颗粒碰撞增强换热实验装置为研究对象，建立高温氧化铝颗粒两相流与石墨量热仪的共轭传热数值模型。计算首先根据侧壁面实测辐射热流和辐射热环境数值模拟标定粒径分布，然后在给定粒径分布下进行两相流场和石墨的共轭传热。数值模拟考虑气相对流、颗粒辐射、颗粒有限接触传热及石墨内部瞬态导热，并结合实验测得的内部温度和反演壁面热流，验证多机制耦合计算的预测能力，分析各传热机制对壁面热流、温度的影响。
+
+\subsection{计算设置和粒径标定}
+\label{subsec:ch6-particle-impact-settings}
+
+计算域按照\chapref{chap:thermal_measurement}实验装置建立对称半模型，如图~\ref{fig:ch6-impact-experiment-mesh} 所示。流体区域采用$5304$个有限体积单元，石墨传感器区域采用$50$个固体单元，其中壁面法向划分为$25$层。实验反演的壁面热流观察到了明显的颗粒撞击延迟，可能和推进剂表面氧化铝颗粒的形成、团聚延迟有关。为了和实验观察到的颗粒撞击进行对应，计算在$t=2.1~\mathrm{s}$前由纯气相模拟生成瞬态气相初场，并由$t=2.1~\mathrm{s}$开始注入氧化铝颗粒。计算持续到$3.0~\mathrm{s}$，主要覆盖实测热流由非稳态峰值回落到稳态的变化过程。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=12cm,keepaspectratio]{content/figures/chapter6/bentsrmcontour.pdf}
+    \captionsetup{skip=5.4pt}
+    \caption{颗粒接触传热实验装置的流体域、石墨域及共轭传热界面网格}
+    \label{fig:ch6-impact-experiment-mesh}
+\end{figure}
+
+入口压力采用随时间变化的实测数据，入口体积分数使用约0.43的质量分数根据入口气体压强、密度重构。在 $t=2.1$--$3.0~\mathrm{s}$ 的模拟区间内，入口压力由约 $6.92~\mathrm{MPa}$ 增至 $7.25~\mathrm{MPa}$，入口颗粒体积分数由约 $1.94\times10^{-3}$ 增至 $2.03\times10^{-3}$。计算连续气相采用$k$--$\omega$ SST 模型及低 Re 壁面模型直接解析粘性底层，分子和湍流 Prandtl 数分别取$Pr=0.4$和$Pr_t=0.85$。石墨热扩散系数使用\chapref{chap:thermal_measurement}的报告值。计算在$t=2.1~\mathrm{s}$后开启颗粒注入和流固共轭传热，并根据此刻实测石墨内部温度剖面初始化固体温度，以冷端最外侧传感器（TC5）的实测温度历史作为石墨背面非稳态温度边界，温度剖面如图~\ref{fig:ch6-graphite-initial-temperature} 所示。
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter6/plots/ch6-graphite-initial-temperature-2p1s.pdf}{content/figures/chapter6/hover/ch6-graphite-initial-temperature-2p1s-hover.tex}
+    \captionsetup{skip=0.9pt}
+    \caption{$t=2.1~\mathrm{s}$ 时石墨初始化温度剖面与实测温度对比}
+    \label{fig:ch6-graphite-initial-temperature}
+\end{figure}
+
+根据 Li 等人\cite{ref137}公布的实验结果，本案例的氧化铝--石墨接触角取$\theta_c=145^{\circ}$，依据图~\ref{fig:ch6-li2023-sommerfeld} 中的实验结果，Sommerfeld 临界值取$K_{\mathrm{cr}}=7.3$。由于缺乏有效的脱附实验数据，暂时取长期沉积颗粒的脱附能效率 $C_{\mathrm{adh}}=0$，即忽略统计碰撞产生的脉动机械能脱附行为。
+
+在两相流入口温度和流场结构给定的情况下，壁面辐射热流主要取决于由颗粒粒径控制的颗粒质量分布和颗粒辐射热物性，因此，可以由\chapref{chap:thermal_measurement}中侧壁面辐射热流计采集的辐射热流（如图~\ref{fig:ch2-radiation-measured} 所示）来近似标定粒径分布。辐射采用瞬态双向耦合，壁面采用漫灰辐射条件，石墨壁面发射率取$0.94$，其余壁面发射率取$0.9$。对于已经被有限接触或沉积颗粒占据的壁面区域，按照瞬态颗粒有限接触和沉积面积从有效辐射面积中扣除，避免同一壁面区域同时承担颗粒接触导热和裸壁辐射。
+
+图~\ref{fig:ch6-side-radiation-eff05}比较了侧壁面辐射热流的计算结果与实测值，图~\ref{fig:ch6-inlet-size-rr-eff05}给出了该工况的入口粒径分布。计算采用截断 Rosin--Rammler 分布，特征粒径为 $170~\upmu\mathrm{m}$，分布指数为 $5$，粒径范围为 $10$--$400~\upmu\mathrm{m}$，中值粒径约为 $158~\upmu\mathrm{m}$。在 $t=2.40$--$3.00~\mathrm{s}$ 内，计算值和实测值均在 $0.75~\mathrm{MW/m^2}$ 左右，计算值相对于实测曲线的最大差异约为 $3.8\%$，表明所选粒径分布能够复现该工况稳定阶段的侧壁辐射热流水平。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-side-radiation-eff05.pdf}{content/figures/chapter6/hover/ch6-side-radiation-eff05-hover.tex}
+        \captionsetup{skip=5.4pt}
+        \caption{侧壁面辐射热流对比}
+        \label{fig:ch6-side-radiation-eff05}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-inlet-size-rr-eff05.pdf}{content/figures/chapter6/hover/ch6-inlet-size-rr-eff05-hover.tex}
+        \caption{入口颗粒粒径分布}
+        \label{fig:ch6-inlet-size-rr-eff05}
+    \end{subfigure}
+    \captionsetup{skip=6.1pt}
+    \caption{侧壁面辐射热流对比及计算采用的入口粒径分布}
+    \label{fig:ch6-impact-radiation-size}
+\end{figure}
+
+\subsection{结果与分析}\label{subsec:ch6-particle-impact-results}
+
+图~\ref{fig:ch6-impact-collision-cloud} 给出了不考虑沉积的状态下，计算结果初始撞击时刻与达到稳态之后的颗粒速度分布。可以看到，对比颗粒初碰撞壁面，后续近壁面颗粒间碰撞导致稳态阶段近壁面颗粒入射速度的显著下降。图~\ref{fig:ch6-impact-normal-speed} 进一步给出了理论撞击点的颗粒入射法向速度变化情况；作为对比，同时给出了关闭颗粒间碰撞模型时理论撞击点的颗粒入射法向速度变化情况。两种模型的初始法向撞击速度均约为 $10~\mathrm{m/s}$，但不考虑颗粒间碰撞时，颗粒入射稳态法向速度保持在 $9.5$--$9.8~\mathrm{m/s}$，相对于初始值仅降低 $2\%$--$5\%$，这一减速主要由近壁面的气--粒弛豫引起。相比之下，考虑碰撞时，稳态法向撞击速度下降到约 $6.1~\mathrm{m/s}$，相对初始值降低约 $39\%$。该结果证明了近壁面颗粒间碰撞对颗粒入射状态以及颗粒在壁面的运动状态的影响。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.82\textwidth,keepaspectratio]{content/figures/chapter6/3-3-collision-time-labels.pdf}
+    \captionsetup{skip=5.5pt}
+    \caption{颗粒撞壁的速度分布}
+    \label{fig:ch6-impact-collision-cloud}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter6/plots/3-4b-time-adjusted.pdf}{content/figures/chapter6/hover/3-4b-time-adjusted.tex}
+    \captionsetup{skip=-0.1pt}
+    \caption{考虑与不考虑颗粒间碰撞时撞击点的颗粒法向速度变化}
+    \label{fig:ch6-impact-normal-speed}
+\end{figure}
+
+\subsection{反弹与沉积传热方式的对比}
+
+图~\ref{fig:ch6-impact-wall-heat-flux}给出了实测总热流和计算总热流的对比，其中计算热流给出了反弹与沉积壁面耦合条件下的结果。可以看出，实测数据和20\%误差包络带位于反弹和沉积结果中间，反弹热流偏高，证明沉积的形成保护了壁面避免持续受到高温熔融液滴的铺展和导热，降低了工作热环境。计算热流相比实测热流，在颗粒接触壁面初期有明显过冲，随后转为缓慢下降。这些过冲很有可能和反演测量的平滑倾向有关：我们在李文彬等\cite{ref092}由戈登热流计对同类热环境的直接测量结果中观测到的同类，但峰值更高、频率更高、形态更尖锐的尖峰，和计算结果非常相似；而由壁内测温数据反演壁面热流属于不适定逆热传导问题\cite{ref130}，热扩散会衰减快速热流波动在壁内温度信号中的响应，从而削弱高频分量\cite{woodbury2013metrics}，因此反演热流可能难以分辨短时峰值和高频波动。图~\ref{fig:ch6-impact-temperature}给出了内部TC1、TC2温度的实测值和计算值对比。沉积组基本重现了测试时间段内的实测温度分布，相对TC1、TC2实测值的平均相对误差约为2.87\%和2.36\%，但由于后期热流偏低，测试段后期的计算温度相对实测值有持续降低风险；而反弹组的计算温度整体偏高，相对TC1、TC2实测值的平均相对误差约为11.12\%和3.86\%。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-fig614-total.pdf}{content/figures/chapter6/hover/ch6-fig614-total-hover.tex}
+        \caption{耦合石墨壁面的总热流}
+        \label{fig:ch6-impact-wall-heat-flux}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-fig614-temperature.pdf}{content/figures/chapter6/hover/ch6-fig614-temperature-hover.tex}
+        \caption{石墨内部 TC1 和 TC2 温度历史(TC1 和 TC2 分别位于受热表面以下$5~\mathrm{mm}$和$10~\mathrm{mm}$)}
+        \label{fig:ch6-impact-temperature}
+    \end{subfigure}
+    \captionsetup{skip=4.3pt}
+    \caption{耦合石墨壁面的总热流与内部温度历史}
+    \label{fig:ch6-impact-wall-model-summary}
+\end{figure}
+
+图~\ref{fig:ch6-impact-flux-components} 给出了颗粒碰撞接触、对流、辐射、透镜导热热流分量的对比以及壁面单元的覆盖面积变化。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-fig615-deposition.pdf}{content/figures/chapter6/hover/ch6-fig615-deposition-hover.tex}
+        \caption{颗粒碰撞热流}
+        \label{fig:ch6-impact-flux-deposition}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-fig615-rebound.pdf}{content/figures/chapter6/hover/ch6-fig615-rebound-hover.tex}
+        \caption{对流热流}
+        \label{fig:ch6-impact-flux-rebound}
+    \end{subfigure}
+\figurerow
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-fig615-convection.pdf}{content/figures/chapter6/hover/ch6-fig615-convection-hover.tex}
+        \caption{辐射热流}
+        \label{fig:ch6-impact-flux-convection}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-fig615-lens.pdf}{content/figures/chapter6/hover/ch6-fig615-lens-hover.tex}
+        \caption{透镜热流}
+        \label{fig:ch6-impact-flux-lens}
+    \end{subfigure}
+\figurerow
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-fig615-gas-particle-temperature.pdf}{content/figures/chapter6/hover/ch6-fig615-gas-particle-temperature-hover.tex}
+        \caption{覆盖面积}
+        \label{fig:ch6-impact-flux-radiation}
+    \end{subfigure}
+    \captionsetup{skip=5.3pt}
+    \caption{耦合石墨壁面的热流分量与覆盖面积}
+    \label{fig:ch6-impact-flux-components}
+\end{figure}
+
+颗粒有限接触传热方面，如图~\ref{fig:ch6-impact-flux-deposition}所示，沉积热流初始峰值约$2~\mathrm{MW/m^2}$，随后随着颗粒导热持续进行、沉积颗粒温度降低以及新的沉积颗粒补充缓慢，沉积热流持续降低到不到$1~\mathrm{MW/m^2}$；新的沉积颗粒不能得到有效补充主要与沉积覆盖面被占据有关，如图~\ref{fig:ch6-impact-flux-radiation}所示，沉积组在初始沉积覆盖面积快速增长到接近上限后，新的颗粒--壁面接触被拒绝，面积覆盖率转入稳定，这代表后续新建立的高温颗粒沉积或有限接触很少，导致了沉积热流的持续降低。这些被限制接触的颗粒只能以透镜形式对壁面传热，如图~\ref{fig:ch6-impact-flux-lens}所示，在壁面覆盖面积远超反弹组的前提下，沉积组的透镜热流是反弹组的2-3倍，这代表更多颗粒处于近壁面气隙区。但由于透镜热流的传热效率远低于直接热传导，这部分热流对总热流的影响很小。
+
+反弹组的颗粒接触热流峰值高达$14~\mathrm{MW/m^2}$，稳态值约$4~\mathrm{MW/m^2}$，从覆盖面积来看，有限接触覆盖大约占总面积的10\%并持续稳定，说明一直有新的高温液滴与壁面建立持续接触和反弹。该对比结果进一步证明了沉积覆盖层对热防护结构的保护作用。
+
+从图~\ref{fig:ch6-impact-flux-rebound}可以看出，沉积组的对流热流在颗粒到达壁面时候首先快速升高到$1.1~\mathrm{MW/m^2}$左右，然后快速回落并保持稳定。初期对流热流升高主要与颗粒到达壁面单元，并对单元内气体进行热弛豫有关，这些热弛豫加入了气相边界层，从而增加了对流换热效应；随后，随着颗粒沉积，热弛豫对流切换为温度和速度均较低的粘性底层，弛豫效应减弱，同时壁面被大范围覆盖，对流热流反而降低。从约50\%覆盖面积下的$0.25~\mathrm{MW/m^2}$对流热流看，换热水平与圆管湍流经验换热预估相近。反弹组的对流热流和沉积组体现出相同的趋势，但稳态段降为负值，这与颗粒高功率热传导导致的壁面温度异常升高有关，此时壁面开始对边界层加热。图~\ref{fig:ch6-impact-flux-convection}可以看出，沉积组在约50\%覆盖面积下的辐射热流约$0.6~\mathrm{MW/m^2}$，整体热射强度高于侧壁面，这与颗粒在下壁面大量滞留或沉积的质量分布模态相符，反弹组的壁面辐射仍为负值。
+
+\subsection{脱附的影响}
+
+在沉积组进一步加入脱附影响，取颗粒碰撞脱附效率约为1/50000，脱附组与沉积组的总热流、颗粒接触热流、覆盖面积和内部测点温度变化如图~\ref{fig:ch6-impact-deposition-comparison} 所示。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-detach-total.pdf}{content/figures/chapter6/hover/ch6-detach-total-hover.tex}
+        \caption{下壁面总热流}
+        \label{fig:ch6-impact-deposition-comparison-total}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-detach-particle-three.pdf}{content/figures/chapter6/hover/ch6-detach-particle-three-hover.tex}
+        \caption{颗粒热流}
+        \label{fig:ch6-impact-deposition-comparison-convection}
+    \end{subfigure}
+\figurerow
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-detach-coverage.pdf}{content/figures/chapter6/hover/ch6-detach-coverage-hover.tex}
+        \caption{覆盖面积}
+        \label{fig:ch6-impact-deposition-comparison-radiation}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-detach-temperature.pdf}{content/figures/chapter6/hover/ch6-detach-temperature-hover.tex}
+        \caption{内部测点温度}
+        \label{fig:ch6-impact-deposition-comparison-temperature}
+    \end{subfigure}
+    \captionsetup{skip=5.4pt}
+    \caption{脱附组与沉积组的壁面热流、覆盖面积及内部测点温度对比}
+    \label{fig:ch6-impact-deposition-comparison}
+\end{figure}
+
+从图~\ref{fig:ch6-impact-deposition-comparison-total}中可以看出，加入了脱附影响后，总热流相对完全沉积有明显提升，下降段与实验值的吻合程度提升，后期呈现出振荡下降趋势，稳态结果偏高。
+
+图~\ref{fig:ch6-impact-deposition-comparison-convection}，\subref{fig:ch6-impact-deposition-comparison-radiation}显示，加入颗粒碰撞脱附后，总热流的提升几乎全部来自于沉积热流，沉积稳态覆盖面积从大约50\%下降到大约40\%，这些脱附给出的可用面积给新的高温颗粒提供了有限接触空间，同时剔除了已经冷却的旧沉积颗粒，从而提高了沉积层整体的传热温度。同时，这些新的接触面积还带来了约$0.2~\mathrm{MW/m^2}$有限接触反弹热流。
+
+与实测温度的对比上，如图~\ref{fig:ch6-impact-deposition-comparison-temperature}所示，加入脱附后，TC2的温度和沉积工况几乎重合，TC1的温度和相对误差略微上升，平均相对误差约3.63\%，但保持了温度上升的一阶趋势。
+
+\subsection{石墨颗粒碰撞增强传热试验装置热环境分析}
+
+总的来说，沉积工况基本复现了\chapref{chap:thermal_measurement}实验中反演非稳态热流、实测辐射热流和实测温度，但热流计算结果相对实测偏低，而反弹工况的计算热流和温度均远高于实测值。与反弹工况的热环境对比同时验证了定性结论：沉积层会保护热防护壁面避免受到后续高温颗粒的直接接触和导热，从而降低其工作热环境。
+
+加入脱附机制后，计算热流提高，和实测热流的吻合程度有了明显改善，这说明了在沉积工况下引入动态脱附的重要性。但我们仅仅引入了一个非常低的脱附效率（1/50000）就计算出明显的脱附现象，这说明颗粒碰撞脱附能和界面粘接能可能存在量级上的匹配差异，相关微观机制仍有待于进一步建模研究。
+
+\section{固体发动机喷管热环境与分析}\label{sec:ch6-nozzle-parametric-analysis}
+
+本节基于经~\ref{sec:ch6-pure-gas-cht}、\ref{sec:ch6-particle-impact-validation}~节实验验证的对流换热模型和两相流传热模型，分析固体发动机喷管热环境的影响因素，为工程设计和热环境预估提供指导。
+
+\subsection{基线设置、热环境分析和工程计算并行调度分析}
+在图~\ref{fig:ch6-mss7-cht-mesh} 的计算域和网格设置基础上，开展共轭传热环境下固体发动机两相流热环境与影响因素分析，首先设置基线热环境。初始条件为全域的常温、常压($300~\mathrm{K},101325~\mathrm{Pa}$)，入口压强$4~\mathrm{MPa}$，温度$3500~\mathrm{K}$，颗粒质量按照含铝量18\%的推进剂药柱燃烧产物$\mathrm{Al_2O_3}$摩尔质量换算，入口质量浓度约0.43，进一步根据入口气体密度换算的体积浓度大约0.06\%。粒径采用特征粒径$10~\upmu\mathrm{m}$，范围$1$--$400~\upmu\mathrm{m}$，分布指数为2的Rosin–Rammler分布，以适应喷管流场强剪切环境下的粒径分布特性\cite{CarlottiMaggi2021PlumeParticleSizing,Sambamurthi1995PlumeParticleSizing}。基线案例中，颗粒--壁面耦合方式设置为纯反弹。
+
+图~\ref{fig:ch6-baseline-nozzle-fields} 显示了基线状态下0.35~s内的颗粒体积分数与石墨温度分布，其中的颗粒体积分数采用对数色标，范围 0.00002—0.01；石墨温度采用指数为 0.35 的幂次色标，范围$300$--$1200~\mathrm{K}$。可以看出，颗粒的质量分布模态在0-0.1~s区间内发生了较大变化，随着收敛结构产生局部回流场，高浓度颗粒首先在收敛段上游近壁面聚集、弛豫，随后颗粒聚集程度随着流场发展缓解，在0.2-0.35~s，颗粒质量分布模态基本保持稳定，此时喉部壁温约2000~K，导热持续进行。图~\ref{fig:ch6-baseline-throat-heat-flux} 展示了喉部的总热流和各个热流分量的瞬态变化趋势。可以看出，喉部总热流由对流热流主导，并随着壁面温度的升高而下降，在0.35~s时维持 $20~\mathrm{MW/m^2}$量级；辐射热流较为稳定的维持在接近$2~\mathrm{MW/m^2}$；颗粒接触碰撞热流为0，从颗粒质量分布来看，几乎没有颗粒到达喉部的近壁区域，因此该区域没有发生颗粒接触传热行为。
+
+经过分析可以认为，0.35~s时热环境达到了颗粒质量分布和传热稳态，因此后续热环境影响因素分析以该时刻为基准开展。
+
+\begin{figuregrid}
+    \centering
+    \includegraphics[page=1,width=\linewidth]{content/figures/chapter6/ch6-nozzle-baseline-rows-1200K.pdf}
+\figurerow[\smallskipamount]
+    \includegraphics[page=2,width=\linewidth]{content/figures/chapter6/ch6-nozzle-baseline-rows-1200K.pdf}
+\figurerow[\smallskipamount]
+    \includegraphics[page=3,width=\linewidth]{content/figures/chapter6/ch6-nozzle-baseline-rows-1200K.pdf}
+\figurerow[\smallskipamount]
+    \includegraphics[page=4,width=\linewidth]{content/figures/chapter6/ch6-nozzle-baseline-rows-1200K.pdf}
+\figurerow[\smallskipamount]
+    \includegraphics[page=5,width=\linewidth]{content/figures/chapter6/ch6-nozzle-baseline-rows-1200K.pdf}
+\figurerow[\smallskipamount]
+    \includegraphics[page=6,width=\linewidth]{content/figures/chapter6/ch6-nozzle-baseline-rows-1200K.pdf}
+\figurerow[\smallskipamount]
+    \includegraphics[page=7,width=\linewidth]{content/figures/chapter6/ch6-nozzle-baseline-rows-1200K.pdf}
+    \captionsetup{skip=8.6pt}
+    \caption{基线工况下颗粒体积分数与石墨温度分布}
+    \label{fig:ch6-baseline-nozzle-fields}
+\end{figuregrid}
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[0.62\textwidth]{content/figures/chapter6/plots/ch6-baseline-throat-heat-flux-updated.pdf}{content/figures/chapter6/hover/ch6-baseline-throat-heat-flux-updated-hover.tex}
+    \captionsetup{skip=2.4pt}
+    \caption{基线工况下喷管喉部总热流及辐射、对流和颗粒热流的瞬态变化}
+    \label{fig:ch6-baseline-throat-heat-flux}
+\end{figure}
+
+图~\ref{fig:ch6-l2-cell-load} 显示了计算过程中稠密单元分布情况，图中$tile=1$代表该单元颗粒数量达到了线程块完全并行处理的最大任务量，即该线程块处理该单元的时间与其他所有线程块并行处理其他所有单元的时间刚好相等，不需要并行等待；深色代表单元内的颗粒数量超过$tile$的倍数，表征需要并行等待的时间长短；而浅色则代表完成时间低于$tile$完成时间的单元，线程块在完成这些轻任务单元后会继续领取其他单元任务，并在完成全局任务后共同等待分配给稠密颗粒单元的那个线程块。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[page=1,width=\linewidth]{content/figures/chapter6/ch6-l2-cell-load-rows-exact.pdf}
+\figurerow[0pt]
+    \includegraphics[page=2,width=\linewidth]{content/figures/chapter6/ch6-l2-cell-load-rows-exact.pdf}
+\figurerow[0pt]
+    \includegraphics[page=3,width=\linewidth]{content/figures/chapter6/ch6-l2-cell-load-rows-exact.pdf}
+\figurerow[0pt]
+    \includegraphics[page=4,width=\linewidth]{content/figures/chapter6/ch6-l2-cell-load-rows-exact.pdf}
+\figurerow[0pt]
+    \includegraphics[page=5,width=\linewidth]{content/figures/chapter6/ch6-l2-cell-load-rows-exact.pdf}
+\figurerow[0pt]
+    \includegraphics[page=6,width=\linewidth]{content/figures/chapter6/ch6-l2-cell-load-rows-exact.pdf}
+\figurerow[0pt]
+    \includegraphics[page=7,width=\linewidth]{content/figures/chapter6/ch6-l2-cell-load-rows-exact.pdf}
+    \captionsetup{skip=4.6pt}
+    \caption{基线工况下单元颗粒负载的瞬态分布}
+    \label{fig:ch6-l2-cell-load}
+\end{figure}
+
+图~\ref{fig:ch6-l2-load-history} 显示了每帧负载最重单元的颗粒数相对于当帧分块阈值（$tile$）的倍数，以及颗粒数超过该阈值的单元数。计算初期，最大单元负载在 $t=0.01~\mathrm{s}$ 时为当帧 $tile$ 的约 15 倍，超阈值单元约150个，随后随着流场发展，最大单元负载下降到约5倍，超阈值单元上升到约270个，说明局部颗粒聚集出现了平滑。但0.15~s后，入口附近近壁面颗粒建立富集，最大负载上升并稳定在约20倍。这些数据可以直观的证明，所提出的并行分块调度方案至少将该案例的GPU计算效率加速了5--20倍以上。
+
+需要指出的是，入口近壁面富集是局部流场物理和数值入口的叠加：收敛段造成局部的流场回流，但压力入口限制了回流流场进一步向上游发展，从而在入口近壁面产生富集。真实发动机结构中，类似区域应该呈现出更平滑的物理结构，但当前现象是对喷管进行计算域简化并使用实测压力作为入口的必然数值叠加。关于回流场产生的物理原因，我们将在~\ref{sec:ch6-nozzle-particle-concentration}~节结合颗粒体积浓度的变化进行对比分析说明。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-l2-load-max.pdf}{content/figures/chapter6/hover/ch6-l2-load-max-hover.tex}
+        \caption{最大单元颗粒数与 tile 之比}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-l2-load-over.pdf}{content/figures/chapter6/hover/ch6-l2-load-over-hover.tex}
+        \caption{颗粒数超过 tile 的单元数}
+    \end{subfigure}
+    \captionsetup{skip=6.1pt}
+    \caption{基线工况下最大单元负载和超阈值单元数的瞬态变化}
+    \label{fig:ch6-l2-load-history}
+\end{figure}
+
+\subsection{沉积对喷管热环境的影响}
+
+图~\ref{fig:ch6-mss7-rebound-deposition-axial} 显示了反弹和沉积环境下的喷管热环境对比，其中沉积使用了颗粒碰撞增强传热实验中拟合的参数，即$K_{\mathrm{cr}}=7.3$，碰撞脱附效率1/50000。从图中可以看出，沉积工况的壁面总热流、对流、辐射和颗粒碰撞热流均显著小于反弹工况，这进一步证明了沉积对热防护结构的保护作用。
+
+热流组成方面，喉前收敛段的热流主要由颗粒碰撞主导，取收敛段中段$130~\mathrm{mm}$为特征截面，反弹和沉积工况下的颗粒碰撞热流（包含反弹、沉积和透镜导热热流）分别为$11.04~\mathrm{MW/m^2}$和$7.57~\mathrm{MW/m^2}$ ，占总热流的$52.1\%$和$49.3\%$ ；对流热流分别为$6.73~\mathrm{MW/m^2}$和$5.33~\mathrm{MW/m^2}$ ， 占总热流的$31.8\%$和$34.6\%$ ； 辐射热流分别为$3.42~\mathrm{MW/m^2}$和$2.48~\mathrm{MW/m^2}$ ，占总热流的$16.1\%$和$16.1\%$；而喉部和喉后扩张段，由于收缩几何结构结束，近壁面弛豫、运动和沉积的颗粒对边界层的影响消失，热流转为由对流主导，取喉部和扩张段中段$180~\mathrm{mm}$为特征截面，喉部反弹和沉积工况下的对流热流分别为$19.65~\mathrm{MW/m^2}$和$16.30~\mathrm{MW/m^2}$，占总热流的$90.3\%$和$86.3\%$；扩张段的对流热流分别为$13.10~\mathrm{MW/m^2}$和$10.48~\mathrm{MW/m^2}$， 占总热流的$95.6\%$和$86.8\%$。喉后的辐射和颗粒碰撞热流较低，注意到扩张段沉积工况出现了约$1.05~\mathrm{MW/m^2}$的沉积热流，这说明在气体膨胀和颗粒碰撞的双重作用下，颗粒仍会与壁面发生接触，部分统计尺度上达到沉积阈值的离散颗粒仍会持续产生沉积，但超声速流场环境下沉积的形成条件仍取决于当地的壁面剪应力和剪切剥蚀情况，本文暂未考虑该模型。三个特征区域的热流和热流组成情况如图~\ref{fig:ch6-three-section-heat-flux-composition} 所示。
+
+横向对比方面，在喉前收敛段和喉后扩张段，由于沉积的存在，沉积工况的对流、辐射、颗粒碰撞热流均小于反弹工况；而喉部由于轴向气流的高速拖拽，颗粒速度高度集中于轴向，没有产生侧向撞壁和沉积，二者的热流水平几乎相同。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-mss7-rebound-deposition-total.pdf}{content/figures/chapter6/hover/ch6-mss7-rebound-deposition-total-hover.tex}
+        \caption{总热流}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-mss7-rebound-deposition-convection.pdf}{content/figures/chapter6/hover/ch6-mss7-rebound-deposition-convection-hover.tex}
+        \caption{对流热流}
+    \end{subfigure}
+\figurerow[0pt]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-mss7-rebound-deposition-radiation.pdf}{content/figures/chapter6/hover/ch6-mss7-rebound-deposition-radiation-hover.tex}
+        \caption{辐射热流}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-mss7-rebound-deposition-particle.pdf}{content/figures/chapter6/hover/ch6-mss7-rebound-deposition-particle-hover.tex}
+        \caption{颗粒接触热流}
+    \end{subfigure}
+    \captionsetup{skip=6.2pt}
+    \caption{MSS-7 反弹与沉积工况的壁面热流轴向分布}
+    \label{fig:ch6-mss7-rebound-deposition-axial}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.86\textwidth]{content/figures/chapter6/ch6-three-section-heat-flux-composition.png}
+    \captionsetup{skip=-2.4pt}
+    \caption{反弹与沉积工况下三个特征区域的壁面热流及其组成}
+    \label{fig:ch6-three-section-heat-flux-composition}
+\end{figure}
+
+图~\ref{fig:ch6-particle-heat-components} 显示了两个工况的颗粒热流组成。可以看出，反弹工况下，反弹热流占绝对主导，随着接近喉部的颗粒被气体加速，颗粒撞击速度、铺展面积增大，反弹热流快速升高。透镜传热整体保持平滑，约$2~\mathrm{MW/m^2}$左右，这些大多来自被接触层缓冲而在近壁面驻留的高温颗粒；沉积工况下，沉积热流的趋势和反弹热流一致，同样随着接近喉部后撞击速度和铺展面积的增大而提高，但热流水平相对反弹热流较低，只有其约$1/3$左右；同时由于沉积占据壁面接触面形成液膜缓冲层，近壁悬浮颗粒大量增加，透镜热流量级增加到约$6~\mathrm{MW/m^2}$，并在绝大多数收敛段壁面占据主导；反弹热流全程维持较低水平。
+
+横向对比体现了不同颗粒与壁面耦合工况下的颗粒热流组成差异。沉积对壁面的保护作用主要由沉积层对反弹热流的影响贡献，这些影响来自于两方面：一方面，沉积直接占据覆盖面积，降低高温反弹液滴与壁面的直接接触概率，将反弹有限接触直接导热转化为传热效率更低的透镜导热；另一方面，沉积热流贡献近壁面颗粒弛豫和堆积压力，对直接进入壁面的高温液滴进行减速，降低单个液滴直接接触的传热面积和传热效率。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-particle-rebound.pdf}{content/figures/chapter6/hover/ch6-particle-rebound-hover.tex}
+        \captionsetup{skip=7.8pt}
+        \caption{反弹工况}
+        \label{fig:ch6-particle-heat-rebound}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-particle-deposition.pdf}{content/figures/chapter6/hover/ch6-particle-deposition-hover.tex}
+        \captionsetup{skip=7.9pt}
+        \caption{沉积工况}
+        \label{fig:ch6-particle-heat-deposition}
+    \end{subfigure}
+    \captionsetup{skip=6.1pt}
+    \caption{反弹与沉积工况下颗粒各分量热流的轴向分布}
+    \label{fig:ch6-particle-heat-components}
+\end{figure}
+
+注意到沉积工况的颗粒相关热流--主要是辐射热流和透镜导热热流--在收敛段上游有轻微振荡。图~\ref{fig:ch6-mss7-gas-temperature-035s} 到图~\ref{fig:ch6-mss7-solid-concentration-035s} 给出了两个工况下的气体温度分布、颗粒温度分布以及凝固态颗粒体积浓度对比。可以看出，二者都在收敛段上游形成了大约$2200-2400~\mathrm{K}$的低温区，但反弹工况的低温区范围更大，而沉积工况更聚集于收敛拐角近壁面。凝固颗粒分布可以看出，二者的凝固颗粒都集中于近壁面，但反弹工况的凝固颗粒体积浓度只有约1\%--2\%，而沉积工况则达到5\%左右，且近壁面还有局部区域超过10\%。这些局部聚集的凝固颗粒吸收辐射能量，同时覆盖壁面，降低透镜和辐射换热面积，进而导致了收敛段上游的辐射热流和透镜导热热流振荡。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=\linewidth]{content/figures/chapter6/ch6-mss7-gas-temperature-035s.pdf}
+    \captionsetup{skip=5.6pt}
+    \caption{反弹与沉积工况下的气体温度分布}
+    \label{fig:ch6-mss7-gas-temperature-035s}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=\linewidth]{content/figures/chapter6/ch6-mss7-particle-temperature-035s.pdf}
+    \caption{反弹与沉积工况下的颗粒温度分布}
+    \label{fig:ch6-mss7-particle-temperature-035s}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=\linewidth]{content/figures/chapter6/ch6-mss7-solid-concentration-035s.pdf}
+    \captionsetup{skip=2.1pt}
+    \caption{反弹与沉积工况下的凝固态颗粒体积浓度分布}
+    \label{fig:ch6-mss7-solid-concentration-035s}
+\end{figure}
+
+造成这些凝固颗粒分布模态的主要原因是沉积对收敛段拐角造成的近壁面回流颗粒的减速作用。近壁颗粒在收敛拐角随回流气体回流后，部分液态颗粒受局部弛豫在壁面形成新的沉积，进而造成局部的颗粒浓度增大，引起颗粒堆积压力。固态颗粒即使在沉积工况下也不会与壁面发生有限铺展或沉积，而是在沉积或铺展形成的液膜上减速、滞留，并随堆积压力驱动运动；而液态颗粒由于沉积或有限接触期间位置锁定，不受堆积压力影响。这些高浓度液态颗粒单元的堆积压力对自由固态颗粒起到了类似“减速带”的作用，将部分固态颗粒堆积在了壁面减速带之间，从而形成了局部固态颗粒聚集。图~\ref{fig:ch6-mss7-wall-solid-liquid-10to40mm} 显示了收敛段上游壁面单元的液态和固态颗粒归一化体积浓度对比，可以看到二者的峰值交错分布，证明了液态颗粒形成的沉积“减速带”造成了固态颗粒的聚集。
+
+\begin{figure}[!ht]
+    \centering
+    \CHoverGraphic[.62\linewidth]{content/figures/chapter6/plots/ch6-mss7-wall-solid-liquid-10to40mm.pdf}{content/figures/chapter6/hover/ch6-mss7-wall-solid-liquid-10to40mm-hover.tex}
+    \captionsetup{skip=3.1pt}
+    \caption{沉积工况下收敛段上游近壁固态与液态颗粒归一化体积浓度}
+    \label{fig:ch6-mss7-wall-solid-liquid-10to40mm}
+\end{figure}
+
+\subsection{压强对喷管热环境的影响}
+
+图~\ref{fig:ch6-pressure48-wall-heat-flux} 展示了相同的反弹壁面耦合条件下，$4~\mathrm{MPa}$和$8~\mathrm{MPa}$下的热流环境对比结果。可以看出，二者的壁面热流分布趋势基本一致，$8~\mathrm{MPa}$的热流环境全面高于$4~\mathrm{MPa}$。差异最明显的是对流热流，$8~\mathrm{MPa}$下，燃烧室压强更高，气流密度更大，流动雷诺数更大，对流换热越强，其收敛段$130~\mathrm{mm}$特征截面、喉部、扩张段$180~\mathrm{mm}$特征截面的对流热流分别为$8.07~\mathrm{MW/m^2}$、$23.69~\mathrm{MW/m^2}$、$18.87~\mathrm{MW/m^2}$，对应$4~\mathrm{MPa}$为$6.73~\mathrm{MW/m^2}$、$19.65~\mathrm{MW/m^2}$、$13.10~\mathrm{MW/m^2}$，提升幅度为$20.0\%$、$20.6\%$、$44.0\%$，超声速区由于湍流换热作用增强，对流差异相对亚声速区进一步增大。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-pressure48-total.pdf}{content/figures/chapter6/hover/ch6-pressure48-total-hover.tex}
+        \caption{总热流}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-pressure48-convection.pdf}{content/figures/chapter6/hover/ch6-pressure48-convection-hover.tex}
+        \caption{对流热流}
+    \end{subfigure}
+\figurerow[0pt]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-pressure48-radiation.pdf}{content/figures/chapter6/hover/ch6-pressure48-radiation-hover.tex}
+        \caption{辐射热流}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-pressure48-particle-contact.pdf}{content/figures/chapter6/hover/ch6-pressure48-particle-contact-hover.tex}
+        \caption{颗粒接触热流}
+    \end{subfigure}
+    \captionsetup{skip=6.0pt}
+    \caption{4 MPa 与 8 MPa 反弹工况下的壁面热流轴向分布}
+    \label{fig:ch6-pressure48-wall-heat-flux}
+\end{figure}
+
+辐射和颗粒碰撞热流的提高主要与颗粒体积浓度的提高有关。图~\ref{fig:ch6-pressure48-particle-concentration} 展示了二者的颗粒体积分布对比。可以看出二者的体积分布模态基本一致，但$8~\mathrm{MPa}$整体的体积浓度高于$4~\mathrm{MPa}$。需要指出的是，随着燃烧室压力和密度提高，压力入口下单位时间内进入流场的质量流率提高，对应固定质量比（取决于推进剂含铝量，本案例为43\%）的氧化铝颗粒质量也会进一步提高。统计结果看，$8~\mathrm{MPa}$平均体积浓度约为$4~\mathrm{MPa}$的1.74倍，入口体积浓度约为1.99倍，倍率关系基本吻合。
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=\linewidth]{content/figures/chapter6/ch6-pressure48-particle-concentration.pdf}
+    \captionsetup{skip=2.0pt}
+    \caption{4 MPa 与 8 MPa 反弹工况下的颗粒体积浓度分布}
+    \label{fig:ch6-pressure48-particle-concentration}
+\end{figure}
+
+\subsection{颗粒浓度对喷管热环境的影响}\label{sec:ch6-nozzle-particle-concentration}
+
+图~\ref{fig:ch6-mr4373-wall-heat-flux} 展示了相同的$4~\mathrm{MPa}$压强下，单独提高入射颗粒体积浓度后的热流环境对比，对照组将基线的43\%颗粒质量比提高为73\%。图~\ref{fig:ch6-mr4373-particle-fields} 则显示了颗粒体积浓度和温度分布云图对比。可以看出，颗粒体积或质量的影响比压强的影响更加复杂。提高颗粒体积浓度后，颗粒碰撞热流的分布模态几乎一致，相对变化趋势近似正比于体积比；辐射热流方面，喉部上游73\%工况略高于43\%，但总体差异很小，而喉部和喉部下游则能看出明显差别，73\%工况喉部和扩张段$180~\mathrm{mm}$特征截面的辐射热流约为$3.68~\mathrm{MW/m^2}$、$1.87~\mathrm{MW/m^2}$，而43\%则只有$2.11~\mathrm{MW/m^2}$、$0.60~\mathrm{MW/m^2}$；对流热流方面，73\%工况在喉部上游远离喉部区域高于43\%工况，但随着接近喉部，43\%工况的对流热流逐渐提高，并在喉前收敛段反超73\%工况，喉部和喉后，二者对流水平接近；总热流来看，提高颗粒体积浓度导致喷管壁面整体热环境提高，但喉前总热流增长主要由颗粒碰撞热流主导，喉后则主要由辐射热流主导。
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-mr4373-total.pdf}{content/figures/chapter6/hover/ch6-mr4373-total-hover.tex}
+        \caption{总热流}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-mr4373-convection.pdf}{content/figures/chapter6/hover/ch6-mr4373-convection-hover.tex}
+        \caption{对流热流}
+    \end{subfigure}
+\figurerow[0pt]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-mr4373-radiation.pdf}{content/figures/chapter6/hover/ch6-mr4373-radiation-hover.tex}
+        \caption{辐射热流}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \CHoverGraphic[\linewidth]{content/figures/chapter6/plots/ch6-mr4373-particle-contact.pdf}{content/figures/chapter6/hover/ch6-mr4373-particle-contact-hover.tex}
+        \caption{颗粒接触热流}
+    \end{subfigure}
+    \captionsetup{skip=6.0pt}
+    \caption{4 MPa 下颗粒质量比 43\% 与 73\% 的壁面热流轴向分布}
+    \label{fig:ch6-mr4373-wall-heat-flux}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \subcaptionbox{颗粒体积浓度\label{fig:ch6-mr4373-particle-concentration}}[\linewidth][c]{%
+    \includegraphics[width=\linewidth,trim=0 9.8bp 0 0,clip]{content/figures/chapter6/ch6-mr4373-particle-concentration.pdf}%
+    }
+\figurerow[0pt]
+    \centering
+    \subcaptionbox{颗粒温度\label{fig:ch6-mr4373-particle-temperature}}[\linewidth][c]{%
+    \includegraphics[width=\linewidth,trim=0 9.8bp 0 0,clip]{content/figures/chapter6/ch6-mr4373-particle-temperature.pdf}%
+    }
+    \captionsetup{skip=6.0pt}
+    \caption{4 MPa 下颗粒质量比 43\% 与 73\% 的颗粒体积浓度与温度分布}
+    \label{fig:ch6-mr4373-particle-fields}
+\end{figure}
+
+不同颗粒体积浓度导致的对流热流变化主要和回流结构的变化有关。颗粒加速过程中对气相产生的曳力反作用增强，收敛形成的颗粒体积向中轴线集中，中心主流区域的动量负荷增大，伴随中心区域静压相对于外围进一步降低。增大的径向压差驱使外围气体向中心主流输运，使近壁区域需要更多来自下游的气体补充，从而导致了近壁回流。随着入口颗粒体积浓度提高，这种回流现象则进一步明显，如图~\ref{fig:ch6-mr4373-upstream-recirculation} 所示，73\%工况的中心径向相对静压比43\%更低，同时上游近壁面的回流速度和回流范围都更大。
+
+\begin{figure}[!ht]
+    \centering
+    \subcaptionbox{径向相对静压\label{fig:ch6-mr4373-upstream-radial-pressure}}[\linewidth][c]{%
+    \includegraphics[width=\linewidth]{content/figures/chapter6/ch6-map-pressure.pdf}%
+    }
+\figurerow[0pt]
+    \centering
+    \subcaptionbox{气相轴向速度\label{fig:ch6-mr4373-upstream-axial-gas-velocity}}[\linewidth][c]{%
+    \includegraphics[width=\linewidth]{content/figures/chapter6/ch6-map-axial-velocity.pdf}%
+    }
+    \captionsetup{skip=6.0pt}
+    \caption{4 MPa 下颗粒质量比 43\% 与 73\% 的上游径向相对静压及气相轴向速度}
+    \label{fig:ch6-mr4373-upstream-recirculation}
+\end{figure}
+
+图~\ref{fig:ch6-mr4373-upstream-reverse-enthalpy} 给出了颗粒两种工况的反向焓通量及气相温度。73\% 工况由回流向上游输运的颗粒焓流由43\%工况的 $10~\mathrm{kW}$ 量级增至 $1000~\mathrm{kW}$量级，其近壁回流区气温则由$2000~\mathrm{K}$提高到$2500~\mathrm{K}$。与此同时，近壁回流速度增大还导致局部雷诺数提高，由壁面粘性导致的对流换热能力和由壁面温差导致的对流换热驱动力同步增强，最终造成73\%在收敛段上游回流区的对流换热升高。
+
+\begin{figure}[!ht]
+    \centering
+    \subcaptionbox{颗粒反向焓通量\label{fig:ch6-mr4373-upstream-particle-enthalpy-flux}}[\linewidth][c]{%
+    \includegraphics[width=\linewidth]{content/figures/chapter6/ch6-map-reverse-enthalpy.pdf}%
+    }
+\figurerow[0pt]
+    \centering
+    \subcaptionbox{气相温度\label{fig:ch6-mr4373-upstream-gas-temperature}}[\linewidth][c]{%
+    \includegraphics[width=\linewidth]{content/figures/chapter6/ch6-map-gas-temperature.pdf}%
+    }
+    \captionsetup{skip=6.0pt}
+    \caption{4 MPa 下颗粒质量比 43\% 与 73\% 的上游颗粒反向焓通量与气相温度}
+    \label{fig:ch6-mr4373-upstream-reverse-enthalpy}
+\end{figure}
+
+进入收敛段后，回流效应结束，但中心颗粒对气流拖拽的减速效应仍然保留，且随着气体接近喉部拥塞面进一步提高；气--粒动量弛豫降低了湍流雷诺数和换热能力，最终导致颗粒质量更少、气--粒弛豫效应更弱的43\%工况对流换热水平升高并在接近喉部时反超73\%工况。而在扩张段，颗粒受惯性作用难以跟随气体向外扩张，逐渐脱离近壁区域，从图~\ref{fig:ch6-mr4373-particle-concentration} 可以看出，两组近壁颗粒浓度均接近零，颗粒对近壁气体的直接动量交换和碰撞加热作用减弱，对流效应最终恢复气相主导，导致两组对流热流在扩张段基本重合。
+
+辐射热流方面，图~\ref{fig:ch6-mr4373-particle-fields} 表明，73\%工况的颗粒质量和体积更多，整体携带进入流场的焓值也更多，主流、近壁面的颗粒浓度和温度均相对43\%工况较高，因此颗粒辐射更强。但在喉部上游约$100-140~\mathrm{mm}$这段区域，由于颗粒碰撞热流主导的总热流较高，73\%工况的壁面温度和发射效应更强，一定程度上缩小了两个工况的辐射换热差距，导致该区域辐射热流相近。
+
+\section{小结}\label{sec:ch6-summary}
+
+本章以 MSS--7 固体发动机石墨喷管和颗粒碰撞增强换热实验装置为对象，分别验证了纯气相共轭传热模型和两相流颗粒群壁面传热模型。在此基础上，结合跨尺度两相流共轭传热计算，分析了颗粒沉积、燃烧室压强和入口颗粒浓度对喷管壁面热流环境的影响。主要结论如下。
+
+（1）MSS--7 纯气相喷管计算中，GPU--Riemann--UGKP 湍流近壁换热计算与 OpenFOAM 10 原生 CHT 得到的两个固体内部测点温度历史基本重合。以实测温度为基准，GPU--Riemann--UGKP 在全时间段内 Tn1 石墨内部测点的相对 $L_1$ 和 $L_2$ 误差分别为 $3.928\%$ 和 $4.390\%$，Tn2 石墨内部测点分别为 $1.238\%$ 和 $1.608\%$。层流计算得到的固体温度明显低于实测结果，表明真实发动机喷管收敛段和喉部热环境下湍流近壁输运对气固界面对流换热具有明显影响。
+
+（2）纯气相热环境中，Bartz 公式在当前 MSS--7 工况下明显高估喷管壁面热流。沿壁面轴向热流分布比较表明，Bartz 公式给出的平均热流约为湍流近壁换热结果的 $2.0$ 倍，在喉部峰值附近约为 $2.61$ 倍。该热流偏差会直接传递至固体温度预测：在 $t=4.5~\mathrm{s}$ 时，Bartz 公式对应的 Tn1 温度为 $1208.3~\mathrm{K}$，实测值为 $845.0~\mathrm{K}$，相对误差约 $43.0\%$。
+
+（3）基于\chapref{chap:deposition_heattransfer}提出的颗粒微观有效接触运动和传热模型，建立两相流颗粒群跨尺度传热模型；然后基于\chapref{chap:thermal_measurement}高温颗粒碰撞增强传热实验，建立颗粒--石墨壁面跨尺度两相流传热算例。通过计算和试验结果的对比分析表明，壁面沉积会保护热防护结构受到高温颗粒的进一步有限接触导热；不考虑沉积时，计算热流显著高于实测值，而考虑沉积后，计算热流略低于实测值。
+
+（4）实验中采集到的热流峰值回落现象主要与近壁面颗粒碰撞弛豫有关，前期进入壁面进行有限接触铺展或沉积的颗粒与后续入射颗粒发生碰撞和堆积，降低后续颗粒入射速度，同时占据的接触面积还进一步阻止后续高温颗粒与壁面建立接触，通过本章建立的两相流颗粒群跨尺度传热模型结合\chapref{chap:conservative_wall}建立的考虑颗粒碰撞的两相流输运计算框架成功的复现了这一现象，内部温度测点的计算结果与实测结果的平均相对误差不超过3.63\%。
+
+（5）引入脱附机制后，沉积保护层发生周期性的脱离和重建，壁面热环境升高，并且和实测结果的吻合程度显著提升。颗粒沉积粘接脱附能对碰撞脉动能非常敏感，极低（约1e-5量级）的脱附能效率即可造成明显的脱附现象，证明颗粒碰撞和壁面粘接能存在量级上的不匹配。相关机制有待进一步实验研究。
+
+（6）MSS--7 喷管两相流模拟计算中，颗粒在近壁区域的局部富集导致不同网格单元间的计算负载严重失衡，少数稠密单元的颗粒处理耗时制约了整体计算效率。采用自适应分块并行调度后，多个线程块能够共同处理稠密单元内的颗粒，减少了由局部颗粒聚集引起的并行等待，计算效率相对源生CUDA调度最多提升高达20倍。
+
+（7）喷管收敛结构造成颗粒向中轴线汇聚，在喉部上游形成壁面和中轴压力场，进而导致了收敛拐角附近的两相流回流，该现象对不同的壁面耦合机制和流场参数造成不同的影响。
+
+（8）MSS--7 喷管两相流模拟计算进一步证明颗粒沉积通过限制高温液滴与壁面的直接接触降低了喷管壁面热流。同时，近壁颗粒经气隙的透镜导热在喉部上游收敛段不可忽略，并随壁面沉积的形成而增大，其热流在反弹和沉积工况下分别约为$2~\mathrm{MW/m^2}$和$5~\mathrm{MW/m^2}$，与辐射热流处于同一量级。提高燃烧室压强使对流、辐射和颗粒碰撞换热均增强，且流场模态未见明显变化，热流的轴向分布形态基本不变。提高入口颗粒浓度则主要增强喉前的颗粒碰撞换热和喉后的辐射换热，同时加剧了收敛段上游的近壁回流和主流中的气–粒动量弛豫，使对流热流在上游回流区升高，在临近喉部的收敛段降低，进入扩张段后，颗粒对对流的影响逐渐消失，对流换热恢复气体主导。

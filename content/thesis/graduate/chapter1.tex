@@ -1,0 +1,302 @@
+% !TeX root = ../../../graduate.tex
+\chapter{绪论}\label{chap:introduction}
+\chaptermark{绪论}
+
+\section{研究背景与意义}\label{sec:intro-background}
+
+固体发动机是一类以固体推进剂为能量来源的推进装置，推进剂装药在燃烧室内持续燃烧，生成的高温高压燃气经喷管膨胀加速后产生推力\cite{ref159}。相较于液体推进系统，固体发动机具有结构紧凑、贮存性好、响应迅速和系统可靠性高等特点，因而广泛应用于导弹武器、运载火箭助推级及空间飞行器动力系统\cite{ref159,ref003}。为满足高能量密度、高比冲以及长时间稳定工作的工程需求，含铝复合推进剂被广泛应用于高性能固体发动机\cite{ref114,ref115}。铝的加入能够显著提升推进剂能量水平和发动机性能\cite{ref114}，但其燃烧后会生成大量氧化铝凝聚相颗粒\cite{ref116,ref117,ref001}，使发动机内部呈现高温气--固两相流特征\cite{ref115,ref118}。
+
+为了在高温内流场环境下保护壳体和其他承力结构，维持工作过程中的结构完整性，固体发动机内壁通常设置绝热层，其作用是通过抑制导热、热解吸热、炭化隔热和表面烧蚀等机制降低向结构层传递的热量\cite{ref014,ref050}。在不同的两相流热载荷下，绝热层会发生热解、氧化、炭化、机械剥蚀和表面退移等烧蚀现象\cite{ref014,ref119,ref122,ref127}，并伴随绝热型面改变和绝热能力降低，进而提高发动机的结构失效风险，喷管喉部绝热型面的改变还会改变喷管壅塞平衡并影响发动机性能。准确预测发动机内流场热环境及绝热结构的演化，是评估发动机性能和开展热防护设计的重要依据\cite{ref014,ref050,ref122,ref127}。
+
+颗粒辐射和壁面接触会改变含铝固体发动机的热载荷分布。高温氧化铝颗粒的吸收、发射和散射参与内部辐射输运，在部分燃烧室工况下，颗粒辐射可成为壁面传热的主要分量\cite{ref071}；其相对贡献随颗粒温度、浓度、粒径分布及发动机结构而变化。后封头和喷管收敛段等区域还存在颗粒集中撞壁，反弹、铺展、回缩和沉积使颗粒与壁面之间形成不同持续时间和面积的接触换热\cite{ref088}。颗粒的热弛豫与壁面驻留又会改变近壁颗粒状态及气--粒能量交换，使对流、辐射和接触传热相互联系。热环境预测既需要计算各传热分量，也需要描述颗粒撞壁前后状态变化对这些分量的反馈。
+
+上述问题从单颗粒接触延伸到发动机流场。单颗粒尺度需要描述铺展、回缩、内部导热和相变；颗粒群尺度需要处理碰撞弛豫以及气--粒双向动量和热量交换；发动机尺度则需要求解两相输运、辐射传输及壁面热响应。工程计算难以直接分辨宏观颗粒群的微观接触过程，需要在微观尺度以局部闭合关系保留与传热有关的状态，并将其跨尺度连接到宏观守恒方程。颗粒数量增加和近壁富集还会提高近壁单元碰撞统计、颗粒--网格映射及辐射计算的开销，物理闭合与计算程序架构的并行设计需共同考虑。
+
+另一个瓶颈是颗粒传热的实验认识与跨尺度仿真之间尚未建立充分联系。已有单颗粒实验揭示了撞壁过程中的铺展、回缩与凝固行为，宏观热环境实验则记录了多种传热机制共同作用下的壁面响应，但局部接触过程如何通过颗粒群输运影响整体热环境，仍缺乏充分认识。一方面，已有实验数据、对应仿真模型与不同传热形式之间的对应仍不充分，限制了模型参数的标定及传热机制的辨识\cite{ref007}；另一方面，颗粒集中撞壁条件下的热环境测试仍处于起步阶段，测量热扰动及误差传播规律研究不足，限制了对撞壁增强传热及其瞬态特征的可靠辨识\mbox{\cite{ref010,ref012,ref020,ref023,ref174}}。开展针对性的颗粒撞壁热环境实验，并建立连接局部接触行为、颗粒群输运与宏观壁面响应的计算方法，是深化两相流传热机制认识、指导工程设计实践的重要基础。
+
+综上所述，含铝固体发动机两相流传热研究仍面临局部颗粒接触过程与工程尺度输运难以统一计算、多种传热机制对整体热环境的耦合影响认识不足，以及实验观测与仿真模型之间联系不充分等问题。如何在两相流宏观输运尺度下描述颗粒微观运动、碰撞、相变和传热过程，并结合实验揭示其对固体发动机热环境的影响，是目前工程上亟待解决的问题。本文围绕含铝固体发动机两相流跨尺度传热计算与热环境分析，研究两相流输运、各向异性辐射及有限接触传热，并考察壁面颗粒驻留和近壁气--粒交换对整体热环境的影响。计算方面，基于 GPU 硬件并行架构开发跨尺度颗粒输运与传热计算方法；实验方面，结合现有热环境实验数据，同时开展颗粒集中撞壁增强传热实验，进行多尺度多机制热环境的分层验证与分析，以连接单颗粒接触过程、颗粒群输运和发动机壁面热响应。
+
+\section{国内外研究现状}\label{sec:intro-review}
+
+\subsection{热环境测量与传热反演研究}\label{subsec:intro-measurement-inverse}
+
+\subsubsection{热环境测量实验}\label{subsec:intro-measurement}
+
+固体发动机壁面热环境测量通过标定热流计、量热能量平衡或测温反演获取热流信息，其典型方法分类和对应典型实现如图~\ref{fig:intro-measurement-classification} 所示。其中，测量信息取决于实验设计和实验目的，不同的测量方式可对应一种或多种测量信息。例如，多点热流计布置可识别局部受热的空间非均匀性，可采用体积较小的 Gardon 热流计；动态测量可记录热流在发动机工作过程中的变化，水冷量热装置对快速变化的辨识受壁体蓄热和冷却水输运限制；总热流与独立辐射测量则为分析不同传热分量的贡献提供依据，后者可通过对传感器加装透光窗口等改型屏蔽非辐射分量。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\textwidth,keepaspectratio]{content/figures/chapter1/heat_flux_measurement_classification.pdf}
+  \caption{壁面热流测量方法、典型实现与测量信息}
+  \label{fig:intro-measurement-classification}
+\end{figure}
+
+标定热流计通过传感器电信号输出与热流密度之间的标定关系获得局部热流，典型实现包括 Gardon 和 Schmidt--Boelter 热流计。Moore 等\cite{ref017,ref018}面向航天飞机可重复使用固体助推器头端翼槽区，设计 $1{:}10$ 缩比试验件并布置 36 个齐平嵌入式热流计，结合流动示踪和数值计算，将局部热流分布与回流、射流及几何约束联系起来，装置见图~\ref{fig:intro-moore-contact-device}。得益于标定热流计相对较小的安装体积，密集的多测点布置为识别几何结构引起的受热差异提供了详细的空间分布信息。
+
+另一方面，传感器表面与周围壁面的温差会使热边界层局部重新发展，改变传感区域的对流换热。热边界层对这一温度突变的调整需要一定的沿流向距离，当传感器的沿流向尺寸较小时，边缘扰动在传感区域内尚未充分衰减，测得的热流会偏离未安装传感器时的边界层传热状态，形成热扰动误差\cite{ref189}。在颗粒撞壁工况下，冷却传感器表面还可能形成局部沉积；较小的传感面积使少量沉积即可覆盖较大比例的受热面，改变其热响应，相应现象见图~\ref{fig:intro-contact-disturbance}。
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=9cm,height=6.67cm,keepaspectratio]{content/figures/chapter1/2.pdf}
+	\caption{Moore 等采用的模拟翼槽式发动机热流测量装置\cite{ref017,ref018}}
+	\label{fig:intro-moore-contact-device}
+\end{figure}
+
+\begin{figure}[!ht]
+	\centering
+	\begin{subfigure}[b]{0.48\textwidth}
+		\centering
+		\includegraphics[width=\linewidth,height=5.00cm,keepaspectratio]{content/figures/chapter1/1-1a.pdf}
+		\caption{接触式探头诱发的热边界层扰动\cite{ref023}}
+		\label{fig:intro-contact-disturbance-a}
+	\end{subfigure}\hfill%
+	\begin{subfigure}[b]{0.48\textwidth}
+		\centering
+		\includegraphics[width=\linewidth,height=5.00cm,keepaspectratio]{content/figures/chapter1/1-1b.pdf}
+		\caption{接触式探头表面的熔渣沉积\cite{ref092}}
+		\label{fig:intro-contact-disturbance-b}
+	\end{subfigure}
+
+	\caption{接触式热环境测量中的典型干扰现象}
+	\label{fig:intro-contact-disturbance}
+\end{figure}
+
+量热测量根据测量体蓄热或冷却介质带走的能量确定受热量，并结合受热面积与时间获得热流。Zhang 等\cite{ref012,ref013}采用水冷量热装置，考察含铝两相流中铝含量、冲刷速度和燃气入射角对壁面换热的影响，构型见图~\ref{fig:intro-zhang-contact-device}。这类实验的传感面积较大，边界层稳定，且不容易被沉积熔渣覆盖，但其本质是通过不同工况下的守恒能量差异比较受热强度，冷却水作为能量载体输运会受到时间平滑，测量结果对应一定受热面积内的稳态热流，对热环境的时间和空间分布敏感性较低。
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=7cm,height=6.67cm,keepaspectratio]{content/figures/chapter1/1.pdf}
+	\caption{Zhang 等设计的固体发动机两相流热流测量装置\cite{ref012,ref013}}
+	\label{fig:intro-zhang-contact-device}
+\end{figure}
+
+测温反演利用材料内部的温度响应及导热关系恢复表面热边界，可获得壁面温度或热流的时间历程。内埋热电偶是发动机内部测量的一种常用实现方式，测温结点位于材料内部，可避开燃气与颗粒的直接冲刷。Baker 等\cite{ref022}在电弧等离子体模拟的喷管环境中，于烧蚀试件内布置热电偶，利用烧蚀响应计算匹配内部温度以识别热边界\cite{ref189}，构型见图~\ref{fig:intro-baker-noncontact-device}。Martin 等\cite{ref023}在缩比固体发动机平行流动、无集中撞壁的测试区域，采用石墨测量体和内埋热电偶恢复表面总热流，构型见图~\ref{fig:intro-martin-ihtp-device}。Kamps 等\cite{Kamps2020GraphiteNozzleErosion}针对氧气/高密度聚乙烯混合发动机，利用石墨喷管内部温度及一维径向非稳态导热模型重构喉部壁温，研究了喉部烧蚀起始条件，实验见图~\ref{fig:intro-kamps}。
+
+\begin{figure}[!ht]
+	\centering
+	\begingroup
+
+	\newsavebox{\BakerReferenceImage}
+	\sbox{\BakerReferenceImage}{\includegraphics[width=9cm,height=6.67cm,keepaspectratio]{content/figures/chapter1/5.pdf}}
+	\edef\PairImageWidth{\the\wd\BakerReferenceImage}
+	\edef\PairImageHeight{\the\ht\BakerReferenceImage}
+	\begin{minipage}[t]{\PairImageWidth}
+		\centering
+		\vspace{0pt}
+		\usebox{\BakerReferenceImage}
+		\caption{Baker 等用于喷管热流测量系统开发的实验件构型\cite{ref022}}
+		\label{fig:intro-baker-noncontact-device}
+	\end{minipage}\hspace{1.5cm}%
+	\begin{minipage}[t]{\PairImageWidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth,height=\PairImageHeight]{content/figures/chapter1/6.pdf}
+		\caption{Martin 等用于内绝热层热流反演的内埋热电偶测量构型\cite{ref023}}
+		\label{fig:intro-martin-ihtp-device}
+	\end{minipage}
+	\endgroup
+\end{figure}
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=9cm,height=6.67cm,keepaspectratio]{content/figures/chapter1/kamp.pdf}
+	\caption{Kamps 等的真实发动机工作与热环境测量实验\cite{Kamps2020GraphiteNozzleErosion}}
+	\label{fig:intro-kamps}
+\end{figure}
+
+辐射分量的独立测量通常在标定热流计前设置透光窗口，隔离燃气对流和颗粒直接接触，这类设计保持了标定热流计方案小体积、易安装、快速响应的优势，同时通过隔离对流环境解决了热扰动误差问题。Martin 等\cite{ref020}在 Schmidt--Boelter 热流计前设置蓝宝石窗口，用于测量辐射热流，并通入惰性气体吹扫窗口，减少颗粒在窗口表面的沉积，其装置结构如图~\ref{fig:intro-martin-radiative-gauge} 所示。测量需考虑窗口透射特性及污染对接收辐射的影响。Boulal 等\cite{Boulal2021PropellantHeatFlux}在加压 AP/HTPB 火焰实验中联合使用总热流计、带隔离窗口的辐射热流计和窄带红外相机，将相机辐亮度按辐射计接收范围与光谱响应积分，完成两种辐射测量的交叉比较，互相验证了不同辐射测量方法的可行性。
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=6cm,height=6.67cm,keepaspectratio]{content/figures/chapter1/3.pdf}
+	\caption{Martin 等开发的蓝宝石窗口辐射热流计\cite{ref020}}
+	\label{fig:intro-martin-radiative-gauge}
+\end{figure}
+
+Martin 的研究将测温反演与小型、便于安装的带窗口辐射热流计相结合，分别获取总热流与辐射热流，验证了原位热环境多分量测量的实验可行性\cite{ref189}。对于对流换热环境，测温反演装置可采用较大的受热面，为温度突变后的热边界层重新发展和恢复提供足够的沿流向距离，从而减小测量区域的热扰动误差；同时内埋热电偶可以记录材料内部的非稳态温度响应，使该方案能够用于研究热流的时间变化。但测温反演方案中，壁面热流与温度的恢复依赖传热反演算法，其求解精度与稳定性直接影响测量结果的可靠性甚至可行性。
+
+\subsubsection{传热反演方法}\label{subsec:intro-inverse}
+
+传热反演问题利用量热体内部有限位置的温度历程识别未知热边界。物理导热过程会衰减、延迟表面热流中的快速变化，数学反演则容易放大内部测点的测温误差。距离受热表面更近的测点响应更偏向热流瞬态变化的高频分量，而更远测点的响应更偏向低频历史累积\cite{ref130,Gomez2022IHCPInaccuracies}，因此需要合理地设计传感器内测点来反演高低频边界热流变化，并依据设计方案预估反演误差。传热反演原理如图~\ref{fig:intro-inverse-principle} 所示。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\textwidth,keepaspectratio]{content/figures/chapter1/ch1-inverse-principle.pdf}
+  \caption{石墨内部测温、壁面热流反演及误差传播分析的关系}
+  \label{fig:intro-inverse-principle}
+\end{figure}
+
+根据是否消去温度场未知量，基于控制方程的传热反演可采用约化表述（reduced formulation）或全空间表述（all-at-once formulation）\cite{Kaltenbacher2016AllAtOnce}。约化表述通过控制方程建立待反演量到温度场的映射，将温度场从独立未知量中消去；全空间表述则将温度场与待反演量共同作为未知量，联合处理控制方程与测温数据的约束。误差评估可采用基于 Jacobian 矩阵的先验灵敏度传播分析或 Monte Carlo 后验扰动分析，用于实验前的误差预估与实验后的不确定度评价。相关分类及代表方法如图~\ref{fig:intro-inverse-classification} 所示。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\textwidth,keepaspectratio]{content/figures/chapter1/ch1-inverse-classification.pdf}
+  \caption{传热反演表述的分类及误差评估方法}
+  \label{fig:intro-inverse-classification}
+\end{figure}
+
+约化表述的典型方法包括早期的顺序函数方法和近期的物理约束学习方法：顺序函数估计通过正向导热方程建立未知热流与测点温度之间的关系，在局部时间窗口内利用当前及后续时刻的温度信息逐步恢复热流。物理约束学习（Physics Constrained Learning, PCL）则通过求解控制方程确定状态场，将状态场从独立未知量中消去，并对这一隐式映射求导，以观测误差为目标优化待反演参数。
+
+顺序函数方面，Beck\cite{beck1970nonlinear}将非线性顺序估计用于温变热物性条件下的热流识别，通过含误差温度数据检验求解结果，并分析未来温度信息对求解稳定性的影响。Lin 等\cite{lin2004modified}在顺序估计后增加修正步骤，减小未来信息假设引入的超前误差，并以含随机测温误差的算例检验。
+
+物理约束学习方面，Xu 和 Darve\cite{XuDarve2022PhysicsConstrainedLearning,XuDarve2020ADCME}将未知函数的神经网络表示嵌入离散控制方程，通过求解方程确定状态场，再计算观测误差对待反演参数的梯度。该研究针对所选模型问题定量分析条件数，并通过含噪算例比较物理约束学习与罚函数方法的求解表现。
+
+全空间表述按照控制方程的处理方式分为等式约束处理和残差罚项处理两类：等式约束处理保留控制方程，典型方法为拉格朗日乘子法，联合求解状态场、待反演参数与乘子；残差罚项处理将控制方程残差加入目标函数，典型方法为二次罚函数法，通过罚参数调节残差平方项的权重。采用方程残差平方损失的软物理约束物理信息神经网络（Physics-Informed Neural Networks, PINNs）是二次罚项处理的一种典型实现，以神经网络表示状态场，并将物理残差与观测误差共同用于训练。
+
+等式约束处理方面，Haber 和 Ascher\cite{HaberAscher2001AllAtOnce}采用拉格朗日乘子法，针对偏微分方程参数识别建立状态、参数与乘子耦合的最优性系统，其约束 Gauss--Newton 方法的一种全空间变体同步更新上述未知量，并采用预条件 Krylov 迭代求解。该研究通过含噪数据算例检验参数识别效果，依据差异原则选择正则化参数，并比较不同求解策略的迭代效率。
+
+残差罚项处理方面，Kaltenbacher\cite{Kaltenbacher2016AllAtOnce}在全空间 Tikhonov 正则化中同时保留状态与参数，将模型残差、观测残差及正则化项纳入目标函数。其中，采用平方范数度量模型残差的形式对应二次罚项处理。该研究分析了全空间正则化的稳定性与收敛性，并比较其与约化表述的求解要求。采用这一处理方式的软物理约束 PINNs 中，Raissi 等\cite{ref079}将控制方程残差与观测误差的平方损失共同用于网络训练，通过自动微分计算方程所需的状态场导数，实现状态场重构与未知物理参数识别。Liu 等\cite{Liu2022PINNTemperatureInversion}采用这一残差罚项构造恢复二维稳态热源系统的温度场，并通过不同观测数量、布点方式和噪声水平的算例检验重建效果。
+
+传热反演的误差评估可采用基于 Jacobian 矩阵的先验误差传播分析和 Monte Carlo 后验扰动分析：前者利用反演结果对测温值与模型参数的灵敏度，传播给定的输入不确定性和误差；后者对输入施加随机扰动并重复反演，通过所得结果的统计分布评价不确定度。
+
+先验误差传播分析方面，Blackwell 和 Beck\cite{ref131}针对线性传热反演，采用基于 Jacobian 矩阵的灵敏度传播分析，预估测温与热物性不确定性引起的热流估计不确定度，并量化各误差源的贡献。Liu 等\cite{Liu2022PINNTemperatureInversion}针对离散控制方程与观测方程组成的线性系统，利用残差 Jacobian 矩阵（即该系统的系数矩阵）的条件数分析测温扰动引起的重建误差上界，并据此选择测点。Monte Carlo 后验扰动分析方面，Martin\cite{ref189}针对既定的石墨传感器配置，对测温、热电偶位置、石墨密度与导热系数施加随机扰动，重复执行传热反演，统计热流估计结果的不确定度，评价各输入误差对测量结果的影响。
+
+固体发动机颗粒集中撞壁产生的增强热负荷可使量热体出现较高温升，温度敏感热物性使正向导热过程呈现非线性，并进一步放大反演系统的条件数和不适定性。传热反演既需处理这种非线性，又需控制不适定性引起的测温误差放大。针对这一热环境，现有研究尚缺乏对反演系统条件数、求解稳定性的定量分析和据此改善反演系统的方法优化。
+
+反演精度还取决于传感器精度、测点位置及量热体热物性偏差。现有固体发动机量热测量的误差评估主要针对已确定的装置与测点配置\cite{ref023,ref189}，基于设计定型的输入误差带进行后验统计学分析。针对颗粒碰撞增强热环境，尚缺乏联合考虑测温误差与热物性误差的先验分析，以及依据数值模拟对传感器设计的指导能力。
+
+\subsection{两相流颗粒输运计算方法研究}\label{subsec:intro-method}\label{subsec:intro-gpu}
+
+含铝固体发动机中，气--粒弛豫与粒子--粒子碰撞共同影响颗粒输运及近壁热环境。气--粒弛豫通过动量与热量交换改变气体和颗粒的速度和温度；粒子--粒子碰撞通过动量再分配和非弹性耗散改变颗粒质量、动量和能量分布，并对颗粒近壁面堆积工况下的运动和传热产生影响。Banari 等\cite{ref044}观察到沿壁运动的颗粒通过连续碰撞诱发邻近沉积颗粒脱附，如图~\ref{fig:p1-p2p5-collision-resuspension} 所示；Rondeau 等\cite{ref045}发现表面颗粒浓度与颗粒间碰撞会影响多分散非球形钨颗粒的近壁运动，这些研究证明了在两相流输运——尤其是近壁输运过程中颗粒碰撞的重要影响。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=13.5cm,height=9.00cm,keepaspectratio]{content/figures/chapter1/1-4.pdf}
+  \caption[自由颗粒 P1 诱导沉积颗粒 P2--P5 的连续碰撞和雪崩式再悬浮行为示意图]{自由颗粒 P1 诱导沉积颗粒 P2--P5 的连续碰撞和雪崩式再悬浮（帧间隔为 0.1 ms）\cite{ref044}}
+  \label{fig:p1-p2p5-collision-resuspension}
+\end{figure}
+
+如图~\ref{fig:intro-particle-methods} 所示，按照颗粒间相互作用的处理方式，两相流颗粒计算方法可分为颗粒应力闭合、颗粒对碰撞处理和统一气体动理学颗粒碰撞弛豫三类。颗粒应力闭合方法通过颗粒压力、黏性应力及相应的耗散关系描述碰撞与堆积的群体效应，典型实现包括采用颗粒流动动理学理论（Kinetic Theory of Granular Flow, KTGF）闭合的双流体模型（Two-Fluid Model, TFM）和多相质点网格法（Multiphase Particle-in-Cell, MP-PIC）。前者由颗粒脉动能封闭碰撞应力，后者通常以颗粒体积分数的经验函数给出颗粒应力。颗粒对碰撞处理包括离散元方法（Discrete Element Method, DEM）和随机颗粒对碰撞模型：DEM 根据颗粒对之间的接触关系计算接触力，推进颗粒运动并计算碰撞耗散；以 O'Rourke 算法为代表的随机颗粒对碰撞模型对同一网格单元内的颗粒进行配对，通过蒙特卡洛抽样判定碰撞，并根据动量守恒模拟碰撞。统一气体动理学颗粒方法采用 Bhatnagar--Gross--Krook（BGK）型碰撞项 $(g-f)/\tau$ 对玻尔兹曼碰撞算子作弛豫近似，其中 $f$ 为颗粒速度分布函数，$g$ 为相应的局部平衡分布，$\tau$ 为碰撞弛豫时间；该项描述颗粒速度分布向局部平衡态的演化，并通过含恢复系数的能量矩衰减计算非弹性碰撞引起的颗粒脉动能耗散。其中“气体”指颗粒的弛豫平衡态输运所体现出的连续相应力闭合性质。典型实现包括统一气体动理学颗粒方法（Unified Gas-Kinetic Particle Method, UGKP）及统一气体动理学波粒方法（Unified Gas-Kinetic Wave-Particle Method, UGKWP）。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\textwidth,keepaspectratio]{content/figures/chapter1/ch1-particle-collision-classification.pdf}
+  \caption{按颗粒间相互作用处理方式划分的计算方法}
+  \label{fig:intro-particle-methods}
+\end{figure}
+
+颗粒应力闭合方面，采用 KTGF 闭合的 TFM 通过颗粒脉动能建立压力、黏性应力及碰撞耗散之间的关系。Lun 等\cite{Lun1984KineticGranular}针对非弹性颗粒流推导了相应的应力和能量耗散关系，以恢复系数描述碰撞损失。Ding 和 Gidaspow\cite{DingGidaspow1990Bubbling}将颗粒动理学闭合用于鼓泡流化床计算，通过颗粒相连续方程、动量方程与脉动能方程描述气固流动及气泡形成。该类模型将颗粒碰撞的群体效应转化为场变量之间的本构关系，近壁颗粒的铺展、凝固和黏附等接触状态则需要额外的经验演化方程。
+
+MP-PIC 同样采用颗粒应力处理群体相互作用，但以颗粒携带位置、速度等状态。Andrews 和 O'Rourke\cite{Andrews1996MPPIC}在网格上计算颗粒相互作用应力，再将其作用插值到颗粒；Snider\cite{Snider2001MPPIC}将这一方法扩展至三维稠密颗粒流，使颗粒输运与接近堆积极限时的应力响应相结合。应力闭合避免了逐对或逐个接触力计算，但接触力只能通过欧拉单元描述，无法解析单元内的微观颗粒碰撞；其中经典 KTGF 闭合还依赖近局部平衡的速度分布假设，难以准确描述稀疏区域的非平衡特征。
+
+颗粒对碰撞处理方面，DEM 根据颗粒对之间的接触关系计算法向、切向接触力及耗散，并将接触力用于颗粒运动更新。Sheng 等\cite{ref039}采用 CFD--DEM 研究固体发动机喷管内单粒径颗粒碰撞，发现碰撞集中于收敛段近壁区域，粒径、喷管收敛角和注入位置均影响碰撞特征。Yang 等\cite{Yang2025ParticleSpatialBehavior}研究横向加速度作用下固体发动机燃面附近的颗粒运动，分析了粒径和加速度对颗粒悬浮、聚集及驻留的影响。这些研究将颗粒对碰撞与发动机内的非均匀颗粒分布联系起来，为分析近壁富集区域的运动状态提供了依据。
+
+随机颗粒对碰撞模型同样属于颗粒对碰撞处理。O'Rourke\cite{ORourke1981Collective}对同一网格单元内的颗粒进行配对，根据局部颗粒数密度、颗粒对的碰撞截面及相对速度，估计给定时间步内的平均碰撞次数，再依据碰撞双方的状态计算碰后速度。碰撞发生的概率判定与碰后动量更新分别处理，无需解析颗粒接近直至接触的完整轨迹。Schmidt 和 Rutland\cite{SchmidtRutland2000Collision}采用无时间计数算法改进碰撞抽样，并使用独立碰撞网格组织颗粒配对。Zhang 等\cite{ZhangMiWang2012Collision}通过独立于流场网格的长度尺度确定碰撞伙伴搜索范围，以减弱同单元配对造成的网格依赖。DEM 的接触搜索与接触力积分开销较大，局部颗粒聚集还会造成计算负载不均衡，限制整体并行效率\cite{Golshan2022LoadBalancing,Zhu2023DLBCFDDEM}。随机颗粒对碰撞模型以概率判定替代几何接触检测，可降低碰撞计算开销，但以网格单元限定碰撞对的处理容易引入网格依赖\cite{ZhangMiWang2012Collision}。
+
+统一气体动理学颗粒碰撞弛豫方面，UGKWP 从描述颗粒速度分布演化的玻尔兹曼方程出发，采用 BGK 型碰撞项近似碰撞算子。沿颗粒运动轨迹积分后，分布函数由初始分布的自由输运贡献与沿途碰撞产生的平衡分布贡献共同组成。UGKWP 通过追踪颗粒位置和速度计算部分输运贡献，并对其余分布贡献进行积分，得到穿过网格面的质量、动量和能量通量，并分别形成颗粒表示与波表示，两种表示随碰撞弛豫时间 $\tau$ 与时间步 $\Delta t$ 的关系连续耦合，实现颗粒流波粒两种输运描述的统一\cite{UGKWP2019I,YangEtAl2022UGKWPDisperse}。Yang 等\cite{YangShyyXu2022GasParticleUGKWP,Yang2024PolydisperseUGKWP}将这一方法用于稀疏至稠密气固流及多分散颗粒流，并进一步考虑密堆积压力与粒径组间动量交换，处理不同浓度与粒径条件下的颗粒相互作用。
+
+UGKP 是 UGKWP 的一种特殊形式，其同样耦合颗粒自由输运与碰撞弛豫，但在时间步衔接处将碰撞后宏观分量全部重新采样为颗粒，继续推进其运动。在时间步内采用局部常值 $\tau$ 时，颗粒一步内保持无碰撞的概率为 $\exp(-\Delta t/\tau)$，当碰撞弛豫时间较长，或时间分辨率足够高而使 $\Delta t/\tau\ll1$ 时，UGKWP 自动退化为 UGKP，即微观碰撞效应不足以形成颗粒群平衡分布，通常对应稀疏颗粒浓度或高超声速工况。两种处理的关系见图~\ref{fig:wp}。Wang 和 Yan\cite{WangYan2020GranularUGKP}针对稀疏颗粒流构建了包含非弹性碰撞阻尼与恢复各向同性机制的 UGKP 模型，并将其用于固体射流计算。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\textwidth,keepaspectratio]{content/figures/chapter1/ugkp-wave-particle.pdf}
+  \caption{UGKWP 与 UGKP 的输运、碰撞弛豫及采样过程}
+  \label{fig:wp}
+\end{figure}
+
+\subsection{颗粒各向异性辐射特性与输运求解}\label{subsec:intro-radiation}
+
+颗粒辐射是含铝固体发动机壁面热负荷的重要组成，其贡献随发动机区域和颗粒分布变化。Hao 等\cite{ref071}在缩比发动机的两相流与辐射耦合计算中发现，燃烧室内传热以辐射为主，喷管内则随流动加速逐渐转为对流占主导，但辐射热流分量仍不可忽略。Brewster\cite{Brewster1989RadiationStagnationFlow}针对发动机前封头绝热层的研究表明，辐射主导该处壁面传热。李文彬等\cite{ref092}在地面过载试验发动机中测得，燃烧室内颗粒聚集区域的平均辐射热流为 $0.9\,\mathrm{MW/m^2}$，同处平均总热流为 $2.1\,\mathrm{MW/m^2}$。Hao 等\cite{ref008}通过喷管热环境计算对比发现，计入辐射后壁面总热流显著增加，收敛段尤为明显。Bianchi 等\cite{Bianchi2025CoupledThermochemicalAblation}对 Zefiro 40 发动机的计算得到，潜入式喷管鼻部驻点的入射辐射热流峰值约为 $9\,\mathrm{MW/m^2}$，扣除壁面自身发射后，净辐射热流峰值仍约为其一半。
+
+颗粒散射会改变辐射能量的传播方向。各向同性散射假定能量向各方向的单位立体角内等概率散射；各向异性散射则具有方向偏好，氧化铝颗粒在一定粒径与波长范围内呈现明显的前向散射峰。Mie 理论依据颗粒尺寸、波长及复折射率确定吸收、散射效率与散射相函数，前两者描述能量吸收和散射的总量，相函数描述散射能量在方向上的分配\cite{ref057,ref071}。两种散射描述的区别如图~\ref{fig:intro-radiation-transport} 所示。各向异性散射相函数能够改变能量在介质中的传播路径，进而影响壁面接收的辐射热流。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\textwidth,keepaspectratio]{content/figures/chapter1/ch1-radiation-transport.pdf}
+  \caption{各向同性散射与前向各向异性散射的方向分布}
+  \label{fig:intro-radiation-transport}
+\end{figure}
+
+发动机热环境计算已将颗粒辐射物性与两相流场耦合，但绝大多数工程研究仍采用各向同性散射简化。Cross\cite{ref007}在发动机热环境计算中考虑颗粒发射和各向同性散射；Hao 等\cite{ref071}虽通过 Mie 理论计算颗粒物性，求解发动机内部辐射输运时仍采用各向同性假设。这类处理保留了吸收和散射总量，却未保留实际相函数的方向分布。Duval 等\cite{ref047}对含铝固体发动机的耦合计算表明，在其研究工况下，各向同性假设得到的壁面辐射热流比各向异性结果低约 $37\%$。部分考虑各向异性散射的计算采用 Henyey--Greenstein（HG）相函数近似 Mie 相函数，通过散射不对称因子描述方向偏好，以简化相函数表示并降低计算开销\cite{Toublanc1996HGMie,Hao2025FourierRadiativeProperties,BurtBoyd2007HighAltitudePlume,EversonNelson1993PlumeBaseHeating}。然而，HG 相函数对实际散射角分布的近似精度随颗粒尺度和辐射波长变化，其在固体发动机颗粒辐射计算中的适用性及对壁面热流预测的影响仍需评估。
+
+辐射输运的主要数值方法包括离散坐标法（Discrete Ordinates Method, DOM）和蒙特卡洛辐射输运法（Monte Carlo Radiative Transfer, MCRT）。DOM 将连续角域离散为有限方向，求解各方向上的辐射强度，并通过相函数进行积分耦合；MCRT 通过抽样光子传播、吸收和散射过程统计辐射量\cite{ref060,ref167}，各向异性通过基于相函数的随机散射方向概率分布实现。
+
+DOM 求解强前向散射时，需要分辨相函数的局部窄峰，增加离散方向会扩大未知量规模及散射积分的计算量\cite{ref064}。Korkin 等\cite{ref063}比较多种 DOM 修正方法，发现低角分辨率下前向散射的预测对峰值处理方式敏感，当采用外部各向异性修正时，不同修正在前向区域和其他角域表现出不同误差。D\"olz 等\cite{ref170}分析了各向异性辐射输运的迭代求解，指出在散射占优时，经典源迭代收敛缓慢。Bardin 和 Schlottbom\cite{BardinSchlottbom2025ResidualRTE}在非均匀 HG 散射算例中发现，当不对称因子由 $0.9$ 增至 $0.99$ 时，未经子空间修正的源迭代次数由 $358$ 次增加至 $821$ 次。针对强前向散射下的迭代效率问题，Patel 等\cite{PatelEtAl2020FokkerPlanckAcceleration}为离散坐标方程构造 Fokker--Planck 预条件，降低了所考察算例的迭代次数和计算时间。但这种加速仍需高效求解额外的 Fokker--Planck 子问题。
+
+MCRT 可直接依据相函数分布抽样散射方向，但降低统计误差需要增加有效样本。Iwabuchi\cite{Iwabuchi2006EfficientMonteCarlo}在云和气溶胶辐射计算中指出，尖锐的 Mie 相函数会增加辐射分布的噪声，并提出了局部平滑改进及前向峰截断方法；Buras 和 Mayer\cite{BurasMayer2011UnbiasedVarianceReduction}采用无偏方差缩减，在保留相函数的条件下改善强前向散射计算的统计收敛。除了散射抽样方差造成的样本数量需求外，非均匀介质中的路径追踪开销同样是这类计算的主要效率问题：极小部分高散射区域的散射事件数量远超全局平均，样本路径追踪负载均衡困难。面向喷管内非均匀介质，肖舰等\cite{XiaoEtAl2024RadiationMonteCarlo}比较加权零碰撞和分解蒙特卡洛方法，并通过改进轴对称网格定位减少路径追踪耗时。
+
+现有发动机热环境计算中的各向同性简化难以完整反映颗粒散射的方向效应，可能导致热环境计算结果的严重偏差，相函数简化的工程适用性同样需要进一步评估；而保留强各向异性特征和完整Mie相函数又对角向分辨率、迭代求解和统计采样提出较高要求\cite{ref152,PatelEtAl2020FokkerPlanckAcceleration,BurasMayer2011UnbiasedVarianceReduction}。已有角向修正、预条件和方差缩减部分改善了求解稳定性，但工程尺度非均匀颗粒场中各向异性辐射的准确计算仍面临较高成本。
+
+\subsection{颗粒--壁面接触与铺展研究}\label{subsec:intro-contact}
+
+颗粒与壁面的有限接触是指颗粒在壁面有限时间尺度下发生的碰撞、铺展、回缩、凝固、沉积、脱附等非稳态接触行为，其主要区别于传统计算方法中对颗粒直接进行速度改变的瞬时接触，涉及运动、传热、接触状态及材料状态变化，其计算需要与气--粒弛豫和颗粒间碰撞、堆积同步耦合。Li 等\cite{ref137}通过氧化铝液滴撞冷壁试验研究了反弹、黏附及铺展，分析滴壁换热对碰撞结果的影响。Zhu 等\cite{ref032,ref138}分别研究了不同壁温下的反弹与黏附，以及冷壁碰撞中的形态演化和凝固作用。
+
+液滴撞壁后的铺展由惯性、黏性、表面张力和壁面润湿性共同控制，其程度通常以最大铺展比表征，并与 Weber 数、Reynolds 数和 Ohnesorge 数相关联。Chandra 和 Avedisian\cite{ref101}采用闪光摄影观测正庚烷液滴撞击不锈钢表面的变形过程，发现撞击初期的润湿面积与铺展速率不受壁温影响，最大铺展直径与简化模型的预测相符。Liu 等\cite{ref102}针对光滑壁面，依据黏性耗散集中于近壁边界层或遍及液滴内部两种情形，分别推导了低黏与高黏液滴的最大铺展标度关系，并给出适用于较宽 Weber 数和 Ohnesorge 数范围的半经验公式。该关系由常温液滴撞击光滑玻璃的实验标定，用于高温氧化铝液滴及其他壁面时，仍需考虑润湿性差异的影响。对于达到最大铺展后的回缩与反弹，Richard 等\cite{RichardClanetQuere2002ContactTime}发现，液滴接触时间在较宽的撞击速度范围内基本不随速度变化，而与液滴半径的 $3/2$ 次方成正比。Mol\'a\v{c}ek 和 Bush\cite{MolacekBush2012QuasiStatic}针对低 Weber 数下的非润湿液滴，采用准静态形状近似建立了接触时间与恢复系数的预测模型。这些研究给出了有限接触过程的特征时间尺度，但未涉及高温液滴撞击冷壁时的凝固作用。
+
+高温液滴撞击冷壁时，近壁液层的凝固会限制铺展与回缩。Dhiman 等\cite{DhimanEtAl2007SplatMorphology}以铺展期间形成的凝固层厚度与液膜厚度之比定义无量纲凝固参数，指出该比值约为 $0.1$--$0.4$ 时，凝固层即可限制液滴继续铺展。Goutier 等\cite{GoutierEtAl2011SplatDiagnostics}对比了约 $40~\upmu\mathrm{m}$ 和 $5~\mathrm{mm}$ 两种尺度氧化铝液滴的撞壁过程，表明基体预热温度和接触时间对最终铺展形貌具有重要影响。这类研究主要面向热喷涂涂层成形过程，凝固引起的接触线钉扎如何改变接触面积历程和壁面传热，仍需结合固体发动机颗粒撞壁条件进一步分析。
+
+撞壁后的反弹、沉积与飞溅通常采用无量纲判据区分。Mundo 等\cite{MundoSommerfeldTropea1995DropletWall}通过液滴撞壁实验，以 Reynolds 数和 Ohnesorge 数组成的无量纲参数（Sommerfeld数） $K$ 划分沉积与飞溅。Escure 等\cite{ref033}将该类判据用于等离子喷涂氧化铝液滴，发现在 $2100~\mathrm{K}$ 的氧化铝基体上，沉积对应的 $K$ 值约为 $4$--$90$，而飞溅在 $K$ 低至 $30$ 时即可发生，两种状态之间没有单一的临界值。Ma 等\cite{ref136}在高温燃气中观测微米级铝液滴的撞壁行为，以法向 Weber 数和撞击角拟合沉积概率，并指出液滴与壁面的换热对沉积具有重要作用。由此可见，转捩条件与液滴材料、壁面状态和撞击条件有关，现有判据用于固体发动机时需要相应的实验标定。沉积颗粒还可能重新脱离壁面。已有综述总结了湍流作用下粗糙壁面颗粒再悬浮的研究进展\cite{Henry2014Resuspension}，颗粒碰撞对再悬浮的增强作用也已受到关注\cite{ref044,ref046}，但熔融氧化铝颗粒沉积后的碰撞脱附仍缺乏可用于模型标定的实验数据。
+
+面向固体发动机颗粒撞壁增强传热，输运模型与壁面接触模型之间仍存在衔接缺口。采用瞬时反弹边界时，接触期间的运动、传热和气--粒弛豫被压缩为碰撞前后的状态跳变并必须通过经验拟合计算；对沉积颗粒采用删除处理时，其与后续入射颗粒的碰撞及气--粒交换也随之中断。微观壁面有限接触模型需要持续更新接触面积、铺展与回缩状态、颗粒内部离散温度、接触面凝固与钉扎状态及黏附能量，并使这些有限时间尺度状态变量持续同气--粒弛豫、颗粒碰撞和堆积压力耦合。相应的计算方法需要在保留壁面有限接触及其热力学响应的同时，高效处理携带多维数据张量的颗粒微观碰撞弛豫、碰撞压力和堆积压力，使壁面有限接触过程能够与工程尺度两相流输运同步求解。
+
+\subsection{颗粒跨尺度传热研究}\label{subsec:intro-multiscale}\label{subsec:intro-thermal-environment}\label{subsec:intro-particles}
+
+含铝固体发动机的壁面热环境由气相对流、颗粒辐射和颗粒接触传热共同形成\cite{Das1988NozzleHeatTransferModes}。气粒动量与热量交换改变两相速度、温度及颗粒空间分布，使各传热分量相互耦合\cite{ref047,ref008}。近年来，工程热环境研究逐步将颗粒输运、相间换热与辐射传热纳入耦合计算，以分析其共同作用下的壁面热流分布\cite{Lu2024ParticlePhaseChangeHeatTransfer,ref008}。图~\ref{fig:intro-heat-coupling} 给出了相关物理过程之间的联系。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\textwidth,keepaspectratio]{content/figures/chapter1/ch1-heat-coupling.pdf}
+  \caption{气相、颗粒群、壁面有限接触与固体热响应的耦合关系}
+  \label{fig:intro-heat-coupling}
+\end{figure}
+
+经验换热公式是壁面宏观传热预测的常用方法，这类方法通常不区分单相与两相流动因素，而是对壁面换热作笼统描述。气相对流换热受近壁流动、边界层发展和壁温影响，已有研究表明这类经验公式难以在不同区域和工况下准确预测局部换热。Smith\cite{Smith1969BartzNozzleComparison}通过固体发动机喷管试验发现，收敛段与喉部的实测对流换热系数低于 Bartz 预测值，并随壁温升高而减小。Ahmad\cite{Ahmad2005RSRMConvection}针对航天飞机可重复使用固体发动机开展全流场计算，发现 Bartz 在喉部的预测值与以燃烧室温度为基准的 CFD 换热系数较为接近，低约 2.8\%，但其预测峰值位于喉部，CFD 与湍流边界层计算得到的峰值则位于喉部上游。Benderskii 和 Chernova\cite{Benderskii2022PreNozzleConvection}研究潜入式喷管前收敛段的三维气体流动与对流换热，结合已有实验数据建立相应构型的换热关联，发现常用的 Eckert 和 Kraussold 经验关系难以准确描述该区域壁面的局部热流。
+
+颗粒撞击与沉积会形成局部壁面热输入。Guan 等\cite{ref134}在固体发动机沉积试验中结合实时 X 射线成像与量热测量，将沉积演化划分为初始沉积、稳定颤动和末期吹除阶段，并发现所研究沉积工况下的壁面热输入主要来自沉积物的热增量。Jia\cite{ref133}针对含铝固体发动机喷管的沉积传热开展了分析与试验研究。Wang 等\cite{ref036}结合地面试车与数值计算研究熔渣沉积，发现初始颗粒粒径、燃面退移和喷管收敛角均会影响沉积量。
+
+颗粒接触作用所引起的宏观热响应通常借助附加热流或等效换热系数预测。例如，徐义华等\cite{Xu2015ParticleThermalResponse}采用颗粒质量浓度、冲刷速度和入射角的实验回归关系计算颗粒附加热流，并将其作为绝热材料炭层与基体耦合热响应的边界输入。Liu 等\cite{ref088}结合发动机高温两相流冲刷试验与数值计算，建立燃烧室壁面换热模型并拟合相应的换热关系，将颗粒撞击效应纳入工程热流计算。Wang 等\cite{Wang2026PINNAblation}将两相流冲刷的经验换热系数引入绝热层热解与烧蚀模型，预测内部温度及表面退移。这些宏观关系将颗粒作用直接转化为壁面能量输入，而忽略内部基于微观机理到宏观响应的演化关系；当颗粒接触特征发生改变时，这些经验模型难以保证热响应预测的普适性与准确外推。
+
+除了宏观经验关系的研究外，微观尺度下的颗粒与壁面在有限接触时间内的换热机理研究体系也在同步推进，该过程主要受到颗粒铺展、回缩、反弹和凝固过程影响。Li 等\cite{ref135}结合熔融铝滴撞壁试验建立了单次撞击换热模型，其后续研究给出了铝滴撞击倾斜壁面上温度与热流的时空变化\cite{ref139}。Zhu 等\cite{ref140}研究了氧化铝液滴撞击炭/酚醛材料时的形态演化与传热，并分析了凝固过程与热流变化的联系。
+
+接触界面热阻和液滴内部温度分布直接影响微观接触传热。Oukach 等\cite{OukachEtAl2012AluminaTCR}模拟了微米级熔融氧化铝液滴在冷金属基体上的铺展与凝固，考察了接触热阻和液滴尺寸的影响，得到凝固时间与液滴直径的平方呈线性关系。Zhu 等\cite{ref140}的计算进一步表明，液滴底部形成凝固层后，界面传热由对流主导转为导热主导，热阻随之增大，热流由约 $20~\mathrm{MW/m^2}$ 迅速降至 $5~\mathrm{MW/m^2}$ 以下。因此，以单一温度描述颗粒热状态的集总热容假设难以反映接触期间近壁侧快速降温、凝固层增长与液滴内部温度不均匀性。逐颗粒解析液滴界面和内部温度场虽可描述上述过程，但计算开销较高，难以直接用于大量颗粒同时撞壁的工程计算。
+
+除直接接触外，近壁颗粒还可通过其与壁面之间的薄气隙传热。Rousta 和 Lessani\cite{RoustaLessani2020NearWall}在槽道湍流直接数值模拟中计入颗粒与壁面的近距离换热，发现未撞壁而贴近壁面运动的颗粒，其经由气隙的传热量明显高于撞壁颗粒的接触传热量，但在所研究的颗粒载荷和 Stokes 数下，对总传热影响较小。Hobbs 等\cite{HobbsEtAl2020InterstitialGas}针对稠密颗粒体系评估了颗粒周围气膜的导热模型，指出颗粒材料导热系数较低时，热量主要经由间隙气体传递。Liu 等\cite{LiuDeenTang2021BedToWall}指出，流化床近壁热边界层通常小于 CFD--DEM 的网格尺度，需要引入颗粒--壁面导热模型或对气相热边界条件进行处理。这些研究主要针对槽道流、稠密颗粒体系和流化床，气隙传热对固体发动机壁面热环境的贡献仍有待评估。
+
+气--粒、粒--粒间的动量弛豫和热弛豫会改变颗粒轨迹、空间分布、气体流速、边界层厚度以及两相流的热力学分布状态，进而将壁面对流换热、辐射和颗粒撞击热流等不同传热机制耦合。卢昱皓等\cite{Lu2024ParticlePhaseChangeHeatTransfer}将颗粒对流、辐射及液固相变与喷管内一维非平衡两相流相结合，研究相变和颗粒传热对沿程流动换热的影响。Duval 等\cite{ref047}耦合含铝固体发动机内的湍流多相流与辐射，发现热边界层会衰减高温区域传来的辐射，湍流弥散引起的颗粒浓度重分布也会改变壁面辐射热流。Das 等\cite{Das1988NozzleHeatTransferModes}依据两相流计算结果估计颗粒撞击热流，并同时评价喷管对流与辐射热流。Hao 等\cite{ref008}结合两相流、颗粒辐射和壁面化学动力学，发现辐射对壁面热流与烧蚀率的影响程度不同。Bianchi 等\cite{Bianchi2025CoupledThermochemicalAblation}将两相流、气体与氧化铝辐射、表面反应及热解气体喷注与瞬态材料响应相连接，并与 Zefiro 40 发动机试验结果比较。在这些研究中，气--粒之间的动量和热弛豫已经被普遍认为是主要的耦合机制，但粒--粒碰撞弛豫并没有被考虑或引起足够重视。
+
+总结上述现有工程模型可以发现，颗粒撞壁热流的部分宏观描述仍依赖经验换热关系或撞击热量估算，接触面积、作用时间和驻留状态的演化尚未充分进入颗粒群热环境计算。单滴试验与微观模型获得的铺展、降温和凝固规律，与发动机内持续撞击、沉积及脱附过程之间仍缺少经过验证的跨尺度联系。忽略或经验化微观有限接触过程会改变对近壁颗粒温度和运动状态的描述，相关偏差可能通过近壁面复杂的气粒动量与热量交换、高浓度颗粒碰撞、沉积或铺展造成的换热面积遮挡传递至对流和辐射热流。
+
+\subsection{现有研究不足}\label{subsec:intro-research-gaps}
+
+\begin{enumerate}
+  \item \textbf{颗粒集中撞壁区的瞬态热环境实验数据不足。}现有测量研究已验证总热流与辐射热流联合测量的可行性，但针对颗粒集中撞壁形成的增强热环境，仍缺少壁面温度、总热流及辐射分量随时间变化的实验数据，限制了传热分量贡献分析及跨尺度传热模型的验证。
+
+  \item \textbf{变热物性传热反演缺乏稳定性量化与先验误差指导。}颗粒集中撞壁形成的增强热负荷可使量热体出现较高温升，传热反演需要同时处理变热物性引起的正向导热非线性和反演的不适定性，尚缺乏对反演系统条件数和求解稳定性的定量分析。现有误差评价主要针对已定型的装置和测点配置进行后验不确定性统计，尚缺乏联合传播测温误差与变热物性误差的先验分析，难以在实验实施前为传感器选型、测点布置和量热体选材提供定量依据。
+
+  \item \textbf{颗粒碰撞描述与工程尺度计算效率难以兼顾。}颗粒应力闭合方法无法解析单元内的微观颗粒碰撞与非平衡输运，DEM 的接触搜索与接触力积分开销较大，随机颗粒对碰撞模型容易引入网格依赖。受限于计算效率，现有发动机热环境计算主要考虑气--粒弛豫，对颗粒间碰撞的考虑仍不充分；近壁颗粒局部聚集还会造成并行负载不均衡，进一步限制工程尺度两相流输运的计算效率。
+
+  \item \textbf{强各向异性辐射输运的准确性与计算效率仍受限制。}现有工程计算中的各向同性散射简化可能造成壁面热流预测偏差，HG 等相函数近似在发动机颗粒辐射计算中的适用性也有待评估；考虑强各向异性时，DOM 面临角向分辨与迭代求解开销以及计算稳定性下降，MCRT 面临统计收敛与非均匀介质路径追踪开销，现有方法仍难以满足工程尺度颗粒场的高效求解需求。
+
+  \item \textbf{颗粒有限接触过程的运动与传热描述不足。}瞬时反弹和沉积删除处理难以保留接触期间的运动、传热及后续相互作用，集总热容假设难以反映液滴内部的非均匀导热与相变凝固。现有铺展关系对高温氧化铝液滴和不同壁面润湿性的适用性仍需检验，凝固钉扎对接触面积历程的影响也有待描述。有限接触计算还需持续更新接触、内部温度及材料状态，并与气--粒弛豫和颗粒碰撞同步求解，现有方法难以将其与工程尺度颗粒群计算进行跨尺度连接。
+
+  \item \textbf{颗粒有限接触与宏观热环境之间的跨尺度联系不足。}现有工程模型对颗粒撞壁传热的描述仍较多依赖经验关系。微观铺展、回缩、凝固、沉积和脱附过程如何通过气--粒交换、颗粒间碰撞及壁面覆盖影响宏观对流、辐射和接触热流，尚缺少经过实验验证的跨尺度描述。可靠计算方法的缺失进一步导致，对难以原位测量的真实发动机内部热环境，目前仍缺乏充分的分析与认识。
+\end{enumerate}
+
+\section{本文研究内容}\label{sec:intro-outline}
+
+本文面向固体发动机两相流跨尺度传热计算方法与热环境分析，采用实验测量、理论建模与数值模拟相结合的方法，对颗粒碰撞输运、各向异性辐射和颗粒--壁面有限接触传热开展研究，建立连接单颗粒微观接触传热与颗粒群宏观输运的两相流跨尺度传热计算方法。通过颗粒集中碰撞增强热环境实验验证所提出的数值方法，在此基础上进一步对发动机两相流热环境的分布特征与影响规律进行了分析。
+
+本文的主要研究内容如下：
+
+\chapref{chap:thermal_measurement}开展基于石墨量热仪的颗粒碰撞增强热流测量与分析。针对变热物性传热反演缺乏稳定性量化与先验误差指导的问题，设计石墨量热仪，考虑石墨温度相关热物性引起的非线性导热，采用物理约束学习开展边界热流反演，并量化条件数指标。建立测温误差与热物性误差的先验传播模型，为测点布置、热电偶精度和材料选型提供依据，并通过含噪数值算例及石英灯多级辐射加热实验验证反演精度和误差界。针对颗粒集中撞壁区瞬态热环境数据不足的问题，基于上述石墨量热仪与反演方法，设计含铝推进剂颗粒碰撞增强热环境测量实验装置，通过流动分析与数值模拟确定颗粒撞壁工况，并结合燃烧室压强、石墨内部温度和侧壁辐射热流的同步测量，获得发动机工作状态、颗粒集中撞壁区的壁面温度、总热流和辐射热流分量，分析热载荷的时间演变，为后续颗粒传热模型的验证提供实验依据。
+
+\chapref{chap:conservative_wall}开展考虑颗粒碰撞的两相流输运建模与 GPU 并行计算方法研究。针对颗粒碰撞描述与工程尺度计算效率之间的矛盾，采用统一气体动理学颗粒方法描述颗粒碰撞，建立 GPU--Riemann--UGKP 两相流输运框架。针对颗粒输运中单元归属与计算负载不断变化、GPU 原生调度难以高效并行的问题，提出单元--颗粒压缩稀疏张量（Cell--Particle Compressed Sparse Tensor, CP-CST）统一调度颗粒与单元的数据交互，实现百万至千万颗粒规模下的高效并行计算；针对局部颗粒聚集造成 GPU 线程块空闲等待的“长尾效应”，提出稠密粒子单元自适应分块并行算法，实现颗粒高度非均匀分布下的动态负载均衡。通过标准算例检验了输运框架的物理一致性，并以近均匀和高度非均匀颗粒分布算例评价了调度方法的加速效果，为后续颗粒辐射与有限接触传热计算提供输运和并行计算基础。
+
+\chapref{chap:anisotropic_radiation}开展固体发动机内部颗粒各向异性辐射输运研究。针对各向同性散射简化对壁面辐射热流预测的影响，基于 Mie 理论建立颗粒辐射物性模型，采用离散坐标法求解各向异性辐射输运，通过缩比发动机辐射热流实验验证计算结果。在此基础上，研究光学厚度、颗粒空间分布和发动机结构对各向同性近似偏差的影响，评估 Henyey--Greenstein 相函数近似在壁面辐射热流预测中的适用性。针对强前向散射条件下的辐射输运计算效率问题，分析物理信息神经网络的角向谱偏置，引入傅里叶特征编码，构建傅里叶特征物理信息神经网络（Fourier Feature Physics-Informed Neural Networks, FF-PINNs）辐射输运求解方法。通过一维角向振荡和二维前向散射算例验证求解精度，并在缩比发动机非均匀两相流场中与离散坐标法对比，评价辐射热环境的预测精度及计算效率。
+
+\chapref{chap:deposition_heattransfer}开展高温氧化铝颗粒壁面碰撞跨尺度传热模型与验证研究。针对瞬时反弹、沉积删除及集总热容处理难以描述有限时间尺度接触下的颗粒运动、内部非均匀导热与凝固的问题，在宏观尺度拉格朗日颗粒描述下建立耦合铺展与回缩、非均匀导热及凝固钉扎的颗粒--壁面有限接触传热模型，实现宏观颗粒群输运中单颗粒接触运动与传热的显式解析。针对现有模型难以准确描述低 Weber 数颗粒撞壁铺展与回缩的问题，分别引入界面自由能修正与轴向毛细惯性修正，建立适用于全 Weber 数条件的最大铺展模型和连续的铺展--回缩接触历程。通过高温氧化铝单液滴热壁和冷壁撞击实验，验证模型对铺展、回缩及凝固钉扎的预测能力，为颗粒群跨尺度传热计算提供单颗粒模型基础。
+
+\chapref{chap:cht-validation}开展固体发动机热环境计算与分析。针对颗粒有限接触与宏观热环境之间跨尺度联系不足的问题，将单颗粒有限接触传热与颗粒群输运相连接，考虑接触遮挡、颗粒透镜传热及沉积与脱附\cite{ref177}，并耦合辐射与流固共轭传热，建立两相流颗粒群跨尺度传热计算方法。通过 MSS--7 石墨喷管实验和\chapref{chap:thermal_measurement}颗粒碰撞增强换热实验，分别验证纯气相共轭传热与两相流跨尺度传热的计算精度，评估 Bartz 经验公式的预测误差，并揭示颗粒碰撞、沉积与脱附对壁面热流的影响机制。进一步，针对真实发动机内部热环境难以原位测量、认识分析不足的问题，基于经过验证的两相流跨尺度传热计算方法，开展 MSS--7 喷管两相流热环境计算，获得颗粒沉积、燃烧室压强和颗粒浓度对喷管壁面热流及其分量的影响规律，为喷管热环境预估和热防护设计提供参考。
+
+\chapref{chap:conclusion}为总结与展望。总结全文主要研究内容与结论，凝练本文的主要创新点，并对后续工作进行展望。
+
+全文的研究逻辑框架见图~\ref{fig:ch1-research-framework}。
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=\textwidth,keepaspectratio]{content/figures/chapter1/ch1-research-framework.pdf}
+	\caption{本文研究内容及其逻辑框架}
+	\label{fig:ch1-research-framework}
+\end{figure}
+
+所提出的两相流输运框架和传热学拓展已基于GPL-3.0 license公开，所有源码发布于\url{https://github.com/zyy212121/ugkp-thermal}。为增强研究数据的可复现性和可传播性，本文全文的数据线图均以可交互形式呈现，鼠标悬停即可查看数据点，建议使用桌面版 Adobe Acrobat Reader 24.002.20759 （2024年5月后更新）或更新版本查看。
