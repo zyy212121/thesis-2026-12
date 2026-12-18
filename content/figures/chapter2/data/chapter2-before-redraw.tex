@@ -1,0 +1,884 @@
+\chapter{基于石墨量热仪和含铝推进剂的颗粒碰撞增强热流测量与分析}\label{chap:thermal_measurement}
+
+\section{引言}
+
+含铝固体发动机工作时，高温燃气携带氧化铝颗粒流经收敛段、后封头及局部转弯结构。惯性较大的颗粒偏离气相流线并集中撞击壁面，使这些区域同时承受燃气对流、颗粒辐射和颗粒撞壁换热。该类局部热载荷直接影响绝热层选材、结构安全裕度及产品可靠性，但现有发动机实验数据难以给出颗粒集中撞壁条件下的瞬态壁面温度和热流，相关数值模型的发展和绝热结构的设计缺少可用于标定、检验与预估的边界数据。
+
+现有固体发动机热流测量主要采用大型水冷量热装置、直接暴露式热流计或内埋测温元件。大型水冷量热装置适于稳态热负荷评估，其对快速变化热载荷的响应受结构蓄热和冷却回路制约；直接暴露式探头进入高温含颗粒边界层后，探头水冷表面与颗粒沉积会改变局部流动和换热状态，引入热扰动误差\cite{ref189}；内埋测温元件可减弱测量结构对近壁流场的扰动，但导热扩散会衰减瞬态边界热流中的高频信息，现有方案通常缺乏可靠的误差分析与误差界预估手段。
+
+
+本章采用无主动冷却的高强石墨量热仪测量颗粒集中撞壁区的内部温度响应，基于石墨温变热物性建立神经网络参数化的偏微分方程约束逆向导热计算方法，由内部温度计算壁面温度和总热流。通过 Jacobian 矩阵分析建立测温误差与热物性误差向边界热流的传播模型，给出测量方案的理论误差范围，并通过数值算例和石英灯多级辐射加热实验验证热流反演精度。
+
+
+依据设计的石墨量热仪开展基于含铝推进剂的两相流颗粒碰撞增强热流测量，实验平台由两相流发生模块、收缩燃烧室模块、$45^{\circ}$ 转弯测试段和喷管模块组成。针对实验结构自身的流动与颗粒运动过程，预估气相速度、颗粒速度、颗粒 Stokes 数和纯气相对流热流水平，并进行仿真校核；实验过程中同步记录燃烧室压强、石墨内部温度和基于Gardon辐射热流计的测试段侧壁辐射热流，并进一步通过反演获得了颗粒集中撞壁位置的壁面温度与总热流。
+
+\section{石墨量热仪的测量原理}\label{sec:ch2-graphite-calorimeter-principle}
+
+在壁面热流测量中，嵌入式传感器与周围壁面之间的温度差会破坏待测位置原有的连续温度边界。上游已经发展的热边界层到达传感器前缘后受到壁面温度突变的影响，随后沿测量面重新发展；该扰动由流动携带至整个测量区域并继续向下游传播，使测量面上的近壁温度梯度和局部换热系数同时偏离原连续壁面的状态。局部对流可写为
+\begin{equation}
+	q_{\mathrm{c}}=h\left(T_{\mathrm{r}}-T_{\mathrm{w}}\right)
+	\label{eq:ch2-convective-heat-flux}
+\end{equation}
+式中，$T_{\mathrm{r}}$ 为恢复温度，$T_{\mathrm{w}}$ 为壁面温度，$h$ 为局部换热系数。传感器表面降温不仅增大 $T_{\mathrm{r}}-T_{\mathrm{w}}$，还通过上游来流与测量面之间的对流耦合改变热边界层结构，使 $h$ 成为随位置和时间变化的扰动量。这种误差结构主要取决于表面温差、传感器尺寸、测量时间、材料热扩散特性及来流边界层状态\cite{ref189}，高度非线性特性使得其难以通过解析手段标定或修正。
+
+这种由传感器引起的边界层重构及局部换热状态变化，使传感器实测热流与未安装传感器时原壁面热流产生偏差，这种偏差被称为热扰动误差。图~\ref{fig:ch2-thermal-disturbance}(a) 展示了热扰动误差的典型流场结构和传热特性：流动进入低温测量面后，等温线在前缘附近向壁面集中并明显弯折，热边界层沿测量面重新发展；流出测量面后，等温线再次调整并逐渐恢复。与温度场变化对应，图~\ref{fig:ch2-thermal-disturbance}(b) 中测量面前缘的局部换热系数急剧升高，在后缘处再次发生突变。图~\ref{fig:ch2-thermal-disturbance}(c) 表明，测量面热流在计算时段内持续偏离原连续壁面热流。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=13.5cm,height=10.2cm,keepaspectratio]{content/figures/chapter2/2-2-thermal-disturbance.pdf}
+	\caption{低温量热仪改变局部热边界条件的数值结果：（a）温度等值线\cite{ref189}；（b）局部换热系数；（c）量热仪与原连续壁面的瞬态热流对比}
+	\label{fig:ch2-thermal-disturbance}
+\end{figure}
+\FloatBarrier
+
+石墨量热仪采用无主动冷却的整体石墨块，受热表面在热载荷作用下自然升温。与持续受到水冷影响，并要求内部温度分布零维的低温表面小尺寸 Gardon 热流计相比，石墨表面与周围高温壁面的温差较小，传感器前缘的热边界层重建程度和局部换热系数突增幅度相应减弱；而内部的温度梯度设计允许其采用较大的结构尺寸，从而给热边界层恢复留下足够的空间。这种设计能够抑制强制低温表面引起的热扰动，因此适合在气动条件下进行热环境测量。
+
+
+石墨量热仪的主要结构材料选用高强石墨，该材料具有较高的热稳定性和导热能力，能够承受短时高热流并形成可测量的内部温度梯度。本文采用的石墨块受热面尺寸为 $40\times20~\mathrm{mm^2}$，内埋五支 K 型热电偶丝，沿受热面法向布置，测点距表面依次为 $5$、$10$、$15$、$20$ 和 $25~\mathrm{mm}$，分别记为 TC1--TC5，结构如图~\ref{fig:ch2-calorimeter}所示。热电偶丝直径为 $0.2~\mathrm{mm}$，测温范围为 $223$--$1873~\mathrm{K}$。产品标称条件下，热电偶测量随机误差为 $\pm1.5~\mathrm{K}$（$T\leq300~\mathrm{K}$）和读数的 $\pm0.25\%$（$T>300~\mathrm{K}$）；数据采集系统在本实验温区内的随机误差为 $\pm1.8~\mathrm{K}$。五路温度信号同步接入多通道数据采集系统，原始温度记录间隔为 $2~\mathrm{ms}$，对应采样频率为 $500~\mathrm{Hz}$。在 $300$--$1000~\mathrm{K}$ 测量区间内，热电偶与数据采集系统引入的综合随机误差按不利方向叠加不超过 $4.3~\mathrm{K}$。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=9cm,height=7cm,keepaspectratio]{content/figures/chapter2/2-2-graphite-calorimeter.pdf}
+	\caption{石墨量热仪结构及内部测温点布置}
+	\label{fig:ch2-calorimeter}
+\end{figure}
+
+石墨量热仪直接给出的观测量为五个内部位置的温度历程
+\begin{equation}
+	T_i(t)=T(x_i,t),\qquad x_i=5,10,15,20,25~\mathrm{mm}
+	\label{eq:ch2-calorimeter-observation}
+\end{equation}
+外部热载荷进入石墨后沿壁面法向扩散，不同深度的温度响应表现出不同程度的时间延迟和幅值衰减。靠近受热面的测点对快速热流变化更敏感，较深测点记录热量向内部传播后的响应，多个测点共同约束温度场在空间和时间上的演化，而壁面温度 $T_{\mathrm{w}}(t)=T(0,t)$ 与壁面热流 $q_{\mathrm{w}}(t)=-k(T)\partial T/\partial x|_{x=0}$ 需要结合内部温度观测和导热方程进行计算。在这个过程中，测温误差会在由内部温度向表面边界回推时被放大，测点深度、时间分辨率和数值方法共同影响结果的稳定性。
+\FloatBarrier
+
+\section{热流求解方法}\label{sec:ch2-heat-flux-solution}
+
+石墨量热仪直接记录量热体内部不同深度处的温度历程，受热表面的温度和热流仍需通过内部导热响应求解。该问题的已知量包括石墨密度、温变热导率、温变比热容、初始温度和热电偶温度，待求量为受热表面热流及其对应的表面温度。本节采用神经网络参数化的偏微分方程约束逆向导热方法，将随时间变化的边界热流表示为连续函数，并以导热方程和内部测温结果共同约束其求解。
+
+\subsection{物理模型}\label{subsec:ch2-heat-flux-physical-model}
+
+五个热电偶沿受热面法向布置在石墨块中心区域。测点与侧边界之间留有距离，石墨块周向设置气隙隔热结构，在实验对应的短时加热过程中，中心测线附近的热量主要沿壁面法向传递。取受热面法向坐标为 \(x\)，受热表面位于 \(x=0\)，量热体背面位于 \(x=L\)，采用一维非稳态导热模型描述石墨内部温度响应
+\begin{equation}
+	\rho c_p(T)\frac{\partial T}{\partial t}
+	=
+	\frac{\partial}{\partial x}
+	\left[k(T)\frac{\partial T}{\partial x}\right]
+	\qquad 0<x<L
+	\label{eq:ch2-ihtp-governing}
+\end{equation}
+式中，\(T(x,t)\) 为石墨内部温度，\(k(T)\)、\(c_p(T)\) 和 \(\rho\) 分别为已知的温变热导率、温变比热容和密度。石墨密度取 \(\rho=2055.7~\mathrm{kg/m^3}\)，比热容采用适用于石墨材料的 Burchall 关系，热导率采用 Martin 对量热仪石墨实测数据的回归式\cite{ref176,ref189}
+\begin{equation}
+	\begin{aligned}
+		c_p(T)&=651\ln T-2877\\
+		k(T)&=1.15\times10^2\exp\!\left(-4.76\times10^{-3}T\right)
+		\\
+		&\quad+9.02\times10^1\exp\!\left(-8.28\times10^{-8}T\right)
+		-3.34\times10^{-2}T
+	\end{aligned}
+	\label{eq:ch2-graphite-properties}
+\end{equation}
+其中，\(c_p\) 和 \(k\) 的单位分别为 \(\mathrm{J/(kg\,K)}\) 和 \(\mathrm{W/(m\,K)}\)，\(T\) 的单位为 \(\mathrm{K}\)。初始条件为
+\begin{equation}
+	T(x,0)=T_0(x)
+	\label{eq:ch2-ihtp-initial}
+\end{equation}
+两侧边界采用向量热体内部输入为正的符号约定
+\begin{equation}
+	-k(T)\left.\frac{\partial T}{\partial x}\right|_{x=0}=q_0(t)
+	\qquad
+	k(T)\left.\frac{\partial T}{\partial x}\right|_{x=L}=q_L(t)
+	\label{eq:ch2-ihtp-boundary}
+\end{equation}
+单侧受热的石墨量热仪中，\(q_0(t)\) 为待求表面热流。位于 \(x_i\) 处的热电偶观测值表示为
+\begin{equation}
+	y_{i,n}=T(x_i,t_n)+\varepsilon_{i,n}
+	\label{eq:ch2-ihtp-observation}
+\end{equation}
+式中，\(y_{i,n}\) 为第 \(i\) 个测点在 \(t_n\) 时刻的温度，\(\varepsilon_{i,n}\) 包含热电偶测量误差和数据采集噪声。边界热流经过石墨导热扩散后，其高频变化在内部测点处发生衰减并产生时间延迟，内部温度到边界热流的逆向求解相对正向导热求解具有病态性。
+
+\subsection{数值方法}\label{subsec:ch2-heat-flux-numerical-method}
+
+空间域沿壁面法向划分为 \(N_x\) 个控制体，时间域划分为 \(N_t\) 个时间步。导热项采用控制体界面热流守恒离散，时间项采用全隐式格式。内部节点在第 \(n\) 个时间步满足
+\begin{equation}
+	\rho c_p(T_i^n)\frac{T_i^n-T_i^{n-1}}{\Delta t}
+	=
+	\frac{1}{\Delta x_i}
+	\left[
+	k_{i+1/2}^n\frac{T_{i+1}^n-T_i^n}{\Delta x_{i+1/2}}
+	-
+	k_{i-1/2}^n\frac{T_i^n-T_{i-1}^n}{\Delta x_{i-1/2}}
+	\right]
+	\label{eq:ch2-ihtp-discrete}
+\end{equation}
+界面热导率 \(k_{i+1/2}^n\) 由相邻节点热导率的调和平均计算。温变热物性使离散方程保持非线性，每个时间步采用 Newton 迭代更新温度，直至方程残差和节点温度增量同时满足收敛条件。给定边界热流后，该离散模型输出完整温度场以及各热电偶位置的计算温度。
+
+为减少逐时间步独立反演带来的高频振荡，将边界热流表示为以时间为输入的全连接神经网络
+\begin{equation}
+	\widehat{q}(t)=q_{\mathrm{ref}}\mathcal{N}(\widehat{t};\boldsymbol{\theta})
+	\label{eq:ch2-ihtp-nn-parameterization}
+\end{equation}
+式中，\(\widehat{t}\) 为归一化时间，\(q_{\mathrm{ref}}\) 为热流尺度，\(\boldsymbol{\theta}\) 为网络参数。单侧受热问题采用一个输出节点表示 \(q_0(t)\)；双侧受热问题采用两个输出节点分别表示 \(q_0(t)\) 和 \(q_L(t)\)（背面热流）。由式~\eqref{eq:ch2-ihtp-discrete}的数值离散方程计算试探温度。网络参数由测点处的试探温度误差确定
+\begin{equation}
+	\min_{\boldsymbol{\theta}}J(\boldsymbol{\theta})
+	=
+	\frac{1}{N_{\mathrm{obs}}}
+	\sum_{i,n}w_i
+	\left[T_{\boldsymbol{\theta}}(x_i,t_n)-y_{i,n}\right]^2
+	\label{eq:ch2-ihtp-objective}
+\end{equation}
+式中，\(N_{\mathrm{obs}}\) 为温度观测总数，\(w_i\) 为测点权重。每轮迭代先由网络给出时间网格上的边界热流，再求解离散导热方程并提取测点温度，随后依据目标函数更新 \(\boldsymbol{\theta}\)。温度误差、目标函数变化量和边界热流变化量均低于给定阈值后停止迭代。收敛后的 \(\widehat{q}(t)\) 作为反演热流，表面温度可由状态解的边界节点 \(T(0,t)\) 直接提取。
+
+式\eqref{eq:ch2-ihtp-objective}将物理模型约束直接嵌入神经网络训练过程中，相对正则化方法具有低病态特征。将空间和时间离散后的温度记为状态向量 \(\boldsymbol{u}\)，边界热流记为 \(\boldsymbol{q}\)，离散导热方程写为
+\begin{equation}
+	\boldsymbol{F}(\boldsymbol{u},\boldsymbol{q})=\boldsymbol{0}
+	\label{eq:ch2-ihtp-strong-constraint}
+\end{equation}
+正则化方法将 PDE 残差作为罚函数，温度观测误差和离散导热方程残差被共同写入最小二乘目标
+\begin{equation}
+	J_{\mathrm{p}}(\boldsymbol{u},\boldsymbol{q})
+	=
+	\frac{1}{2}\left\|\boldsymbol{C}\boldsymbol{u}-\boldsymbol{y}\right\|_2^2
+	+
+	\frac{\lambda}{2}\left\|\boldsymbol{F}(\boldsymbol{u},\boldsymbol{q})\right\|_2^2
+	\label{eq:ch2-ihtp-penalty-form}
+\end{equation}
+式中，\(\boldsymbol{C}\) 为测点温度提取算子，\(\lambda\) 为 PDE 残差权重。在当前迭代点附近，离散导热方程对状态温度和边界热流的 Jacobian 分别记为
+\begin{equation}
+	\boldsymbol{A}=\frac{\partial\boldsymbol{F}}{\partial\boldsymbol{u}}
+	\qquad
+	\boldsymbol{B}=\frac{\partial\boldsymbol{F}}{\partial\boldsymbol{q}}
+	\label{eq:ch2-ihtp-residual-jacobian}
+\end{equation}
+罚函数的线性化最小二乘矩阵为
+\begin{equation}
+	\boldsymbol{G}
+	=
+	\begin{bmatrix}
+		\boldsymbol{C} & \boldsymbol{0}\\
+		\sqrt{\lambda}\boldsymbol{A} & \sqrt{\lambda}\boldsymbol{B}
+	\end{bmatrix}
+	\label{eq:ch2-ihtp-augmented-matrix}
+\end{equation}
+采用法方程求解增量时，系数矩阵为 \(\boldsymbol{G}^{\mathsf T}\boldsymbol{G}\)，其二范数条件数满足
+\begin{equation}
+	\kappa_2\!\left(\boldsymbol{G}^{\mathsf T}\boldsymbol{G}\right)
+	=
+	\kappa_2^2(\boldsymbol{G})
+	\label{eq:ch2-ihtp-penalty-condition}
+\end{equation}
+导热离散算子的较小奇异值在法方程中被再次平方，数值误差和观测扰动对求解结果的影响相应增强。
+
+而本文的方法中，给定网络参数 \(\boldsymbol{\theta}\) 及相应边界热流 \(\boldsymbol{q}(\boldsymbol{\theta})\) 后，直接求解式~\eqref{eq:ch2-ihtp-strong-constraint}。非线性状态迭代中的温度增量满足
+\begin{equation}
+	\boldsymbol{A}\,\delta\boldsymbol{u}
+	=
+	-\boldsymbol{F}(\boldsymbol{u},\boldsymbol{q})
+	\label{eq:ch2-ihtp-strong-state-update}
+\end{equation}
+该线性系统的条件数为 \(\kappa_2(\boldsymbol{A})\)，求解过程中不形成 \(\boldsymbol{A}^{\mathsf T}\boldsymbol{A}\)。相对于通过法方程处理 PDE 残差的罚函数路径，强约束路径将导热状态求解中的主导条件数量级由 \(\kappa_2^2(\boldsymbol{A})\) 降为 \(\kappa_2(\boldsymbol{A})\)，避免离散导热算子病态性的二次放大，使得扩散算子在由测点温度向表面热流的反向传播过程中，测点的温度误差传播受到抑制。
+
+\subsection{数值验证}\label{subsec:ch2-heat-flux-numerical-validation}
+
+采用文献\cite{ref014}中的经典石墨逆向导热算例检验温度输入到边界热流输出的求解精度。石墨长度为 \(3.8~\mathrm{cm}\)，上表面施加峰值为 \(10~\mathrm{MW/m^2}\) 的三角波热流，下表面施加峰值绝对值为 \(5~\mathrm{MW/m^2}\) 的方波热流，测温位置距上表面分别为 \(2\)、\(4\) 和 \(35~\mathrm{mm}\)。计算中使用已知石墨热物性进行正向导热计算，在三个测点温度上叠加 \(\pm5~\mathrm{K}\) 随机扰动，并以含噪温度作为逆向求解输入。
+
+\begin{figure}[H]
+	\centering
+	\captionsetup[subfigure]{justification=centering}
+	\begin{subfigure}[b]{0.49\textwidth}
+		\centering
+		\includegraphics[width=\linewidth,keepaspectratio]{content/figures/chapter2/2-3a-tc12-inset.pdf}
+		\caption{含噪温度输入}
+		\label{fig:ch2-new-method-validation-a}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.49\textwidth}
+		\centering
+		\includegraphics[width=\linewidth,keepaspectratio]{content/figures/chapter2/2-3b.pdf}
+		\caption{双侧边界热流反演结果}
+		\label{fig:ch2-new-method-validation-b}
+	\end{subfigure}
+	\caption{含噪温度条件下的双侧边界热流数值验证}
+	\label{fig:ch2-new-method-validation}
+\end{figure}
+\FloatBarrier
+
+含噪温度输入如图~\ref{fig:ch2-new-method-validation}(a) 所示，注意TC1 与 TC2 在约 \(2.0\)--\(2.5~\mathrm{s}\) 内处于相近温度区间，主图尺度下两条曲线局部重合。内嵌放大图保留了该时段的温差，可辨认两组独立的温度输入。图~\ref{fig:ch2-new-method-validation}(b) 表明，反演结果能够恢复上表面三角波和下表面方波的幅值及主要转折时刻。最大相对误差约为 \(4\%\)。
+
+\section{误差分析与实验验证}\label{sec:ch2-error-validation}
+
+\subsection{误差分析}\label{subsec:ch2-theoretical-error}
+
+真实固体发动机的燃烧室燃气温度约\(3500~\mathrm{K}\)，边界层内恢复温度一般不超过\(1000~\mathrm{K}\)，喷管喉部、扩张段等跨声速强对流区一般不超过\(2000~\mathrm{K}\)。面向真实固体推进剂产生的热环境水平，采用预设计的一维石墨块开展灵敏度与信息密度分析，量化评估测点对误差的敏感性以及误差在热流计算中的传播模式。石墨块高度取 \(50~\mathrm{mm}\)，外侧下表面温度取 \(T_{bo}=300~\mathrm{K}\)，内侧上表面温度取 \(T_{bi}=2000~\mathrm{K}\)。密度、比热容和温变热导率按式~\eqref{eq:ch2-graphite-properties}给定，在测点设计过程中均作为已知量。
+
+将神经网络表示的边界热流在当前参数附近线性化为
+\begin{equation}
+	q(t;\boldsymbol{\theta})
+	\approx
+	q(t;\boldsymbol{\theta}_0)
+	+
+	\sum_{l=1}^{N_{\theta}}
+	\frac{\partial q(t;\boldsymbol{\theta}_0)}{\partial\theta_l}\delta\theta_l
+	\label{eq:ch2-error-flux-linearization}
+\end{equation}
+正向导热计算给出温度场 \(T(x,t;\boldsymbol{\theta})\)。观测温度对边界热流参数的 Jacobian 写为
+\begin{equation}
+	\boldsymbol{J}_q
+	=
+	\frac{\partial\boldsymbol{y}}{\partial\boldsymbol{\theta}}
+	=
+	\frac{\partial\boldsymbol{y}}{\partial\boldsymbol{q}}
+	\frac{\partial\boldsymbol{q}}{\partial\boldsymbol{\theta}}
+	\label{eq:ch2-error-flux-jacobian}
+\end{equation}
+第 \(l\) 个参数在 \((x,t)\) 处的局部相对灵敏度及其均方根量级分别定义为
+\begin{equation}
+	S_l(x,t)
+	=
+	\frac{q_{\mathrm{ref}}}{T(x,t)-T_0}
+	\frac{\partial T(x,t)}{\partial\theta_l}
+	\label{eq:ch2-error-local-sensitivity}
+\end{equation}
+\begin{equation}
+	S_{l,\mathrm{rms}}
+	=
+	\left[
+	\frac{1}{N_xN_t}
+	\sum_{i=1}^{N_x}\sum_{n=1}^{N_t}S_l^2(x_i,t_n)
+	\right]^{1/2}
+	\label{eq:ch2-error-rms-sensitivity}
+\end{equation}
+各参数灵敏度按 \(\overline{S}_l=S_l/S_{l,\mathrm{rms}}\) 标准化，综合信息强度定义为
+\begin{equation}
+	H(x,t)=\sum_{l=1}^{N_{\theta}}\overline{S}_l^{2}(x,t)
+	\qquad
+	H_t(x)=\int_0^{t_f}H(x,t)\,\mathrm{d}t
+	\label{eq:ch2-error-information-density}
+\end{equation}
+其中，\(H(x,t)\) 描述边界热流变化在石墨内部形成的时空信息分布，\(H_t(x)\) 描述整个测量时段内沿深度方向累积的信息量。
+
+\begin{figure}[H]
+	\centering
+	\captionsetup[subfigure]{justification=centering}
+	\begin{subfigure}[b]{0.49\textwidth}
+		\centering
+		\includegraphics[width=7.5cm,height=5.00cm,keepaspectratio]{content/figures/chapter2/2-pa.pdf}
+		\caption{时空信息密度 \(H(x,t)\)}
+		\label{fig:ch2-information-density-a}
+	\end{subfigure}\hfill
+	\begin{subfigure}[b]{0.49\textwidth}
+		\centering
+		\includegraphics[width=6.67cm,height=5.00cm,keepaspectratio]{content/figures/chapter2/2-pb.pdf}
+		\caption{时间压缩信息密度 \(H_t(x)\)}
+		\label{fig:ch2-information-density-b}
+	\end{subfigure}
+	\caption{预设工况下的综合信息强度分布}
+	\label{fig:ch2-information-density}
+\end{figure}
+
+图~\ref{fig:ch2-information-density}中，时间压缩后的高密度数据集中在石墨上半区至中部，峰值位于 \(x=23~\mathrm{mm}\) 附近；时空信息密度表明，载荷施加初期的受热面附近具有较高信息强度。TC1--TC5 设置在距受热面 \(5\)、\(10\)、\(15\)、\(20\) 和 \(25~\mathrm{mm}\) 处，使近表面测点记录初期热流跃迁，较深测点记录温度波向内部传播的延迟和衰减。五个测点覆盖主要高信息区域，并通过不同深度的响应差异减弱观测数据之间的相关性；从信息密度分析来看，TC1--TC5 位置设计是合理的。
+
+五测点观测向量写为
+\begin{equation}
+	\boldsymbol{y}(\boldsymbol{\theta})
+	=
+	\left[
+	T(5,t_1),\ldots,T(5,t_N),T(10,t_1),\ldots,T(25,t_N)
+	\right]^{\mathsf T}
+	\label{eq:ch2-error-observation-vector}
+\end{equation}
+设观测误差为 \(\boldsymbol{\varepsilon}\)，且各温度数据满足 \(|\varepsilon_j|\leq d_u\)，取 \(d_u=5~\mathrm{K}\)。在收敛解附近，测温误差与边界热流参数偏差的关系为
+\begin{equation}
+	\delta\boldsymbol{\theta}
+	\approx
+	\boldsymbol{J}_q^{+}\boldsymbol{\varepsilon}
+	\label{eq:ch2-error-pseudoinverse}
+\end{equation}
+式中，\(\boldsymbol{J}_q^{+}\) 为 \(\boldsymbol{J}_q\) 的 Moore--Penrose 伪逆。边界热流在离散时刻的参数 Jacobian 记为 \(\boldsymbol{B}_{\theta}=\partial\boldsymbol{q}/\partial\boldsymbol{\theta}\)，测温误差引起的热流误差满足
+\begin{equation}
+	\delta\boldsymbol{q}
+	\approx
+	\boldsymbol{B}_{\theta}\boldsymbol{J}_q^{+}\boldsymbol{\varepsilon}
+	\label{eq:ch2-error-heat-flux-map}
+\end{equation}
+\begin{equation}
+	|\delta q_n|
+	\leq
+	d_u\sum_j
+	\left|
+	\left(\boldsymbol{B}_{\theta}\boldsymbol{J}_q^{+}\right)_{nj}
+	\right|
+	\label{eq:ch2-error-heat-flux-bound}
+\end{equation}
+
+依据K型热电偶和数据采集系统确定的绝对误差 \(d_u=5~\mathrm{K}\)。石墨密度为 \(2055.7\pm2.5~\mathrm{kg/m^3}\)，相对不确定度为 \(0.122\%\)；Martin 使用激光闪射仪测量的石墨热导率的准确度和重复性指标分别为 \(5\%\) 和 \(3\%\)，比热关系在其分析中作为准确量处理\cite{ref189}。以测量准确度和重复性指标的平方和作为热导率输入相对不确定度：
+\begin{equation}
+	u_k=\sqrt{(5\%)^2+(3\%)^2}=5.83\%
+	\label{eq:ch2-error-conductivity-mean}
+\end{equation}
+分别采用 \((1+u_k)k(T)\)、\((1-u_k)k(T)\)、\((1+u_\rho)\rho\) 和 \((1-u_\rho)\rho\) 重复求解一维导热问题。热导率和密度输入误差传播到边界热流后的相对分量定义为
+\begin{equation}
+	\begin{aligned}
+		u_{q,k}(t_n)&=\frac{\left|q_n^{k+}-q_n^{k-}\right|}{2q_n}\\
+		u_{q,\rho}(t_n)&=\frac{\left|q_n^{\rho+}-q_n^{\rho-}\right|}{2q_n}
+	\end{aligned}
+	\label{eq:ch2-error-property-components}
+\end{equation}
+测温、热导率和密度不确定度作为相互独立的输入分量，边界热流综合相对不确定度写为
+\begin{equation}
+	u_q(t_n)=
+	\sqrt{u_{q,T}^2(t_n)+u_{q,k}^2(t_n)+u_{q,\rho}^2(t_n)}
+	\label{eq:ch2-error-combined}
+\end{equation}
+式中，\(u_{q,T}\)、\(u_{q,k}\) 和 \(u_{q,\rho}\) 分别为测温、热导率和密度误差传播到边界热流后的相对不确定度。重新计算所得典型时刻热流综合误差见表~\ref{tab:ch2-heat-flux-error-bound}，平均相对误差为 \(4.17\%\)，最大为 \(4.77\%\)。
+
+\begin{table}[H]
+	\centering
+	\caption{测温误差与热物性误差引起的边界热流综合误差估计}
+	\label{tab:ch2-heat-flux-error-bound}
+	\renewcommand{\arraystretch}{1.22}
+	\setlength{\tabcolsep}{4pt}
+	\begin{tabularx}{\textwidth}{
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+		}
+		\toprule
+		\(t/\mathrm{s}\) & \(q/(\mathrm{MW/m^2})\) & \(u_{q,T}\) & \(u_{q,k}\) & \(u_{q,\rho}\) & \(u_q\) \\
+		\midrule
+		0.1  & 14.81 & 2.91\% & 2.77\% & 0.06\% & 4.02\% \\
+		0.5  & 8.74  & 2.59\% & 2.86\% & 0.06\% & 3.86\% \\
+		1.0  & 6.47  & 2.63\% & 2.89\% & 0.06\% & 3.90\% \\
+		2.0  & 4.69  & 2.83\% & 2.90\% & 0.06\% & 4.05\% \\
+		5.0  & 3.02  & 3.31\% & 2.91\% & 0.06\% & 4.41\% \\
+		10.0 & 2.27  & 3.75\% & 2.95\% & 0.06\% & 4.77\% \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+表~\ref{tab:ch2-heat-flux-error-bound}所得平均误差为 \(4.17\%\)、最大误差为 \(4.77\%\)。第~\ref{subsec:ch2-heat-flux-numerical-validation}节数值实验中的最大热流误差为4\%，与理论分析吻合。
+
+
+\subsection{石英灯高温辐射加热试验验证}\label{subsec:ch2-graphite-validation-results}
+
+为了验证石墨量热仪的真实传感器和热物性误差传播规律，基于石英灯高温辐射加热平台开展石墨量热仪热流反演误差验证；热流信号通过相同实验加载下的表面涂黑的 Gardon 热流计标定。实验过程如图~\ref{fig:ch2-new-quartz-platform}所示。石墨内部五个热电偶的位置与图~\ref{fig:ch2-calorimeter}一致。试样外围包覆厚度超过 $20~\mathrm{mm}$ 的保温层，以减弱侧向散热和横向温差。实验形成三级辐射热流平台，标定值分别为 12.26、52.73 和 109.93~$\mathrm{kW/m^2}$，并以实际标定平台热流评价反演误差。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=13.5cm,height=9.00cm,keepaspectratio]{content/figures/chapter2/2-4.pdf}
+	\caption{石英灯辐射加热平台}
+	\label{fig:ch2-new-quartz-platform}
+\end{figure}
+
+真实石墨量热仪的密度、温变比热容和温变热导率仍采用式~\eqref{eq:ch2-graphite-properties}，内部温度场由式~\eqref{eq:ch2-ihtp-governing}描述，数值离散与神经网络边界热流参数化分别采用式~\eqref{eq:ch2-ihtp-discrete}和式~\eqref{eq:ch2-ihtp-nn-parameterization}。计算将受热表面定义为 $x=0$，TC5 所在的 $x_5=25~\mathrm{mm}$ 位置作为深部温度边界，TC1--TC4 作为约束未知壁面热流的内部温度观测。
+
+
+\begin{equation}
+	-k(T)\left.\frac{\partial T}{\partial x}\right|_{x=0}=q_{\mathrm w}(t;\boldsymbol{\theta}),\qquad T(x_5,t)=T_{\mathrm{TC5}}(t)
+	\label{eq:ch2-exp-specific-boundary}
+\end{equation}
+
+其中，$q_{\mathrm w}(t;\boldsymbol{\theta})$ 为待反演的壁面总热流。目标函数定义为
+
+
+\begin{equation}
+	J_{\mathrm{exp}}(\boldsymbol{\theta})=\frac{1}{4N_t}\sum_{i=1}^{4}\sum_{n=1}^{N_t}
+	w_i\left[T_{\boldsymbol{\theta}}(x_i,t_n)-T_{\mathrm{TC}i}(t_n)\right]^2
+	\label{eq:ch2-exp-specific-objective}
+\end{equation}
+
+每轮迭代根据当前神经网络参数 \(\boldsymbol{\theta}\)，由式~\eqref{eq:ch2-ihtp-nn-parameterization}计算离散时间网格上的壁面热流时序 \(q_{\mathrm w}(t;\boldsymbol{\theta})\)。式~\eqref{eq:ch2-ihtp-governing}在式~\eqref{eq:ch2-exp-specific-boundary}给定的边界条件下采用式~\eqref{eq:ch2-ihtp-discrete}进行全隐式离散。温变热导率 \(k(T)\) 和比热容 \(c_p(T)\) 使各时间步形成非线性代数方程组，采用 Newton 迭代求解温度场。正向导热求解在 Newton 迭代收敛后作为隐式状态算子嵌入自动微分框架，其反向传播由收敛离散方程构造的伴随梯度算子完成，从而形成由网络参数 \(\boldsymbol{\theta}\)、边界热流和状态温度到式~\eqref{eq:ch2-exp-specific-objective}所定义损失函数的计算图。损失函数对 \(\boldsymbol{\theta}\) 的梯度按照链式法则沿该计算图反向传播，其中包含边界热流对网络参数的导数以及温度场对边界热流变化的响应。所得梯度用于更新网络参数，并重新进行正向导热求解。迭代收敛后，神经网络输出壁面总热流 \(q_{\mathrm w}(t)\)，壁面温度 \(T_{\mathrm w}(t)\) 和内部温度场由对应的正向导热解获得。
+
+壁面热流参数化、正向导热求解、实验温度损失计算及梯度反向传播过程如图~\ref{fig:ch2-exp-inversion-flow}所示。
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.98\textwidth,keepaspectratio]
+	{content/figures/chapter2/liucheng.pdf}
+	\caption{石墨量热仪壁面热流反演的正向计算与梯度反向传播计算图}
+	\label{fig:ch2-exp-inversion-flow}
+\end{figure}
+
+
+对于收敛后的离散导热状态，式~\eqref{eq:ch2-ihtp-strong-constraint}给出的状态方程满足
+\(\boldsymbol{F}(\boldsymbol{T},\boldsymbol{q}) \equiv \boldsymbol{0}\)，其中
+\(\boldsymbol{q}=\boldsymbol{q}(\boldsymbol{\theta})\)。
+对网络参数 \(\boldsymbol{\theta}\) 求导，有
+
+
+\begin{equation}
+	\boldsymbol{A}
+	\frac{\mathrm d\boldsymbol{T}}
+	{\mathrm d\boldsymbol{\theta}}
+	+
+	\boldsymbol{B}
+	\frac{\mathrm d\boldsymbol{q}}
+	{\mathrm d\boldsymbol{\theta}}
+	=
+	\boldsymbol{0},
+	\label{eq:ch2-exp-state-sensitivity}
+\end{equation}
+
+其中，\(\boldsymbol{A}\) 和 \(\boldsymbol{B}\) 分别为式~\eqref{eq:ch2-ihtp-residual-jacobian}定义的状态 Jacobian 和边界热流 Jacobian。直接计算
+\(\mathrm d\boldsymbol{T}/\mathrm d\boldsymbol{\theta}\)
+需要构造状态温度对全部网络参数的灵敏度。引入伴随变量 \(\boldsymbol{\lambda}\)，并求解
+
+
+\begin{equation}
+	\boldsymbol{A}^{\mathsf T}\boldsymbol{\lambda}
+	=
+	\left(
+	\frac{\partial J_{\mathrm{exp}}}
+	{\partial\boldsymbol{T}}
+	\right)^{\mathsf T},
+	\label{eq:ch2-exp-adjoint}
+\end{equation}
+
+将式~\eqref{eq:ch2-exp-state-sensitivity}与式~\eqref{eq:ch2-exp-adjoint}联立，损失函数对边界热流的梯度为
+
+
+\begin{equation}
+	\nabla_{\boldsymbol q}J_{\mathrm{exp}}
+	=
+	-\boldsymbol{B}^{\mathsf T}\boldsymbol{\lambda}.
+	\label{eq:ch2-exp-adjoint-q-gradient}
+\end{equation}
+
+边界热流由神经网络参数化，网络参数梯度进一步写为
+
+
+\begin{equation}
+	\nabla_{\boldsymbol{\theta}}J_{\mathrm{exp}}
+	=
+	\left(
+	\frac{\partial\boldsymbol q}
+	{\partial\boldsymbol{\theta}}
+	\right)^{\mathsf T}
+	\nabla_{\boldsymbol q}J_{\mathrm{exp}}
+	=
+	-
+	\left(
+	\frac{\partial\boldsymbol q}
+	{\partial\boldsymbol{\theta}}
+	\right)^{\mathsf T}
+	\boldsymbol B^{\mathsf T}\boldsymbol{\lambda}.
+	\label{eq:ch2-exp-adjoint-theta-gradient}
+\end{equation}
+
+图~\ref{fig:ch2-exp-inversion-flow}中，由损失函数 \(J_{\mathrm{exp}}\) 指向温度状态的梯度支路对应
+\(\partial J_{\mathrm{exp}}/\partial\boldsymbol{T}\)；该梯度同时作为式~\eqref{eq:ch2-exp-adjoint}的右端项进入伴随求解。正向 Newton 迭代采用状态 Jacobian \(\boldsymbol A\)（正向求解的系数矩阵），反向伴随求解采用其转置 \(\boldsymbol A^{\mathsf T}\)，从而将损失函数对温度状态的梯度传递至隐式导热算子。伴随解 \(\boldsymbol{\lambda}\) 经边界热流 Jacobian \(\boldsymbol B^{\mathsf T}\) 得到
+\(\nabla_{\boldsymbol q}J_{\mathrm{exp}}\)，随后由神经网络内部的自动微分计算图
+\(\partial\boldsymbol q/\partial\boldsymbol{\theta}\)
+连接牛顿隐式迭代算子（正向导热算子）上游梯度，并计算网络参数梯度。
+
+图~\ref{fig:ch2-new-quartz-heatflux}比较了石墨量热仪内部实测温度反演得到的热流与三级标定热流。三级平台稳定区间内的平均绝对相对误差分别为 $19.14\%$、$3.59\%$ 和 $3.55\%$。第一级平台热流水平较低，自然对流和轻微侧向导热等非理想传热分量的相对影响增大，使石墨内部温度响应偏离理想一维导热状态；第二级和第三级平台的平均绝对相对误差均低于第~\ref{subsec:ch2-theoretical-error}节得到的 $4.77\%$ 综合误差上限。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=9cm,height=7.2cm,keepaspectratio]{content/figures/chapter2/2-5.pdf}
+	\caption{石英灯多级辐射加热中的标定热流与反演热流}
+	\label{fig:ch2-new-quartz-heatflux}
+\end{figure}
+
+
+图~\ref{fig:ch2-new-quartz-temperature}给出了 TC1--TC4 的石墨量热仪实测温度与计算重建温度分布。各测点重建温度与实测温度的整体变化趋势一致，平均相对误差不足1\%，证明所建立的反演算法能够精确重建石墨量热仪内部的温度分布。
+
+\begin{figure}[H]
+	\centering
+	\captionsetup[subfigure]{justification=centering}
+	\begin{subfigure}[b]{0.49\textwidth}
+		\centering
+		\includegraphics[width=\linewidth,keepaspectratio]{content/figures/chapter2/2-6bb.pdf}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.49\textwidth}
+		\centering
+		\includegraphics[width=\linewidth,keepaspectratio]{content/figures/chapter2/2-6aa.pdf}
+	\end{subfigure}
+	\caption{石英灯多级辐射加热中的测点温度重建结果}
+	\label{fig:ch2-new-quartz-temperature}
+\end{figure}
+
+
+\FloatBarrier
+
+
+\section{实验平台与工况设计}\label{sec:ch2-platform-design}
+
+\subsection{实验平台与测量组件}\label{subsec:ch2-platform-components}
+
+实验平台的测量目标包括三项：以燃烧室压强表征实验平台工作状态，以石墨内部沿壁面法向布置的温度测点记录固体热响应并反演边界热流，以带蓝宝石窗口的 Gardon 探头直接记录测试段侧壁辐射热流。
+
+实验平台如图~\ref{fig:ch2-motor-setup}所示，主要由两相流发生模块、收缩燃烧室模块、测试段以及喷管模块组成，壳体材料为 45\# 钢。实验开始后，内部起爆药包首先由点火器引燃，继而点燃含铝推进剂药柱试件，在装置内部形成高温高速燃气；喷管喉部达到声速后，燃烧室维持稳定的高压工作状态。
+
+两相流发生模块采用含铝丁羟基三组元推进剂，燃烧后产生大量氧化铝颗粒。收缩燃烧室模块的作用主要是促使两相流在进入测试段的突扩特征截面前完成加速。特征截面收缩段喉部直径设计为 $60~\mathrm{mm}$，颗粒经过特征截面后，流道进行小幅度的尺寸突扩并转换为方形截面，以便在测试段安装测量设备。测试段内，气相沿 $45^{\circ}$ 转弯流道继续向喷管出口运动，颗粒相由于有限惯性响应偏离气相流线，并与测试段外侧壁面发生集中碰撞。喷管模块采用无扩张段结构，使喉部气流达到声速并维持燃烧室高压工作状态。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=13.5cm,height=9.00cm,keepaspectratio]{content/figures/chapter2/2-9.pdf}
+	\caption{实验平台及测试段模块示意图}
+	\label{fig:ch2-motor-setup}
+\end{figure}
+
+在颗粒与壁面的理论碰撞点附近布置石墨量热仪。石墨量热仪表面尺寸约为 \(40\times20~\mathrm{mm^2}\)，相对流向沿横向布置，约占整个流道宽度的 $1/3$。测试段内部预留两个安装槽位，其中本次实验仅在理论撞击点对应的第一安装槽内布置石墨量热仪；另一槽位用于前期摸底实验中对理论撞击点进行对比校核，在正式实验中以惰性材料填充。理论撞击点通过流场拥塞环境设计和数值仿真验证获得，具体见~\ref{subsec:ch2-platform-impact-condition}节。
+
+侧壁布置辐射测量组件。该组件包括冷却系统、热流传感器以及数据采集与处理系统。冷却系统由水管、恒温水箱和水泵组成。热流传感器采用 GBT-25-10K-WF 双探头箔式 Gardon 热流传感器，如图~\ref{fig:ch2-gordan}所示。一个探头接收总热流信号，另一个探头覆盖蓝宝石窗口，以屏蔽对流换热和颗粒接触，仅接收辐射热流信号。传感器量程为 $10~\mathrm{MW/m^2}$，允许的传感器本体温度为 $204\,^{\circ}\mathrm{C}$，在有效水冷条件下可承受最高 $3000\,^{\circ}\mathrm{C}$ 的环境温度。传感器直径为 $25~\mathrm{mm}$，高度为 $25.4~\mathrm{mm}$，感应区域直径为 $5.5~\mathrm{mm}$，响应时间小于 $50~\mathrm{ms}$。热流传感器安装位置见图~\ref{fig:ch2-motor-setup}。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=9cm,height=6.67cm,keepaspectratio]{content/figures/chapter2/gordan.pdf}
+	\caption{双探头箔式 Gardon 热流传感器\cite{ref092}}
+	\label{fig:ch2-gordan}
+\end{figure}
+
+箔式 Gardon 热流传感器的工作原理如图~\ref{fig:ch2-gordanrule}所示。康铜箔安装在铜制散热体内部，并沿箔片周边与散热体连接，形成参考热电偶结点；与散热体材料相同的细丝连接至箔片中心，形成测量结点。箔片吸收热量后沿径向向散热体导热，中心与边缘之间的温差产生与入射热流密度成正比的热电动势
+\begin{equation}
+	E=\frac{R^{2}S_{0}}{4\lambda_{0}d}q=Kq
+	\label{eq:ch2-gardon-principle}
+\end{equation}
+式中，\(R\) 为康铜箔半径，\(S_{0}\) 为康铜--铜热电偶对的热电系数，\(\lambda_{0}\) 为康铜箔的热导率，\(d\) 为康铜箔厚度，\(q\) 为入射热流密度，\(K\) 为传感器灵敏度系数。传感器在出厂前采用功率已知的激光源标定。GBT-25-10K-WF 双探头传感器的总热流探头灵敏度倒数为 \(1/K=910.49~(\mathrm{MW/m^{2}})/\mathrm{mV}\)，辐射热流探头灵敏度倒数为 \(1/K=1037.68~(\mathrm{MW/m^{2}})/\mathrm{mV}\)，标称不确定度小于 \(5\%\)。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.62\textwidth,keepaspectratio]{content/figures/chapter2/gordanrule.pdf}
+	\caption{箔式 Gardon 热流传感器的工作原理}
+	\label{fig:ch2-gordanrule}
+\end{figure}
+
+
+\subsection{实验平台流动与颗粒撞壁工况设计与验证}\label{subsec:ch2-platform-impact-condition}
+
+为确定实验平台内气相输运、颗粒惯性响应及理论撞壁状态，本节针对实验结构自身开展定常准一维工况设计。在表~\ref{tab:comparison-common-parameters}给定的燃烧室总压、燃气总温及代表性氧化铝颗粒参数下，喷管设计喉径取 $D^{*}=0.015~\mathrm{m}$，由拥塞条件确定气相质量流率，并根据实验结构各特征截面的面积计算局部气相状态。颗粒速度由局部气相状态和阻力模型沿运动路径积分获得，颗粒相对于转弯流动的惯性响应采用 Stokes 数表征。主要计算参数见表~\ref{tab:comparison-common-parameters}。
+
+\begin{table}[htbp]
+	\centering
+	\caption{实验平台工况预估采用的主要参数}
+	\label{tab:comparison-common-parameters}
+	\renewcommand{\arraystretch}{1.22}
+	\setlength{\tabcolsep}{7pt}
+	\begin{tabularx}{\textwidth}{
+			>{\raggedright\arraybackslash}X
+			>{\centering\arraybackslash}X
+		}
+		\toprule
+		参数 & 取值 \\
+		\midrule
+		燃烧室总压 $P_0$ & $8.000~\mathrm{MPa}$ \\
+		燃气总温 $T_0$ & $3600~\mathrm{K}$ \\
+		比热比 $\gamma$ & $1.14$ \\
+		气体常数 $R$ & $283~\mathrm{J/(kg\cdot K)}$ \\
+		颗粒直径 $d_p$ & $100~\upmu\mathrm{m}$ \\
+		颗粒密度 $\rho_p$ & $2800~\mathrm{kg/m^3}$ \\
+		气体动力黏度 $\mu_g$ & $1.8\times10^{-5}~\mathrm{Pa\cdot s}$ \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+
+实验平台采用定常、准一维、绝热流动模型估算气相参数。在设计喉径 $D^{*}=0.015~\mathrm{m}$ 下，喉部面积为 $A^{*}=\pi {D^{*}}^{2}/4$。
+喷管喉部达到声速时，纯气相质量流率为
+\begin{equation}
+	M^{*}=1,\qquad
+	\dot m_{g,*}
+	=
+	P_0A^{*}
+	\sqrt{\frac{\gamma}{RT_0}}
+	\left(
+	\frac{2}{\gamma+1}
+	\right)^{\frac{\gamma+1}{2(\gamma-1)}}
+	\label{eq:critical-mass-flow}
+\end{equation}
+
+喉部上游各截面的亚声速马赫数由面积--马赫数关系确定：
+\begin{equation}
+	\frac{A}{A^{*}}
+	=
+	\frac{1}{M}
+	\left[
+	\frac{2}{\gamma+1}
+	\left(
+	1+\frac{\gamma-1}{2}M^2
+	\right)
+	\right]^{\frac{\gamma+1}{2(\gamma-1)}}
+	\label{eq:area-mach}
+\end{equation}
+
+局部静温和气体速度分别为
+\begin{equation}
+	T=
+	\frac{T_0}{1+\dfrac{\gamma-1}{2}M^2},
+	\qquad
+	U_g=M\sqrt{\gamma RT}
+	\label{eq:local-gas-state}
+\end{equation}
+
+实验平台各特征截面的气相状态均由式~\eqref{eq:area-mach}和式~\eqref{eq:local-gas-state}计算。对于 $45^{\circ}$ 转弯入口，方形流道水力直径为 $D_h=0.084~\mathrm{m}$，对应截面积为 $A_c=D_h^2$。将面积比 $A_c/A^{*}$ 代入式~\eqref{eq:area-mach}并取亚声速解，再由式~\eqref{eq:local-gas-state}得到转弯入口气相速度 $U_c=16.09~\mathrm{m/s}$。
+
+颗粒速度采用阻力控制的一维运动方程估算：
+\begin{equation}
+	\frac{\mathrm dV_p}{\mathrm dt}
+	=
+	\frac{3C_D\rho_g}{4\rho_pd_p}
+	\left|U_g-V_p\right|
+	\left(U_g-V_p\right)
+	\label{eq:particle-drag}
+\end{equation}
+其中
+$Re_p=\rho_gd_p|U_g-V_p|/\mu_g$，
+阻力系数 $C_D$ 按 Schiller--Naumann 关联式取值。
+
+颗粒计算以燃面入口速度 $V_p=0$ 为初始条件，根据各位置由式~\eqref{eq:area-mach}和式~\eqref{eq:local-gas-state}得到的局部气相状态积分式~\eqref{eq:particle-drag}，获得颗粒沿实验结构运动过程中的速度变化。计算得到颗粒进入 $45^{\circ}$ 转弯区时的速度为 $V_p=23.83~\mathrm{m/s}$。
+
+为表征颗粒在 $45^{\circ}$ 转弯过程中的惯性响应，在 Schiller--Naumann 阻力模型下定义局部有效颗粒弛豫时间
+
+
+\begin{equation}
+	\tau_p=\frac{4\rho_p d_p}{3C_D\rho_g\left|U_g-V_p\right|}
+	\label{eq:ch2-particle-relaxation-time}
+\end{equation}
+
+以测试段水力直径 $D_h$ 和转弯入口气相速度 $U_c$ 构造流动特征时间 $\tau_f=D_h/U_c$，颗粒 Stokes 数定义为
+
+
+\begin{equation}
+	\mathrm{St}=\frac{\tau_p}{\tau_f}
+	=\frac{\tau_p U_c}{D_h}
+	\label{eq:ch2-test-section-stokes}
+\end{equation}
+
+取转弯入口 $U_c=16.09~\mathrm{m/s}$、颗粒速度 $V_p=23.83~\mathrm{m/s}$，并采用 $\rho_g=11.04~\mathrm{kg/m^3}$、$d_p=100~\upmu\mathrm{m}$、$D_h=0.084~\mathrm{m}$ 和 $\mu_g=1.8\times10^{-5}~\mathrm{Pa\cdot s}$，得到 $Re_p\approx4.75\times10^2$、$C_D\approx0.574$、$\tau_p\approx7.62\times10^{-3}~\mathrm{s}$，相应 $\mathrm{St}\approx1.46$。代表性颗粒在转弯过程中的惯性响应与气相转向时间处于同一量级，颗粒运动不能完全跟随气相流线。
+
+
+实验平台的结构和尺寸已在第~\ref{subsec:ch2-platform-components}节给出。其喷管喉部直径为
+$15~\mathrm{mm}$，采用表~\ref{tab:comparison-common-parameters}中的参数时，气相质量流率为
+$0.89165~\mathrm{kg/s}$，喉部气体速度为
+$1041.85~\mathrm{m/s}$。各关键位置的速度结果列于表~\ref{tab:scaled-platform-results}。
+
+\begin{table}[htbp]
+	\centering
+	\caption{实验平台关键位置的气体和颗粒速度}
+	\label{tab:scaled-platform-results}
+	\renewcommand{\arraystretch}{1.22}
+	\setlength{\tabcolsep}{6pt}
+	\begin{tabularx}{\textwidth}{
+			>{\raggedright\arraybackslash}X
+			>{\centering\arraybackslash}p{0.24\textwidth}
+			>{\centering\arraybackslash}p{0.24\textwidth}
+		}
+		\toprule
+		位置或参数
+		& 气体速度/$\mathrm{m/s}$
+		& 颗粒速度/$\mathrm{m/s}$ \\
+		\midrule
+		燃面入口
+		& $4.46$ & $0$ \\
+		突扩前收缩喉部
+		& $40.19$ & $17.40$ \\
+		测试段 $45^\circ$ 转弯入口
+		& $16.09$ & $23.83$ \\
+		转弯后
+		& $11.38$ & -- \\
+		理论撞壁位置
+		& -- & $13.74$（法向速度） \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+
+进一步通过两相流仿真对上述设计工况进行复核，理论撞击点和颗粒速度分布如图~\ref{fig:ch2-impact-particle-simulation}所示。颗粒在收缩段内逐渐加速，流经突扩段后仍保持较大的轴向动量，在进入 $45^{\circ}$ 转弯测试段后偏离气相转向路径，并在外侧壁面形成集中撞击区域。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.62\textwidth,keepaspectratio]{content/figures/chapter2/2.609.pdf}
+	\caption{理论撞击点和颗粒速度}
+	\label{fig:ch2-impact-particle-simulation}
+\end{figure}
+
+根据数值仿真结果，对表~\ref{tab:scaled-platform-results}中的关键位置进行近似采样，对照结果见表~\ref{tab:ch2-platform-simulation-check}。
+
+\begin{table}[htbp]
+	\centering
+	\caption{实验平台关键位置速度的理论预估与两相流仿真对照}
+	\label{tab:ch2-platform-simulation-check}
+	\renewcommand{\arraystretch}{1.22}
+	\setlength{\tabcolsep}{4pt}
+	{
+		\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X *{4}{>{\centering\arraybackslash}p{0.135\textwidth}}}
+			\toprule
+			\multirow{2}{*}{位置} & \multicolumn{2}{c}{气体速度/$(\mathrm{m/s})$} & \multicolumn{2}{c}{颗粒速度/$(\mathrm{m/s})$} \\
+			\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+			& 理论预估 & 仿真采样 & 理论预估 & 仿真采样 \\
+			\midrule
+			燃面入口附近 & $4.46$ & $3.38$ & $0$ & $3.61$ \\
+			突扩前收缩喉部 & $40.19$ & $26.52$ & $17.40$ & $13.37$ \\
+			测试段 $45^{\circ}$ 转弯入口 & $16.09$ & $10.82$ & $23.83$ & $16.52$ \\
+			转弯后测试段中心 & $11.38$ & $11.36$ & --- & --- \\
+			理论撞击位置（法向） & --- & --- & $13.74$ & $10.27$ \\
+			\bottomrule
+	\end{tabularx}}
+\end{table}
+
+可以看出，气流和颗粒速度均相对于预估值有所下降，但相对较为关键的测试段对流环境（测试段气流速度）和颗粒撞击增强传热环境（理论撞击点颗粒法向速度）结果基本吻合。气流速度的降低是因为颗粒参与了气粒动量弛豫，气体动量被拖拽力传递给了颗粒造成的双向动量耦合作用，而颗粒速度的降低主要是由于颗粒间碰撞弛豫影响（碰撞的计算方法见第三章）。总的来说，理论预估结果和仿真采样结果体现出符合预期的偏差，理论撞击点位置以及对应的测试段热环境符合设计意图。
+
+
+基于上述实验平台气相状态，进一步估算测试段纯气相对流热流水平，将方形测试段按水力直径等效为圆管，并采用光滑圆管 Gnielinski 湍流换热关联式\cite{Gnielinski1976}。取撞壁区域气相速度 \(U_g=11.36~\mathrm{m/s}\)、气体密度 \(\rho_g=11.04~\mathrm{kg/m^3}\)、水力直径 \(D_h=0.084~\mathrm{m}\) 和动力黏度 \(\mu_g=1.8\times10^{-5}~\mathrm{Pa\cdot s}\)，雷诺数为
+\begin{equation}
+	\mathrm{Re}_D
+	=
+	\frac{\rho_g U_gD_h}{\mu_g}
+	=
+	5.86\times10^5
+	\label{eq:ch2-test-section-reynolds}
+\end{equation}
+光滑管 Darcy 摩阻系数及努塞尔数分别为
+\begin{equation}
+	f
+	=
+	\left(0.79\ln\mathrm{Re}_D-1.64\right)^{-2}
+	=
+	0.01276
+	\label{eq:ch2-test-section-friction}
+\end{equation}
+\begin{equation}
+	\mathrm{Nu}_D
+	=
+	\frac{(f/8)(\mathrm{Re}_D-1000)\mathrm{Pr}}
+	{1+12.7(f/8)^{1/2}(\mathrm{Pr}^{2/3}-1)}
+	=
+	486.3
+	\label{eq:ch2-test-section-gnielinski}
+\end{equation}
+取 \(\mathrm{Pr}=0.4\)、气体热导率 \(k_g=0.05185~\mathrm{W/(m\cdot K)}\)，对流换热系数为
+\begin{equation}
+	h
+	=
+	\frac{\mathrm{Nu}_D k_g}{D_h}
+	=
+	300.2~\mathrm{W/(m^2\cdot K)}
+	\label{eq:ch2-test-section-htc}
+\end{equation}
+燃气温度取 \(T_g=3600~\mathrm{K}\)，壁面温度取 \(T_w=800~\mathrm{K}\)，对应的经验气相对流热流为
+\begin{equation}
+	q''_{\mathrm{conv}}
+	=
+	h(T_g-T_w)
+	=
+	0.84~\mathrm{MW/m^2}
+	\label{eq:ch2-test-section-convective-flux}
+\end{equation}
+
+实际的传热过程中，壁面撞击颗粒会与气流产生局部弛豫和边界层扰动，导致近壁边界层进一步加厚，纯气相对流水平进一步降低，但该值可用于量级经验预估和初步校核。
+
+\FloatBarrier
+
+\subsection{测量结果}\label{sec:ch2-direct-results}
+
+燃烧室压强实测历程见图~\ref{fig:ch2-pressure-measured}。点火后压强由 $0.44~\mathrm{MPa}$ 快速上升，约 $2.0~\mathrm{s}$ 后进入高压工作阶段，在 $4.6~\mathrm{s}$ 达到 $8.55~\mathrm{MPa}$，随后随实验平台工作结束降至 $6.0~\mathrm{s}$ 时的 $0.55~\mathrm{MPa}$。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=9cm,height=7.2cm,keepaspectratio]{content/figures/chapter2/2-14-pressure.pdf}
+	\caption{燃烧室压强实测历程}
+	\label{fig:ch2-pressure-measured}
+\end{figure}
+\FloatBarrier
+
+石墨组件 TC1--TC5 的实测温度历程见图~\ref{fig:ch2-temperature-measured}。TC1 温度由约 $316~\mathrm{K}$ 上升，在 $5.1~\mathrm{s}$ 附近达到约 $627~\mathrm{K}$，有效测量时段末为约 $614~\mathrm{K}$；TC2、TC3、TC4 和 TC5 在该时段末分别达到约 $531~\mathrm{K}$、$437~\mathrm{K}$、$394~\mathrm{K}$ 和 $341~\mathrm{K}$。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=9cm,height=7.2cm,keepaspectratio]{content/figures/chapter2/2-11-measured.pdf}
+	\caption{石墨内部 TC1--TC5 实测温度历程}
+	\label{fig:ch2-temperature-measured}
+\end{figure}
+\FloatBarrier
+
+辐射测量组件的测量结果见图~\ref{fig:ch2-radiation-measured}。辐射热流在 $1.0~\mathrm{s}$ 达到约 $1.16~\mathrm{MW/m^2}$，随后主要维持在 $0.8$--$1.0~\mathrm{MW/m^2}$，并在实验平台工作结束后下降。初期的轻微峰值可能由于传感器或数据采集系统的信号过冲，在2s后整体辐射热环境趋于稳态。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=9cm,height=7.2cm,keepaspectratio]{content/figures/chapter2/2-14-radiation.pdf}
+	\caption{辐射测量组件测量结果}
+	\label{fig:ch2-radiation-measured}
+\end{figure}
+
+
+\FloatBarrier
+
+\section{石墨量热仪热流计算结果与分析}\label{subsec:ch2-exp-analysis}
+
+
+图~\ref{fig:ch2-graphite-reconstruction-results}给出了本次实验的温度重建、壁面温度和壁面总热流结果。重建温度方面，TC1--TC4 的重建温度能够跟随实测温度的主要变化区间，壁面温度峰值约为 $770~\mathrm{K}$；壁面总热流在约 $2.2~\mathrm{s}$ 达到约 $2.9~\mathrm{MW/m^2}$ 的瞬态峰值，随后降至 $1.5$--$1.7~\mathrm{MW/m^2}$ 并在高压工作阶段维持。
+\begin{figure}[H]
+	\centering
+	\captionsetup[subfigure]{justification=centering}
+	\begin{subfigure}[b]{0.49\textwidth}
+		\centering
+		\includegraphics[width=\linewidth,keepaspectratio]{content/figures/chapter2/2-11.pdf}
+		\caption{温度实测值、重建测点温度与壁面温度}
+		\label{fig:ch2-temperature-reconstruction}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.49\textwidth}
+		\centering
+		\includegraphics[width=\linewidth,keepaspectratio]{content/figures/chapter2/2-14-total.pdf}
+		\caption{石墨测温反演得到的壁面总热流}
+		\label{fig:ch2-inverted-total-heatflux}
+	\end{subfigure}
+	\caption{石墨量热仪温度重建与壁面总热流计算结果}
+	\label{fig:ch2-graphite-reconstruction-results}
+\end{figure}
+以实测温度为基准评价 TC1--TC4 的温度重建误差。相对 $L_1$ 误差和相对 $L_2$ 误差分别定义为
+\begin{equation}
+	E_{L_1}=\frac{\left\|\boldsymbol{T}_{\mathrm{rec}}-\boldsymbol{T}_{\mathrm{mea}}\right\|_1}{\left\|\boldsymbol{T}_{\mathrm{mea}}\right\|_1},\qquad
+	E_{L_2}=\frac{\left\|\boldsymbol{T}_{\mathrm{rec}}-\boldsymbol{T}_{\mathrm{mea}}\right\|_2}{\left\|\boldsymbol{T}_{\mathrm{mea}}\right\|_2}
+	\label{eq:ch2-temperature-reconstruction-error-reordered}
+\end{equation}
+各测点的重建温度误差见表~\ref{tab:ch2-temperature-reconstruction-error-reordered}。TC1 和 TC4 的两项误差均低于 $2\%$，TC2 的相对 $L_1$ 误差和相对 $L_2$ 误差分别为 $2.39\%$ 和 $2.71\%$；TC3 的误差相对较大，两项误差仍低于 $5\%$。
+\begin{table}[H]
+	\centering
+	\caption{各测点的重建温度误差}
+	\label{tab:ch2-temperature-reconstruction-error-reordered}
+	\renewcommand{\arraystretch}{1.22}
+	\setlength{\tabcolsep}{7pt}
+	\begin{tabularx}{\textwidth}{
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+		}
+		\toprule
+		测点 & 相对 $L_1$ 误差 & 相对 $L_2$ 误差 \\
+		\midrule
+		TC1 & $1.47\%$ & $1.83\%$ \\
+		TC2 & $2.39\%$ & $2.71\%$ \\
+		TC3 & $4.45\%$ & $4.79\%$ \\
+		TC4 & $1.63\%$ & $1.87\%$ \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+基于图~\ref{fig:ch2-graphite-reconstruction-results}中的壁面总热流结果，两相流颗粒碰撞增强传热的时间历程可分为以下四个阶段。
+
+
+（1）$0$--$1.5~\mathrm{s}$ 为热载荷建立阶段。总热流由约 $0.4~\mathrm{MW/m^2}$ 上升至 $1.4$--$1.5~\mathrm{MW/m^2}$。同一时段燃烧室持续增压，侧壁面辐射热流同步升高，扣除辐射热流进行近似后得到的对流换热水平大约在$0.5~\mathrm{MW/m^2}$左右，低于不考虑颗粒减速的纯对流预估值，对流水平和理论分析吻合。
+
+（2）$1.5$--$2.3~\mathrm{s}$ 为峰值阶段。总热流迅速增至约 $2.9~\mathrm{MW/m^2}$，峰值位于 $2.2~\mathrm{s}$ 附近。此时压强变化较缓，双侧辐射热流未出现同幅度峰值。该瞬态热流升高可能与集中颗粒到达壁面有关；初期颗粒在燃面逐渐团聚、增大并缓慢获得动能，可能导致具有高惯性的大颗粒集中撞击壁面时间相对贡献辐射热流的小颗粒出现延迟。
+
+（3）$2.3$--$4.6~\mathrm{s}$ 为衰减及高位维持阶段。峰值过后总热流下降，并在约 $1.5$--$1.7~\mathrm{MW/m^2}$ 范围内缓慢变化。燃烧室在该阶段仍处于高压工作状态，壁面持续承受燃气、辐射及颗粒撞击共同形成的热载荷。热流峰值的快速下降可能暗示了颗粒初到达壁面后的近壁面碰撞造成颗粒入射速度下降。
+
+（4）$4.6$--$6.0~\mathrm{s}$ 为停止工作衰减阶段。燃烧室压强快速下降，总热流由约 $1.5~\mathrm{MW/m^2}$ 降至 $0.46~\mathrm{MW/m^2}$。
+
+
+\section{小结}\label{sec:ch2-summary}
+
+本章针对含铝固体发动机颗粒集中撞壁区缺少瞬态热环境数据的问题，完成了实验平台、测量组件和石墨量热仪热流计算方法的设计、验证与热环境测量，主要结论如下。
+
+（1）含铝推进剂两相流实验平台采用 $45^{\circ}$ 转弯测试段形成颗粒惯性偏离与外侧壁面集中碰撞。设计工况下，颗粒进入转弯区的速度为 $16.52~\mathrm{m/s}$，并在测试段壁面的理论撞击点形成集中碰撞增强传热，撞壁位置的法向速度为 $10.27~\mathrm{m/s}$；实验结构纯气相对流热流经验预估约为 $0.84~\mathrm{MW/m^2}$。
+
+（2）设计的石墨量热仪和计算方法能够通过内部温度测点反演壁面边界条件，基于 Jacobian 矩阵分析的壁面热流综合误差最大为 $4.77\%$；数值算例最大热流误差约为 $4\%$，石英灯辐射加热中、高热流稳定平台的平均绝对相对误差分别为 $3.59\%$ 和 $3.55\%$，与理论综合误差范围一致。
+
+（3）实验平台测量过程中，由石墨内部温度测点计算得到的重建温度场在测点位置L1误差不超过4.45\%，平均误差在2\%左右；从反演总热流中扣除侧壁面辐射热流的近似折算后的纯对流热流约$0.5~\mathrm{MW/m^2}$，和试验前预估量级和趋势吻合，这些结果表明热流反演结果可靠。相同过程下计算的边界温度约$770~\mathrm{K}$，理论撞击区壁面总热流在 $2.2~\mathrm{s}$ 附近达到约 $2.9~\mathrm{MW/m^2}$，随后降至 $1.5$--$1.7~\mathrm{MW/m^2}$ 并维持至停止工作前。热流在颗粒接触壁面初期形成了一个瞬态峰值并快速回落，这可能与颗粒在壁面建立稳定碰撞弛豫，导致入射壁面的颗粒速度降低有关。
+
+（4）带蓝宝石窗口的 Gardon 辐射热流通道测得侧壁面稳态辐射热流约为 $0.8$--$1.0~\mathrm{MW/m^2}$，该结果可作为实验过程中辐射热载荷的独立辅助观测。

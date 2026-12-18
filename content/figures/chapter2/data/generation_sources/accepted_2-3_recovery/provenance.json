@@ -1,0 +1,62 @@
+{
+  "source": "D:\\大论文_9月\\content\\figures\\chapter2\\2-3a.png",
+  "method": "pixel extraction followed by continuous piecewise-linear least-squares fit; fixed knots; no smoothing of corners",
+  "knots_s": [
+    0.5,
+    1.0,
+    2.0,
+    2.5,
+    4.0,
+    4.5,
+    5.0
+  ],
+  "vertices_K": [
+    [
+      299.9091283948504,
+      299.42699255991374,
+      300.9712227965574
+    ],
+    [
+      299.9091283948504,
+      299.42699255991374,
+      300.9712227965574
+    ],
+    [
+      454.5301334822233,
+      449.7503470638057,
+      418.8956839282758
+    ],
+    [
+      451.503198863544,
+      447.8929589912237,
+      425.70561443575366
+    ],
+    [
+      244.9145779782773,
+      246.38033980478792,
+      238.1227302036285
+    ],
+    [
+      243.63545568102774,
+      244.05370325870763,
+      243.43159931962975
+    ],
+    [
+      243.63545568102774,
+      244.05370325870763,
+      243.43159931962975
+    ]
+  ],
+  "band_K": 5,
+  "band_source": "user-requested ±5 K reconstruction; not extracted original stochastic noise",
+  "TC1_TC2_overlap": "raw occluded portions use a shared visible center; these receive reduced weight in the TC1 fit; overlap information retained in CSV",
+  "x_calibration": [
+    107.5,
+    901.5
+  ],
+  "y_calibration": [
+    24.0,
+    526.5
+  ],
+  "rows": 451
+}

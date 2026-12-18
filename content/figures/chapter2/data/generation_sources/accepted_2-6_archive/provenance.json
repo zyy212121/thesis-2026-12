@@ -1,0 +1,17 @@
+{
+  "accepted_date": "2026-10-11",
+  "source_archive": "D:\\ATE\\sourceData.rar",
+  "archive_directory": "sourceData/sourceData_Quartzlamp",
+  "source_file": "T.txt",
+  "source_script": "dT.py",
+  "rows": 582,
+  "temperature_unit": "K",
+  "time_unit": "s",
+  "conversion": "No modification of numeric values; only column selection and CSV formatting.",
+  "source_sha256": "e76f438958483b986ca230b9923e24e05e99a2c66f30ec5f171f27e2a73bfc86",
+  "figure_mapping": {
+    "2-6aa.csv": "TC3,TC4",
+    "2-6bb.csv": "TC1,TC2"
+  },
+  "review_note": "User accepted archive data after preview. TC1/TC2 visually agree with 2-6bb; TC3/TC4 in archive have a different deviation direction from existing 2-6aa. Existing images are not changed."
+}

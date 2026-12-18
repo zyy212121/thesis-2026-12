@@ -1,0 +1,192 @@
+{
+  "source_archive_sha256": "0a820a549c0d46bd96dca165a427657d5f49bb88e57a68a10d669d809a97d7cb",
+  "figure_components": [
+    {
+      "figure_number": "2-1",
+      "classification": "mixed: thermal contour + 2 line panels",
+      "original_assets": [
+        "content/figures/chapter2/2-2-thermal-disturbance.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-thermal-disturbance"
+      ]
+    },
+    {
+      "figure_number": "2-2",
+      "classification": "structure diagram; unchanged",
+      "original_assets": [
+        "content/figures/chapter2/2-2-graphite-calorimeter.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-calorimeter"
+      ]
+    },
+    {
+      "figure_number": "2-3",
+      "classification": "2 line panels; one contains local zoom inset",
+      "original_assets": [
+        "content/figures/chapter2/2-3a-tc12-inset.pdf",
+        "content/figures/chapter2/2-3b.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-new-method-validation-a",
+        "fig:ch2-new-method-validation-b",
+        "fig:ch2-new-method-validation"
+      ]
+    },
+    {
+      "figure_number": "2-4",
+      "classification": "information-density H(x,t) grid + line panel, both redrawn",
+      "original_assets": [
+        "content/figures/chapter2/2-pa.pdf",
+        "content/figures/chapter2/2-pb.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-information-density-a",
+        "fig:ch2-information-density-b",
+        "fig:ch2-information-density"
+      ]
+    },
+    {
+      "figure_number": "2-5",
+      "classification": "experiment photographs; unchanged",
+      "original_assets": [
+        "content/figures/chapter2/2-4.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-new-quartz-platform"
+      ]
+    },
+    {
+      "figure_number": "2-6",
+      "classification": "computation flow diagram; unchanged",
+      "original_assets": [
+        "content/figures/chapter2/liucheng.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-exp-inversion-flow"
+      ]
+    },
+    {
+      "figure_number": "2-7",
+      "classification": "line panel",
+      "original_assets": [
+        "content/figures/chapter2/2-5.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-new-quartz-heatflux"
+      ]
+    },
+    {
+      "figure_number": "2-8",
+      "classification": "4 line panels in 2 old PDFs",
+      "original_assets": [
+        "content/figures/chapter2/2-6bb.pdf",
+        "content/figures/chapter2/2-6aa.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-new-quartz-temperature"
+      ]
+    },
+    {
+      "figure_number": "2-9",
+      "classification": "experiment photograph and structure diagram; unchanged",
+      "original_assets": [
+        "content/figures/chapter2/2-9.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-motor-setup"
+      ]
+    },
+    {
+      "figure_number": "2-10",
+      "classification": "sensor photograph; unchanged",
+      "original_assets": [
+        "content/figures/chapter2/gordan.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-gordan"
+      ]
+    },
+    {
+      "figure_number": "2-11",
+      "classification": "sensor principle diagram; unchanged",
+      "original_assets": [
+        "content/figures/chapter2/gordanrule.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-gordanrule"
+      ]
+    },
+    {
+      "figure_number": "2-12",
+      "classification": "particle trajectory/velocity rendering; unchanged",
+      "original_assets": [
+        "content/figures/chapter2/2.609.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-impact-particle-simulation"
+      ]
+    },
+    {
+      "figure_number": "2-13",
+      "classification": "line panel",
+      "original_assets": [
+        "content/figures/chapter2/2-14-pressure.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-pressure-measured"
+      ]
+    },
+    {
+      "figure_number": "2-14",
+      "classification": "line panel",
+      "original_assets": [
+        "content/figures/chapter2/2-11-measured.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-temperature-measured"
+      ]
+    },
+    {
+      "figure_number": "2-15",
+      "classification": "line panel",
+      "original_assets": [
+        "content/figures/chapter2/2-14-radiation.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-radiation-measured"
+      ]
+    },
+    {
+      "figure_number": "2-16",
+      "classification": "2 line panels; boundary-temperature data supplied and validated",
+      "original_assets": [
+        "content/figures/chapter2/2-11.pdf",
+        "content/figures/chapter2/2-14-total.pdf"
+      ],
+      "original_labels": [
+        "fig:ch2-temperature-reconstruction",
+        "fig:ch2-inverted-total-heatflux",
+        "fig:ch2-graphite-reconstruction-results"
+      ]
+    }
+  ],
+  "counts": {
+    "figure_environments": 16,
+    "components_with_line_panels": 9,
+    "line_panels_after_split": 15,
+    "redrawn_line_panels": 15,
+    "pending_missing_wall_temperature": 0,
+    "redrawn_heatmaps": 1
+  },
+  "specific_source_notes": {
+    "2-3a": "generation_sources/accepted_2-3_recovery/provenance.json describes pixel recovery and pre-accepted ±5 K band; not original stochastic noise.",
+    "2-3b": "CSV separates standard_input and inverse_digitized_circle; no re-fit.",
+    "2-5": "CSV is an accepted digitized curve, not raw solver output.",
+    "2-6": "generation_sources/accepted_2-6_archive/provenance.json identifies original T.txt and its SHA256. User accepted archive; TC3/TC4 differ in deviation direction from old image.",
+    "2-11": "User supplied 2-11-with-wall-temperature.csv. All 332 rows and original 19 columns exactly match 2-11.csv; only Tw_reconstructed_K and Tw_source added. 31 wall-temperature points at 0–6 s in 0.2 s steps. Peak 769.283559 K at 4.6 s. Original archive source is declared in CSV but not independently inspected. Original 2-11.csv preserved.",
+    "2-14-radiation": "Arithmetic mean (RADIATION_RIGHT_W_M2+RADIATION_LEFT_W_M2)/2e6 matches old figure peak 1.16014845165 MW/m² at 1.0 s. Raw left and right arrays remain unchanged.",
+    "2-pa": "New user-provided complete H(x,t) grid, 501501 points. Validated in 2-pa-upload-validation.json; absent from original data.zip. H_t integral discrepancy was reported and existing 2-pb left unchanged."
+  }
+}

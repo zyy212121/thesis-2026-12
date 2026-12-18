@@ -1,0 +1,193 @@
+{
+  "source": "D:\\大论文_9月_图文整理副本\\content\\figures\\chapter2\\2-3b.png",
+  "axis_calibration": {
+    "X0": 152.5,
+    "X5": 1181.5,
+    "Y0": 478.0,
+    "Y10": 54.0
+  },
+  "points": [
+    {
+      "series": "top",
+      "time_s": 0.5,
+      "pixel_x": 253.9,
+      "pixel_y": 470.0,
+      "radius_px": 9.0,
+      "ring_coverage": 0.625,
+      "q_MW_m2": 0.18867924528301888
+    },
+    {
+      "series": "top",
+      "time_s": 1.0,
+      "pixel_x": 358.8,
+      "pixel_y": 485.0,
+      "radius_px": 7.0,
+      "ring_coverage": 0.8888888888888888,
+      "q_MW_m2": -0.1650943396226415
+    },
+    {
+      "series": "top",
+      "time_s": 1.5,
+      "pixel_x": 459.7,
+      "pixel_y": 278.0,
+      "radius_px": 9.0,
+      "ring_coverage": 0.9583333333333334,
+      "q_MW_m2": 4.716981132075472
+    },
+    {
+      "series": "top",
+      "time_s": 2.0,
+      "pixel_x": 564.1,
+      "pixel_y": 54.5,
+      "radius_px": 9.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": 9.98820754716981
+    },
+    {
+      "series": "top",
+      "time_s": 2.5,
+      "pixel_x": 667.0,
+      "pixel_y": 269.0,
+      "radius_px": 8.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": 4.929245283018868
+    },
+    {
+      "series": "top",
+      "time_s": 3.0,
+      "pixel_x": 769.4,
+      "pixel_y": 484.0,
+      "radius_px": 8.5,
+      "ring_coverage": 0.9375,
+      "q_MW_m2": -0.14150943396226415
+    },
+    {
+      "series": "top",
+      "time_s": 3.5,
+      "pixel_x": 872.8,
+      "pixel_y": 494.0,
+      "radius_px": 7.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": -0.37735849056603776
+    },
+    {
+      "series": "top",
+      "time_s": 4.0,
+      "pixel_x": 975.7,
+      "pixel_y": 492.0,
+      "radius_px": 7.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": -0.330188679245283
+    },
+    {
+      "series": "top",
+      "time_s": 4.5,
+      "pixel_x": 1078.6,
+      "pixel_y": 464.0,
+      "radius_px": 7.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": 0.330188679245283
+    },
+    {
+      "series": "top",
+      "time_s": 5.0,
+      "pixel_x": 1179.0,
+      "pixel_y": 477.5,
+      "radius_px": 8.5,
+      "ring_coverage": 0.08333333333333333,
+      "q_MW_m2": 0.01179245283018868
+    },
+    {
+      "series": "bottom",
+      "time_s": 0.5,
+      "pixel_x": 253.9,
+      "pixel_y": 476.0,
+      "radius_px": 7.0,
+      "ring_coverage": 0.9861111111111112,
+      "q_MW_m2": 0.04716981132075472
+    },
+    {
+      "series": "bottom",
+      "time_s": 1.0,
+      "pixel_x": 355.8,
+      "pixel_y": 468.5,
+      "radius_px": 7.0,
+      "ring_coverage": 0.9166666666666666,
+      "q_MW_m2": 0.2240566037735849
+    },
+    {
+      "series": "bottom",
+      "time_s": 1.5,
+      "pixel_x": 461.2,
+      "pixel_y": 466.0,
+      "radius_px": 7.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": 0.2830188679245283
+    },
+    {
+      "series": "bottom",
+      "time_s": 2.0,
+      "pixel_x": 564.1,
+      "pixel_y": 689.0,
+      "radius_px": 10.0,
+      "ring_coverage": 0.9305555555555556,
+      "q_MW_m2": -4.976415094339623
+    },
+    {
+      "series": "bottom",
+      "time_s": 2.5,
+      "pixel_x": 667.0,
+      "pixel_y": 685.0,
+      "radius_px": 7.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": -4.882075471698113
+    },
+    {
+      "series": "bottom",
+      "time_s": 3.0,
+      "pixel_x": 769.9,
+      "pixel_y": 681.0,
+      "radius_px": 7.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": -4.787735849056604
+    },
+    {
+      "series": "bottom",
+      "time_s": 3.5,
+      "pixel_x": 872.8,
+      "pixel_y": 675.0,
+      "radius_px": 7.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": -4.64622641509434
+    },
+    {
+      "series": "bottom",
+      "time_s": 4.0,
+      "pixel_x": 974.2,
+      "pixel_y": 669.0,
+      "radius_px": 7.0,
+      "ring_coverage": 0.9930555555555556,
+      "q_MW_m2": -4.504716981132075
+    },
+    {
+      "series": "bottom",
+      "time_s": 4.5,
+      "pixel_x": 1080.1,
+      "pixel_y": 494.0,
+      "radius_px": 7.0,
+      "ring_coverage": 1.0,
+      "q_MW_m2": -0.37735849056603776
+    },
+    {
+      "series": "bottom",
+      "time_s": 5.0,
+      "pixel_x": 1182.5,
+      "pixel_y": 480.5,
+      "radius_px": 8.0,
+      "ring_coverage": 0.9236111111111112,
+      "q_MW_m2": -0.0589622641509434
+    }
+  ],
+  "standard_input_source": "user prescribed W/cm2 piecewise boundary; analytic evaluation",
+  "inverse_source": "centers of the open circular markers in the source raster; not a new inverse heat-conduction solve"
+}
