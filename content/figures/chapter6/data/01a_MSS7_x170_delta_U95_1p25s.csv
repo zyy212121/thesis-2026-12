@@ -1,0 +1,2 @@
+wall_x_mm,wall_face_id,first_cell_id,finite_contact_time_s,instant_contact_time_s,finite_contact_Ue_m_s,instant_contact_Ue_m_s,finite_contact_delta_U95_mm,instant_contact_delta_U95_mm
+169.3564352920975,9186,4566,1.250000926854904,1.250001151788859,1592.0636525903303,1576.0604760400538,0.474187542472953,0.6401860559456956

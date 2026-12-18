@@ -1,0 +1,359 @@
+{
+  "status": "All26 local emitted panels and native hover probe verified; actual Overleaf full chapter pending.",
+  "policy": "Both display-coordinate ends receive5% of data/reference span, never increased for legend. Authorized tick/domain changes only.",
+  "shared_style_sha256": "c2f95e606155b951549aa185ca1f4ed1384f4ec869760a2e6f92d92523134d90",
+  "frame_bp": [
+    280.8,
+    224.64
+  ],
+  "canvas_bp": [
+    391.8,
+    281.64
+  ],
+  "padding_fraction_each_end": 0.05,
+  "scientific_preservation": {
+    "panels": 26,
+    "series": 60,
+    "all6053original_source_samples_exact": true,
+    "all_csv_bytes_unchanged": true,
+    "all_protected_files_unchanged": true,
+    "all_axis_unit_names_unchanged": true,
+    "all_legend_characters_unchanged": true,
+    "all_hover_labels_unchanged": true,
+    "all_view_masks_correct": true,
+    "all_padding_exactly_5pct": true,
+    "all_legends_naturally_clear": true,
+    "all_annotations_preserved": true,
+    "ticks_change_explicitly_authorized": true,
+    "word_work_paused": true
+  },
+  "standalone_actual_pdf_style": {
+    "figures": 26,
+    "actual_geometry_groups": {
+      "[391.8, 281.64, 61.0, 16.0, 341.8, 240.64]": [
+        "MSS7_1p1s_wall_heat_flux_comparison-redrawn",
+        "MSS7_coverage_convection_ratio-redrawn",
+        "MSS7_internal_temperature_comparison-tn1-redrawn",
+        "MSS7_internal_temperature_comparison-tn2-redrawn",
+        "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn",
+        "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn",
+        "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn",
+        "MSS7_two_phase_contact_wall_axial_shear-redrawn",
+        "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn",
+        "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn",
+        "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+        "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+        "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn",
+        "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn",
+        "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn",
+        "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn",
+        "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn",
+        "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn",
+        "MSS7_two_phase_downstream_x170_radial-temperature-redrawn",
+        "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+        "MSS7_two_phase_downstream_x170_transient-radiation-redrawn",
+        "MSS7_two_phase_downstream_x170_transient-total-redrawn",
+        "ch5-mss7-wall-yplus-redrawn",
+        "mss7_chamber_pressure-redrawn",
+        "mss7_temperature-redrawn",
+        "mss7_throat_radius-redrawn"
+      ]
+    },
+    "all_frames_1p25": true,
+    "all_legend_measured": true,
+    "all_legends_inside": true,
+    "legend_intersections": {},
+    "text_outside_canvas": {}
+  },
+  "probe_native_hover": {
+    "path": "/workspace/scratch/1c3b2f34cf91/thesis-work/qa/chapter6-axis-range-repair/probe/probe.pdf",
+    "page_count": 13,
+    "plot_forms": 26,
+    "expected_plot_forms": 26,
+    "widget_count": 961,
+    "acroform_field_count": 961,
+    "expected_widget_count": 961,
+    "all_tooltips_three_lines": true,
+    "no_actions": true,
+    "javascript_objects": [],
+    "maximum_hotspot_center_error_bp": 0.00882288692611155,
+    "mismatches": [],
+    "panels": [
+      {
+        "figure_id": "mss7_chamber_pressure-redrawn",
+        "page": 1,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 11,
+        "actual_hotspots": 11
+      },
+      {
+        "figure_id": "mss7_temperature-redrawn",
+        "page": 1,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 17,
+        "actual_hotspots": 17
+      },
+      {
+        "figure_id": "mss7_throat_radius-redrawn",
+        "page": 1,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 8,
+        "actual_hotspots": 8
+      },
+      {
+        "figure_id": "ch5-mss7-wall-yplus-redrawn",
+        "page": 2,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 33,
+        "actual_hotspots": 33
+      },
+      {
+        "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+        "page": 3,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 60,
+        "actual_hotspots": 60
+      },
+      {
+        "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+        "page": 3,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 60,
+        "actual_hotspots": 60
+      },
+      {
+        "figure_id": "MSS7_1p1s_wall_heat_flux_comparison-redrawn",
+        "page": 4,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 54,
+        "actual_hotspots": 54
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+        "page": 5,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 144,
+        "actual_hotspots": 144
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn",
+        "page": 6,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 33,
+        "actual_hotspots": 33
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn",
+        "page": 6,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 44,
+        "actual_hotspots": 44
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+        "page": 6,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 42,
+        "actual_hotspots": 42
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+        "page": 7,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 19,
+        "actual_hotspots": 19
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_transient-radiation-redrawn",
+        "page": 7,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 21,
+        "actual_hotspots": 21
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_transient-total-redrawn",
+        "page": 7,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 19,
+        "actual_hotspots": 19
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_radial-temperature-redrawn",
+        "page": 8,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 30,
+        "actual_hotspots": 30
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn",
+        "page": 8,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 26,
+        "actual_hotspots": 26
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn",
+        "page": 9,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 35,
+        "actual_hotspots": 35
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn",
+        "page": 9,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 31,
+        "actual_hotspots": 31
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn",
+        "page": 9,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 31,
+        "actual_hotspots": 31
+      },
+      {
+        "figure_id": "MSS7_coverage_convection_ratio-redrawn",
+        "page": 10,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 66,
+        "actual_hotspots": 66
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn",
+        "page": 11,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 22,
+        "actual_hotspots": 22
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn",
+        "page": 11,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 20,
+        "actual_hotspots": 20
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn",
+        "page": 12,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 28,
+        "actual_hotspots": 28
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn",
+        "page": 12,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 35,
+        "actual_hotspots": 35
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn",
+        "page": 12,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 31,
+        "actual_hotspots": 31
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_wall_axial_shear-redrawn",
+        "page": 13,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 41,
+        "actual_hotspots": 41
+      }
+    ],
+    "verified": true
+  },
+  "probe_actual_pdf_geometry": {
+    "actual_pdf_path": "thesis-work/qa/chapter6-axis-range-repair/probe/probe.pdf",
+    "actual_pdf_sha256": "d930283cba3f733988756833e77106ac5926c1d8364a5ffd5b1cf35daf72cdf1",
+    "page_count": 13,
+    "actual_plot_forms": 26,
+    "expected_plot_forms": 26,
+    "all_actual_frames_1p25": true,
+    "all_actual_legend_frames_matched": true,
+    "all_data_reference_and_marker_paths_matched": true,
+    "legend_collisions": {}
+  },
+  "visual_review": {
+    "all26_actual_pdf_panels_opened": true,
+    "all13_native_probe_rows_opened": true,
+    "clipped_labels_or_legend_intersections": false,
+    "transparent_legend_used": false,
+    "legend_layout_changes": [
+      "6-6(a/b): long GPU item wraps without character changes",
+      "6-8:6legend items in one column",
+      "6-7:legend upper left natural whitespace"
+    ],
+    "annotation_layout_changes": [
+      "6-12(a): near-wall temperature label moved inside new data-fit range, identical text"
+    ]
+  },
+  "local_scientific_windows": {
+    "MSS7_two_phase_contact_wall_axial_shear-redrawn": [
+      150.0,
+      220.0
+    ],
+    "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn": [
+      0.0,
+      2.5
+    ],
+    "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn": [
+      0.0,
+      2.5
+    ]
+  },
+  "word_work_paused": true
+}

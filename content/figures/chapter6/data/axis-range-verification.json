@@ -1,0 +1,639 @@
+{
+  "policy": "5% data/reference extent padding; never legend-driven",
+  "figures": [
+    {
+      "figure_id": "mss7_chamber_pressure-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.0,
+        13.0
+      ],
+      "data_and_reference_y_extent": [
+        2.12,
+        3.39
+      ],
+      "x_limits": [
+        0.3999999999999999,
+        13.6
+      ],
+      "y_limits": [
+        2.0565,
+        3.4535
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "mss7_temperature-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.0,
+        13.0
+      ],
+      "data_and_reference_y_extent": [
+        300.0,
+        1430.0
+      ],
+      "x_limits": [
+        0.3999999999999999,
+        13.6
+      ],
+      "y_limits": [
+        243.5,
+        1486.5
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "mss7_throat_radius-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.0,
+        13.0
+      ],
+      "data_and_reference_y_extent": [
+        11.8,
+        13.9
+      ],
+      "x_limits": [
+        0.3999999999999999,
+        13.6
+      ],
+      "y_limits": [
+        11.695,
+        14.005
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "ch5-mss7-wall-yplus-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.5226155741731,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        30.0,
+        100.0
+      ],
+      "x_limits": [
+        -9.398802178741711,
+        230.8723883853841
+      ],
+      "y_limits": [
+        26.5,
+        103.5
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [
+        {
+          "axis": "y",
+          "value": 30.0
+        },
+        {
+          "axis": "y",
+          "value": 100.0
+        }
+      ],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.0,
+        4.5
+      ],
+      "data_and_reference_y_extent": [
+        390.0,
+        1208.2636773262934
+      ],
+      "x_limits": [
+        0.825,
+        4.675
+      ],
+      "y_limits": [
+        349.0868161336853,
+        1249.1768611926082
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.0,
+        4.5
+      ],
+      "data_and_reference_y_extent": [
+        300.0,
+        422.4166760452496
+      ],
+      "x_limits": [
+        0.825,
+        4.675
+      ],
+      "y_limits": [
+        293.8791661977375,
+        428.53750984751207
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_1p1s_wall_heat_flux_comparison-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        1.8222446096936809,
+        32.708597405849694
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.27792696988587995,
+        34.252915045657495
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        0.0,
+        21.205834526489493
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        -1.0602917263244747,
+        22.26612625281397
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        0.0,
+        0.63
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        -0.0315,
+        0.6615
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        0.6609887171504826,
+        3.4076501595002364
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.5236556450329949,
+        3.5449832316177243
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        0.9974172877327003,
+        19.049419975568814
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.09481715334089458,
+        19.95202010996062
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.05,
+        2.0
+      ],
+      "data_and_reference_y_extent": [
+        9.783329105992207,
+        11.987340464441951
+      ],
+      "x_limits": [
+        1.0025,
+        2.0475
+      ],
+      "y_limits": [
+        9.67312853806972,
+        12.097541032364438
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-radiation-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.05,
+        2.0
+      ],
+      "data_and_reference_y_extent": [
+        2.944257534531132,
+        3.234889730738749
+      ],
+      "x_limits": [
+        1.0025,
+        2.0475
+      ],
+      "y_limits": [
+        2.9297259247207514,
+        3.2494213405491297
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-total-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.05,
+        2.0
+      ],
+      "data_and_reference_y_extent": [
+        12.81206762900922,
+        15.222230195180698
+      ],
+      "x_limits": [
+        1.0025,
+        2.0475
+      ],
+      "y_limits": [
+        12.691559500700647,
+        15.342738323489272
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-temperature-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        0.8024575959993905,
+        15.4
+      ],
+      "data_and_reference_y_extent": [
+        -106.58740234375,
+        37.239013671875
+      ],
+      "x_limits": [
+        0.07258047579936,
+        16.12987712020003
+      ],
+      "y_limits": [
+        -113.77872314453126,
+        44.43033447265625
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [
+        {
+          "axis": "y",
+          "value": 0.0
+        }
+      ],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        0.8024575959993905,
+        15.169170103944731
+      ],
+      "data_and_reference_y_extent": [
+        0.0,
+        0.0156477335840463
+      ],
+      "x_limits": [
+        0.08412197060212345,
+        15.887505729342
+      ],
+      "y_limits": [
+        -0.0007823866792023151,
+        0.016430120263248617
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        0.6609887171504826,
+        3.538268617033637
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.5171247221563249,
+        3.682132612027795
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        0.9974172877327003,
+        18.26017396498324
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.13427945387017315,
+        19.12331179884577
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        3.235131328573404,
+        21.205834526489493
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        2.3365961686775996,
+        22.104369686385297
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_coverage_convection_ratio-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        0.37,
+        1.6799464520130931
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.30450267739934533,
+        1.7454437746137477
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn",
+      "original_scientific_x_window": [
+        0.0,
+        2.5
+      ],
+      "data_and_reference_x_extent": [
+        0.0,
+        2.3578233067678784
+      ],
+      "data_and_reference_y_extent": [
+        0.0,
+        1.0
+      ],
+      "x_limits": [
+        -0.11789116533839393,
+        2.4757144721062723
+      ],
+      "y_limits": [
+        -0.05,
+        1.05
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [
+        {
+          "axis": "y",
+          "value": 0.95
+        },
+        {
+          "axis": "x",
+          "value": 0.474187542472953
+        },
+        {
+          "axis": "x",
+          "value": 0.6401860559456956
+        }
+      ],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn",
+      "original_scientific_x_window": [
+        0.0,
+        2.5
+      ],
+      "data_and_reference_x_extent": [
+        0.0902764795499297,
+        2.3578233067678784
+      ],
+      "data_and_reference_y_extent": [
+        1693.4042635434023,
+        3166.217934938574
+      ],
+      "x_limits": [
+        -0.023100861810967738,
+        2.471200648128776
+      ],
+      "y_limits": [
+        1619.7635799736438,
+        3239.8586185083327
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        -0.0927683754803662,
+        1055.0361271163345
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        -52.84921315007111,
+        1107.7925718909253
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        1346.1998049397375,
+        2992.7439198437496
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        1263.8725991945369,
+        3075.07112558895
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn",
+      "original_scientific_x_window": null,
+      "data_and_reference_x_extent": [
+        1.522615574173103,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        0.2989371716976166,
+        6.9656195640563965
+      ],
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        -0.03439694792032244,
+        7.298953683674336
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_shear-redrawn",
+      "original_scientific_x_window": [
+        150.0,
+        220.0
+      ],
+      "data_and_reference_x_extent": [
+        150.41527445726896,
+        219.9509706324693
+      ],
+      "data_and_reference_y_extent": [
+        2664.118988109354,
+        7022.505441374316
+      ],
+      "x_limits": [
+        146.93848964850895,
+        223.42775544122932
+      ],
+      "y_limits": [
+        2446.199665446106,
+        7240.424764037564
+      ],
+      "padding_fraction_each_end": 0.05,
+      "reference_extents": [],
+      "axis_limits_depend_on_legend": false
+    }
+  ]
+}

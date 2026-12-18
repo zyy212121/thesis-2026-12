@@ -1,0 +1,857 @@
+{
+  "source_series": [
+    {
+      "figure_id": "MSS7_1p1s_wall_heat_flux_comparison-redrawn",
+      "series": "共轭传热计算",
+      "source_file": "MSS7_1p1s_wall_heat_flux_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_1p1s_wall_heat_flux_comparison-redrawn",
+      "series": "Bartz 公式",
+      "source_file": "MSS7_1p1s_wall_heat_flux_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_coverage_convection_ratio-redrawn",
+      "series": "有效面积比例 1−Ac/Aw",
+      "source_file": "MSS7_coverage_convection_ratio.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_coverage_convection_ratio-redrawn",
+      "series": "对流热流比 qdense/qdense_transient",
+      "source_file": "MSS7_coverage_convection_ratio.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+      "series": "实测值",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+      "series": "层流计算",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+      "series": "GPU-Riemann-UGKP 湍流壁面模型",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+      "series": "OpenFOAM 10 原生 CHT",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+      "series": "Bartz 公式",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+      "series": "实测值",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+      "series": "层流计算",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+      "series": "GPU-Riemann-UGKP 湍流壁面模型",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+      "series": "OpenFOAM 10 原生 CHT",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+      "series": "Bartz 公式",
+      "source_file": "MSS7_internal_temperature_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 36
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn",
+      "series": "有限接触",
+      "source_file": "MSS7_two_phase_contact_wall_axial_first_cell.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn",
+      "series": "瞬时接触",
+      "source_file": "MSS7_two_phase_contact_wall_axial_first_cell.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn",
+      "series": "有限接触",
+      "source_file": "MSS7_two_phase_contact_wall_axial_first_cell.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn",
+      "series": "瞬时接触",
+      "source_file": "MSS7_two_phase_contact_wall_axial_first_cell.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn",
+      "series": "有限接触",
+      "source_file": "MSS7_two_phase_contact_wall_axial_first_cell.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn",
+      "series": "瞬时接触",
+      "source_file": "MSS7_two_phase_contact_wall_axial_first_cell.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_shear-redrawn",
+      "series": "有限接触",
+      "source_file": "MSS7_two_phase_contact_wall_axial_shear.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_shear-redrawn",
+      "series": "瞬时接触",
+      "source_file": "MSS7_two_phase_contact_wall_axial_shear.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn",
+      "series": "有限接触",
+      "source_file": "01c_MSS7_x170_radial_T0_1p25s.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 28
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn",
+      "series": "瞬时接触",
+      "source_file": "01c_MSS7_x170_radial_T0_1p25s.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 28
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn",
+      "series": "有限接触",
+      "source_file": "01b_MSS7_x170_radial_velocity_1p25s.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 29
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn",
+      "series": "瞬时接触",
+      "source_file": "01b_MSS7_x170_radial_velocity_1p25s.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 29
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "series": "对流热流",
+      "source_file": "MSS7_two_phase_dense_final_wall_heat_flux.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "series": "辐射热流",
+      "source_file": "MSS7_two_phase_dense_final_wall_heat_flux.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "series": "反弹热流",
+      "source_file": "MSS7_two_phase_dense_final_wall_heat_flux.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "series": "沉积热流",
+      "source_file": "MSS7_two_phase_dense_final_wall_heat_flux.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "series": "总热流",
+      "source_file": "MSS7_two_phase_dense_final_wall_heat_flux.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "series": "Bartz 预估热流",
+      "source_file": "MSS7_two_phase_dense_final_wall_heat_flux.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_dense_sparse_2p0s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+      "series": "sparse",
+      "source_file": "MSS7_two_phase_dense_sparse_2p0s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+      "series": "湍流案例",
+      "source_file": "MSS7_two_phase_dense_sparse_2p0s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_dense_sparse_2p0s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn",
+      "series": "sparse",
+      "source_file": "MSS7_two_phase_dense_sparse_2p0s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_dense_sparse_2p0s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn",
+      "series": "sparse",
+      "source_file": "MSS7_two_phase_dense_sparse_2p0s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_dense_transient_contact_1p25s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn",
+      "series": "dense_transient",
+      "source_file": "MSS7_two_phase_dense_transient_contact_1p25s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_dense_transient_contact_1p25s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn",
+      "series": "dense_transient",
+      "source_file": "MSS7_two_phase_dense_transient_contact_1p25s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_dense_transient_contact_1p25s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn",
+      "series": "dense_transient",
+      "source_file": "MSS7_two_phase_dense_transient_contact_1p25s_comparison.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_downstream_x170_radial_profiles.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 28
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn",
+      "series": "sparse",
+      "source_file": "MSS7_two_phase_downstream_x170_radial_profiles.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 28
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-temperature-redrawn",
+      "series": "静温差 Td−Ts",
+      "source_file": "MSS7_two_phase_downstream_x170_radial_profiles.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 28
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-temperature-redrawn",
+      "series": "总温差 T0,d−T0,s",
+      "source_file": "MSS7_two_phase_downstream_x170_radial_profiles.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 28
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_downstream_x170_transient.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 20
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+      "series": "sparse",
+      "source_file": "MSS7_two_phase_downstream_x170_transient.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 20
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-radiation-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_downstream_x170_transient.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 20
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-radiation-redrawn",
+      "series": "sparse",
+      "source_file": "MSS7_two_phase_downstream_x170_transient.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 20
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-total-redrawn",
+      "series": "dense",
+      "source_file": "MSS7_two_phase_downstream_x170_transient.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 20
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-total-redrawn",
+      "series": "sparse",
+      "source_file": "MSS7_two_phase_downstream_x170_transient.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 20
+    },
+    {
+      "figure_id": "ch5-mss7-wall-yplus-redrawn",
+      "series": "壁面单元",
+      "source_file": "ch5-mss7-wall-yplus.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 164
+    },
+    {
+      "figure_id": "mss7_chamber_pressure-redrawn",
+      "series": "燃烧室压力",
+      "source_file": "mss7_chamber_pressure.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 25
+    },
+    {
+      "figure_id": "mss7_temperature-redrawn",
+      "series": "内部测点 1 (Tn1)",
+      "source_file": "mss7_temperature.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 25
+    },
+    {
+      "figure_id": "mss7_temperature-redrawn",
+      "series": "内部测点 2 (Tn2)",
+      "source_file": "mss7_temperature.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 25
+    },
+    {
+      "figure_id": "mss7_throat_radius-redrawn",
+      "series": "处理后喉部半径",
+      "source_file": "mss7_throat_radius.csv",
+      "all_points": true,
+      "source_sha256_match": true,
+      "x_exact": true,
+      "y_exact": true,
+      "points": 24
+    }
+  ],
+  "source_exact": true,
+  "source_points": 6053,
+  "pdf": {
+    "path": "/workspace/scratch/1c3b2f34cf91/thesis-work/qa/chapter6-axis-range-repair/probe/probe.pdf",
+    "page_count": 13,
+    "plot_forms": 26,
+    "expected_plot_forms": 26,
+    "widget_count": 961,
+    "acroform_field_count": 961,
+    "expected_widget_count": 961,
+    "all_tooltips_three_lines": true,
+    "no_actions": true,
+    "javascript_objects": [],
+    "maximum_hotspot_center_error_bp": 0.00882288692611155,
+    "mismatches": [],
+    "panels": [
+      {
+        "figure_id": "mss7_chamber_pressure-redrawn",
+        "page": 1,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 11,
+        "actual_hotspots": 11
+      },
+      {
+        "figure_id": "mss7_temperature-redrawn",
+        "page": 1,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 17,
+        "actual_hotspots": 17
+      },
+      {
+        "figure_id": "mss7_throat_radius-redrawn",
+        "page": 1,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 8,
+        "actual_hotspots": 8
+      },
+      {
+        "figure_id": "ch5-mss7-wall-yplus-redrawn",
+        "page": 2,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 33,
+        "actual_hotspots": 33
+      },
+      {
+        "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+        "page": 3,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 60,
+        "actual_hotspots": 60
+      },
+      {
+        "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+        "page": 3,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 60,
+        "actual_hotspots": 60
+      },
+      {
+        "figure_id": "MSS7_1p1s_wall_heat_flux_comparison-redrawn",
+        "page": 4,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 54,
+        "actual_hotspots": 54
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+        "page": 5,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 144,
+        "actual_hotspots": 144
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn",
+        "page": 6,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 33,
+        "actual_hotspots": 33
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn",
+        "page": 6,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 44,
+        "actual_hotspots": 44
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+        "page": 6,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 42,
+        "actual_hotspots": 42
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+        "page": 7,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 19,
+        "actual_hotspots": 19
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_transient-radiation-redrawn",
+        "page": 7,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 21,
+        "actual_hotspots": 21
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_transient-total-redrawn",
+        "page": 7,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 19,
+        "actual_hotspots": 19
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_radial-temperature-redrawn",
+        "page": 8,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 30,
+        "actual_hotspots": 30
+      },
+      {
+        "figure_id": "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn",
+        "page": 8,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 26,
+        "actual_hotspots": 26
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn",
+        "page": 9,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 35,
+        "actual_hotspots": 35
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn",
+        "page": 9,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 31,
+        "actual_hotspots": 31
+      },
+      {
+        "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn",
+        "page": 9,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 31,
+        "actual_hotspots": 31
+      },
+      {
+        "figure_id": "MSS7_coverage_convection_ratio-redrawn",
+        "page": 10,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 66,
+        "actual_hotspots": 66
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn",
+        "page": 11,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 22,
+        "actual_hotspots": 22
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn",
+        "page": 11,
+        "width_bp": 217.695834,
+        "height_bp": 156.48763319999998,
+        "y_origin_bp": 628.70860097,
+        "expected_hotspots": 20,
+        "actual_hotspots": 20
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn",
+        "page": 12,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 28,
+        "actual_hotspots": 28
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn",
+        "page": 12,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 35,
+        "actual_hotspots": 35
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn",
+        "page": 12,
+        "width_bp": 149.6676,
+        "height_bp": 107.58648,
+        "y_origin_bp": 677.61004,
+        "expected_hotspots": 31,
+        "actual_hotspots": 31
+      },
+      {
+        "figure_id": "MSS7_two_phase_contact_wall_axial_shear-redrawn",
+        "page": 13,
+        "width_bp": 281.206614,
+        "height_bp": 202.1414772,
+        "y_origin_bp": 583.05735091,
+        "expected_hotspots": 41,
+        "actual_hotspots": 41
+      }
+    ],
+    "verified": true
+  }
+}

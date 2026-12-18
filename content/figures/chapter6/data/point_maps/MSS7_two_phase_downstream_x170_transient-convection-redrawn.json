@@ -1,0 +1,715 @@
+{
+  "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+  "pdf_filename": "content/figures/chapter6/redrawn/MSS7_two_phase_downstream_x170_transient-convection-redrawn.pdf",
+  "width_bp": 391.8,
+  "height_bp": 281.64,
+  "coordinate_system": "PDF bottom-left; bp=1/72 inch",
+  "display_width_fraction": 0.33,
+  "series": [
+    {
+      "label": "dense",
+      "hover_label": "dense",
+      "x_label": "时间 / s",
+      "y_label": "壁面热流 / (MW/m²)",
+      "source_file": "MSS7_two_phase_downstream_x170_transient.csv",
+      "source_sha256": "045e5d3ab0f14acc7d3c67b45c61f3e8f7ed941e02cb1a1285a597e2d3a08d53",
+      "x_column": "time_s",
+      "y_column": "dense_convection_W_m2",
+      "subtract_column": null,
+      "x_multiplier": 1.0,
+      "y_multiplier": 1e-06,
+      "provenance": "Accepted CSV; x=time_s; y=dense_convection_W_m2 × 1e-06",
+      "all_csv_points_plotted": 20,
+      "points": [
+        {
+          "x": 1.05,
+          "y": 11.589369384885035,
+          "source_index": 0,
+          "source_csv_data_row": 1,
+          "source_x": 1.05,
+          "source_y": 11589369.384885035,
+          "x_pdf": 73.76363636363638,
+          "y_pdf": 218.5540857183289,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.1,
+          "y": 11.742282248672556,
+          "source_index": 1,
+          "source_csv_data_row": 2,
+          "source_x": 1.1,
+          "source_y": 11742282.248672556,
+          "x_pdf": 87.19904306220099,
+          "y_pdf": 232.7226093511942,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.15,
+          "y": 11.590784697291284,
+          "source_index": 2,
+          "source_csv_data_row": 3,
+          "source_x": 1.15,
+          "source_y": 11590784.697291285,
+          "x_pdf": 100.63444976076556,
+          "y_pdf": 218.68522502720808,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.2,
+          "y": 11.478093412481535,
+          "source_index": 3,
+          "source_csv_data_row": 4,
+          "source_x": 1.2,
+          "source_y": 11478093.412481535,
+          "x_pdf": 114.06985645933017,
+          "y_pdf": 208.24353233702644,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.25,
+          "y": 11.345705923269195,
+          "source_index": 4,
+          "source_csv_data_row": 5,
+          "source_x": 1.25,
+          "source_y": 11345705.923269195,
+          "x_pdf": 127.50526315789477,
+          "y_pdf": 195.97683859301847,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.3,
+          "y": 11.22684385430059,
+          "source_index": 5,
+          "source_csv_data_row": 6,
+          "source_x": 1.3,
+          "source_y": 11226843.85430059,
+          "x_pdf": 140.94066985645932,
+          "y_pdf": 184.9633764713942,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.35,
+          "y": 11.144272224040245,
+          "source_index": 6,
+          "source_csv_data_row": 7,
+          "source_x": 1.35,
+          "source_y": 11144272.224040246,
+          "x_pdf": 154.37607655502393,
+          "y_pdf": 177.3124956640503,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.4,
+          "y": 11.023994582623644,
+          "source_index": 7,
+          "source_csv_data_row": 8,
+          "source_x": 1.4,
+          "source_y": 11023994.582623644,
+          "x_pdf": 167.81148325358856,
+          "y_pdf": 166.1678701387288,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.45,
+          "y": 10.84980444510794,
+          "source_index": 8,
+          "source_csv_data_row": 9,
+          "source_x": 1.45,
+          "source_y": 10849804.44510794,
+          "x_pdf": 181.2468899521531,
+          "y_pdf": 150.0278475214511,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.5,
+          "y": 10.787319497274893,
+          "source_index": 9,
+          "source_csv_data_row": 10,
+          "source_x": 1.5,
+          "source_y": 10787319.497274894,
+          "x_pdf": 194.6822966507177,
+          "y_pdf": 144.23814848539698,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.55,
+          "y": 10.697984562519876,
+          "source_index": 10,
+          "source_csv_data_row": 11,
+          "source_x": 1.55,
+          "source_y": 10697984.562519876,
+          "x_pdf": 208.11770334928232,
+          "y_pdf": 135.9605967937633,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.6,
+          "y": 10.592227578676784,
+          "source_index": 11,
+          "source_csv_data_row": 12,
+          "source_x": 1.6,
+          "source_y": 10592227.578676784,
+          "x_pdf": 221.5531100478469,
+          "y_pdf": 126.16141909342583,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.65,
+          "y": 10.504696439545274,
+          "source_index": 12,
+          "source_csv_data_row": 13,
+          "source_x": 1.65,
+          "source_y": 10504696.439545274,
+          "x_pdf": 234.98851674641148,
+          "y_pdf": 118.05100259426379,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.7,
+          "y": 10.435148446008432,
+          "source_index": 13,
+          "source_csv_data_row": 14,
+          "source_x": 1.7,
+          "source_y": 10435148.446008433,
+          "x_pdf": 248.4239234449761,
+          "y_pdf": 111.60685940292083,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.75,
+          "y": 10.376271076324425,
+          "source_index": 14,
+          "source_csv_data_row": 15,
+          "source_x": 1.75,
+          "source_y": 10376271.076324426,
+          "x_pdf": 261.85933014354066,
+          "y_pdf": 106.15142953818457,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.8,
+          "y": 10.282865350716024,
+          "source_index": 15,
+          "source_csv_data_row": 16,
+          "source_x": 1.8,
+          "source_y": 10282865.350716025,
+          "x_pdf": 275.29473684210535,
+          "y_pdf": 97.49668854421216,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.85,
+          "y": 10.210432061296478,
+          "source_index": 16,
+          "source_csv_data_row": 17,
+          "source_x": 1.85,
+          "source_y": 10210432.061296478,
+          "x_pdf": 288.73014354066987,
+          "y_pdf": 90.7852010504389,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.9,
+          "y": 10.152061075574203,
+          "source_index": 17,
+          "source_csv_data_row": 18,
+          "source_x": 1.9,
+          "source_y": 10152061.075574202,
+          "x_pdf": 302.16555023923445,
+          "y_pdf": 85.37669145749246,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.95,
+          "y": 10.071319816592602,
+          "source_index": 18,
+          "source_csv_data_row": 19,
+          "source_x": 1.95,
+          "source_y": 10071319.816592602,
+          "x_pdf": 315.6009569377991,
+          "y_pdf": 77.89540827638797,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 2.0,
+          "y": 9.99897485049013,
+          "source_index": 19,
+          "source_csv_data_row": 20,
+          "source_x": 2.0,
+          "source_y": 9998974.85049013,
+          "x_pdf": 329.03636363636366,
+          "y_pdf": 71.19210460034135,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        }
+      ],
+      "display_window_original_x": null,
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_limits": [
+        1.0025,
+        2.0475
+      ],
+      "y_limits": [
+        9.67312853806972,
+        12.097541032364438
+      ]
+    },
+    {
+      "label": "sparse",
+      "hover_label": "sparse",
+      "x_label": "时间 / s",
+      "y_label": "壁面热流 / (MW/m²)",
+      "source_file": "MSS7_two_phase_downstream_x170_transient.csv",
+      "source_sha256": "045e5d3ab0f14acc7d3c67b45c61f3e8f7ed941e02cb1a1285a597e2d3a08d53",
+      "x_column": "time_s",
+      "y_column": "sparse_convection_W_m2",
+      "subtract_column": null,
+      "x_multiplier": 1.0,
+      "y_multiplier": 1e-06,
+      "provenance": "Accepted CSV; x=time_s; y=sparse_convection_W_m2 × 1e-06",
+      "all_csv_points_plotted": 20,
+      "points": [
+        {
+          "x": 1.05,
+          "y": 11.987340464441951,
+          "source_index": 0,
+          "source_csv_data_row": 1,
+          "source_x": 1.05,
+          "source_y": 11987340.464441951,
+          "x_pdf": 73.76363636363638,
+          "y_pdf": 255.4290909090908,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.1,
+          "y": 11.669776869815186,
+          "source_index": 1,
+          "source_csv_data_row": 2,
+          "source_x": 1.1,
+          "source_y": 11669776.869815186,
+          "x_pdf": 87.19904306220099,
+          "y_pdf": 226.0044422303563,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.15,
+          "y": 11.463664776682,
+          "source_index": 2,
+          "source_csv_data_row": 3,
+          "source_x": 1.15,
+          "source_y": 11463664.776682,
+          "x_pdf": 100.63444976076556,
+          "y_pdf": 206.9066110195382,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.2,
+          "y": 11.282046184249834,
+          "source_index": 3,
+          "source_csv_data_row": 4,
+          "source_x": 1.2,
+          "source_y": 11282046.184249835,
+          "x_pdf": 114.06985645933017,
+          "y_pdf": 190.07828634295285,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.25,
+          "y": 11.125553515918828,
+          "source_index": 4,
+          "source_csv_data_row": 5,
+          "source_x": 1.25,
+          "source_y": 11125553.515918829,
+          "x_pdf": 127.50526315789477,
+          "y_pdf": 175.57806697161854,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.3,
+          "y": 11.02291406122765,
+          "source_index": 5,
+          "source_csv_data_row": 6,
+          "source_x": 1.3,
+          "source_y": 11022914.061227651,
+          "x_pdf": 140.94066985645932,
+          "y_pdf": 166.06775172778714,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.35,
+          "y": 10.928186359488905,
+          "source_index": 6,
+          "source_csv_data_row": 7,
+          "source_x": 1.35,
+          "source_y": 10928186.359488904,
+          "x_pdf": 154.37607655502393,
+          "y_pdf": 157.29051973089375,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.4,
+          "y": 10.855686896445327,
+          "source_index": 7,
+          "source_csv_data_row": 8,
+          "source_x": 1.4,
+          "source_y": 10855686.896445328,
+          "x_pdf": 167.81148325358856,
+          "y_pdf": 150.5729007545705,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.45,
+          "y": 10.716080663967631,
+          "source_index": 8,
+          "source_csv_data_row": 9,
+          "source_x": 1.45,
+          "source_y": 10716080.663967632,
+          "x_pdf": 181.2468899521531,
+          "y_pdf": 137.63733630850749,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.5,
+          "y": 10.636605191825208,
+          "source_index": 9,
+          "source_csv_data_row": 10,
+          "source_x": 1.5,
+          "source_y": 10636605.191825207,
+          "x_pdf": 194.6822966507177,
+          "y_pdf": 130.27333777109385,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.55,
+          "y": 10.547450568439238,
+          "source_index": 10,
+          "source_csv_data_row": 11,
+          "source_x": 1.55,
+          "source_y": 10547450.56843924,
+          "x_pdf": 208.11770334928232,
+          "y_pdf": 122.01249328008636,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.6,
+          "y": 10.441737556123838,
+          "source_index": 11,
+          "source_csv_data_row": 12,
+          "source_x": 1.6,
+          "source_y": 10441737.55612384,
+          "x_pdf": 221.5531100478469,
+          "y_pdf": 112.21738987156348,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.65,
+          "y": 10.30704695663776,
+          "source_index": 12,
+          "source_csv_data_row": 13,
+          "source_x": 1.65,
+          "source_y": 10307046.95663776,
+          "x_pdf": 234.98851674641148,
+          "y_pdf": 99.73729568802223,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.7,
+          "y": 10.244768957241426,
+          "source_index": 13,
+          "source_csv_data_row": 14,
+          "source_x": 1.7,
+          "source_y": 10244768.957241427,
+          "x_pdf": 248.4239234449761,
+          "y_pdf": 93.96677197668389,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.75,
+          "y": 10.165251834820934,
+          "source_index": 14,
+          "source_csv_data_row": 15,
+          "source_x": 1.75,
+          "source_y": 10165251.834820934,
+          "x_pdf": 261.85933014354066,
+          "y_pdf": 86.5989142286417,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.8,
+          "y": 10.051026982438426,
+          "source_index": 15,
+          "source_csv_data_row": 16,
+          "source_x": 1.8,
+          "source_y": 10051026.982438426,
+          "x_pdf": 275.29473684210535,
+          "y_pdf": 76.01512500152374,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.85,
+          "y": 10.008505324829102,
+          "source_index": 16,
+          "source_csv_data_row": 17,
+          "source_x": 1.85,
+          "source_y": 10008505.324829102,
+          "x_pdf": 288.73014354066987,
+          "y_pdf": 72.07517452369167,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.9,
+          "y": 9.9268033872647,
+          "source_index": 17,
+          "source_csv_data_row": 18,
+          "source_x": 1.9,
+          "source_y": 9926803.3872647,
+          "x_pdf": 302.16555023923445,
+          "y_pdf": 64.50487726707475,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 1.95,
+          "y": 9.86194531634286,
+          "source_index": 18,
+          "source_csv_data_row": 19,
+          "source_x": 1.95,
+          "source_y": 9861945.31634286,
+          "x_pdf": 315.6009569377991,
+          "y_pdf": 58.49529057909622,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        },
+        {
+          "x": 2.0,
+          "y": 9.783329105992207,
+          "source_index": 19,
+          "source_csv_data_row": 20,
+          "source_x": 2.0,
+          "source_y": 9783329.105992207,
+          "x_pdf": 329.03636363636366,
+          "y_pdf": 51.2109090909089,
+          "displayed_in_scientific_window": true,
+          "visible": true
+        }
+      ],
+      "display_window_original_x": null,
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_limits": [
+        1.0025,
+        2.0475
+      ],
+      "y_limits": [
+        9.67312853806972,
+        12.097541032364438
+      ]
+    }
+  ],
+  "axis_fit": {
+    "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+    "original_scientific_x_window": null,
+    "data_and_reference_x_extent": [
+      1.05,
+      2.0
+    ],
+    "data_and_reference_y_extent": [
+      9.783329105992207,
+      11.987340464441951
+    ],
+    "x_limits": [
+      1.0025,
+      2.0475
+    ],
+    "y_limits": [
+      9.67312853806972,
+      12.097541032364438
+    ],
+    "padding_fraction_each_end": 0.05,
+    "reference_extents": [],
+    "axis_limits_depend_on_legend": false
+  },
+  "natural_legend_placement": {
+    "status": "original_position_clear",
+    "actual_pdf_bbox": [
+      276.81561279296875,
+      21.0,
+      336.79998779296875,
+      51.28126525878906
+    ],
+    "segment_stroke_clearance_hits": 0,
+    "rectangle_hits": [],
+    "inside_axes": true
+  },
+  "legend_bbox_bp": [
+    276.81561279296875,
+    230.35874938964844,
+    336.79998779296875,
+    260.6400146484375
+  ],
+  "style": {
+    "template": "scripts/master-style-v1.json",
+    "template_sha256": "c2f95e606155b951549aa185ca1f4ed1384f4ec869760a2e6f92d92523134d90",
+    "font_family": [
+      "Times New Roman",
+      "SimSun"
+    ],
+    "math_fontset": "stix",
+    "figure_inches": [
+      5.441666666666666,
+      3.9116666666666666
+    ],
+    "frame_bp": [
+      280.8,
+      224.64
+    ],
+    "margins_bp": {
+      "left": 61.0,
+      "right": 50.0,
+      "bottom": 41.0,
+      "top": 16.0
+    },
+    "axis_label_pt": 14,
+    "tick_label_pt": 12,
+    "legend_pt": 10,
+    "line_width_pt": 1.6,
+    "reference_width_pt": 1.0,
+    "marker_diameter_pt": 3.5,
+    "marker_edge_width_pt": 0.8,
+    "axes_line_width_pt": 0.9,
+    "legend_style": {
+      "fontsize_bp": 10,
+      "facecolor": "white",
+      "edgecolor": "#bbbbbb",
+      "edge_width_bp": 0.8,
+      "framealpha": 1.0,
+      "fancybox": true,
+      "borderpad_em": 0.45,
+      "labelspacing_em": 0.3,
+      "columnspacing_em": 0.9,
+      "handlelength_em": 1.8,
+      "handletextpad_em": 0.8,
+      "borderaxespad_em": 0.5,
+      "location_rule": "Inside the actual frame. Change position, number of columns, and line breaks only. Do not enlarge axis limits or shrink this font to make a legend fit. Preserve every legend string after removing layout line breaks.",
+      "clearance_bp": 1.5,
+      "collision_scope": "All source data segments, markers, error bars/bands, reference lines, twin axes, and inset contents, regardless of point-map visible flags. Exclude the legend own samples. Use actual PDF rounded border and stroke width when bounding-box candidates are ambiguous."
+    },
+    "palette": [
+      "#2469A0",
+      "#D66A28",
+      "#26836B",
+      "#9462A4",
+      "#656565"
+    ],
+    "line_styles": [
+      "-",
+      "--",
+      "-.",
+      ":",
+      "-",
+      "--"
+    ]
+  },
+  "no_internal_panel_title": true,
+  "actual_pdf_legend_audit": {
+    "status": "measured_actual_pdf",
+    "legend_bbox_bp": [
+      276.81561279296875,
+      230.35874938964844,
+      336.79998779296875,
+      260.6400146484375
+    ],
+    "legend_curve_overlap": false,
+    "legend_clearance_1p5bp_overlap": false,
+    "curves_and_reference_paths": [
+      {
+        "path_seqno": 85,
+        "width_bp": 1.600000023841858,
+        "color": [
+          0.1411764770746231,
+          0.4117647111415863,
+          0.6274510025978088
+        ],
+        "segments": 19,
+        "legend_centerline_hits": 0,
+        "legend_stroke_hits": 0,
+        "legend_clearance_1p5bp_hits": 0
+      },
+      {
+        "path_seqno": 86,
+        "width_bp": 1.600000023841858,
+        "color": [
+          0.8392156958580017,
+          0.4156862795352936,
+          0.1568627506494522
+        ],
+        "segments": 19,
+        "legend_centerline_hits": 0,
+        "legend_stroke_hits": 0,
+        "legend_clearance_1p5bp_hits": 0
+      }
+    ],
+    "data_markers": [],
+    "scientific_shading_regions": [],
+    "legend_shading_overlap": false,
+    "text_outside_canvas": []
+  },
+  "legend_curve_overlap": false
+}

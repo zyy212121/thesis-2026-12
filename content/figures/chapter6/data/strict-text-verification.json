@@ -1,0 +1,521 @@
+{
+  "scope": "Latest user explicitly permits axis ranges/ticks to change; all other scientific text protected.",
+  "tick_strings_expected_to_change": true,
+  "protected_text_checks": {
+    "all_protected_files_unchanged": true,
+    "all_axis_unit_names_unchanged": true,
+    "all_legend_characters_unchanged": true,
+    "all_hover_labels_unchanged": true,
+    "all_legends_naturally_clear": true,
+    "all_annotations_preserved": true
+  },
+  "series_checks": [
+    {
+      "figure_id": "MSS7_1p1s_wall_heat_flux_comparison-redrawn",
+      "series": [
+        {
+          "label": "共轭传热计算",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "Bartz 公式",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_coverage_convection_ratio-redrawn",
+      "series": [
+        {
+          "label": "有效面积比例 1−Ac/Aw",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "对流热流比 qdense/qdense_transient",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+      "series": [
+        {
+          "label": "实测值",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "层流计算",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "GPU-Riemann-UGKP 湍流壁面模型",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "OpenFOAM 10 原生 CHT",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "Bartz 公式",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+      "series": [
+        {
+          "label": "实测值",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "层流计算",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "GPU-Riemann-UGKP 湍流壁面模型",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "OpenFOAM 10 原生 CHT",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "Bartz 公式",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn",
+      "series": [
+        {
+          "label": "有限接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "瞬时接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn",
+      "series": [
+        {
+          "label": "有限接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "瞬时接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn",
+      "series": [
+        {
+          "label": "有限接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "瞬时接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_shear-redrawn",
+      "series": [
+        {
+          "label": "有限接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "瞬时接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn",
+      "series": [
+        {
+          "label": "有限接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "瞬时接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn",
+      "series": [
+        {
+          "label": "有限接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "瞬时接触",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "series": [
+        {
+          "label": "对流热流",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "辐射热流",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "反弹热流",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "沉积热流",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "总热流",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "Bartz 预估热流",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "sparse",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "湍流案例",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "sparse",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "sparse",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "dense_transient",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "dense_transient",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "dense_transient",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "sparse",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-temperature-redrawn",
+      "series": [
+        {
+          "label": "静温差 Td−Ts",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "总温差 T0,d−T0,s",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "sparse",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-radiation-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "sparse",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-total-redrawn",
+      "series": [
+        {
+          "label": "dense",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "sparse",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "ch5-mss7-wall-yplus-redrawn",
+      "series": [
+        {
+          "label": "壁面单元",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "mss7_chamber_pressure-redrawn",
+      "series": [
+        {
+          "label": "燃烧室压力",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "mss7_temperature-redrawn",
+      "series": [
+        {
+          "label": "内部测点 1 (Tn1)",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        },
+        {
+          "label": "内部测点 2 (Tn2)",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    },
+    {
+      "figure_id": "mss7_throat_radius-redrawn",
+      "series": [
+        {
+          "label": "处理后喉部半径",
+          "axis_unit_names_exact": true,
+          "legend_characters_exact": true,
+          "hover_label_exact": true
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "label": "核心静温 −107 K",
+      "old_count": 1,
+      "new_count": 1
+    },
+    {
+      "label": "核心总温 +0.4 K",
+      "old_count": 1,
+      "new_count": 1
+    },
+    {
+      "label": "近壁总温 +32 K",
+      "old_count": 1,
+      "new_count": 1
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "provenance": "Explicit 5% data/reference extent margins authorized after visual-axis review; local windows documented separately.",
+  "figures": {
+    "mss7_chamber_pressure-redrawn": {
+      "x_limits": [
+        0.3999999999999999,
+        13.6
+      ],
+      "y_limits": [
+        2.0565,
+        3.4535
+      ]
+    },
+    "mss7_temperature-redrawn": {
+      "x_limits": [
+        0.3999999999999999,
+        13.6
+      ],
+      "y_limits": [
+        243.5,
+        1486.5
+      ]
+    },
+    "mss7_throat_radius-redrawn": {
+      "x_limits": [
+        0.3999999999999999,
+        13.6
+      ],
+      "y_limits": [
+        11.695,
+        14.005
+      ]
+    },
+    "ch5-mss7-wall-yplus-redrawn": {
+      "x_limits": [
+        -9.398802178741711,
+        230.8723883853841
+      ],
+      "y_limits": [
+        26.5,
+        103.5
+      ]
+    },
+    "MSS7_internal_temperature_comparison-tn1-redrawn": {
+      "x_limits": [
+        0.825,
+        4.675
+      ],
+      "y_limits": [
+        349.0868161336853,
+        1249.1768611926082
+      ]
+    },
+    "MSS7_internal_temperature_comparison-tn2-redrawn": {
+      "x_limits": [
+        0.825,
+        4.675
+      ],
+      "y_limits": [
+        293.8791661977375,
+        428.53750984751207
+      ]
+    },
+    "MSS7_1p1s_wall_heat_flux_comparison-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.27792696988587995,
+        34.252915045657495
+      ]
+    },
+    "MSS7_two_phase_dense_final_wall_heat_flux-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        -1.0602917263244747,
+        22.26612625281397
+      ]
+    },
+    "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        -0.0315,
+        0.6615
+      ]
+    },
+    "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.5236556450329949,
+        3.5449832316177243
+      ]
+    },
+    "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.09481715334089458,
+        19.95202010996062
+      ]
+    },
+    "MSS7_two_phase_downstream_x170_transient-convection-redrawn": {
+      "x_limits": [
+        1.0025,
+        2.0475
+      ],
+      "y_limits": [
+        9.67312853806972,
+        12.097541032364438
+      ]
+    },
+    "MSS7_two_phase_downstream_x170_transient-radiation-redrawn": {
+      "x_limits": [
+        1.0025,
+        2.0475
+      ],
+      "y_limits": [
+        2.9297259247207514,
+        3.2494213405491297
+      ]
+    },
+    "MSS7_two_phase_downstream_x170_transient-total-redrawn": {
+      "x_limits": [
+        1.0025,
+        2.0475
+      ],
+      "y_limits": [
+        12.691559500700647,
+        15.342738323489272
+      ]
+    },
+    "MSS7_two_phase_downstream_x170_radial-temperature-redrawn": {
+      "x_limits": [
+        0.07258047579936,
+        16.12987712020003
+      ],
+      "y_limits": [
+        -113.77872314453126,
+        44.43033447265625
+      ]
+    },
+    "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn": {
+      "x_limits": [
+        0.08412197060212345,
+        15.887505729342
+      ],
+      "y_limits": [
+        -0.0007823866792023151,
+        0.016430120263248617
+      ]
+    },
+    "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.5171247221563249,
+        3.682132612027795
+      ]
+    },
+    "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.13427945387017315,
+        19.12331179884577
+      ]
+    },
+    "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        2.3365961686775996,
+        22.104369686385297
+      ]
+    },
+    "MSS7_coverage_convection_ratio-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        0.30450267739934533,
+        1.7454437746137477
+      ]
+    },
+    "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn": {
+      "x_limits": [
+        -0.11789116533839393,
+        2.4757144721062723
+      ],
+      "y_limits": [
+        -0.05,
+        1.05
+      ]
+    },
+    "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn": {
+      "x_limits": [
+        -0.023100861810967738,
+        2.471200648128776
+      ],
+      "y_limits": [
+        1619.7635799736438,
+        3239.8586185083327
+      ]
+    },
+    "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        -52.84921315007111,
+        1107.7925718909253
+      ]
+    },
+    "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        1263.8725991945369,
+        3075.07112558895
+      ]
+    },
+    "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn": {
+      "x_limits": [
+        -9.398802178741708,
+        230.8723883853841
+      ],
+      "y_limits": [
+        -0.03439694792032244,
+        7.298953683674336
+      ]
+    },
+    "MSS7_two_phase_contact_wall_axial_shear-redrawn": {
+      "x_limits": [
+        146.93848964850895,
+        223.42775544122932
+      ],
+      "y_limits": [
+        2446.199665446106,
+        7240.424764037564
+      ]
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "mss7_chamber_pressure-redrawn": [
+    {
+      "legend": "燃烧室压力",
+      "x_axis": "时间 / s",
+      "y_axis": "燃烧室压力 / MPa"
+    }
+  ],
+  "mss7_temperature-redrawn": [
+    {
+      "legend": "内部测点 1 (Tn1)",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "内部测点 2 (Tn2)",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "mss7_throat_radius-redrawn": [
+    {
+      "legend": "处理后喉部半径",
+      "x_axis": "时间 / s",
+      "y_axis": "喉部半径 / mm"
+    }
+  ],
+  "ch5-mss7-wall-yplus-redrawn": [
+    {
+      "legend": "壁面单元",
+      "x_axis": "壁面轴向坐标 / mm",
+      "y_axis": "壁面 y⁺"
+    }
+  ],
+  "MSS7_internal_temperature_comparison-tn1-redrawn": [
+    {
+      "legend": "实测值",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "层流计算",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "湍流壁面模型",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "OpenFOAM 10 原生 CHT",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "Bartz 公式",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "MSS7_internal_temperature_comparison-tn2-redrawn": [
+    {
+      "legend": "实测值",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "层流计算",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "湍流壁面模型",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "OpenFOAM 10 原生 CHT",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "Bartz 公式",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "MSS7_1p1s_wall_heat_flux_comparison-redrawn": [
+    {
+      "legend": "湍流壁面模型",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "Bartz 公式",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_dense_final_wall_heat_flux-redrawn": [
+    {
+      "legend": "对流热流",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "辐射热流",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "反弹热流",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "沉积热流",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "总热流",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "Bartz 预估热流",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "覆盖面积比 Ac/Af"
+    },
+    {
+      "legend": "sparse",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "覆盖面积比 Ac/Af"
+    }
+  ],
+  "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "sparse",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "sparse",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "湍流案例",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_downstream_x170_transient-convection-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "时间 / s",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "sparse",
+      "x_axis": "时间 / s",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_downstream_x170_transient-radiation-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "时间 / s",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "sparse",
+      "x_axis": "时间 / s",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_downstream_x170_transient-total-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "时间 / s",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "sparse",
+      "x_axis": "时间 / s",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_downstream_x170_radial-temperature-redrawn": [
+    {
+      "legend": "静温差 Td−Ts",
+      "x_axis": "径向坐标 / mm",
+      "y_axis": "温度差 / K"
+    },
+    {
+      "legend": "总温差 T0,d−T0,s",
+      "x_axis": "径向坐标 / mm",
+      "y_axis": "温度差 / K"
+    }
+  ],
+  "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "径向坐标 / mm",
+      "y_axis": "粒径矩 ρsεsds / (kg/m²)"
+    },
+    {
+      "legend": "sparse",
+      "x_axis": "径向坐标 / mm",
+      "y_axis": "粒径矩 ρsεsds / (kg/m²)"
+    }
+  ],
+  "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "dense_transient",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "dense_transient",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn": [
+    {
+      "legend": "dense",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    },
+    {
+      "legend": "dense_transient",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面热流 / (MW/m²)"
+    }
+  ],
+  "MSS7_coverage_convection_ratio-redrawn": [
+    {
+      "legend": "有效面积比例 1−Ac/Aw",
+      "x_axis": "壁面坐标 / mm",
+      "y_axis": "有效面积比例 $1-A_c/A_w$"
+    },
+    {
+      "legend": "对流热流比 qdense/qdense_transient",
+      "x_axis": "壁面坐标 / mm",
+      "y_axis": "归一化对流热流"
+    }
+  ],
+  "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn": [
+    {
+      "legend": "有限接触",
+      "x_axis": "壁面法向距离 / mm",
+      "y_axis": "相对速度 Ut/Ue"
+    },
+    {
+      "legend": "瞬时接触",
+      "x_axis": "壁面法向距离 / mm",
+      "y_axis": "相对速度 Ut/Ue"
+    }
+  ],
+  "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn": [
+    {
+      "legend": "有限接触",
+      "x_axis": "壁面法向距离 / mm",
+      "y_axis": "总温 T0 / K"
+    },
+    {
+      "legend": "瞬时接触",
+      "x_axis": "壁面法向距离 / mm",
+      "y_axis": "总温 T0 / K"
+    }
+  ],
+  "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn": [
+    {
+      "legend": "有限接触",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "切向速度 Ut / (m/s)"
+    },
+    {
+      "legend": "瞬时接触",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "切向速度 Ut / (m/s)"
+    }
+  ],
+  "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn": [
+    {
+      "legend": "有限接触",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "总温 T0 / K"
+    },
+    {
+      "legend": "瞬时接触",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "总温 T0 / K"
+    }
+  ],
+  "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn": [
+    {
+      "legend": "有限接触",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "密度 ρg / (kg/m³)"
+    },
+    {
+      "legend": "瞬时接触",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "密度 ρg / (kg/m³)"
+    }
+  ],
+  "MSS7_two_phase_contact_wall_axial_shear-redrawn": [
+    {
+      "legend": "有限接触",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面剪应力 $\\tau_w\\,/\\,\\mathrm{Pa}$"
+    },
+    {
+      "legend": "瞬时接触",
+      "x_axis": "轴向壁面坐标 / mm",
+      "y_axis": "壁面剪应力 $\\tau_w\\,/\\,\\mathrm{Pa}$"
+    }
+  ]
+}

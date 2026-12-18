@@ -1,0 +1,121 @@
+{
+  "figure_id": "mss7_throat_radius-redrawn",
+  "tooltip_schema": "legend / x / y only",
+  "tooltip_line_count": 3,
+  "hotspots": 8,
+  "series": [
+    {
+      "label": "处理后喉部半径",
+      "input_points": 24,
+      "visible_points": 24,
+      "interactive_original_points": 8
+    }
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "处理后喉部半径",
+      "source_index": 8,
+      "source_csv_data_row": 9,
+      "x": 5.0,
+      "y": 11.92,
+      "x_normalized": 0.40544804863334727,
+      "y_normalized": 0.22326558543005054,
+      "hotspot_size_bp": 8,
+      "tooltip": "处理后喉部半径\n时间 / s = 5\n喉部半径 / mm = 11.92",
+      "source_file": "mss7_throat_radius.csv"
+    },
+    {
+      "series_index": 0,
+      "series_label": "处理后喉部半径",
+      "source_index": 11,
+      "source_csv_data_row": 12,
+      "x": 6.5,
+      "y": 12.25,
+      "x_normalized": 0.4868903429393474,
+      "y_normalized": 0.33721043904256526,
+      "hotspot_size_bp": 8,
+      "tooltip": "处理后喉部半径\n时间 / s = 6.5\n喉部半径 / mm = 12.25",
+      "source_file": "mss7_throat_radius.csv"
+    },
+    {
+      "series_index": 0,
+      "series_label": "处理后喉部半径",
+      "source_index": 13,
+      "source_csv_data_row": 14,
+      "x": 8.0,
+      "y": 12.38,
+      "x_normalized": 0.5683326372453479,
+      "y_normalized": 0.38209780561719253,
+      "hotspot_size_bp": 8,
+      "tooltip": "处理后喉部半径\n时间 / s = 8\n喉部半径 / mm = 12.38",
+      "source_file": "mss7_throat_radius.csv"
+    },
+    {
+      "series_index": 0,
+      "series_label": "处理后喉部半径",
+      "source_index": 16,
+      "source_csv_data_row": 17,
+      "x": 9.5,
+      "y": 12.45,
+      "x_normalized": 0.649774931551348,
+      "y_normalized": 0.4062679260804527,
+      "hotspot_size_bp": 8,
+      "tooltip": "处理后喉部半径\n时间 / s = 9.5\n喉部半径 / mm = 12.45",
+      "source_file": "mss7_throat_radius.csv"
+    },
+    {
+      "series_index": 0,
+      "series_label": "处理后喉部半径",
+      "source_index": 18,
+      "source_csv_data_row": 19,
+      "x": 10.5,
+      "y": 12.7,
+      "x_normalized": 0.704069794422015,
+      "y_normalized": 0.4925897848778118,
+      "hotspot_size_bp": 8,
+      "tooltip": "处理后喉部半径\n时间 / s = 10.5\n喉部半径 / mm = 12.7",
+      "source_file": "mss7_throat_radius.csv"
+    },
+    {
+      "series_index": 0,
+      "series_label": "处理后喉部半径",
+      "source_index": 20,
+      "source_csv_data_row": 21,
+      "x": 11.5,
+      "y": 13.1,
+      "x_normalized": 0.7583646572926818,
+      "y_normalized": 0.6307047589535875,
+      "hotspot_size_bp": 8,
+      "tooltip": "处理后喉部半径\n时间 / s = 11.5\n喉部半径 / mm = 13.1",
+      "source_file": "mss7_throat_radius.csv"
+    },
+    {
+      "series_index": 0,
+      "series_label": "处理后喉部半径",
+      "source_index": 21,
+      "source_csv_data_row": 22,
+      "x": 12.0,
+      "y": 13.35,
+      "x_normalized": 0.7855120887280151,
+      "y_normalized": 0.7170266177509464,
+      "hotspot_size_bp": 8,
+      "tooltip": "处理后喉部半径\n时间 / s = 12\n喉部半径 / mm = 13.35",
+      "source_file": "mss7_throat_radius.csv"
+    },
+    {
+      "series_index": 0,
+      "series_label": "处理后喉部半径",
+      "source_index": 22,
+      "source_csv_data_row": 23,
+      "x": 12.5,
+      "y": 13.6,
+      "x_normalized": 0.8126595201633485,
+      "y_normalized": 0.8033484765483062,
+      "hotspot_size_bp": 8,
+      "tooltip": "处理后喉部半径\n时间 / s = 12.5\n喉部半径 / mm = 13.6",
+      "source_file": "mss7_throat_radius.csv"
+    }
+  ],
+  "display_width_fraction": 0.33
+}

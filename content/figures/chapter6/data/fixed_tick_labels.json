@@ -1,0 +1,135 @@
+{
+  "purpose": "Preserve every pre-unification visible major tick value and exact formatter string for panels affected by AutoLocator font metrics. No source values or accepted axis limits change.",
+  "figures": {
+    "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn": {
+      "y_positions": [
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "y_labels": [
+        "1500",
+        "2000",
+        "2500",
+        "3000"
+      ],
+      "source_pdf_sha256": "09539a9ef3973202bc77ba7e0c152b8e71d7a5c9c8cc1c3f09f82d840c9440eb"
+    },
+    "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn": {
+      "y_positions": [
+        0.0,
+        2.0,
+        4.0,
+        6.0
+      ],
+      "y_labels": [
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "source_pdf_sha256": "ae6f7f2e9deb18868045fa1661458b9485792f547a49edbab0be5920325f43f6"
+    },
+    "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn": {
+      "y_positions": [
+        0.0,
+        5.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "y_labels": [
+        "0",
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "source_pdf_sha256": "9d77f102ede13dfac84bc19f429c7cacb4d52ed57ee3b2301b0295a5f59f6c22"
+    },
+    "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn": {
+      "y_positions": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "y_labels": [
+        "0.0",
+        "0.2",
+        "0.4",
+        "0.6"
+      ],
+      "source_pdf_sha256": "45624a682709bd298d823ee9993849673b79294ae8225ccb4eb15cfd5e7556e9"
+    },
+    "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn": {
+      "y_positions": [
+        0.0,
+        5.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "y_labels": [
+        "0",
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "source_pdf_sha256": "8600c60a877d4f066e0e671fcb96c17e3f5dfb4b1fb6e00c64a2a9c329c774b5"
+    },
+    "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn": {
+      "y_positions": [
+        5.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "y_labels": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "source_pdf_sha256": "1ab256bd9faba9dabace7623df8e1eaf2df1d6799827d4a8238d365f62ffef49"
+    },
+    "MSS7_two_phase_downstream_x170_transient-radiation-redrawn": {
+      "y_positions": [
+        2.9,
+        3.0,
+        3.1,
+        3.2
+      ],
+      "y_labels": [
+        "2.9",
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
+      "source_pdf_sha256": "1f7b8367a6338780835393c0f76466c7abd9028398bd224428b2cdd4af5a525c"
+    },
+    "mss7_chamber_pressure-redrawn": {
+      "y_positions": [
+        2.0,
+        2.25,
+        2.5,
+        2.75,
+        3.0,
+        3.25,
+        3.5
+      ],
+      "y_labels": [
+        "2.00",
+        "2.25",
+        "2.50",
+        "2.75",
+        "3.00",
+        "3.25",
+        "3.50"
+      ],
+      "source_pdf_sha256": "37c1f876de03833ecd0b600ee66098c5865c8b133e1d1698528e3cccb3237350"
+    }
+  }
+}

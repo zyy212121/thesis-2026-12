@@ -1,0 +1,601 @@
+{
+  "figure_count": 26,
+  "total_input_points": 6053,
+  "total_hotspots": 961,
+  "figures": [
+    {
+      "figure_id": "mss7_chamber_pressure-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 11,
+      "series": [
+        {
+          "label": "燃烧室压力",
+          "input_points": 25,
+          "visible_points": 25,
+          "interactive_original_points": 11
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "mss7_temperature-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 17,
+      "series": [
+        {
+          "label": "内部测点 1 (Tn1)",
+          "input_points": 25,
+          "visible_points": 25,
+          "interactive_original_points": 9
+        },
+        {
+          "label": "内部测点 2 (Tn2)",
+          "input_points": 25,
+          "visible_points": 25,
+          "interactive_original_points": 8
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "mss7_throat_radius-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 8,
+      "series": [
+        {
+          "label": "处理后喉部半径",
+          "input_points": 24,
+          "visible_points": 24,
+          "interactive_original_points": 8
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "ch5-mss7-wall-yplus-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 33,
+      "series": [
+        {
+          "label": "壁面单元",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 33
+        }
+      ],
+      "display_width_fraction": 0.62
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn1-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 60,
+      "series": [
+        {
+          "label": "实测值",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        },
+        {
+          "label": "层流计算",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        },
+        {
+          "label": "湍流壁面模型",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        },
+        {
+          "label": "OpenFOAM 10 原生 CHT",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        },
+        {
+          "label": "Bartz 公式",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        }
+      ],
+      "display_width_fraction": 0.48
+    },
+    {
+      "figure_id": "MSS7_internal_temperature_comparison-tn2-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 60,
+      "series": [
+        {
+          "label": "实测值",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        },
+        {
+          "label": "层流计算",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        },
+        {
+          "label": "湍流壁面模型",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        },
+        {
+          "label": "OpenFOAM 10 原生 CHT",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        },
+        {
+          "label": "Bartz 公式",
+          "input_points": 36,
+          "visible_points": 36,
+          "interactive_original_points": 12
+        }
+      ],
+      "display_width_fraction": 0.48
+    },
+    {
+      "figure_id": "MSS7_1p1s_wall_heat_flux_comparison-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 54,
+      "series": [
+        {
+          "label": "湍流壁面模型",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 23
+        },
+        {
+          "label": "Bartz 公式",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 31
+        }
+      ],
+      "display_width_fraction": 0.62
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_final_wall_heat_flux-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 144,
+      "series": [
+        {
+          "label": "对流热流",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 28
+        },
+        {
+          "label": "辐射热流",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 20
+        },
+        {
+          "label": "反弹热流",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 19
+        },
+        {
+          "label": "沉积热流",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 21
+        },
+        {
+          "label": "总热流",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 31
+        },
+        {
+          "label": "Bartz 预估热流",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 25
+        }
+      ],
+      "display_width_fraction": 0.62
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-coverage-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 33,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 15
+        },
+        {
+          "label": "sparse",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 18
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-radiation-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 44,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 22
+        },
+        {
+          "label": "sparse",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 22
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_sparse_2p0s-convection-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 42,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 15
+        },
+        {
+          "label": "sparse",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 16
+        },
+        {
+          "label": "湍流案例",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 11
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-convection-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 19,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 20,
+          "visible_points": 20,
+          "interactive_original_points": 10
+        },
+        {
+          "label": "sparse",
+          "input_points": 20,
+          "visible_points": 20,
+          "interactive_original_points": 9
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-radiation-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 21,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 20,
+          "visible_points": 20,
+          "interactive_original_points": 10
+        },
+        {
+          "label": "sparse",
+          "input_points": 20,
+          "visible_points": 20,
+          "interactive_original_points": 11
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_transient-total-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 19,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 20,
+          "visible_points": 20,
+          "interactive_original_points": 10
+        },
+        {
+          "label": "sparse",
+          "input_points": 20,
+          "visible_points": 20,
+          "interactive_original_points": 9
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-temperature-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 30,
+      "series": [
+        {
+          "label": "静温差 Td−Ts",
+          "input_points": 28,
+          "visible_points": 28,
+          "interactive_original_points": 16
+        },
+        {
+          "label": "总温差 T0,d−T0,s",
+          "input_points": 28,
+          "visible_points": 28,
+          "interactive_original_points": 14
+        }
+      ],
+      "display_width_fraction": 0.48
+    },
+    {
+      "figure_id": "MSS7_two_phase_downstream_x170_radial-rhoDs-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 26,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 28,
+          "visible_points": 28,
+          "interactive_original_points": 13
+        },
+        {
+          "label": "sparse",
+          "input_points": 28,
+          "visible_points": 28,
+          "interactive_original_points": 13
+        }
+      ],
+      "display_width_fraction": 0.48
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-radiation-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 35,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 22
+        },
+        {
+          "label": "dense_transient",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 13
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-convection-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 31,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 17
+        },
+        {
+          "label": "dense_transient",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 14
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_dense_transient_contact_1p25s-total-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 31,
+      "series": [
+        {
+          "label": "dense",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 17
+        },
+        {
+          "label": "dense_transient",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 14
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_coverage_convection_ratio-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 66,
+      "series": [
+        {
+          "label": "有效面积比例 1−Ac/Aw",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 28
+        },
+        {
+          "label": "对流热流比 qdense/qdense_transient",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 38
+        }
+      ],
+      "display_width_fraction": 0.62
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-velocity-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 22,
+      "series": [
+        {
+          "label": "有限接触",
+          "input_points": 29,
+          "visible_points": 11,
+          "interactive_original_points": 11
+        },
+        {
+          "label": "瞬时接触",
+          "input_points": 29,
+          "visible_points": 11,
+          "interactive_original_points": 11
+        }
+      ],
+      "display_width_fraction": 0.48
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_x170_boundary_layer-temperature-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 20,
+      "series": [
+        {
+          "label": "有限接触",
+          "input_points": 28,
+          "visible_points": 10,
+          "interactive_original_points": 10
+        },
+        {
+          "label": "瞬时接触",
+          "input_points": 28,
+          "visible_points": 10,
+          "interactive_original_points": 10
+        }
+      ],
+      "display_width_fraction": 0.48
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-tangential-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 28,
+      "series": [
+        {
+          "label": "有限接触",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 14
+        },
+        {
+          "label": "瞬时接触",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 14
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-T0-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 35,
+      "series": [
+        {
+          "label": "有限接触",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 21
+        },
+        {
+          "label": "瞬时接触",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 14
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_first_cell-rho-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 31,
+      "series": [
+        {
+          "label": "有限接触",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 16
+        },
+        {
+          "label": "瞬时接触",
+          "input_points": 164,
+          "visible_points": 164,
+          "interactive_original_points": 15
+        }
+      ],
+      "display_width_fraction": 0.33
+    },
+    {
+      "figure_id": "MSS7_two_phase_contact_wall_axial_shear-redrawn",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "hotspots": 41,
+      "series": [
+        {
+          "label": "有限接触",
+          "input_points": 164,
+          "visible_points": 42,
+          "interactive_original_points": 20
+        },
+        {
+          "label": "瞬时接触",
+          "input_points": 164,
+          "visible_points": 42,
+          "interactive_original_points": 21
+        }
+      ],
+      "display_width_fraction": 0.62
+    }
+  ]
+}
