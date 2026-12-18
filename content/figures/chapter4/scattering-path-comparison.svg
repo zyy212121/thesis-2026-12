@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="735" viewBox="0 0 1200 735">
+<title>多次散射和有限次散射的光路对比</title>
+<desc>上下两组各六个颗粒。上图为多次小角度偏转的示例；下图吸收点终止原光子，后续用不同颜色表示再发射光子。</desc>
+<defs>
+<marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#2469A0"/></marker>
+<marker id="green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#26836B"/></marker>
+<marker id="purple" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#9462A4"/></marker>
+<marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#B94750"/></marker>
+</defs>
+<rect width="1200" height="735" fill="white"/>
+<g font-family="SimSun,serif" fill="#171717">
+<text x="70" y="58" text-anchor="start" font-size="32" fill="#171717">(a) 多次散射</text>
+<path d="M80,140 H1100" stroke="#A5ADB4" stroke-width="1.6" stroke-dasharray="8 8"/>
+<text x="1110" y="131" text-anchor="end" font-size="21" fill="#737D85">初始方向</text>
+<path d="M70.00,140.00 L127.00,140.00" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M168.98,140.76 L302.02,146.08" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M343.77,149.93 L475.28,170.45" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M516.19,179.48 L641.98,217.37" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M681.15,232.18 L796.24,287.10" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M832.61,307.83 L932.10,376.89" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M963.00,406.00 L1018.00,481.00" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<circle cx="150" cy="140" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<text x="150" y="107" text-anchor="middle" font-size="27" fill="#171717">散射</text>
+<circle cx="325" cy="147" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<text x="325" y="114" text-anchor="middle" font-size="27" fill="#171717">散射</text>
+<circle cx="498" cy="174" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<text x="498" y="141" text-anchor="middle" font-size="27" fill="#171717">散射</text>
+<circle cx="664" cy="224" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<text x="664" y="191" text-anchor="middle" font-size="27" fill="#171717">散射</text>
+<circle cx="817" cy="297" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<text x="817" y="264" text-anchor="middle" font-size="27" fill="#171717">散射</text>
+<circle cx="951" cy="390" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<text x="951" y="357" text-anchor="middle" font-size="27" fill="#171717">散射</text>
+<text x="850" y="430" text-anchor="end" font-size="25" fill="#2469A0">偏转逐次累积</text>
+<path d="M70,505 H1130" stroke="#D8DDE1" stroke-width="1.2"/>
+<text x="70" y="558" text-anchor="start" font-size="32" fill="#171717">(b) 有限次散射</text>
+<path d="M80,630 H1120" stroke="#A5ADB4" stroke-width="1.6" stroke-dasharray="8 8"/>
+<path d="M70.00,630.00 L127.00,630.00" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M169.00,630.00 L302.00,630.00" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M343.93,631.62 L477.08,643.04" fill="none" stroke="#2469A0" stroke-width="4" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M519.00,645.00 L652.00,645.00" fill="none" stroke="#26836B" stroke-width="4" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M694.00,645.00 L827.00,645.00" fill="none" stroke="#9462A4" stroke-width="4" stroke-linecap="round" marker-end="url(#purple)"/>
+<path d="M868.93,646.62 L1002.08,658.04" fill="none" stroke="#9462A4" stroke-width="4" stroke-linecap="round" marker-end="url(#purple)"/>
+<path d="M1044.00,661.60 L1125.00,668.50" fill="none" stroke="#B94750" stroke-width="4" stroke-linecap="round" marker-end="url(#red)"/>
+<circle cx="150" cy="630" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<circle cx="325" cy="630" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<text x="325" y="596" text-anchor="middle" font-size="27" fill="#171717">散射</text>
+<circle cx="500" cy="645" r="18" fill="#FFF0E4" stroke="#B45F22" stroke-width="2.5"/>
+<path d="M494,639 L506,651 M494,651 L506,639" stroke="#B45F22" stroke-width="2.4"/>
+<text x="500" y="611" text-anchor="middle" font-size="27" fill="#B45F22">吸收</text>
+<text x="530" y="692" text-anchor="start" font-size="23" fill="#26836B">再发射</text>
+<circle cx="675" cy="645" r="18" fill="#FFF0E4" stroke="#B45F22" stroke-width="2.5"/>
+<path d="M669,639 L681,651 M669,651 L681,639" stroke="#B45F22" stroke-width="2.4"/>
+<text x="675" y="611" text-anchor="middle" font-size="27" fill="#B45F22">吸收</text>
+<text x="705" y="692" text-anchor="start" font-size="23" fill="#9462A4">再发射</text>
+<circle cx="850" cy="645" r="18" fill="#EEF2F4" stroke="#4B5962" stroke-width="2.5"/>
+<text x="850" y="611" text-anchor="middle" font-size="27" fill="#171717">散射</text>
+<circle cx="1025" cy="660" r="18" fill="#FFF0E4" stroke="#B45F22" stroke-width="2.5"/>
+<path d="M1019,654 L1031,666 M1019,666 L1031,654" stroke="#B45F22" stroke-width="2.4"/>
+<text x="1025" y="626" text-anchor="middle" font-size="27" fill="#B45F22">吸收</text>
+<text x="1055" y="707" text-anchor="start" font-size="23" fill="#B94750">再发射</text>
+</g></svg>

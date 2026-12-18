@@ -1,0 +1,82 @@
+{
+  "panels_redrawn": 122,
+  "full_source_points_plotted": 115295,
+  "source_series_count": 297,
+  "interactive_original_point_hotspots": 5473,
+  "canvas_media_box_bp": [
+    360,
+    288
+  ],
+  "aspect_requirement": "Physical rectangular plotting-frame width:height=10:8, independently measured from PDF spine paths. Canvas ratio is not used as proof.",
+  "physical_frames": {
+    "total": 122,
+    "status_counts": {
+      "ratio_10_8_ok": 115,
+      "circular_exception_ok": 7
+    },
+    "cartesian_main_frames": 115,
+    "shared_twin_y_frames": 19,
+    "inset_frames": 1,
+    "polar_frames": 7,
+    "main_frame_status_counts": {
+      "ratio_10_8_ok": 115
+    },
+    "inset_status_counts": {
+      "ratio_10_8_ok": 1
+    }
+  },
+  "maximum_rectangular_frame_ratio_error": 1.6055121720981447e-07,
+  "polar_geometry": "Seven unchanged circular semicircles (0–180 degrees); exempt from rectangular frame ratio.",
+  "font_spec": "Times New Roman + SimSun; base13pt; single/pair axes14/ticks12/legend10; triple axes16/ticks14/legend12.5; STIX math. Canvas, actual font sizes, palette, line styles and external LaTeX widths unchanged.",
+  "changed_pdf_count": 52,
+  "unchanged_pdf_count": 70,
+  "all_source_points_exactly_equal_pre_geometry_repair": true,
+  "all_axis_limits_exactly_equal_pre_geometry_repair": true,
+  "no_new_clipped_or_hidden_source_points": true,
+  "raw_source_files_byte_unchanged": true,
+  "chapter_tex_body_captions_layout_byte_unchanged": true,
+  "chapter_tex_sha256": "f23a1f7cd1ba94c45162a98887ccbfeebb2a9909a7594f436779ec730bd9dab7",
+  "all_original_nonredrawn_pdfs_byte_unchanged": true,
+  "legend_layout_note": "19 dual-y legends use existing top canvas whitespace in 2/3 columns; 4-5 uses two columns inside the frame. Font sizes and legend text are unchanged. Original axes limits retained.",
+  "source_archive_note": "The previously uploaded4TXT sources remain Overleaf-normalized LF, numerically equal to original CRLF. This geometry repair changes no source files.",
+  "source_choice": "User selected data.zip for all12previously held originals on2026-10-18. All remain active.",
+  "native_pdf_probe": {
+    "pdf_sha256": "2b4cad9fd6ae2dd734fa372c8a2f322938ff1b1d9c6c7e494b9d31d78c71c4ec",
+    "page_count": 22,
+    "plot_forms": 122,
+    "expected_plot_forms": 122,
+    "widget_count": 5473,
+    "acroform_field_count": 5473,
+    "expected_widget_count": 5473,
+    "all_tooltips_three_lines": true,
+    "no_actions": true,
+    "javascript_objects": [],
+    "maximum_hotspot_center_error_bp": 0.004394896875567156,
+    "mismatches": [],
+    "verified": true,
+    "original_aux_labels_same": true,
+    "original_aux_label_count": 47,
+    "tex_log_issues": [
+      "Underfull \\hbox (badness 1655) in paragraph at lines 280--280",
+      "Underfull \\hbox (badness 10000) in paragraph at lines 539--539",
+      "Underfull \\hbox (badness 10000) in paragraph at lines 582--582"
+    ]
+  },
+  "pending": [
+    "Final Overleaf recompilation and rendered-page validation."
+  ],
+  "regenerate": [
+    "python scripts/redraw_chapter4.py",
+    "python scripts/generate_chapter4_hover.py"
+  ],
+  "visual_review": {
+    "changed_panels_checked_individually": 52,
+    "whole_probe_pages_checked_individually": 22,
+    "dual_y_panels_checked_individually": 19,
+    "whole_probe_panels_present": 122,
+    "defects_found": 0,
+    "nonblocking_preserved_layout_note": "Probe page13 existing minipage[b] alignment yields different plot-top heights for figures4-26/4-27 because captions have different line counts. No clipping or overlap; LaTeX unchanged."
+  },
+  "all122_actual_font_size_pairs_equal_baseline": true,
+  "source_file_count": 46
+}

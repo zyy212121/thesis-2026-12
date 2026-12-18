@@ -1,0 +1,571 @@
+{
+  "purpose": "Historical source comparisons, now resolved by the user choice to redraw all twelve originals using data.zip.",
+  "default_disposition": "redrawn_from_user_selected_data_zip",
+  "does_not_assert_supplied_data_wrong": true,
+  "old_raster_readback_is_not_raw_data": true,
+  "retained_original_count": 0,
+  "review_evidence_pdf": "chapter4-source-conflicts.pdf (provided separately, not required for Overleaf compilation)",
+  "entries": [
+    {
+      "review_page_1based": 1,
+      "original_asset": "fig03.pdf",
+      "original_pdf": "content/figures/chapter4/fig03.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "2b38fb14379634fe195f5d4d569c5684f4ee63d43bf8d2669aa76da0a6d82975",
+      "discrepancy_type": "temperature_magnitude",
+      "description_zh": [
+        "原图平台约为：粗网格2900 K，中等及细网格2800 K。以上为图上近似读数。",
+        "所给CSV最高温度：粗网格2576.963168 K；中等2507.455517 K；细网格2508.496099 K。",
+        "下图仅由所给58行温度数据绘制，z由m换算为mm；未拟合、补点或修改数值。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/fig03.csv",
+        "sha256": "6214a46da664285c9e1d820cd651ddd84126a440beb1c5b1c8217fc4e458967f",
+        "fields": [
+          "case_name",
+          "z_face",
+          "T"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "supplied_data_exact",
+          "metric": "maximum_T_K_by_case",
+          "value": {
+            "coarse": 2576.963168,
+            "dense": 2508.496099,
+            "mid": 2507.455517
+          }
+        },
+        {
+          "kind": "original_raster_approximate",
+          "metric": "plateau_K",
+          "value": {
+            "coarse": 2900,
+            "mid_and_dense": 2800
+          }
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 2,
+      "original_asset": "fig11.pdf",
+      "original_pdf": "content/figures/chapter4/fig11.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "b4e724330c6f8dbc82e76fc8e75083ec032e5cc775df7ae66e659f1c457d5835",
+      "discrepancy_type": "location_label",
+      "description_zh": [
+        "原图下游收敛段图例写x≈452 mm；所给JSON记录x_mm=475.9，重绘显示x≈476 mm。",
+        "需核对下游截面的实际位置及应采用的标签。本项没有判定体积分数数组错误。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/epsS_radial_3pos.json",
+        "sha256": "f267c780ba59857fe29b9d4a22e726323bf6a9f0a557b8d8f2dc9e981320e43f",
+        "fields": [
+          "30/x476_downstream/x_mm",
+          "30/*/z_norm",
+          "30/*/epsS"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "original_visible_label",
+          "metric": "downstream_x_mm",
+          "value": 452
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "30/x476_downstream/x_mm",
+          "value": 475.9
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 3,
+      "original_asset": "fig12.pdf",
+      "original_pdf": "content/figures/chapter4/fig12.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "9f947d062a832b6faf7f3431e652aca1dadc2eb7a4279ba14f3d60b5219e84ab",
+      "discrepancy_type": "location_label",
+      "description_zh": [
+        "原图下游收敛段图例写x≈452 mm；所给JSON记录x_mm=475.9，重绘显示x≈476 mm。",
+        "需核对下游截面的实际位置及应采用的标签。本项没有判定体积分数数组错误。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/epsS_radial_3pos.json",
+        "sha256": "f267c780ba59857fe29b9d4a22e726323bf6a9f0a557b8d8f2dc9e981320e43f",
+        "fields": [
+          "300/x476_downstream/x_mm",
+          "300/*/z_norm",
+          "300/*/epsS"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "original_visible_label",
+          "metric": "downstream_x_mm",
+          "value": 452
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "300/x476_downstream/x_mm",
+          "value": 475.9
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 4,
+      "original_asset": "4-6.pdf",
+      "original_pdf": "content/figures/chapter4/4-6.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "410f8d80b7a2a0e97e1bba6a91f06d3d4a2acabc239bfb8046911911da2e18e8",
+      "discrepancy_type": "curve_magnitude",
+      "description_zh": [
+        "原图解析曲线峰值约0.984，所给数据及重绘峰值为1.046572；σ=0.01平台也由约0.98变为1.044103。",
+        "σ=0.1峰值亦有差异，曲线趋势相似而幅值不同。旧图数值为栅格近似读数。",
+        "此外，原图图例f(x)=cos(πx)(1-x)在重绘中被简写为“解析解”。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-6.csv",
+        "sha256": "d5238450f37db97dd7a0e47ac85718c735cde27e885099b71bf30d3f52253fa9",
+        "fields": [
+          "panel",
+          "series",
+          "x",
+          "y"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "original_raster_approximate",
+          "metric": "analytic_peak_y",
+          "value": 0.984
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "exact_target_max_y",
+          "value": 1.0465715171
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 5,
+      "original_asset": "4-10.pdf",
+      "original_pdf": "content/figures/chapter4/4-10.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "b00ba352abc6b429f2280e3e7a3945a886996c9473178143b6f058e3edd08587",
+      "discrepancy_type": "endpoint_and_domain",
+      "description_zh": [
+        "原图空间曲线末端约在x=0.99 m、q=45700 W/m²；所给数据延伸至x=1 m、q=46193.508 W/m²。",
+        "主要趋势一致，但终点及采样域有所扩展。角度曲线外观总体一致；重绘径向上限为45000。",
+        "这是较小的域与展示范围差异，不能据此断定解析公式或所给数组错误。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-10.csv",
+        "sha256": "c59d9364abc7d3acc21c3b668166a2d7afccb69419ee68f9dc8e8f287f71fae5",
+        "fields": [
+          "curve",
+          "coordinate",
+          "coordinate_unit",
+          "value",
+          "value_unit"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "original_raster_approximate",
+          "metric": "spatial_endpoint",
+          "value": {
+            "x_m": 0.99,
+            "q_W_m2": 45700
+          }
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "spatial_endpoint",
+          "value": {
+            "x_m": 1,
+            "q_W_m2": 46193.50800735186
+          }
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 6,
+      "original_asset": "4-12a.pdf",
+      "original_pdf": "content/figures/chapter4/4-12a.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "920fbd1c6b50bd9d7f205f87ef0b705de7f68f1057a27a2bc3f2952ea6ced979",
+      "discrepancy_type": "network_curves",
+      "description_zh": [
+        "空间域：原图PINNs曲线与解析解交叉，最低约39900 W/m²；重绘则始终低于解析解，最低37445.433 W/m²。",
+        "角度域：θ=0°原图约25300，所给网络值23048.676 W/(m²·sr)；部分波瓣形状也不同。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-12a.csv",
+        "sha256": "b79b4dca11e8e49ede7b54c2b5be6a05332b192692c49911825282a94b9310ed",
+        "fields": [
+          "iteration",
+          "curve",
+          "coordinate",
+          "coordinate_unit",
+          "analytical",
+          "network"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_q_minimum",
+          "value": {
+            "coordinate_m": 0.6666666666666667,
+            "W_m2": 37445.43314840586
+          }
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta0",
+          "value": 23048.675835536967
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta180",
+          "value": 10810.75932682614
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 7,
+      "original_asset": "4-12b.pdf",
+      "original_pdf": "content/figures/chapter4/4-12b.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "e1ff7dd6ee8e5d1ba397fb4d913148b5aa38344641f3c8237408be9cc7a1b842",
+      "discrepancy_type": "network_curves",
+      "description_zh": [
+        "空间域：原图PINNs始终高于解析解，最低约49400 W/m²；重绘始终低于解析解，最低34222.242 W/m²。",
+        "角度域：原图首个宽波瓣在重绘中变成较窄波瓣；θ=0°约24400变为17466.996 W/(m²·sr)。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-12b.csv",
+        "sha256": "26fe4a6ef12046972175e2277cc3e98765ed1058e4e1dd7877d1ab01a5c52f4a",
+        "fields": [
+          "iteration",
+          "curve",
+          "coordinate",
+          "coordinate_unit",
+          "analytical",
+          "network"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_q_minimum",
+          "value": {
+            "coordinate_m": 0.6161616161616162,
+            "W_m2": 34222.24237546535
+          }
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta0",
+          "value": 17466.995926992775
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta180",
+          "value": 10067.5005107867
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 8,
+      "original_asset": "4-12c.pdf",
+      "original_pdf": "content/figures/chapter4/4-12c.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "dd437d1d401efb7d3904df1bfe3bb997ceea15eccd95c12e735d3c016cf30f71",
+      "discrepancy_type": "network_curves",
+      "description_zh": [
+        "空间域：原图网络最低约41100 W/m²、位置约x=0.67 m；所给数据最低40354.720，位置x=0.61616 m。",
+        "角度域：首个波瓣的形状与幅值变化；θ=0°原图约21700，所给数据27630.155 W/(m²·sr)。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-12c.csv",
+        "sha256": "84affba9a7d08807544f2a1a896513b6dcdab6a51bee55d4976de4f0c6a1189d",
+        "fields": [
+          "iteration",
+          "curve",
+          "coordinate",
+          "coordinate_unit",
+          "analytical",
+          "network"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_q_minimum",
+          "value": {
+            "coordinate_m": 0.6161616161616162,
+            "W_m2": 40354.71977178238
+          }
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta0",
+          "value": 27630.155398108283
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta180",
+          "value": 8404.336226351046
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 9,
+      "original_asset": "4-13a.pdf",
+      "original_pdf": "content/figures/chapter4/4-13a.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "d9a3b8a5ccae3a04f8d1cc07302057c56fe7be1809af1506cd3792081f43c443",
+      "discrepancy_type": "network_curves",
+      "description_zh": [
+        "空间域：原图网络约从60100降至41900 W/m²；所给数据从62338.672降至44517.996，整体较高。",
+        "角度域：θ=0°原图约30300，所给网络值33035.879 W/(m²·sr)。多个波瓣也存在差异。",
+        "原图在径向40000处已有截断；重绘改为45000后仍截去8个网络点，最高值47607.695。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-13a.csv",
+        "sha256": "b69fad1be7b179ed5d512d313192b175b0830ceff99643e3dac709ce94ce7794",
+        "fields": [
+          "iteration",
+          "curve",
+          "coordinate",
+          "coordinate_unit",
+          "analytical",
+          "network"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_q_minimum",
+          "value": {
+            "coordinate_m": 1.0,
+            "W_m2": 44517.9962392867
+          }
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta0",
+          "value": 33035.87859355065
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta180",
+          "value": 8257.455474109007
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 10,
+      "original_asset": "4-13b.pdf",
+      "original_pdf": "content/figures/chapter4/4-13b.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "81c346b3d1038f2307b4e5162999b179d3673c42669e4767a8fe4a2110c09555",
+      "discrepancy_type": "network_curves",
+      "description_zh": [
+        "空间域：原图网络最低约40100 W/m²，所给数据最低39740.228；这项差异小于4-12b。",
+        "角度域：θ=180°原图约11200，所给网络值8132.531 W/(m²·sr)；θ=0°和90°附近也有差异。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-13b.csv",
+        "sha256": "7989e5fa5311c0eb7a6b4e381bccfcaee03aabe921150621a15c79195c60b217",
+        "fields": [
+          "iteration",
+          "curve",
+          "coordinate",
+          "coordinate_unit",
+          "analytical",
+          "network"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_q_minimum",
+          "value": {
+            "coordinate_m": 0.6464646464646465,
+            "W_m2": 39740.22825225967
+          }
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta0",
+          "value": 29712.522530713588
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta180",
+          "value": 8132.530917857843
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 11,
+      "original_asset": "4-13c.pdf",
+      "original_pdf": "content/figures/chapter4/4-13c.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "fffedae8e44a1cbd7ef219f8af17f3a8019f50e072deb96b81fbaeb9aa1588f8",
+      "discrepancy_type": "network_curves",
+      "description_zh": [
+        "空间域：原图右端网络位于解析曲线上方；重绘右端网络45142.551低于解析值46193.508 W/m²。",
+        "角度域：θ=180°原图约11000，所给网络值8327.068 W/(m²·sr)，端点及局部波动不同。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-13c.csv",
+        "sha256": "030d4ff031b6346e8595504dc532915092c62f27182e66ebc7a26e684dd8bc88",
+        "fields": [
+          "iteration",
+          "curve",
+          "coordinate",
+          "coordinate_unit",
+          "analytical",
+          "network"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_q_minimum",
+          "value": {
+            "coordinate_m": 0.6666666666666667,
+            "W_m2": 39074.32773550235
+          }
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta0",
+          "value": 29197.01033111456
+        },
+        {
+          "kind": "supplied_data_exact",
+          "metric": "network_J_theta180",
+          "value": 8327.06806059596
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    },
+    {
+      "review_page_1based": 12,
+      "original_asset": "4-23.pdf",
+      "original_pdf": "content/figures/chapter4/4-23.pdf",
+      "original_pdf_page_1based": 1,
+      "original_sha256": "c05e1c390136bc30401b3017ed31b76154fc86c040b557909286481b64216c06",
+      "discrepancy_type": "signed_vs_nonnegative",
+      "description_zh": [
+        "原图三个子图的低幅值网络段均呈非负；所给数据及重绘出现负值，疑似与原图的幅值呈现方式不同。",
+        "FF-PINNs(linear)的三组最小值为-0.100648、-0.065732、-0.085466 MW/(m²·sr)。",
+        "需确认应展示有符号值还是幅值；本证据包未擅自取绝对值，也没有判定哪一版本正确。"
+      ],
+      "raw_source": {
+        "path": "plot_data/chapter4/4-23.csv",
+        "sha256": "4a4a12db2d0fd9894049dd510b9b6adf6ea362199825587763bce9c246e3a6a1",
+        "fields": [
+          "model",
+          "y_m",
+          "angle_rad",
+          "I_MW_m2_sr"
+        ]
+      },
+      "evidence_values": [
+        {
+          "kind": "supplied_data_exact",
+          "metric": "minimum_intensity_by_model_and_location",
+          "value": [
+            {
+              "y_m": 0.00075,
+              "model": "DOM",
+              "minimum_I_MW_m2_sr": 0.00249562
+            },
+            {
+              "y_m": 0.00075,
+              "model": "FFPINNs_gauss",
+              "minimum_I_MW_m2_sr": -0.0377046498353665
+            },
+            {
+              "y_m": 0.00075,
+              "model": "FFPINNs_linear",
+              "minimum_I_MW_m2_sr": -0.1006483471127223
+            },
+            {
+              "y_m": 0.00075,
+              "model": "PINNs",
+              "minimum_I_MW_m2_sr": -0.0376247336986542
+            },
+            {
+              "y_m": 0.0015,
+              "model": "DOM",
+              "minimum_I_MW_m2_sr": 0.00251252
+            },
+            {
+              "y_m": 0.0015,
+              "model": "FFPINNs_gauss",
+              "minimum_I_MW_m2_sr": -0.0278747849386888
+            },
+            {
+              "y_m": 0.0015,
+              "model": "FFPINNs_linear",
+              "minimum_I_MW_m2_sr": -0.0657318023973014
+            },
+            {
+              "y_m": 0.0015,
+              "model": "PINNs",
+              "minimum_I_MW_m2_sr": -0.0376882244180684
+            },
+            {
+              "y_m": 0.00225,
+              "model": "DOM",
+              "minimum_I_MW_m2_sr": 0.00249563
+            },
+            {
+              "y_m": 0.00225,
+              "model": "FFPINNs_gauss",
+              "minimum_I_MW_m2_sr": -0.0262873182041444
+            },
+            {
+              "y_m": 0.00225,
+              "model": "FFPINNs_linear",
+              "minimum_I_MW_m2_sr": -0.0854661239266412
+            },
+            {
+              "y_m": 0.00225,
+              "model": "PINNs",
+              "minimum_I_MW_m2_sr": -0.0373715145456169
+            }
+          ]
+        }
+      ],
+      "disposition": "redrawn_from_user_selected_data_zip"
+    }
+  ],
+  "resolved_original_count": 12,
+  "decision_date": "2026-10-18",
+  "scientific_prose_unchanged": true,
+  "current_display_notes": [
+    "fig03 uses all58 supplied temperature samples.",
+    "fig11/12 labels use exact source x_mm values97.5,225,475.9; prior body text remains unchanged.",
+    "All seven angular polar panels use0–180degrees and0–50000 radial ranges to include every source point.",
+    "4-23 uses signed source values including264 negatives; allthree panels share y=[-0.2,2.1]."
+  ]
+}

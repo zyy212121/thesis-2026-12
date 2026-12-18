@@ -1,0 +1,240 @@
+{
+  "status": "Local 122-panel and 20-page probe visual/geometry/paint/hover verification passed. Actual Overleaf chapter verification pending.",
+  "source_samples": {
+    "panels": 122,
+    "series": 297,
+    "points": 115295,
+    "all_raw_samples_labels_sources_unchanged": true,
+    "all_cartesian_domains_exact_5percent": true,
+    "polar_display_exception_count": 7,
+    "ranges_independent_of_legend": true
+  },
+  "source_files": {
+    "count": 46,
+    "all_bytes_equal_to_current_Overleaf_baseline": true,
+    "by_file": {
+      "plot_data/chapter4/4-10.csv": true,
+      "plot_data/chapter4/4-12a.csv": true,
+      "plot_data/chapter4/4-12b.csv": true,
+      "plot_data/chapter4/4-12c.csv": true,
+      "plot_data/chapter4/4-13a.csv": true,
+      "plot_data/chapter4/4-13b.csv": true,
+      "plot_data/chapter4/4-13c.csv": true,
+      "plot_data/chapter4/4-20.csv": true,
+      "plot_data/chapter4/4-21.csv": true,
+      "plot_data/chapter4/4-23.csv": true,
+      "plot_data/chapter4/4-23a.csv": true,
+      "plot_data/chapter4/4-23b.csv": true,
+      "plot_data/chapter4/4-25.csv": true,
+      "plot_data/chapter4/4-4.csv": true,
+      "plot_data/chapter4/4-5.csv": true,
+      "plot_data/chapter4/4-6.csv": true,
+      "plot_data/chapter4/4-7.csv": true,
+      "plot_data/chapter4/4-8.csv": true,
+      "plot_data/chapter4/FFPINN_training_loss.txt": true,
+      "plot_data/chapter4/G_axis_location.csv": true,
+      "plot_data/chapter4/Q_sca_Q_abs_vs_d.csv": true,
+      "plot_data/chapter4/bin1_angular_distribution_filtered.txt": true,
+      "plot_data/chapter4/bin2_angular_distribution_filtered.txt": true,
+      "plot_data/chapter4/bin3_angular_distribution_filtered.txt": true,
+      "plot_data/chapter4/conv_476_comparison.json": true,
+      "plot_data/chapter4/epsS_radial_3pos.json": true,
+      "plot_data/chapter4/fig02.csv": true,
+      "plot_data/chapter4/fig03.csv": true,
+      "plot_data/chapter4/fig04.csv": true,
+      "plot_data/chapter4/fig05.csv": true,
+      "plot_data/chapter4/fig15.csv": true,
+      "plot_data/chapter4/fig16.csv": true,
+      "plot_data/chapter4/fig17.csv": true,
+      "plot_data/chapter4/fig19.csv": true,
+      "plot_data/chapter4/gasInj_tau_vs_error.json": true,
+      "plot_data/chapter4/heatflux_data.csv": true,
+      "plot_data/chapter4/m1.csv": true,
+      "plot_data/chapter4/m2.csv": true,
+      "plot_data/chapter4/m3.csv": true,
+      "plot_data/chapter4/m4.csv": true,
+      "plot_data/chapter4/martin_chamber_pressure.csv": true,
+      "plot_data/chapter4/martin_radiative_heat_flux_comparison.csv": true,
+      "plot_data/chapter4/martin_shield_gas_pressure_digitized_0p1s.csv": true,
+      "plot_data/chapter4/martin_wall_temperature.csv": true,
+      "plot_data/chapter4/small_evidence.json": true,
+      "plot_data/chapter4/tau_vs_error_large.json": true
+    },
+    "note": "Earlier data.zip-to-Overleaf CRLF/LF normalization is historical; current source-baseline bytes are identical."
+  },
+  "display_domain_policy": {
+    "cartesian": "Each finite data/reference/errorbar extent gets 5% padding at both ends in display coordinates; log axes use logarithmic coordinates. No limit changes during legend placement.",
+    "cartesian_main_frames": 115,
+    "twin_y_axes": 19,
+    "inset": 1,
+    "polar_exception": "Seven true circles retain radial zero, upper source maximum × 1.05; displayed angles −3°..183° only as visual padding. Original physical samples/0°..180° tick definitions unchanged.",
+    "automatic_tick_changes_user_authorized": true,
+    "raw_values_changed": false,
+    "unchanged_pdf_panels": [
+      "4-21-redrawn"
+    ]
+  },
+  "text_preservation": {
+    "chapter_tex_sha256": "120c13d6b6ee0edb0f3ed1e7654d1b4149f5e083ff4fdc7e66e145d52a359dd3",
+    "chapter_tex_byte_equal": true,
+    "body_captions_and_external_subcaptions_unchanged_this_round": true,
+    "all_axis_and_legend_string_maps_byte_equal": true,
+    "13_annotation_strings_and_positions_checked": true,
+    "numeric_tick_strings_may_change": true,
+    "actual_pdf_nonnumeric_span_counter_equal_panels": 122,
+    "actual_pdf_numeric_tick_changed_panels": 103
+  },
+  "protected_original_rasters": [
+    {
+      "path": "content/figures/chapter4/fig18.pdf",
+      "sha256": "48e5d7ecbc2c25d70e2947df048c1efa5c89aa75de269504a8ce7f5d3e2038a1",
+      "unchanged": true
+    },
+    {
+      "path": "content/figures/chapter4/fig4-1-engine-cn.pdf",
+      "sha256": "1a3b1c4f043f6e1c09fba1d7ae103b4fe6c34dc120978b6d7e8c5a1904d1f7de",
+      "unchanged": true
+    },
+    {
+      "path": "content/figures/chapter4/martin-radiometer-dual-jet-cn.pdf",
+      "sha256": "e4eb531bc5a076247f9b363f1bce6697f448e26f5e1fb84463128513c7dcf269",
+      "unchanged": true
+    },
+    {
+      "path": "content/figures/chapter4/4-9.pdf",
+      "sha256": "45c14cfc0181f0574dc815a409bbafdd42e6eb587781c5a935f96f17bad982a0",
+      "unchanged": true
+    },
+    {
+      "path": "content/figures/chapter4/4-14.pdf",
+      "sha256": "bfcbf8eaa25ec87774c730f8286b17b1c190a2f92447838f718e7c6cba0136ef",
+      "unchanged": true
+    },
+    {
+      "path": "content/figures/chapter4/4-19.pdf",
+      "sha256": "bf2ba8430382ba96cbb7ccf1601fd61cd8dac7f2e53e34be9d263c6940aa9e43",
+      "unchanged": true
+    },
+    {
+      "path": "content/figures/chapter4/4-22.pdf",
+      "sha256": "11c48e473a0f1752ead85de0d87e93f336728bbfe1c77a86343580fcd2673e99",
+      "unchanged": true
+    },
+    {
+      "path": "content/figures/chapter4/G_DO_FFPINN_section.pdf",
+      "sha256": "20fec5b701e1b048a06c087147ee073a1f58964371ec3ef68eb653d730efc280",
+      "unchanged": true
+    }
+  ],
+  "style": {
+    "master_sha256": "c2f95e606155b951549aa185ca1f4ed1384f4ec869760a2e6f92d92523134d90",
+    "module_sha256": "40131394f6c815d9ad26b75fc5260bcd2c3cdf4b92c02983f3fd5c727b131037",
+    "canvas_bp": [
+      391.8,
+      281.64
+    ],
+    "cartesian_frame_bp": [
+      280.8,
+      224.64
+    ],
+    "axis_tick_legend_font_bp": [
+      14,
+      12,
+      10
+    ],
+    "main_reference_spine_width_bp": [
+      1.6,
+      1.0,
+      0.9
+    ],
+    "marker_diameter_edge_bp": [
+      3.5,
+      0.8
+    ],
+    "polar_diameter_bp": 224.64,
+    "polar_actual_fitted_diameters_bp": [
+      224.6399560201868,
+      224.6399560201868,
+      224.6399560201868,
+      224.6399560201868,
+      224.6399560201868,
+      224.6399560201868,
+      224.6399560201868
+    ],
+    "polar_style_scale": 0.8,
+    "inset_frame_bp": [
+      118.8,
+      95.04
+    ],
+    "inset_style_scale": 0.4230769230769231,
+    "no_font_or_linewidth_changes": true
+  },
+  "legend": {
+    "panels": 122,
+    "transparent_panels": [
+      "4-5-redrawn",
+      "bin3-row1-p1",
+      "bin3-row2-p1"
+    ],
+    "opaque_legend_boxes": 120,
+    "scientific_paths": 2029,
+    "scientific_intersection_panels": [],
+    "text_intersection_panels": [],
+    "outside_legend_panels": [],
+    "transparent_reason": "Only these three panels have no opaque placement among all 1..N column layouts on a 0.5 bp candidate grid; transparent text/handles have zero actual-PDF scientific intersections. Root visually approved.",
+    "efficiency_exception": "Two opaque blocks of 5+3 original labels in natural upper-right/lower-right whitespace; no labels added/changed; root visually approved."
+  },
+  "annotation_and_hover": {
+    "hotspots": 5615,
+    "legend_paint_hotspot_intersections": 0,
+    "annotation_texts_checked": 13,
+    "annotation_scientific_intersections": 0
+  },
+  "compiled_probe": {
+    "pdf_path": "/workspace/scratch/1c3b2f34cf91/thesis-work/qa/chapter4-domain-reassessment/probe/probe.pdf",
+    "pdf_sha256": "f7219117633f30e0605c997a2a877c194bb7d95dc929e6586fca3796b7eba1d5",
+    "page_count": 20,
+    "plot_forms": 122,
+    "expected_plot_forms": 122,
+    "widget_count": 5615,
+    "acroform_field_count": 5615,
+    "expected_widget_count": 5615,
+    "all_tooltips_three_lines": true,
+    "no_actions": true,
+    "javascript_objects": [],
+    "maximum_hotspot_center_error_bp": 0.009455629823776235,
+    "mismatches": [],
+    "verified": true
+  },
+  "compiled_frames": {
+    "pdf_sha256": "f7219117633f30e0605c997a2a877c194bb7d95dc929e6586fca3796b7eba1d5",
+    "page_count": 20,
+    "plot_forms": 122,
+    "cartesian_main_frames": 115,
+    "twin_axes_coincident": 19,
+    "insets": 1,
+    "polar_circles": 7,
+    "maximum_ratio_error": 3.5563091760337784e-07,
+    "maximum_frame_position_error_bp": 6.685000005290931e-05,
+    "mismatches": []
+  },
+  "compiled_text": {
+    "pdf_sha256": "f7219117633f30e0605c997a2a877c194bb7d95dc929e6586fca3796b7eba1d5",
+    "panel_count": 122,
+    "exact_text_equal_count": 122
+  },
+  "visual_review": {
+    "all_standalone_panels": 122,
+    "contact_sheets": 14,
+    "all_compiled_probe_pages": 20,
+    "polar_final_correction_pages_rechecked": [
+      12,
+      13,
+      14
+    ],
+    "remaining_17_probe_pages_pixel_identical": true,
+    "remaining_observed_curve_legend_annotation_frame_conflicts": 0,
+    "figure_4_18": "All 8 remain .33 grid cells, final row at columns 1/2 with empty third cell; probe pages 8/9 visually verified."
+  },
+  "validation_scope_note": "No new computational rejection/preflight was introduced. Scripts calculate display geometry; QA is observational."
+}
