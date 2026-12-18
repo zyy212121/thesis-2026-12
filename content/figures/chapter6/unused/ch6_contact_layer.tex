@@ -1,0 +1,75 @@
+第五章的单颗粒模型默认液滴撞击的是一块干净的壁面。颗粒群撞壁时情况不同：先到的颗粒正在铺展、回缩，或已经沉积在壁面上，它们在壁面上铺成一层不连续的接触层。后到的颗粒可能落在裸露的壁面上，也可能落在已有颗粒上；落在已有颗粒上的颗粒无法与壁面直接接触。同时，被颗粒覆盖的那部分壁面也不再直接面对高温燃气和辐射。本节把接触层对后续颗粒和气相的这种遮挡称为有限接触层的保护作用，并在网格面元尺度上给出它的描述。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.48\linewidth,trim=4bp 5bp 4bp 5bp,clip]{content/figures/chapter6/fig_ch6_contact_layer_impact.pdf}\hfill%
+  \includegraphics[width=0.48\linewidth,trim=4bp 5bp 4bp 5bp,clip]{content/figures/chapter6/fig_ch6_contact_layer_shielding.pdf}
+  \caption{有限接触层的保护作用：左，后续颗粒的撞壁结局；右，接触层对壁面换热的遮挡}
+  \label{fig:ch6-contact-layer}
+\end{figure}
+
+\subsubsection{壁面占用分数}
+
+壁面上第 $f$ 个边界面元的面积为 $A_f$。将该面元上所有贴壁颗粒占据的面积相加，定义占用分数
+\begin{equation}
+  \varphi_f = \frac{1}{A_f}\sum_{p\in f} N_p A_p ,
+  \qquad
+  N_p = \frac{m_p}{\rho_p\,\pi d_p^3/6},
+  \label{eq:ch6-occupied-fraction}
+\end{equation}
+其中 $m_p$ 为计算颗粒的质量，$N_p$ 为它代表的物理颗粒数，$A_p$ 为单个物理颗粒与壁面的接触面积。$A_p$ 按颗粒所处的阶段取值：
+\begin{equation}
+  A_p =
+  \begin{cases}
+    A_{\mathrm{dep}}, & \text{长期沉积},\\[2pt]
+    \max(A_{\mathrm{kin}},\,A_{\mathrm{frz}}) - A_{\mathrm{dmg}}, & \text{有限接触},
+  \end{cases}
+  \label{eq:ch6-contact-area}
+\end{equation}
+式中 $A_{\mathrm{kin}}$ 为第五章给出的瞬时铺展面积，$A_{\mathrm{frz}}$ 为已凝固的接触面积，$A_{\mathrm{dmg}}$ 为碰撞损伤掉的接触面积（见第~\ref{subsec:ch6-conservative-deposition}~节），$A_{\mathrm{dep}}$ 为沉积颗粒的接触面积。仅在近壁处通过气隙换热、并未接触壁面的颗粒（见第~\ref{subsec:ch6-particle-lens-heat}~节）不计入 $\varphi_f$。
+
+$\varphi_f$ 每一时间步重新统计，因此会随新颗粒的铺展、有限接触的结束以及沉积颗粒的脱附而变化。
+
+\subsubsection{撞壁接收概率}
+
+颗粒撞到面元 $f$ 时，需要判断撞击点落在裸露区还是覆盖区。面元内不追踪每个接触斑的位置，因此以概率描述：撞击颗粒能够与壁面建立接触的概率为
+\begin{equation}
+  P_{\mathrm{acc}} = \max\!\left(0,\ 1-\frac{\varphi_f}{\varphi_c}\right),
+  \qquad
+  \varphi_c =
+  \begin{cases}
+    \varphi_J, & \text{液相颗粒},\\
+    1, & \text{固相颗粒}.
+  \end{cases}
+  \label{eq:ch6-acceptance}
+\end{equation}
+
+两类颗粒的临界覆盖率不同，是因为它们与壁面接触所需的裸露面积不同（图~\ref{fig:ch6-contact-layer}左）。已凝固的固相颗粒只需在一个裸露点上与壁面相碰，接收概率就等于裸露面积分数 $1-\varphi_f$。液相颗粒则需要在壁面上铺开一块足迹，这块足迹不能与已有的接触斑重叠。这一过程与随机顺序吸附（random sequential adsorption, RSA）相同：圆盘依次随机落在平面上，与已有圆盘重叠的被拒绝，已放下的圆盘不再移动。随着覆盖率升高，能容纳新圆盘的空隙越来越少；即使所有空隙都小到放不下新圆盘，平面也没有被铺满。此时的覆盖率称为阻塞极限 $\varphi_J$。Feder\cite{Feder1980RSA} 由模拟和实验得到等径圆盘的 $\varphi_J\approx0.547$，Hinrichsen 等\cite{Hinrichsen1986RSA} 的大规模模拟给出相同结果，Zhang 和 Torquato\cite{ZhangTorquato2013RSA} 用精确算法得到 $\varphi_J\approx0.547$，相关综述见文献\cite{Talbot2000RSA}。本文取液相临界覆盖率 $\varphi_c=\varphi_J=0.547$。
+
+RSA 中新圆盘被接收的概率随覆盖率的下降是非线性的，接近阻塞极限时下降更快\cite{Talbot2000RSA}。式~\eqref{eq:ch6-acceptance} 用线性关系近似这一曲线，保留了两个端点：干净壁面上必然接收，覆盖率达到阻塞极限后不再接收。
+
+落在覆盖区的颗粒撞上已有颗粒后，失去相对壁面的速度，不与壁面接触换热，留在流场中，由气相曳力和颗粒间碰撞带离壁面。
+
+\subsubsection{覆盖率的演化}
+
+若液相颗粒到达面元的速率以铺展面积计为 $\Gamma$（单位时间到达颗粒的铺展面积之和除以 $A_f$），在不考虑脱附时，由式~\eqref{eq:ch6-acceptance} 得
+\begin{equation}
+  \frac{\mathrm{d}\varphi_f}{\mathrm{d}t} = \Gamma\left(1-\frac{\varphi_f}{\varphi_J}\right)
+  \quad\Longrightarrow\quad
+  \varphi_f(t) = \varphi_J\left[1-\exp\!\left(-\frac{\Gamma t}{\varphi_J}\right)\right].
+  \label{eq:ch6-langmuir}
+\end{equation}
+覆盖率按 Langmuir 型规律逼近 $\varphi_J$，特征时间为 $\varphi_J/\Gamma$。颗粒到达越密集，接触层形成越快；覆盖率接近 $\varphi_J$ 后，新的接触基本停止，壁面只有在有限接触结束或沉积颗粒脱附后才会重新露出。
+
+\subsubsection{接触层对壁面换热的遮挡}
+
+接触层不仅挡住后续颗粒，也挡住了气相和辐射（图~\ref{fig:ch6-contact-layer}右）。覆盖区内的壁面只通过接触颗粒导热获得热量；气相对流和辐射只能作用在裸露区上：
+\begin{equation}
+  q_{\mathrm{gas},f}^{\mathrm{eff}} = (1-\varphi_f)\,q_{\mathrm{gas},f},
+  \qquad
+  \varepsilon_f^{\mathrm{eff}} = (1-\varphi_f)\,\varepsilon_f ,
+  \label{eq:ch6-bare-exchange}
+\end{equation}
+式中 $q_{\mathrm{gas},f}$ 为无颗粒覆盖时气相对壁面的对流热流，$\varepsilon_f$ 为壁面发射率。落在覆盖区上的这部分气相和辐射热量先加热接触颗粒，再经颗粒与壁面的接触传入壁面。
+
+综上，接触层对壁面的保护体现在两方面：一是限制新接触，覆盖率越高，后续颗粒越难接触壁面，液相颗粒在覆盖率达到 $\varphi_J$ 后不再铺展到壁面上；二是隔开气相和辐射，覆盖区的壁面改由接触颗粒间接加热。接触层的生长受颗粒到达速率控制，其减薄受有限接触的结束和沉积颗粒的脱附控制，壁面受热随二者的消长而变化。
