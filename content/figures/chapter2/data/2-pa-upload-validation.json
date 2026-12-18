@@ -1,0 +1,33 @@
+{
+  "library_file_id": "libfile_bc658c1fae188191b6f663749b3754be",
+  "filename": "2-pa.csv",
+  "sha256": "52aeaca741a63076a43e607d80f2df5cf23de5779c1cf9a203b59dcc0e5675e0",
+  "columns": [
+    "time_s",
+    "x_mm",
+    "H"
+  ],
+  "rows": 501501,
+  "unique_times": 1001,
+  "unique_positions": 501,
+  "rectangular_grid_complete": true,
+  "time_range_s": [
+    0.0,
+    10.0
+  ],
+  "position_range_mm": [
+    0.0,
+    50.0
+  ],
+  "time_step_s": 0.01,
+  "position_step_mm": 0.1,
+  "missing_values": 0,
+  "duplicated_coordinates": 0,
+  "global_max": {
+    "time_s": 1.58,
+    "x_mm": 18.2,
+    "H": 2.580362602676785
+  },
+  "in_original_data_zip": false,
+  "basis": "User-provided complete grid; no values fitted, interpolated or inferred. H_t mismatch with existing 2-pb was reported separately; 2-pb not changed."
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="355" viewBox="0 0 1000 355">
+<rect width="1000" height="355" fill="white"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#657985" stroke-width="1.1"/></marker></defs>
+<g transform="translate(0,120)" font-family="Noto Serif CJK SC, serif" font-weight="normal" text-anchor="middle">
+<rect x="20" y="15" width="300" height="90" rx="5" fill="#f5f9fb" stroke="#376982" stroke-width="1.3"/>
+<text x="170" y="69" font-size="23" fill="#376982">颗粒应力闭合</text>
+<path d="M170 105 V153" fill="none" stroke="#657985" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="20" y="155" width="300" height="65" rx="5" fill="#f5f9fb" stroke="#376982" stroke-width="1.3"/>
+<text x="170" y="197" font-size="23" fill="#283946">KTGF–TFM、MP-PIC</text>
+<rect x="350" y="15" width="300" height="90" rx="5" fill="#f5f9fb" stroke="#376982" stroke-width="1.3"/>
+<text x="500" y="69" font-size="23" fill="#376982">颗粒对碰撞处理</text>
+<path d="M500 105 V153" fill="none" stroke="#657985" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="350" y="155" width="300" height="65" rx="5" fill="#f5f9fb" stroke="#376982" stroke-width="1.3"/>
+<text x="500" y="180" font-size="23" fill="#283946">DEM</text>
+<text x="500" y="208" font-size="23" fill="#283946">随机颗粒对碰撞模型</text>
+<rect x="680" y="15" width="300" height="90" rx="5" fill="#f5f9fb" stroke="#376982" stroke-width="1.3"/>
+<text x="830" y="53" font-size="23" fill="#376982">统一气体动理学</text>
+<text x="830" y="84" font-size="23" fill="#376982">颗粒碰撞弛豫</text>
+<path d="M830 105 V153" fill="none" stroke="#657985" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="680" y="155" width="300" height="65" rx="5" fill="#f5f9fb" stroke="#376982" stroke-width="1.3"/>
+<text x="830" y="197" font-size="23" fill="#283946">UGKP、UGKWP</text>
+</g>
+<rect x="305" y="15" width="390" height="60" rx="5" fill="#f5f9fb" stroke="#376982" stroke-width="1.3"/>
+<text x="500" y="53" text-anchor="middle" font-family="Noto Serif CJK SC, serif" font-size="23" fill="#376982">颗粒间相互作用的处理方式</text>
+<path d="M500 75 V100 M170 100 H830" fill="none" stroke="#657985" stroke-width="1.4"/>
+<path d="M170 100 V133" fill="none" stroke="#657985" stroke-width="1.4" marker-end="url(#arrow)"/><path d="M500 100 V133" fill="none" stroke="#657985" stroke-width="1.4" marker-end="url(#arrow)"/><path d="M830 100 V133" fill="none" stroke="#657985" stroke-width="1.4" marker-end="url(#arrow)"/>
+</svg>
