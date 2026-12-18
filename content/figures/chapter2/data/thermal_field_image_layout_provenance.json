@@ -1,0 +1,79 @@
+{
+  "source_file": "content/figures/chapter2/2-2-thermal-disturbance.pdf",
+  "source_sha256": "68ff84528357eac9550cc5eba41327e473456643ea811d0689ae67da6341178a",
+  "operation": "10:8 image-level layout reconstruction; original field colours and original legend strip retained; axes/text/arrow redrawn independently",
+  "numerical_field_available": false,
+  "hover_values_generated": false,
+  "old_colourbar_occlusion_retained": true,
+  "old_annotation_letters_covered_by_opaque_label_backings": true,
+  "source_upright_render_shape": [
+    379,
+    1348,
+    3
+  ],
+  "field_crop_pixels": [
+    164,
+    5,
+    1348,
+    343
+  ],
+  "colourbar_crop_pixels": [
+    1109,
+    34,
+    1134,
+    234
+  ],
+  "output_size_bp": [
+    360,
+    288
+  ],
+  "axis_calibration": {
+    "method": "linear calibration from original visible tick pixel centres; no rounded crop bounds",
+    "x_tick_pixels": [
+      164.0,
+      335.5,
+      505.0,
+      676.5,
+      846.5,
+      1018.0,
+      1188.5
+    ],
+    "x_tick_values_in": [
+      0.8,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.3,
+      1.4
+    ],
+    "y_tick_pixels": [
+      58.0,
+      115.0,
+      171.0,
+      228.0,
+      285.0,
+      343.0
+    ],
+    "y_tick_values_in": [
+      0.015,
+      0.01,
+      0.005,
+      0.0,
+      -0.005,
+      -0.01
+    ],
+    "x_crop_bounds_in": [
+      0.7999167382689545,
+      1.4934722522753416
+    ],
+    "y_crop_bounds_in": [
+      -0.010062447078746813,
+      0.01963060965283658
+    ]
+  },
+  "colourbar_original_tick_range_K": [
+    200,
+    3400
+  ]
+}

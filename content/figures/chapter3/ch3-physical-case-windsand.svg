@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="103.333333mm" height="41.538462mm" viewBox="0 0 671.666667 270.000000">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#2D333B" stroke-width="1.6" stroke-linejoin="round"/></marker>
+  <marker id="blue-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#3F6FAE"/></marker>
+  <marker id="red-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#C84950"/></marker>
+</defs>
+<rect x="0" y="0" width="671.6666666666666" height="270" fill="white"/>
+<g fill="#2D333B" stroke-linecap="round" stroke-linejoin="round">
+<text xml:space="preserve" x="174.9167" y="27.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">气相 </tspan><tspan font-family="Liberation Serif">(<tspan font-style="italic">ρ</tspan><tspan baseline-shift="sub" font-size="70%">g</tspan>, <tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">g</tspan>, <tspan font-style="italic">p</tspan><tspan baseline-shift="sub" font-size="70%">g</tspan>) = (1, 0, 1)</tspan></text>
+<text xml:space="preserve" x="496.7500" y="27.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">气相 </tspan><tspan font-family="Liberation Serif">(<tspan font-style="italic">ρ</tspan><tspan baseline-shift="sub" font-size="70%">g</tspan>, <tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">g</tspan>, <tspan font-style="italic">p</tspan><tspan baseline-shift="sub" font-size="70%">g</tspan>) = (0.125, 0, 0.1)</tspan></text>
+<text xml:space="preserve" x="174.9167" y="61.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">颗粒 </tspan><tspan font-family="Liberation Serif">(<tspan font-style="italic">ρ</tspan><tspan baseline-shift="sub" font-size="70%">p</tspan>, <tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">p</tspan>, <tspan font-style="italic">T</tspan><tspan baseline-shift="sub" font-size="70%">p</tspan>) = (0.5, 0, 1.0)</tspan></text>
+<text xml:space="preserve" x="496.7500" y="61.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">颗粒 </tspan><tspan font-family="Liberation Serif">(<tspan font-style="italic">ρ</tspan><tspan baseline-shift="sub" font-size="70%">p</tspan>, <tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">p</tspan>, <tspan font-style="italic">T</tspan><tspan baseline-shift="sub" font-size="70%">p</tspan>) = (0.5, 0, 0.8)</tspan></text>
+<text xml:space="preserve" x="335.8333" y="95.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Liberation Serif"><tspan font-style="italic">x</tspan> = 0.5</tspan></text>
+<rect x="22" y="111" width="313.8333333333333" height="64" fill="#F5DDDA" stroke="none" stroke-width="1.8"/>
+<rect x="335.8333333333333" y="111" width="313.8333333333333" height="64" fill="#DFEAF5" stroke="none" stroke-width="1.8"/>
+<ellipse cx="66.0" cy="130" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="66.0" cy="156" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="143.09523809523807" cy="130" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="143.09523809523807" cy="156" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="220.19047619047618" cy="130" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="220.19047619047618" cy="156" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="297.2857142857143" cy="130" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="297.2857142857143" cy="156" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="374.38095238095235" cy="130" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="374.38095238095235" cy="156" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="451.4761904761904" cy="130" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="451.4761904761904" cy="156" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="528.5714285714286" cy="130" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="528.5714285714286" cy="156" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="605.6666666666666" cy="130" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="605.6666666666666" cy="156" rx="10" ry="3.8" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<rect x="22" y="111" width="627.6666666666666" height="64" fill="none" stroke="#2D333B" stroke-width="1.8"/>
+<line x1="335.8333" y1="103.0000" x2="335.8333" y2="184.0000" stroke="#2D333B" stroke-width="1.7" stroke-dasharray="5 4"/>
+<line x1="22.0000" y1="201.0000" x2="649.6667" y2="201.0000" stroke="#2D333B" stroke-width="1.7" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text xml:space="preserve" x="335.8333" y="230.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Liberation Serif"><tspan font-style="italic">L</tspan> = 1,   <tspan font-style="italic">N</tspan><tspan baseline-shift="sub" font-size="70%">x</tspan> = 100</tspan></text>
+<text xml:space="preserve" x="335.8333" y="258.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="21.5"><tspan font-family="Noto Serif CJK SC">速度与温度松弛时间分别为 </tspan><tspan font-family="Liberation Serif">0.2</tspan><tspan font-family="Noto Serif CJK SC"> 和 </tspan><tspan font-family="Liberation Serif">0.1</tspan></text>
+</g>
+</svg>

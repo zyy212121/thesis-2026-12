@@ -1,0 +1,904 @@
+{
+  "figure_count": 11,
+  "active_figures_only": true,
+  "total_input_points": 512890,
+  "total_mapped_source_points": 512890,
+  "total_visible_source_points": 765,
+  "excluded_invalid_display_points": 0,
+  "total_interactive_original_points": 765,
+  "total_hotspots": 758,
+  "same_series_overlap_pairs": 0,
+  "cross_series_overlap_pairs": 556,
+  "figures": [
+    {
+      "figure_id": "2-pa-redrawn",
+      "kind": "grid",
+      "input_points": 501501,
+      "mapped_source_nodes": 257,
+      "interactive_original_points": 127,
+      "hotspots": 127,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "H",
+          "input_points": 501501,
+          "mapped_source_nodes": 257,
+          "interactive_original_points": 127,
+          "hotspots": 127,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            256
+          ],
+          "retained_required_source_indices": [
+            0,
+            256
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "grid_shape": [
+        1001,
+        501
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-pa-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-pa-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.48,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "2-pb-redrawn",
+      "input_points": 1223,
+      "interactive_original_points": 27,
+      "hotspots": 27,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "Hₜ(x)",
+          "input_points": 1223,
+          "interactive_original_points": 27,
+          "hotspots": 27,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            582,
+            1222
+          ],
+          "retained_required_source_indices": [
+            0,
+            582,
+            1222
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-pb-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-pb-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.48,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "2-3a-tc12-inset-redrawn",
+      "input_points": 1463,
+      "interactive_original_points": 80,
+      "hotspots": 79,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "TC1",
+          "input_points": 451,
+          "interactive_original_points": 24,
+          "hotspots": 24,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            150,
+            400,
+            450
+          ],
+          "retained_required_source_indices": [
+            0,
+            150,
+            400,
+            450
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC2",
+          "input_points": 451,
+          "interactive_original_points": 24,
+          "hotspots": 24,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            150,
+            400,
+            450
+          ],
+          "retained_required_source_indices": [
+            0,
+            150,
+            400,
+            450
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC3",
+          "input_points": 451,
+          "interactive_original_points": 23,
+          "hotspots": 23,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            200,
+            350,
+            450
+          ],
+          "retained_required_source_indices": [
+            0,
+            200,
+            350,
+            450
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC1",
+          "input_points": 55,
+          "interactive_original_points": 5,
+          "hotspots": 4,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            5,
+            53
+          ],
+          "retained_required_source_indices": [
+            0,
+            5,
+            53
+          ],
+          "same_series_overlap_pairs": 0,
+          "excluded_hidden_or_edge_points": 5
+        },
+        {
+          "label": "TC2",
+          "input_points": 55,
+          "interactive_original_points": 4,
+          "hotspots": 4,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            2,
+            50
+          ],
+          "retained_required_source_indices": [
+            2,
+            50
+          ],
+          "same_series_overlap_pairs": 0,
+          "excluded_hidden_or_edge_points": 6
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-3a-tc12-inset-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-3a-tc12-inset-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.48,
+      "cross_series_overlap_pairs": 96
+    },
+    {
+      "figure_id": "2-3b-redrawn",
+      "input_points": 1022,
+      "interactive_original_points": 63,
+      "hotspots": 63,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "上表面热流输入",
+          "input_points": 501,
+          "interactive_original_points": 24,
+          "hotspots": 24,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            200,
+            500
+          ],
+          "retained_required_source_indices": [
+            0,
+            200,
+            500
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "上表面热流反演",
+          "input_points": 10,
+          "interactive_original_points": 10,
+          "hotspots": 10,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "retained_required_source_indices": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "下表面热流输入",
+          "input_points": 501,
+          "interactive_original_points": 19,
+          "hotspots": 19,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            200,
+            500
+          ],
+          "retained_required_source_indices": [
+            0,
+            200,
+            500
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "下表面热流反演",
+          "input_points": 10,
+          "interactive_original_points": 10,
+          "hotspots": 10,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            2,
+            3,
+            9
+          ],
+          "retained_required_source_indices": [
+            0,
+            2,
+            3,
+            9
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-3b-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-3b-redrawn.pdf",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.48,
+      "cross_series_overlap_pairs": 53
+    },
+    {
+      "figure_id": "2-6-measured-only-word20261013",
+      "input_points": 2328,
+      "interactive_original_points": 90,
+      "hotspots": 89,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 281.1968503937008,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "TC1",
+          "input_points": 582,
+          "interactive_original_points": 23,
+          "hotspots": 23,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            581
+          ],
+          "retained_required_source_indices": [
+            0,
+            581
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC2",
+          "input_points": 582,
+          "interactive_original_points": 22,
+          "hotspots": 22,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            581
+          ],
+          "retained_required_source_indices": [
+            0,
+            581
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC3",
+          "input_points": 582,
+          "interactive_original_points": 22,
+          "hotspots": 22,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            581
+          ],
+          "retained_required_source_indices": [
+            0,
+            581
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC4",
+          "input_points": 582,
+          "interactive_original_points": 23,
+          "hotspots": 22,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            3,
+            581
+          ],
+          "retained_required_source_indices": [
+            0,
+            3,
+            581
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-6-measured-only-word20261013.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-6-measured-only-word20261013.pdf",
+      "tooltip_schema": "legend / x / y only",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.62,
+      "cross_series_overlap_pairs": 148
+    },
+    {
+      "figure_id": "2-5-redrawn",
+      "input_points": 2366,
+      "interactive_original_points": 52,
+      "hotspots": 51,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 281.1968503937008,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "反演热流",
+          "input_points": 1183,
+          "interactive_original_points": 29,
+          "hotspots": 28,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            21,
+            1182
+          ],
+          "retained_required_source_indices": [
+            0,
+            21,
+            1182
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "标定热流",
+          "input_points": 1183,
+          "interactive_original_points": 23,
+          "hotspots": 23,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            771,
+            1182
+          ],
+          "retained_required_source_indices": [
+            0,
+            771,
+            1182
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-5-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-5-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.62,
+      "cross_series_overlap_pairs": 30
+    },
+    {
+      "figure_id": "2-14-pressure-redrawn",
+      "input_points": 31,
+      "interactive_original_points": 19,
+      "hotspots": 19,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 281.1968503937008,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "燃烧室压强",
+          "input_points": 31,
+          "interactive_original_points": 19,
+          "hotspots": 19,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            23,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            23,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-14-pressure-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-14-pressure-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.62,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "2-11-measured-redrawn",
+      "input_points": 1505,
+      "interactive_original_points": 103,
+      "hotspots": 102,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 281.1968503937008,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "TC1",
+          "input_points": 301,
+          "interactive_original_points": 21,
+          "hotspots": 21,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            257,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            257,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC2",
+          "input_points": 301,
+          "interactive_original_points": 21,
+          "hotspots": 20,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            299,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            299,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC3",
+          "input_points": 301,
+          "interactive_original_points": 21,
+          "hotspots": 21,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC4",
+          "input_points": 301,
+          "interactive_original_points": 20,
+          "hotspots": 20,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            16,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            16,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC5",
+          "input_points": 301,
+          "interactive_original_points": 20,
+          "hotspots": 20,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            104,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            104,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-11-measured-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-11-measured-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.62,
+      "cross_series_overlap_pairs": 47
+    },
+    {
+      "figure_id": "2-14-radiation-redrawn",
+      "input_points": 31,
+      "interactive_original_points": 19,
+      "hotspots": 19,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 281.1968503937008,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "辐射热流",
+          "input_points": 31,
+          "interactive_original_points": 19,
+          "hotspots": 19,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            5,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            5,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-14-radiation-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-14-radiation-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.62,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "2-11-redrawn",
+      "input_points": 1359,
+      "interactive_original_points": 161,
+      "hotspots": 158,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "TC1 实测",
+          "input_points": 301,
+          "interactive_original_points": 16,
+          "hotspots": 16,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            257,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            257,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC1 重建",
+          "input_points": 31,
+          "interactive_original_points": 16,
+          "hotspots": 16,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            26,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            26,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC2 实测",
+          "input_points": 301,
+          "interactive_original_points": 16,
+          "hotspots": 15,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            299,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            299,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC2 重建",
+          "input_points": 31,
+          "interactive_original_points": 16,
+          "hotspots": 16,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC3 实测",
+          "input_points": 301,
+          "interactive_original_points": 16,
+          "hotspots": 16,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC3 重建",
+          "input_points": 31,
+          "interactive_original_points": 17,
+          "hotspots": 16,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            1,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            1,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC4 实测",
+          "input_points": 301,
+          "interactive_original_points": 17,
+          "hotspots": 16,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            16,
+            300
+          ],
+          "retained_required_source_indices": [
+            0,
+            16,
+            300
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "TC4 重建",
+          "input_points": 31,
+          "interactive_original_points": 16,
+          "hotspots": 16,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "壁面温度",
+          "input_points": 31,
+          "interactive_original_points": 31,
+          "hotspots": 31,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 4.018811695593568,
+          "all_points_retained": true,
+          "required_source_indices": [
+            0,
+            23,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            23,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-11-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-11-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.48,
+      "cross_series_overlap_pairs": 182
+    },
+    {
+      "figure_id": "2-14-total-redrawn",
+      "input_points": 61,
+      "interactive_original_points": 24,
+      "hotspots": 24,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "壁面总热流",
+          "input_points": 61,
+          "interactive_original_points": 24,
+          "hotspots": 24,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            22,
+            60
+          ],
+          "retained_required_source_indices": [
+            0,
+            22,
+            60
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter2/point_maps/2-14-total-redrawn.json",
+      "pdf_filename": "content/figures/chapter2/redrawn/2-14-total-redrawn.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "display_width_fraction": 0.48,
+      "cross_series_overlap_pairs": 0
+    }
+  ]
+}

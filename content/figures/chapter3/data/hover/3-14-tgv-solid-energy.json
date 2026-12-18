@@ -1,0 +1,1829 @@
+{
+  "figure_id": "3-14-tgv-solid-energy",
+  "input_points": 84,
+  "mapped_source_points": 84,
+  "visible_source_points": 84,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 52,
+  "hotspots": 52,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "L0",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 21,
+      "visible_source_points": 21,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 13,
+      "hotspots": 13,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        20
+      ],
+      "retained_required_source_indices": [
+        0,
+        20
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "L1",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 21,
+      "visible_source_points": 21,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 13,
+      "hotspots": 13,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        21,
+        41
+      ],
+      "retained_required_source_indices": [
+        21,
+        41
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "T1",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 21,
+      "visible_source_points": 21,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 13,
+      "hotspots": 13,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        42,
+        62
+      ],
+      "retained_required_source_indices": [
+        42,
+        62
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "S1",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 21,
+      "visible_source_points": 21,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 13,
+      "hotspots": 13,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        63,
+        83
+      ],
+      "retained_required_source_indices": [
+        63,
+        83
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      13
+    ],
+    [
+      0,
+      26
+    ],
+    [
+      0,
+      39
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      27
+    ],
+    [
+      1,
+      40
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      2,
+      28
+    ],
+    [
+      2,
+      41
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      3,
+      29
+    ],
+    [
+      3,
+      42
+    ],
+    [
+      4,
+      17
+    ],
+    [
+      4,
+      30
+    ],
+    [
+      4,
+      43
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      5,
+      31
+    ],
+    [
+      5,
+      44
+    ],
+    [
+      6,
+      19
+    ],
+    [
+      6,
+      32
+    ],
+    [
+      6,
+      45
+    ],
+    [
+      7,
+      20
+    ],
+    [
+      7,
+      33
+    ],
+    [
+      7,
+      46
+    ],
+    [
+      8,
+      21
+    ],
+    [
+      8,
+      34
+    ],
+    [
+      8,
+      47
+    ],
+    [
+      9,
+      22
+    ],
+    [
+      9,
+      35
+    ],
+    [
+      9,
+      48
+    ],
+    [
+      10,
+      23
+    ],
+    [
+      10,
+      36
+    ],
+    [
+      10,
+      49
+    ],
+    [
+      11,
+      24
+    ],
+    [
+      11,
+      37
+    ],
+    [
+      11,
+      50
+    ],
+    [
+      12,
+      25
+    ],
+    [
+      12,
+      38
+    ],
+    [
+      12,
+      51
+    ],
+    [
+      13,
+      26
+    ],
+    [
+      13,
+      39
+    ],
+    [
+      14,
+      27
+    ],
+    [
+      14,
+      40
+    ],
+    [
+      15,
+      28
+    ],
+    [
+      15,
+      41
+    ],
+    [
+      16,
+      29
+    ],
+    [
+      16,
+      42
+    ],
+    [
+      17,
+      30
+    ],
+    [
+      17,
+      43
+    ],
+    [
+      18,
+      31
+    ],
+    [
+      18,
+      44
+    ],
+    [
+      19,
+      32
+    ],
+    [
+      19,
+      45
+    ],
+    [
+      20,
+      33
+    ],
+    [
+      20,
+      46
+    ],
+    [
+      21,
+      34
+    ],
+    [
+      21,
+      47
+    ],
+    [
+      22,
+      35
+    ],
+    [
+      22,
+      48
+    ],
+    [
+      23,
+      36
+    ],
+    [
+      23,
+      49
+    ],
+    [
+      24,
+      37
+    ],
+    [
+      24,
+      50
+    ],
+    [
+      25,
+      38
+    ],
+    [
+      25,
+      51
+    ],
+    [
+      26,
+      39
+    ],
+    [
+      27,
+      40
+    ],
+    [
+      28,
+      41
+    ],
+    [
+      29,
+      42
+    ],
+    [
+      30,
+      43
+    ],
+    [
+      31,
+      44
+    ],
+    [
+      32,
+      45
+    ],
+    [
+      33,
+      46
+    ],
+    [
+      34,
+      47
+    ],
+    [
+      35,
+      48
+    ],
+    [
+      36,
+      49
+    ],
+    [
+      37,
+      50
+    ],
+    [
+      38,
+      51
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.9272950897855,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069347071051446,
+      "tooltip": "L0\n时间 / s = 0\n归一化颗粒脉动能 = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 1.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0\n归一化颗粒脉动能 = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 140.91115441527836,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.9004414300760237,
+      "tooltip": "L0\n时间 / s = 0.005\n归一化颗粒脉动能 = 0.9999164581",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.005,
+          "y": 0.999916458118056,
+          "source_index": 2,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.005\n归一化颗粒脉动能 = 0.9999164581",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 138.14986212804698,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.882796397031692,
+      "tooltip": "L0\n时间 / s = 0.01\n归一化颗粒脉动能 = 0.9996894388",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.01,
+          "y": 0.9996894388085644,
+          "source_index": 4,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.01\n归一化颗粒脉动能 = 0.9996894388",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 133.3302052680295,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.8519981345838519,
+      "tooltip": "L0\n时间 / s = 0.015\n归一化颗粒脉动能 = 0.9992931913",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.015,
+          "y": 0.9992931913061154,
+          "source_index": 6,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.015\n归一化颗粒脉动能 = 0.9992931913",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 126.16769897570927,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.8062287458115599,
+      "tooltip": "L0\n时间 / s = 0.02\n归一化颗粒脉动能 = 0.9987043267",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.02,
+          "y": 0.9987043267225902,
+          "source_index": 8,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.02\n归一化颗粒脉动能 = 0.9987043267",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 10,
+      "source_indices": [
+        10
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 116.48769035887952,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.7443721749939033,
+      "tooltip": "L0\n时间 / s = 0.025\n归一化颗粒脉动能 = 0.997908486",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.025,
+          "y": 0.9979084859917026,
+          "source_index": 10,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.025\n归一化颗粒脉动能 = 0.997908486",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 12,
+      "source_indices": [
+        12
+      ],
+      "x_display_bp": 126.09046951408672,
+      "y_display_bp": 104.16251836601602,
+      "x_normalized": 0.579191609819481,
+      "y_normalized": 0.6656126506593014,
+      "tooltip": "L0\n时间 / s = 0.03\n归一化颗粒脉动能 = 0.9968951735",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.03,
+          "y": 0.9968951734756306,
+          "source_index": 12,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.03\n归一化颗粒脉动能 = 0.9968951735",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 14,
+      "source_indices": [
+        14
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 89.13503263214533,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.569584974207405,
+      "tooltip": "L0\n时间 / s = 0.035\n归一化颗粒脉动能 = 0.9956596906",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.035,
+          "y": 0.9956596905640704,
+          "source_index": 14,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.035\n归一化颗粒脉动能 = 0.9956596906",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 16,
+      "source_indices": [
+        16
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 71.46184324664459,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.4566508918040658,
+      "tooltip": "L0\n时间 / s = 0.04\n归一化颗粒脉动能 = 0.9942066914",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.04,
+          "y": 0.9942066914486336,
+          "source_index": 16,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.04\n归一化颗粒脉动能 = 0.9942066914",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 17,
+      "source_indices": [
+        17
+      ],
+      "x_display_bp": 161.55057271050086,
+      "y_display_bp": 61.65824937104787,
+      "x_normalized": 0.7420761984314818,
+      "y_normalized": 0.39400459438455,
+      "tooltip": "L0\n时间 / s = 0.0425\n归一化颗粒脉动能 = 0.9934006902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0425,
+          "y": 0.9934006901707302,
+          "source_index": 17,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.0425\n归一化颗粒脉动能 = 0.9934006902",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 18,
+      "source_indices": [
+        18
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 51.225324661116375,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.32733678739177985,
+      "tooltip": "L0\n时间 / s = 0.045\n归一化颗粒脉动能 = 0.9925429485",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.045,
+          "y": 0.9925429485348382,
+          "source_index": 18,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.045\n归一化颗粒脉动能 = 0.9925429485",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 175.73461398906645,
+      "y_display_bp": 40.1524010096934,
+      "x_normalized": 0.8072300338762818,
+      "y_normalized": 0.2565793001709607,
+      "tooltip": "L0\n时间 / s = 0.0475\n归一化颗粒脉动能 = 0.9916325895",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0475,
+          "y": 0.9916325894638254,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.0475\n归一化颗粒脉动能 = 0.9916325895",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L0",
+      "anchor_source_index": 20,
+      "source_indices": [
+        20
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 28.45496488861194,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.18183109338210557,
+      "tooltip": "L0\n时间 / s = 0.05\n归一化颗粒脉动能 = 0.9906708862",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.05,
+          "y": 0.9906708861760898,
+          "source_index": 20,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L0\n时间 / s = 0.05\n归一化颗粒脉动能 = 0.9906708862",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 21,
+      "source_indices": [
+        21
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.9272950897855,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069347071051446,
+      "tooltip": "L1\n时间 / s = 0\n归一化颗粒脉动能 = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 1.0,
+          "source_index": 21,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0\n归一化颗粒脉动能 = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 23,
+      "source_indices": [
+        23
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 140.91115440588072,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.9004414300159715,
+      "tooltip": "L1\n时间 / s = 0.005\n归一化颗粒脉动能 = 0.9999164581",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.005,
+          "y": 0.9999164581172834,
+          "source_index": 23,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.005\n归一化颗粒脉动能 = 0.9999164581",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 25,
+      "source_indices": [
+        25
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 138.14986211197188,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.8827963969289698,
+      "tooltip": "L1\n时间 / s = 0.01\n归一化颗粒脉动能 = 0.9996894388",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.01,
+          "y": 0.9996894388072428,
+          "source_index": 25,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.01\n归一化颗粒脉动能 = 0.9996894388",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 133.33020528062178,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.8519981346643183,
+      "tooltip": "L1\n时间 / s = 0.015\n归一化颗粒脉动能 = 0.9992931913",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.015,
+          "y": 0.9992931913071506,
+          "source_index": 27,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.015\n归一化颗粒脉动能 = 0.9992931913",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 29,
+      "source_indices": [
+        29
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 126.16769902358966,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.8062287461175222,
+      "tooltip": "L1\n时间 / s = 0.02\n归一化颗粒脉动能 = 0.9987043267",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.02,
+          "y": 0.9987043267265268,
+          "source_index": 29,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.02\n归一化颗粒脉动能 = 0.9987043267",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 31,
+      "source_indices": [
+        31
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 116.48769038369588,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.7443721751524832,
+      "tooltip": "L1\n时间 / s = 0.025\n归一化颗粒脉动能 = 0.997908486",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.025,
+          "y": 0.9979084859937428,
+          "source_index": 31,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.025\n归一化颗粒脉动能 = 0.997908486",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 33,
+      "source_indices": [
+        33
+      ],
+      "x_display_bp": 126.09046951408672,
+      "y_display_bp": 104.1625183946485,
+      "x_normalized": 0.579191609819481,
+      "y_normalized": 0.6656126508422667,
+      "tooltip": "L1\n时间 / s = 0.03\n归一化颗粒脉动能 = 0.9968951735",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.03,
+          "y": 0.9968951734779846,
+          "source_index": 33,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.03\n归一化颗粒脉动能 = 0.9968951735",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 35,
+      "source_indices": [
+        35
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 89.13503266128282,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.5695849743935976,
+      "tooltip": "L1\n时间 / s = 0.035\n归一化颗粒脉动能 = 0.9956596906",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.035,
+          "y": 0.995659690566466,
+          "source_index": 35,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.035\n归一化颗粒脉动能 = 0.9956596906",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 37,
+      "source_indices": [
+        37
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 71.46184327935369,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.4566508920130814,
+      "tooltip": "L1\n时间 / s = 0.04\n归一化颗粒脉动能 = 0.9942066915",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.04,
+          "y": 0.9942066914513228,
+          "source_index": 37,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.04\n归一化颗粒脉动能 = 0.9942066915",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 161.55057271050086,
+      "y_display_bp": 61.65824938864972,
+      "x_normalized": 0.7420761984314818,
+      "y_normalized": 0.3940045944970281,
+      "tooltip": "L1\n时间 / s = 0.0425\n归一化颗粒脉动能 = 0.9934006902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0425,
+          "y": 0.9934006901721772,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.0425\n归一化颗粒脉动能 = 0.9934006902",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 39,
+      "source_indices": [
+        39
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 51.2253246944353,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.3273367876046923,
+      "tooltip": "L1\n时间 / s = 0.045\n归一化颗粒脉动能 = 0.9925429485",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.045,
+          "y": 0.9925429485375774,
+          "source_index": 39,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.045\n归一化颗粒脉动能 = 0.9925429485",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 40,
+      "source_indices": [
+        40
+      ],
+      "x_display_bp": 175.73461398906645,
+      "y_display_bp": 40.15240105526987,
+      "x_normalized": 0.8072300338762818,
+      "y_normalized": 0.2565793004622005,
+      "tooltip": "L1\n时间 / s = 0.0475\n归一化颗粒脉动能 = 0.9916325895",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0475,
+          "y": 0.9916325894675724,
+          "source_index": 40,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.0475\n归一化颗粒脉动能 = 0.9916325895",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "L1",
+      "anchor_source_index": 41,
+      "source_indices": [
+        41
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 28.454964958758797,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.18183109383035354,
+      "tooltip": "L1\n时间 / s = 0.05\n归一化颗粒脉动能 = 0.9906708862",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.05,
+          "y": 0.9906708861818568,
+          "source_index": 41,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1\n时间 / s = 0.05\n归一化颗粒脉动能 = 0.9906708862",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 42,
+      "source_indices": [
+        42
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.9272950897855,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069347071051446,
+      "tooltip": "T1\n时间 / s = 0\n归一化颗粒脉动能 = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 1.0,
+          "source_index": 42,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0\n归一化颗粒脉动能 = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 44,
+      "source_indices": [
+        44
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 140.91115440588072,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.9004414300159715,
+      "tooltip": "T1\n时间 / s = 0.005\n归一化颗粒脉动能 = 0.9999164581",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.005,
+          "y": 0.9999164581172834,
+          "source_index": 44,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.005\n归一化颗粒脉动能 = 0.9999164581",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 46,
+      "source_indices": [
+        46
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 138.14986210673237,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.8827963968954887,
+      "tooltip": "T1\n时间 / s = 0.01\n归一化颗粒脉动能 = 0.9996894388",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.01,
+          "y": 0.999689438806812,
+          "source_index": 46,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.01\n归一化颗粒脉动能 = 0.9996894388",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 48,
+      "source_indices": [
+        48
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 133.33020524379384,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.8519981344289829,
+      "tooltip": "T1\n时间 / s = 0.015\n归一化颗粒脉动能 = 0.9992931913",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.015,
+          "y": 0.9992931913041228,
+          "source_index": 48,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.015\n归一化颗粒脉动能 = 0.9992931913",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 50,
+      "source_indices": [
+        50
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 126.16769896382867,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.8062287457356413,
+      "tooltip": "T1\n时间 / s = 0.02\n归一化颗粒脉动能 = 0.9987043267",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.02,
+          "y": 0.9987043267216136,
+          "source_index": 50,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.02\n归一化颗粒脉动能 = 0.9987043267",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 52,
+      "source_indices": [
+        52
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 116.48769033089326,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.7443721748150672,
+      "tooltip": "T1\n时间 / s = 0.025\n归一化颗粒脉动能 = 0.997908486",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.025,
+          "y": 0.9979084859894016,
+          "source_index": 52,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.025\n归一化颗粒脉动能 = 0.997908486",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 126.09046951408672,
+      "y_display_bp": 104.16251835087238,
+      "x_normalized": 0.579191609819481,
+      "y_normalized": 0.6656126505625314,
+      "tooltip": "T1\n时间 / s = 0.03\n归一化颗粒脉动能 = 0.9968951735",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.03,
+          "y": 0.9968951734743856,
+          "source_index": 54,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.03\n归一化颗粒脉动能 = 0.9968951735",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 56,
+      "source_indices": [
+        56
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 89.13503262715906,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.569584974175542,
+      "tooltip": "T1\n时间 / s = 0.035\n归一化颗粒脉动能 = 0.9956596906",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.035,
+          "y": 0.9956596905636604,
+          "source_index": 56,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.035\n归一化颗粒脉动能 = 0.9956596906",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 58,
+      "source_indices": [
+        58
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 71.461843202052,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.45665089151911303,
+      "tooltip": "T1\n时间 / s = 0.04\n归一化颗粒脉动能 = 0.9942066914",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.04,
+          "y": 0.9942066914449674,
+          "source_index": 58,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.04\n归一化颗粒脉动能 = 0.9942066914",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 59,
+      "source_indices": [
+        59
+      ],
+      "x_display_bp": 161.55057271050086,
+      "y_display_bp": 61.658249328479755,
+      "x_normalized": 0.7420761984314818,
+      "y_normalized": 0.3940045941125339,
+      "tooltip": "T1\n时间 / s = 0.0425\n归一化颗粒脉动能 = 0.9934006902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0425,
+          "y": 0.9934006901672304,
+          "source_index": 59,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.0425\n归一化颗粒脉动能 = 0.9934006902",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 60,
+      "source_indices": [
+        60
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 51.22532462561141,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.3273367871648983,
+      "tooltip": "T1\n时间 / s = 0.045\n归一化颗粒脉动能 = 0.9925429485",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.045,
+          "y": 0.992542948531919,
+          "source_index": 60,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.045\n归一化颗粒脉动能 = 0.9925429485",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 61,
+      "source_indices": [
+        61
+      ],
+      "x_display_bp": 175.73461398906645,
+      "y_display_bp": 40.152400969615506,
+      "x_normalized": 0.8072300338762818,
+      "y_normalized": 0.2565792999148575,
+      "tooltip": "T1\n时间 / s = 0.0475\n归一化颗粒脉动能 = 0.9916325895",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0475,
+          "y": 0.9916325894605303,
+          "source_index": 61,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.0475\n归一化颗粒脉动能 = 0.9916325895",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "T1",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 28.454964861260237,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.18183109320732446,
+      "tooltip": "T1\n时间 / s = 0.05\n归一化颗粒脉动能 = 0.9906708862",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.05,
+          "y": 0.990670886173841,
+          "source_index": 62,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1\n时间 / s = 0.05\n归一化颗粒脉动能 = 0.9906708862",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 63,
+      "source_indices": [
+        63
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.9272950897855,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069347071051446,
+      "tooltip": "S1\n时间 / s = 0\n归一化颗粒脉动能 = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 1.0,
+          "source_index": 63,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0\n归一化颗粒脉动能 = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 140.91115440588072,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.9004414300159715,
+      "tooltip": "S1\n时间 / s = 0.005\n归一化颗粒脉动能 = 0.9999164581",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.005,
+          "y": 0.9999164581172834,
+          "source_index": 65,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.005\n归一化颗粒脉动能 = 0.9999164581",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 138.1498621119384,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.8827963969287559,
+      "tooltip": "S1\n时间 / s = 0.01\n归一化颗粒脉动能 = 0.9996894388",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.01,
+          "y": 0.99968943880724,
+          "source_index": 67,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.01\n归一化颗粒脉动能 = 0.9996894388",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 133.33020526891002,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.8519981345894786,
+      "tooltip": "S1\n时间 / s = 0.015\n归一化颗粒脉动能 = 0.9992931913",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.015,
+          "y": 0.9992931913061878,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.015\n归一化颗粒脉动能 = 0.9992931913",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 71,
+      "source_indices": [
+        71
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 126.16769899052544,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.8062287459062373,
+      "tooltip": "S1\n时间 / s = 0.02\n归一化颗粒脉动能 = 0.9987043267",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.02,
+          "y": 0.9987043267238084,
+          "source_index": 71,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.02\n归一化颗粒脉动能 = 0.9987043267",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 116.48769037458787,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.7443721750942818,
+      "tooltip": "S1\n时间 / s = 0.025\n归一化颗粒脉动能 = 0.997908486",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.025,
+          "y": 0.997908485992994,
+          "source_index": 73,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.025\n归一化颗粒脉动能 = 0.997908486",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 75,
+      "source_indices": [
+        75
+      ],
+      "x_display_bp": 126.09046951408672,
+      "y_display_bp": 104.16251839084839,
+      "x_normalized": 0.579191609819481,
+      "y_normalized": 0.6656126508179836,
+      "tooltip": "S1\n时间 / s = 0.03\n归一化颗粒脉动能 = 0.9968951735",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.03,
+          "y": 0.9968951734776722,
+          "source_index": 75,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.03\n归一化颗粒脉动能 = 0.9968951735",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 77,
+      "source_indices": [
+        77
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 89.13503268730427,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.5695849745598781,
+      "tooltip": "S1\n时间 / s = 0.035\n归一化颗粒脉动能 = 0.9956596906",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.035,
+          "y": 0.9956596905686054,
+          "source_index": 77,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.035\n归一化颗粒脉动能 = 0.9956596906",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 79,
+      "source_indices": [
+        79
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 71.46184330335355,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.45665089216644383,
+      "tooltip": "S1\n时间 / s = 0.04\n归一化颗粒脉动能 = 0.9942066915",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.04,
+          "y": 0.994206691453296,
+          "source_index": 79,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.04\n归一化颗粒脉动能 = 0.9942066915",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 80,
+      "source_indices": [
+        80
+      ],
+      "x_display_bp": 161.55057271050086,
+      "y_display_bp": 61.65824942974058,
+      "x_normalized": 0.7420761984314818,
+      "y_normalized": 0.3940045947596043,
+      "tooltip": "S1\n时间 / s = 0.0425\n归一化颗粒脉动能 = 0.9934006902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0425,
+          "y": 0.9934006901755555,
+          "source_index": 80,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.0425\n归一化颗粒脉动能 = 0.9934006902",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 81,
+      "source_indices": [
+        81
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 51.22532471705106,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.3273367877492101,
+      "tooltip": "S1\n时间 / s = 0.045\n归一化颗粒脉动能 = 0.9925429485",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.045,
+          "y": 0.9925429485394368,
+          "source_index": 81,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.045\n归一化颗粒脉动能 = 0.9925429485",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 82,
+      "source_indices": [
+        82
+      ],
+      "x_display_bp": 175.73461398906645,
+      "y_display_bp": 40.152401062548414,
+      "x_normalized": 0.8072300338762818,
+      "y_normalized": 0.25657930050871147,
+      "tooltip": "S1\n时间 / s = 0.0475\n归一化颗粒脉动能 = 0.9916325895",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0475,
+          "y": 0.9916325894681708,
+          "source_index": 82,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.0475\n归一化颗粒脉动能 = 0.9916325895",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "S1",
+      "anchor_source_index": 83,
+      "source_indices": [
+        83
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 28.4549649416125,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.18183109372078635,
+      "tooltip": "S1\n时间 / s = 0.05\n归一化颗粒脉动能 = 0.9906708862",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.05,
+          "y": 0.9906708861804472,
+          "source_index": 83,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "归一化颗粒脉动能",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1\n时间 / s = 0.05\n归一化颗粒脉动能 = 0.9906708862",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-14-tgv-solid-energy.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-14-tgv-solid-energy.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.48,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

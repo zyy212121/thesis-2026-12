@@ -1,0 +1,1731 @@
+{
+  "fig15-p1": [
+    {
+      "legend": "Qabs,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    },
+    {
+      "legend": "Qabs,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    }
+  ],
+  "fig15-p2": [
+    {
+      "legend": "Qabs,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    },
+    {
+      "legend": "Qabs,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    }
+  ],
+  "fig15-p3": [
+    {
+      "legend": "Qabs,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    },
+    {
+      "legend": "Qabs,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    }
+  ],
+  "fig15-p4": [
+    {
+      "legend": "Qabs,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    },
+    {
+      "legend": "Qabs,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    }
+  ],
+  "fig15-p5": [
+    {
+      "legend": "Qabs,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    },
+    {
+      "legend": "Qabs,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    }
+  ],
+  "fig15-p6": [
+    {
+      "legend": "Qabs,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    },
+    {
+      "legend": "Qabs,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "吸收效率因子 Qabs"
+    }
+  ],
+  "fig16-p1": [
+    {
+      "legend": "Qsca,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    },
+    {
+      "legend": "Qsca,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    }
+  ],
+  "fig16-p2": [
+    {
+      "legend": "Qsca,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    },
+    {
+      "legend": "Qsca,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    }
+  ],
+  "fig16-p3": [
+    {
+      "legend": "Qsca,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    },
+    {
+      "legend": "Qsca,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    }
+  ],
+  "fig16-p4": [
+    {
+      "legend": "Qsca,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    },
+    {
+      "legend": "Qsca,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    }
+  ],
+  "fig16-p5": [
+    {
+      "legend": "Qsca,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    },
+    {
+      "legend": "Qsca,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    }
+  ],
+  "fig16-p6": [
+    {
+      "legend": "Qsca,Mie",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    },
+    {
+      "legend": "Qsca,Wien",
+      "x_axis": "温度 T / K",
+      "y_axis": "散射效率因子 Qsca"
+    }
+  ],
+  "fig17-p1": [
+    {
+      "legend": "Planck 加权",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    },
+    {
+      "legend": "Wien 近似",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    }
+  ],
+  "fig17-p2": [
+    {
+      "legend": "Planck 加权",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    },
+    {
+      "legend": "Wien 近似",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    }
+  ],
+  "fig17-p3": [
+    {
+      "legend": "Planck 加权",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    },
+    {
+      "legend": "Wien 近似",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    }
+  ],
+  "fig17-p4": [
+    {
+      "legend": "Planck 加权",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    },
+    {
+      "legend": "Wien 近似",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    }
+  ],
+  "fig17-p5": [
+    {
+      "legend": "Planck 加权",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    },
+    {
+      "legend": "Wien 近似",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    }
+  ],
+  "fig17-p6": [
+    {
+      "legend": "Planck 加权",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    },
+    {
+      "legend": "Wien 近似",
+      "x_axis": "温度 T / K",
+      "y_axis": "不对称因子 g"
+    }
+  ],
+  "fig19-p1": [
+    {
+      "legend": "Mie 相函数",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    },
+    {
+      "legend": "HG(g_Mie)",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    }
+  ],
+  "fig19-p2": [
+    {
+      "legend": "Mie 相函数",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    },
+    {
+      "legend": "HG(g_Mie)",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    }
+  ],
+  "fig19-p3": [
+    {
+      "legend": "Mie 相函数",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    },
+    {
+      "legend": "HG(g_Mie)",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    }
+  ],
+  "fig19-p4": [
+    {
+      "legend": "Mie 相函数",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    },
+    {
+      "legend": "HG(g_Mie)",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    }
+  ],
+  "fig19-p5": [
+    {
+      "legend": "Mie 相函数",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    },
+    {
+      "legend": "HG(g_Mie)",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    }
+  ],
+  "fig19-p6": [
+    {
+      "legend": "Mie 相函数",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    },
+    {
+      "legend": "HG(g_Mie)",
+      "x_axis": "散射角余弦 μ",
+      "y_axis": "相函数 Φ"
+    }
+  ],
+  "martin_chamber_pressure-redrawn": [
+    {
+      "legend": "燃烧室压强",
+      "x_axis": "时间 t / s",
+      "y_axis": "燃烧室压强 / MPa"
+    }
+  ],
+  "martin_wall_temperature-redrawn": [
+    {
+      "legend": "壁面温度",
+      "x_axis": "时间 t / s",
+      "y_axis": "壁面温度 / K"
+    }
+  ],
+  "martin-shield-pressure-redrawn": [
+    {
+      "legend": "ABLMAT-33",
+      "x_axis": "时间 t / s",
+      "y_axis": "屏蔽气上游压强 / MPa"
+    },
+    {
+      "legend": "ABLMAT-34",
+      "x_axis": "时间 t / s",
+      "y_axis": "屏蔽气上游压强 / MPa"
+    },
+    {
+      "legend": "ABLMAT-35",
+      "x_axis": "时间 t / s",
+      "y_axis": "屏蔽气上游压强 / MPa"
+    },
+    {
+      "legend": "ABLMAT-37",
+      "x_axis": "时间 t / s",
+      "y_axis": "屏蔽气上游压强 / MPa"
+    }
+  ],
+  "fig02-redrawn": [
+    {
+      "legend": "4770方案",
+      "x_axis": "z / mm",
+      "y_axis": "速度 / (m/s)"
+    },
+    {
+      "legend": "3348方案",
+      "x_axis": "z / mm",
+      "y_axis": "速度 / (m/s)"
+    },
+    {
+      "legend": "7170方案",
+      "x_axis": "z / mm",
+      "y_axis": "速度 / (m/s)"
+    }
+  ],
+  "m1-redrawn": [
+    {
+      "legend": "中等网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "粗网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "细网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "m2-redrawn": [
+    {
+      "legend": "中等网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "速度 / (m/s)"
+    },
+    {
+      "legend": "粗网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "速度 / (m/s)"
+    },
+    {
+      "legend": "细网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "速度 / (m/s)"
+    }
+  ],
+  "m3-redrawn": [
+    {
+      "legend": "中等网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "粗网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "细网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "m4-redrawn": [
+    {
+      "legend": "中等网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "速度 / (m/s)"
+    },
+    {
+      "legend": "粗网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "速度 / (m/s)"
+    },
+    {
+      "legend": "细网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "速度 / (m/s)"
+    }
+  ],
+  "fig04-redrawn": [
+    {
+      "legend": "4770方案，x ≈ 0.2250 m",
+      "x_axis": "z / mm",
+      "y_axis": "入射辐射 G / (MW/m²)"
+    },
+    {
+      "legend": "3348方案，x ≈ 0.2250 m",
+      "x_axis": "z / mm",
+      "y_axis": "入射辐射 G / (MW/m²)"
+    },
+    {
+      "legend": "7170方案，x ≈ 0.2250 m",
+      "x_axis": "z / mm",
+      "y_axis": "入射辐射 G / (MW/m²)"
+    }
+  ],
+  "fig05-redrawn": [
+    {
+      "legend": "N = 288，x ≈ 0.2250 m",
+      "x_axis": "z / mm",
+      "y_axis": "投射辐射 G / (MW/m²)"
+    },
+    {
+      "legend": "N = 200，x ≈ 0.2250 m",
+      "x_axis": "z / mm",
+      "y_axis": "投射辐射 G / (MW/m²)"
+    },
+    {
+      "legend": "N = 128，x ≈ 0.2250 m",
+      "x_axis": "z / mm",
+      "y_axis": "投射辐射 G / (MW/m²)"
+    },
+    {
+      "legend": "N = 72，x ≈ 0.2250 m",
+      "x_axis": "z / mm",
+      "y_axis": "投射辐射 G / (MW/m²)"
+    }
+  ],
+  "G_axis_location-redrawn": [
+    {
+      "legend": "中等网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "入射辐射 G / (MW/m²)"
+    },
+    {
+      "legend": "粗网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "入射辐射 G / (MW/m²)"
+    },
+    {
+      "legend": "细网格",
+      "x_axis": "轴向位置 x / m",
+      "y_axis": "入射辐射 G / (MW/m²)"
+    }
+  ],
+  "martin-heat-flux-redrawn": [
+    {
+      "legend": "试验 ABLMAT-33",
+      "x_axis": "时间 t / s",
+      "y_axis": "归一化实测热流"
+    },
+    {
+      "legend": "试验 ABLMAT-34",
+      "x_axis": "时间 t / s",
+      "y_axis": "归一化实测热流"
+    },
+    {
+      "legend": "试验 ABLMAT-36",
+      "x_axis": "时间 t / s",
+      "y_axis": "归一化实测热流"
+    },
+    {
+      "legend": "试验 ABLMAT-37",
+      "x_axis": "时间 t / s",
+      "y_axis": "归一化实测热流"
+    },
+    {
+      "legend": "各向异性 DOM 计算值",
+      "x_axis": "时间 t / s",
+      "y_axis": "归一化实测热流"
+    }
+  ],
+  "fig08-redrawn": [
+    {
+      "legend": "相对偏差",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "相对偏差 / %"
+    },
+    {
+      "legend": "光学厚度",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "光学厚度 τext"
+    }
+  ],
+  "fig13-redrawn": [
+    {
+      "legend": "相对偏差",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "相对偏差 / %"
+    },
+    {
+      "legend": "光学厚度",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "光学厚度 τext"
+    }
+  ],
+  "fig09-row1-p1": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig09-row1-p2": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig09-row1-p3": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig09-row2-p1": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig09-row2-p2": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig09-row2-p3": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig09-row3-p1": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig09-row3-p2": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig09-row3-p3": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig10-row1-p1": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig10-row1-p2": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig10-row1-p3": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig10-row2-p1": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig10-row2-p2": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig10-row2-p3": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig10-row3-p1": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "fig10-row3-p2": [
+    {
+      "legend": "光学厚度",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "光学厚度 τext"
+    },
+    {
+      "legend": "相对偏差",
+      "x_axis": "轴向位置 x / mm",
+      "y_axis": "相对偏差 / %"
+    }
+  ],
+  "efficiency-factors-redrawn": [
+    {
+      "legend": "T = 2500 K  Qsca",
+      "x_axis": "颗粒粒径 d / μm",
+      "y_axis": "效率因子 Q"
+    },
+    {
+      "legend": "T = 2500 K  Qabs",
+      "x_axis": "颗粒粒径 d / μm",
+      "y_axis": "效率因子 Q"
+    },
+    {
+      "legend": "T = 3000 K  Qsca",
+      "x_axis": "颗粒粒径 d / μm",
+      "y_axis": "效率因子 Q"
+    },
+    {
+      "legend": "T = 3000 K  Qabs",
+      "x_axis": "颗粒粒径 d / μm",
+      "y_axis": "效率因子 Q"
+    },
+    {
+      "legend": "T = 3500 K  Qsca",
+      "x_axis": "颗粒粒径 d / μm",
+      "y_axis": "效率因子 Q"
+    },
+    {
+      "legend": "T = 3500 K  Qabs",
+      "x_axis": "颗粒粒径 d / μm",
+      "y_axis": "效率因子 Q"
+    },
+    {
+      "legend": "T = 4000 K  Qsca",
+      "x_axis": "颗粒粒径 d / μm",
+      "y_axis": "效率因子 Q"
+    },
+    {
+      "legend": "T = 4000 K  Qabs",
+      "x_axis": "颗粒粒径 d / μm",
+      "y_axis": "效率因子 Q"
+    }
+  ],
+  "fig20-row1-p1": [
+    {
+      "legend": "HG",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "Mie 理论",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "各向同性",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    }
+  ],
+  "fig20-row1-p2": [
+    {
+      "legend": "HG",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "Mie 理论",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "各向同性",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    }
+  ],
+  "fig20-row1-p3": [
+    {
+      "legend": "HG",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "Mie 理论",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "各向同性",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    }
+  ],
+  "fig20-row2-p1": [
+    {
+      "legend": "HG",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "Mie 理论",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "各向同性",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    }
+  ],
+  "fig20-row2-p2": [
+    {
+      "legend": "HG",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "Mie 理论",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "各向同性",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    }
+  ],
+  "fig20-row2-p3": [
+    {
+      "legend": "HG",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "Mie 理论",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    },
+    {
+      "legend": "各向同性",
+      "x_axis": "颗粒粒径 / μm",
+      "y_axis": "归一化辐射热流"
+    }
+  ],
+  "4-4-redrawn": [
+    {
+      "legend": "f(x) = cos(πx)(1 − x)",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "训练点",
+      "x_axis": "x",
+      "y_axis": "y"
+    }
+  ],
+  "4-5-redrawn": [
+    {
+      "legend": "σ = 0.01",
+      "x_axis": "x",
+      "y_axis": "核函数值"
+    },
+    {
+      "legend": "σ = 0.1",
+      "x_axis": "x",
+      "y_axis": "核函数值"
+    },
+    {
+      "legend": "σ = 0.5",
+      "x_axis": "x",
+      "y_axis": "核函数值"
+    },
+    {
+      "legend": "σ = 1",
+      "x_axis": "x",
+      "y_axis": "核函数值"
+    }
+  ],
+  "4-7-redrawn": [
+    {
+      "legend": "解析解",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "配置点",
+      "x_axis": "x",
+      "y_axis": "y"
+    }
+  ],
+  "4-8-redrawn": [
+    {
+      "legend": "σ = 0.01",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 0.1",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 0.5",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 1",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "配点精确值",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 0.5（局部放大）",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 1（局部放大）",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "配点精确值（局部放大）",
+      "x_axis": "x",
+      "y_axis": "y"
+    }
+  ],
+  "4-20-p1": [
+    {
+      "legend": "y = 0.00075 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "y = 0.0015 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "y = 0.00225 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "4-20-p2": [
+    {
+      "legend": "y = 0.00075 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "y = 0.0015 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "y = 0.00225 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "4-20-p3": [
+    {
+      "legend": "y = 0.00075 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "y = 0.0015 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "y = 0.00225 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "4-21-redrawn": [
+    {
+      "legend": "g = 0.5",
+      "x_axis": "迭代步",
+      "y_axis": "残差"
+    },
+    {
+      "legend": "g = 0.9",
+      "x_axis": "迭代步",
+      "y_axis": "残差"
+    },
+    {
+      "legend": "g = 0.95",
+      "x_axis": "迭代步",
+      "y_axis": "残差"
+    },
+    {
+      "legend": "g = 0",
+      "x_axis": "迭代步",
+      "y_axis": "残差"
+    }
+  ],
+  "4-23a-redrawn": [
+    {
+      "legend": "DOM",
+      "x_axis": "边界绝对坐标 / m",
+      "y_axis": "出射热流 / (MW/m²)"
+    },
+    {
+      "legend": "FF-PINNs (linear)",
+      "x_axis": "边界绝对坐标 / m",
+      "y_axis": "出射热流 / (MW/m²)"
+    },
+    {
+      "legend": "FF-PINNs (Gauss)",
+      "x_axis": "边界绝对坐标 / m",
+      "y_axis": "出射热流 / (MW/m²)"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "边界绝对坐标 / m",
+      "y_axis": "出射热流 / (MW/m²)"
+    }
+  ],
+  "4-23b-redrawn": [
+    {
+      "legend": "DOM",
+      "x_axis": "边界绝对坐标 / m",
+      "y_axis": "入射热流 / (MW/m²)"
+    },
+    {
+      "legend": "FF-PINNs (linear)",
+      "x_axis": "边界绝对坐标 / m",
+      "y_axis": "入射热流 / (MW/m²)"
+    },
+    {
+      "legend": "FF-PINNs (Gauss)",
+      "x_axis": "边界绝对坐标 / m",
+      "y_axis": "入射热流 / (MW/m²)"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "边界绝对坐标 / m",
+      "y_axis": "入射热流 / (MW/m²)"
+    }
+  ],
+  "4-25-redrawn": [
+    {
+      "legend": "x=1e-07 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "x=1e-05 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "x=3e-04 m",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "FFPINN-training-loss-redrawn": [
+    {
+      "legend": "LPDE",
+      "x_axis": "累计优化器更新次数 / 10⁴",
+      "y_axis": "无量纲残差"
+    },
+    {
+      "legend": "LBC",
+      "x_axis": "累计优化器更新次数 / 10⁴",
+      "y_axis": "无量纲残差"
+    },
+    {
+      "legend": "LPDE + LBC",
+      "x_axis": "累计优化器更新次数 / 10⁴",
+      "y_axis": "无量纲残差"
+    }
+  ],
+  "bin1-row1-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin1-row1-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin1-row1-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin1-row2-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin1-row2-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin1-row2-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin1-row3-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin1-row3-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin1-row3-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row1-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row1-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row1-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row2-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row2-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row2-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row3-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row3-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin2-row3-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row1-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row1-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row1-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row2-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row2-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row2-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row3-p1": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row3-p2": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "bin3-row3-p3": [
+    {
+      "legend": "DO256",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角向方向编号",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "fig03-redrawn": [
+    {
+      "legend": "4770方案",
+      "x_axis": "z / mm",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "3348方案",
+      "x_axis": "z / mm",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "7170方案",
+      "x_axis": "z / mm",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "fig11-redrawn": [
+    {
+      "legend": "上游收敛段 (x = 97.5 mm)",
+      "x_axis": "z / zwall",
+      "y_axis": "颗粒体积分数 εs"
+    },
+    {
+      "legend": "试验段 (x = 225 mm)",
+      "x_axis": "z / zwall",
+      "y_axis": "颗粒体积分数 εs"
+    },
+    {
+      "legend": "下游收敛段 (x = 475.9 mm)",
+      "x_axis": "z / zwall",
+      "y_axis": "颗粒体积分数 εs"
+    }
+  ],
+  "fig12-redrawn": [
+    {
+      "legend": "上游收敛段 (x = 97.5 mm)",
+      "x_axis": "z / zwall",
+      "y_axis": "颗粒体积分数 εs"
+    },
+    {
+      "legend": "试验段 (x = 225 mm)",
+      "x_axis": "z / zwall",
+      "y_axis": "颗粒体积分数 εs"
+    },
+    {
+      "legend": "下游收敛段 (x = 475.9 mm)",
+      "x_axis": "z / zwall",
+      "y_axis": "颗粒体积分数 εs"
+    }
+  ],
+  "4-6-redrawn": [
+    {
+      "legend": "f(x) = cos(πx)(1 − x)",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 0.01",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 0.1",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 0.5",
+      "x_axis": "x",
+      "y_axis": "y"
+    },
+    {
+      "legend": "σ = 1",
+      "x_axis": "x",
+      "y_axis": "y"
+    }
+  ],
+  "4-10-q": [
+    {
+      "legend": "解析解",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    }
+  ],
+  "4-10-J": [
+    {
+      "legend": "解析解",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    }
+  ],
+  "4-12a-q": [
+    {
+      "legend": "解析解",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    }
+  ],
+  "4-12a-J": [
+    {
+      "legend": "解析解",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    }
+  ],
+  "4-12b-q": [
+    {
+      "legend": "解析解",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    }
+  ],
+  "4-12b-J": [
+    {
+      "legend": "解析解",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    }
+  ],
+  "4-12c-q": [
+    {
+      "legend": "解析解",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    }
+  ],
+  "4-12c-J": [
+    {
+      "legend": "解析解",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    }
+  ],
+  "4-13a-q": [
+    {
+      "legend": "解析解",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    }
+  ],
+  "4-13a-J": [
+    {
+      "legend": "解析解",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    }
+  ],
+  "4-13b-q": [
+    {
+      "legend": "解析解",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    }
+  ],
+  "4-13b-J": [
+    {
+      "legend": "解析解",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    }
+  ],
+  "4-13c-q": [
+    {
+      "legend": "解析解",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "空间坐标 / m",
+      "y_axis": "辐射热流 / (W/m²)"
+    }
+  ],
+  "4-13c-J": [
+    {
+      "legend": "解析解",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    },
+    {
+      "legend": "FF-PINNs",
+      "x_axis": "角度坐标 / °",
+      "y_axis": "辐射强度 / (W/(m²·sr))"
+    }
+  ],
+  "4-23-p1": [
+    {
+      "legend": "DOM",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs (linear)",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs (Gauss)",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "4-23-p2": [
+    {
+      "legend": "DOM",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs (linear)",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs (Gauss)",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ],
+  "4-23-p3": [
+    {
+      "legend": "DOM",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs (linear)",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "FF-PINNs (Gauss)",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    },
+    {
+      "legend": "PINNs",
+      "x_axis": "角度坐标 / rad",
+      "y_axis": "辐射强度 / [MW/(m²·sr)]"
+    }
+  ]
+}

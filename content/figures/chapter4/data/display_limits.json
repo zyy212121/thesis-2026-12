@@ -1,0 +1,4404 @@
+{
+  "fig15-p1": [
+    {
+      "label": "Qabs,Mie",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "label": "Qabs,Wien",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "fig15-p2": [
+    {
+      "label": "Qabs,Mie",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "label": "Qabs,Wien",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "fig15-p3": [
+    {
+      "label": "Qabs,Mie",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "label": "Qabs,Wien",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "fig15-p4": [
+    {
+      "label": "Qabs,Mie",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "label": "Qabs,Wien",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "fig15-p5": [
+    {
+      "label": "Qabs,Mie",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "label": "Qabs,Wien",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "fig15-p6": [
+    {
+      "label": "Qabs,Mie",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "label": "Qabs,Wien",
+      "source_file": "fig15.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "fig16-p1": [
+    {
+      "label": "Qsca,Mie",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    },
+    {
+      "label": "Qsca,Wien",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    }
+  ],
+  "fig16-p2": [
+    {
+      "label": "Qsca,Mie",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    },
+    {
+      "label": "Qsca,Wien",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    }
+  ],
+  "fig16-p3": [
+    {
+      "label": "Qsca,Mie",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    },
+    {
+      "label": "Qsca,Wien",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    }
+  ],
+  "fig16-p4": [
+    {
+      "label": "Qsca,Mie",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    },
+    {
+      "label": "Qsca,Wien",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    }
+  ],
+  "fig16-p5": [
+    {
+      "label": "Qsca,Mie",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    },
+    {
+      "label": "Qsca,Wien",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    }
+  ],
+  "fig16-p6": [
+    {
+      "label": "Qsca,Mie",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    },
+    {
+      "label": "Qsca,Wien",
+      "source_file": "fig16.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        1.0,
+        3.6
+      ]
+    }
+  ],
+  "fig17-p1": [
+    {
+      "label": "Planck 加权",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "label": "Wien 近似",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    }
+  ],
+  "fig17-p2": [
+    {
+      "label": "Planck 加权",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "label": "Wien 近似",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    }
+  ],
+  "fig17-p3": [
+    {
+      "label": "Planck 加权",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "label": "Wien 近似",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    }
+  ],
+  "fig17-p4": [
+    {
+      "label": "Planck 加权",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "label": "Wien 近似",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    }
+  ],
+  "fig17-p5": [
+    {
+      "label": "Planck 加权",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "label": "Wien 近似",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    }
+  ],
+  "fig17-p6": [
+    {
+      "label": "Planck 加权",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "label": "Wien 近似",
+      "source_file": "fig17.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        700.0,
+        3600.0
+      ],
+      "y_limits": [
+        0.55,
+        1.0
+      ]
+    }
+  ],
+  "fig19-p1": [
+    {
+      "label": "Mie 相函数",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    },
+    {
+      "label": "HG(g_Mie)",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    }
+  ],
+  "fig19-p2": [
+    {
+      "label": "Mie 相函数",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    },
+    {
+      "label": "HG(g_Mie)",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    }
+  ],
+  "fig19-p3": [
+    {
+      "label": "Mie 相函数",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    },
+    {
+      "label": "HG(g_Mie)",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    }
+  ],
+  "fig19-p4": [
+    {
+      "label": "Mie 相函数",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    },
+    {
+      "label": "HG(g_Mie)",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    }
+  ],
+  "fig19-p5": [
+    {
+      "label": "Mie 相函数",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    },
+    {
+      "label": "HG(g_Mie)",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    }
+  ],
+  "fig19-p6": [
+    {
+      "label": "Mie 相函数",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    },
+    {
+      "label": "HG(g_Mie)",
+      "source_file": "fig19.csv",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        0.0001,
+        100000.0
+      ]
+    }
+  ],
+  "martin_chamber_pressure-redrawn": [
+    {
+      "label": "燃烧室压强",
+      "source_file": "martin_chamber_pressure.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        27.0
+      ],
+      "y_limits": [
+        -0.19606183944016647,
+        6.800484290555134
+      ]
+    }
+  ],
+  "martin_wall_temperature-redrawn": [
+    {
+      "label": "壁面温度",
+      "source_file": "martin_wall_temperature.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        24.0
+      ],
+      "y_limits": [
+        249.15737473233227,
+        1285.5617972876848
+      ]
+    }
+  ],
+  "martin-shield-pressure-redrawn": [
+    {
+      "label": "ABLMAT-33",
+      "source_file": "martin_shield_gas_pressure_digitized_0p1s.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        27.0
+      ],
+      "y_limits": [
+        -0.5083000000000001,
+        10.7623
+      ]
+    },
+    {
+      "label": "ABLMAT-34",
+      "source_file": "martin_shield_gas_pressure_digitized_0p1s.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        27.0
+      ],
+      "y_limits": [
+        -0.5083000000000001,
+        10.7623
+      ]
+    },
+    {
+      "label": "ABLMAT-35",
+      "source_file": "martin_shield_gas_pressure_digitized_0p1s.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        27.0
+      ],
+      "y_limits": [
+        -0.5083000000000001,
+        10.7623
+      ]
+    },
+    {
+      "label": "ABLMAT-37",
+      "source_file": "martin_shield_gas_pressure_digitized_0p1s.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        27.0
+      ],
+      "y_limits": [
+        -0.5083000000000001,
+        10.7623
+      ]
+    }
+  ],
+  "fig02-redrawn": [
+    {
+      "label": "中等网格",
+      "source_file": "fig02.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        0.29202319445,
+        17.34733233455
+      ]
+    },
+    {
+      "label": "粗网格",
+      "source_file": "fig02.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        0.29202319445,
+        17.34733233455
+      ]
+    },
+    {
+      "label": "细网格",
+      "source_file": "fig02.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        0.29202319445,
+        17.34733233455
+      ]
+    }
+  ],
+  "fig03-redrawn": [
+    {
+      "label": "中等网格",
+      "source_file": "fig03.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        1243.2927635,
+        2640.4712825
+      ]
+    },
+    {
+      "label": "粗网格",
+      "source_file": "fig03.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        1243.2927635,
+        2640.4712825
+      ]
+    },
+    {
+      "label": "细网格",
+      "source_file": "fig03.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        1243.2927635,
+        2640.4712825
+      ]
+    }
+  ],
+  "m1-redrawn": [
+    {
+      "label": "中等网格",
+      "source_file": "m1.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        1920.9928521000002,
+        2330.7352379
+      ]
+    },
+    {
+      "label": "粗网格",
+      "source_file": "m1.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        1920.9928521000002,
+        2330.7352379
+      ]
+    },
+    {
+      "label": "细网格",
+      "source_file": "m1.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        1920.9928521000002,
+        2330.7352379
+      ]
+    }
+  ],
+  "m2-redrawn": [
+    {
+      "label": "中等网格",
+      "source_file": "m2.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -42.00073425099743,
+        1155.3057294478137
+      ]
+    },
+    {
+      "label": "粗网格",
+      "source_file": "m2.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -42.00073425099743,
+        1155.3057294478137
+      ]
+    },
+    {
+      "label": "细网格",
+      "source_file": "m2.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -42.00073425099743,
+        1155.3057294478137
+      ]
+    }
+  ],
+  "m3-redrawn": [
+    {
+      "label": "中等网格",
+      "source_file": "m3.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        1780.11638365,
+        2332.20144135
+      ]
+    },
+    {
+      "label": "粗网格",
+      "source_file": "m3.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        1780.11638365,
+        2332.20144135
+      ]
+    },
+    {
+      "label": "细网格",
+      "source_file": "m3.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        1780.11638365,
+        2332.20144135
+      ]
+    }
+  ],
+  "m4-redrawn": [
+    {
+      "label": "中等网格",
+      "source_file": "m4.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -3.3636036337227084,
+        84.25735079044476
+      ]
+    },
+    {
+      "label": "粗网格",
+      "source_file": "m4.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -3.3636036337227084,
+        84.25735079044476
+      ]
+    },
+    {
+      "label": "细网格",
+      "source_file": "m4.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -3.3636036337227084,
+        84.25735079044476
+      ]
+    }
+  ],
+  "fig04-redrawn": [
+    {
+      "label": "中等网格，x ≈ 0.2250 m",
+      "source_file": "fig04.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        2.4568364876500004,
+        8.348240695349999
+      ]
+    },
+    {
+      "label": "粗网格，x ≈ 0.2250 m",
+      "source_file": "fig04.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        2.4568364876500004,
+        8.348240695349999
+      ]
+    },
+    {
+      "label": "细网格，x ≈ 0.2250 m",
+      "source_file": "fig04.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        2.4568364876500004,
+        8.348240695349999
+      ]
+    }
+  ],
+  "fig05-redrawn": [
+    {
+      "label": "N = 288，x ≈ 0.2250 m",
+      "source_file": "fig05.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        2.52957160975,
+        6.82080313125
+      ]
+    },
+    {
+      "label": "N = 200，x ≈ 0.2250 m",
+      "source_file": "fig05.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        2.52957160975,
+        6.82080313125
+      ]
+    },
+    {
+      "label": "N = 128，x ≈ 0.2250 m",
+      "source_file": "fig05.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        2.52957160975,
+        6.82080313125
+      ]
+    },
+    {
+      "label": "N = 72，x ≈ 0.2250 m",
+      "source_file": "fig05.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        60.0
+      ],
+      "y_limits": [
+        2.52957160975,
+        6.82080313125
+      ]
+    }
+  ],
+  "G_axis_location-redrawn": [
+    {
+      "label": "中等网格",
+      "source_file": "G_axis_location.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -0.04972107797500008,
+        5.063514906475
+      ]
+    },
+    {
+      "label": "粗网格",
+      "source_file": "G_axis_location.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -0.04972107797500008,
+        5.063514906475
+      ]
+    },
+    {
+      "label": "细网格",
+      "source_file": "G_axis_location.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.4,
+        0.6
+      ],
+      "y_limits": [
+        -0.04972107797500008,
+        5.063514906475
+      ]
+    }
+  ],
+  "martin-heat-flux-redrawn": [
+    {
+      "label": "试验 ABLMAT-33",
+      "source_file": "martin_radiative_heat_flux_comparison.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        25.0
+      ],
+      "y_limits": [
+        -0.36484935545872577,
+        2.2073553918066264
+      ]
+    },
+    {
+      "label": "试验 ABLMAT-34",
+      "source_file": "martin_radiative_heat_flux_comparison.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        25.0
+      ],
+      "y_limits": [
+        -0.36484935545872577,
+        2.2073553918066264
+      ]
+    },
+    {
+      "label": "试验 ABLMAT-36",
+      "source_file": "martin_radiative_heat_flux_comparison.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        25.0
+      ],
+      "y_limits": [
+        -0.36484935545872577,
+        2.2073553918066264
+      ]
+    },
+    {
+      "label": "试验 ABLMAT-37",
+      "source_file": "martin_radiative_heat_flux_comparison.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        25.0
+      ],
+      "y_limits": [
+        -0.36484935545872577,
+        2.2073553918066264
+      ]
+    },
+    {
+      "label": "各向异性 DOM 计算值",
+      "source_file": "martin_radiative_heat_flux_comparison.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        25.0
+      ],
+      "y_limits": [
+        -0.36484935545872577,
+        2.2073553918066264
+      ]
+    }
+  ],
+  "fig08-redrawn": [
+    {
+      "label": "相对偏差",
+      "source_file": "gasInj_tau_vs_error.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        16.5,
+        313.5
+      ],
+      "y_limits": [
+        7.507948098438658,
+        15.297952754780002
+      ]
+    },
+    {
+      "label": "光学厚度",
+      "source_file": "gasInj_tau_vs_error.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        16.5,
+        313.5
+      ],
+      "y_limits": [
+        1.3951216553120946,
+        9.641089373153141
+      ]
+    }
+  ],
+  "fig13-redrawn": [
+    {
+      "label": "相对偏差",
+      "source_file": "conv_476_comparison.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        16.5,
+        313.5
+      ],
+      "y_limits": [
+        8.208931168165314,
+        20.613845216436005
+      ]
+    },
+    {
+      "label": "光学厚度",
+      "source_file": "conv_476_comparison.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        16.5,
+        313.5
+      ],
+      "y_limits": [
+        1.4598133323565083,
+        6.5009359038127705
+      ]
+    }
+  ],
+  "fig09-row1-p1": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.040125530703440035,
+        5.018415464144491
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.37341854529424967,
+        15.77819978483292
+      ]
+    }
+  ],
+  "fig09-row1-p2": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.05220540865931304,
+        4.843556652013316
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.45985593243279943,
+        15.65222713062173
+      ]
+    }
+  ],
+  "fig09-row1-p3": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.04918347636512277,
+        4.404527177600267
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.4695905866827586,
+        15.543343266329607
+      ]
+    }
+  ],
+  "fig09-row2-p1": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.02916312784493355,
+        3.821402010433723
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.2724466630846361,
+        14.22871795984635
+      ]
+    }
+  ],
+  "fig09-row2-p2": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.022983483725859385,
+        3.307319372528168
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.37274113771307643,
+        12.878745034010624
+      ]
+    }
+  ],
+  "fig09-row2-p3": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.021951458153323486,
+        3.24933363067679
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.43810114032484015,
+        12.33338806298301
+      ]
+    }
+  ],
+  "fig09-row3-p1": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.02186081355043329,
+        3.3056876776587147
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.4266707705557664,
+        12.559336188551075
+      ]
+    }
+  ],
+  "fig09-row3-p2": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.024804537083448805,
+        3.324265810263906
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.4100886734224006,
+        12.514327489585972
+      ]
+    }
+  ],
+  "fig09-row3-p3": [
+    {
+      "label": "光学厚度",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.027167040738984655,
+        3.3041244293667287
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "tau_vs_error_large.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.4805653403536384,
+        12.575768871349169
+      ]
+    }
+  ],
+  "fig10-row1-p1": [
+    {
+      "label": "光学厚度",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.3633032104964589,
+        19.93337758543339
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.27180922769229987,
+        30.201552543336714
+      ]
+    }
+  ],
+  "fig10-row1-p2": [
+    {
+      "label": "光学厚度",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.19520299341269393,
+        14.442189261845282
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.29982291303801767,
+        28.836367990700218
+      ]
+    }
+  ],
+  "fig10-row1-p3": [
+    {
+      "label": "光学厚度",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.11704712283035323,
+        11.167116312199113
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.6162611212627969,
+        26.295498110585275
+      ]
+    }
+  ],
+  "fig10-row2-p1": [
+    {
+      "label": "光学厚度",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.036351688835642576,
+        8.98366724373379
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        0.11938497262082137,
+        24.941012650602218
+      ]
+    }
+  ],
+  "fig10-row2-p2": [
+    {
+      "label": "光学厚度",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        0.005689560612891054,
+        7.462989649695831
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.021780516424057872,
+        23.52941919759856
+      ]
+    }
+  ],
+  "fig10-row2-p3": [
+    {
+      "label": "光学厚度",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        0.015070350826359963,
+        6.376633717668626
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.24799797008817986,
+        22.43785145742465
+      ]
+    }
+  ],
+  "fig10-row3-p1": [
+    {
+      "label": "光学厚度",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        0.007196571373644933,
+        5.580031856964116
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.12326762076462827,
+        19.377721137162762
+      ]
+    }
+  ],
+  "fig10-row3-p2": [
+    {
+      "label": "光学厚度",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.004245481428412828,
+        5.4495044289346986
+      ]
+    },
+    {
+      "label": "相对偏差",
+      "source_file": "small_evidence.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        600.0
+      ],
+      "y_limits": [
+        -0.32389575242769275,
+        17.91408953405313
+      ]
+    }
+  ],
+  "fig11-redrawn": [
+    {
+      "label": "上游收敛段 (x = 97.5 mm)",
+      "source_file": "epsS_radial_3pos.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.02
+      ],
+      "y_limits": [
+        -0.0005528127707850001,
+        0.021972689329085002
+      ]
+    },
+    {
+      "label": "试验段 (x = 225 mm)",
+      "source_file": "epsS_radial_3pos.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.02
+      ],
+      "y_limits": [
+        -0.0005528127707850001,
+        0.021972689329085002
+      ]
+    },
+    {
+      "label": "下游收敛段 (x = 475.9 mm)",
+      "source_file": "epsS_radial_3pos.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.02
+      ],
+      "y_limits": [
+        -0.0005528127707850001,
+        0.021972689329085002
+      ]
+    }
+  ],
+  "fig12-redrawn": [
+    {
+      "label": "上游收敛段 (x = 97.5 mm)",
+      "source_file": "epsS_radial_3pos.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.02
+      ],
+      "y_limits": [
+        0.0018513147334,
+        0.0117309989460532
+      ]
+    },
+    {
+      "label": "试验段 (x = 225 mm)",
+      "source_file": "epsS_radial_3pos.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.02
+      ],
+      "y_limits": [
+        0.0018513147334,
+        0.0117309989460532
+      ]
+    },
+    {
+      "label": "下游收敛段 (x = 475.9 mm)",
+      "source_file": "epsS_radial_3pos.json",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.02
+      ],
+      "y_limits": [
+        0.0018513147334,
+        0.0117309989460532
+      ]
+    }
+  ],
+  "efficiency-factors-redrawn": [
+    {
+      "label": "T = 2500 K  Qsca",
+      "source_file": "Q_sca_Q_abs_vs_d.csv",
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        10.0,
+        300.0
+      ],
+      "y_limits": [
+        0.09055111888502246,
+        2.6573447311860083
+      ]
+    },
+    {
+      "label": "T = 2500 K  Qabs",
+      "source_file": "Q_sca_Q_abs_vs_d.csv",
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        10.0,
+        300.0
+      ],
+      "y_limits": [
+        0.09055111888502246,
+        2.6573447311860083
+      ]
+    },
+    {
+      "label": "T = 3000 K  Qsca",
+      "source_file": "Q_sca_Q_abs_vs_d.csv",
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        10.0,
+        300.0
+      ],
+      "y_limits": [
+        0.09055111888502246,
+        2.6573447311860083
+      ]
+    },
+    {
+      "label": "T = 3000 K  Qabs",
+      "source_file": "Q_sca_Q_abs_vs_d.csv",
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        10.0,
+        300.0
+      ],
+      "y_limits": [
+        0.09055111888502246,
+        2.6573447311860083
+      ]
+    },
+    {
+      "label": "T = 3500 K  Qsca",
+      "source_file": "Q_sca_Q_abs_vs_d.csv",
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        10.0,
+        300.0
+      ],
+      "y_limits": [
+        0.09055111888502246,
+        2.6573447311860083
+      ]
+    },
+    {
+      "label": "T = 3500 K  Qabs",
+      "source_file": "Q_sca_Q_abs_vs_d.csv",
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        10.0,
+        300.0
+      ],
+      "y_limits": [
+        0.09055111888502246,
+        2.6573447311860083
+      ]
+    },
+    {
+      "label": "T = 4000 K  Qsca",
+      "source_file": "Q_sca_Q_abs_vs_d.csv",
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        10.0,
+        300.0
+      ],
+      "y_limits": [
+        0.09055111888502246,
+        2.6573447311860083
+      ]
+    },
+    {
+      "label": "T = 4000 K  Qabs",
+      "source_file": "Q_sca_Q_abs_vs_d.csv",
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        10.0,
+        300.0
+      ],
+      "y_limits": [
+        0.09055111888502246,
+        2.6573447311860083
+      ]
+    }
+  ],
+  "fig20-row1-p1": [
+    {
+      "label": "HG",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8948178828984512,
+        1.8075467181815075
+      ]
+    },
+    {
+      "label": "Mie 理论",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8948178828984512,
+        1.8075467181815075
+      ]
+    },
+    {
+      "label": "各向同性",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8948178828984512,
+        1.8075467181815075
+      ]
+    }
+  ],
+  "fig20-row1-p2": [
+    {
+      "label": "HG",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.895383433809638,
+        1.709022962600666
+      ]
+    },
+    {
+      "label": "Mie 理论",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.895383433809638,
+        1.709022962600666
+      ]
+    },
+    {
+      "label": "各向同性",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.895383433809638,
+        1.709022962600666
+      ]
+    }
+  ],
+  "fig20-row1-p3": [
+    {
+      "label": "HG",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8912221091625571,
+        1.6829392712249187
+      ]
+    },
+    {
+      "label": "Mie 理论",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8912221091625571,
+        1.6829392712249187
+      ]
+    },
+    {
+      "label": "各向同性",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8912221091625571,
+        1.6829392712249187
+      ]
+    }
+  ],
+  "fig20-row2-p1": [
+    {
+      "label": "HG",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.891542119073828,
+        1.683699673710797
+      ]
+    },
+    {
+      "label": "Mie 理论",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.891542119073828,
+        1.683699673710797
+      ]
+    },
+    {
+      "label": "各向同性",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.891542119073828,
+        1.683699673710797
+      ]
+    }
+  ],
+  "fig20-row2-p2": [
+    {
+      "label": "HG",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8877017064986912,
+        1.6705677503757062
+      ]
+    },
+    {
+      "label": "Mie 理论",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8877017064986912,
+        1.6705677503757062
+      ]
+    },
+    {
+      "label": "各向同性",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8877017064986912,
+        1.6705677503757062
+      ]
+    }
+  ],
+  "fig20-row2-p3": [
+    {
+      "label": "HG",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8884999954314445,
+        1.6606374588384167
+      ]
+    },
+    {
+      "label": "Mie 理论",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8884999954314445,
+        1.6606374588384167
+      ]
+    },
+    {
+      "label": "各向同性",
+      "source_file": "heatflux_data.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        20.0,
+        310.0
+      ],
+      "y_limits": [
+        0.8884999954314445,
+        1.6606374588384167
+      ]
+    }
+  ],
+  "4-4-redrawn": [
+    {
+      "label": "f(x) = cos(πx)(1 − x)",
+      "source_file": "4-4.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -2.152328575855,
+        1.1989000929550002
+      ]
+    },
+    {
+      "label": "训练点",
+      "source_file": "4-4.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -2.152328575855,
+        1.1989000929550002
+      ]
+    }
+  ],
+  "4-5-redrawn": [
+    {
+      "label": "σ = 0.01",
+      "source_file": "4-5.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -0.0499993687068,
+        1.280983826268216
+      ]
+    },
+    {
+      "label": "σ = 0.1",
+      "source_file": "4-5.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -0.0499993687068,
+        1.280983826268216
+      ]
+    },
+    {
+      "label": "σ = 0.5",
+      "source_file": "4-5.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -0.0499993687068,
+        1.280983826268216
+      ]
+    },
+    {
+      "label": "σ = 1",
+      "source_file": "4-5.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -0.0499993687068,
+        1.280983826268216
+      ]
+    }
+  ],
+  "4-6-redrawn": [
+    {
+      "label": "f(x) = cos(πx)(1 − x)",
+      "source_file": "4-6.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -2.152328575855,
+        1.1989000929550002
+      ]
+    },
+    {
+      "label": "σ = 0.01",
+      "source_file": "4-6.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -2.152328575855,
+        1.1989000929550002
+      ]
+    },
+    {
+      "label": "σ = 0.1",
+      "source_file": "4-6.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -2.152328575855,
+        1.1989000929550002
+      ]
+    },
+    {
+      "label": "σ = 0.5",
+      "source_file": "4-6.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -2.152328575855,
+        1.1989000929550002
+      ]
+    },
+    {
+      "label": "σ = 1",
+      "source_file": "4-6.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -2.152328575855,
+        1.1989000929550002
+      ]
+    }
+  ],
+  "4-7-redrawn": [
+    {
+      "label": "解析解",
+      "source_file": "4-7.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -3.18366923767775,
+        0.85284383473275
+      ]
+    },
+    {
+      "label": "配置点",
+      "source_file": "4-7.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -3.18366923767775,
+        0.85284383473275
+      ]
+    }
+  ],
+  "4-8-redrawn": [
+    {
+      "label": "σ = 0.01",
+      "source_file": "4-8.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -40.09548143393751,
+        776.0008999561875
+      ]
+    },
+    {
+      "label": "σ = 0.1",
+      "source_file": "4-8.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -40.09548143393751,
+        776.0008999561875
+      ]
+    },
+    {
+      "label": "σ = 0.5",
+      "source_file": "4-8.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -40.09548143393751,
+        776.0008999561875
+      ]
+    },
+    {
+      "label": "σ = 1",
+      "source_file": "4-8.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -40.09548143393751,
+        776.0008999561875
+      ]
+    },
+    {
+      "label": "配点精确值",
+      "source_file": "4-8.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.05,
+        1.05
+      ],
+      "y_limits": [
+        -40.09548143393751,
+        776.0008999561875
+      ]
+    },
+    {
+      "label": "σ = 0.5（局部放大）",
+      "source_file": "4-8.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        -3.2,
+        1.1
+      ]
+    },
+    {
+      "label": "σ = 1（局部放大）",
+      "source_file": "4-8.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        -3.2,
+        1.1
+      ]
+    },
+    {
+      "label": "配点精确值（局部放大）",
+      "source_file": "4-8.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -1.0,
+        1.0
+      ],
+      "y_limits": [
+        -3.2,
+        1.1
+      ]
+    }
+  ],
+  "4-10-q": [
+    {
+      "label": "解析解",
+      "source_file": "4-10.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37572.24613914285,
+        66040.49334707139
+      ]
+    }
+  ],
+  "4-10-J": [
+    {
+      "label": "解析解",
+      "source_file": "4-10.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    }
+  ],
+  "4-12a-q": [
+    {
+      "label": "解析解",
+      "source_file": "4-12a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        36080.38070030832,
+        66111.53455845406
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-12a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        36080.38070030832,
+        66111.53455845406
+      ]
+    }
+  ],
+  "4-12a-J": [
+    {
+      "label": "解析解",
+      "source_file": "4-12a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-12a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    }
+  ],
+  "4-12b-q": [
+    {
+      "label": "解析解",
+      "source_file": "4-12b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        32696.030388720792,
+        66272.69409710109
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-12b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        32696.030388720792,
+        66272.69409710109
+      ]
+    }
+  ],
+  "4-12b-J": [
+    {
+      "label": "解析解",
+      "source_file": "4-12b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-12b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    }
+  ],
+  "4-12c-q": [
+    {
+      "label": "解析解",
+      "source_file": "4-12c.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37444.33375782176,
+        68737.65763947139
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-12c.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37444.33375782176,
+        68737.65763947139
+      ]
+    }
+  ],
+  "4-12c-J": [
+    {
+      "label": "解析解",
+      "source_file": "4-12c.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-12c.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    }
+  ],
+  "4-13a-q": [
+    {
+      "label": "解析解",
+      "source_file": "4-13a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37572.7713414304,
+        66040.46833744827
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "4-13a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37572.7713414304,
+        66040.46833744827
+      ]
+    }
+  ],
+  "4-13a-J": [
+    {
+      "label": "解析解",
+      "source_file": "4-13a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "4-13a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    }
+  ],
+  "4-13b-q": [
+    {
+      "label": "解析解",
+      "source_file": "4-13b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37572.7713414304,
+        66040.46833744827
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "4-13b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37572.7713414304,
+        66040.46833744827
+      ]
+    }
+  ],
+  "4-13b-J": [
+    {
+      "label": "解析解",
+      "source_file": "4-13b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "4-13b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    }
+  ],
+  "4-13c-q": [
+    {
+      "label": "解析解",
+      "source_file": "4-13c.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37572.7713414304,
+        66040.46833744827
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "4-13c.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        1.0
+      ],
+      "y_limits": [
+        37572.7713414304,
+        66040.46833744827
+      ]
+    }
+  ],
+  "4-13c-J": [
+    {
+      "label": "解析解",
+      "source_file": "4-13c.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "4-13c.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        3.141592653589793
+      ],
+      "y_limits": [
+        0.0,
+        50000.0
+      ]
+    }
+  ],
+  "4-20-p1": [
+    {
+      "label": "y = 0.00075 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.05623888,
+        1.40595328
+      ]
+    },
+    {
+      "label": "y = 0.0015 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.05623888,
+        1.40595328
+      ]
+    },
+    {
+      "label": "y = 0.00225 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.05623888,
+        1.40595328
+      ]
+    }
+  ],
+  "4-20-p2": [
+    {
+      "label": "y = 0.00075 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.06390975500000012,
+        1.4324566550000002
+      ]
+    },
+    {
+      "label": "y = 0.0015 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.06390975500000012,
+        1.4324566550000002
+      ]
+    },
+    {
+      "label": "y = 0.00225 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.06390975500000012,
+        1.4324566550000002
+      ]
+    }
+  ],
+  "4-20-p3": [
+    {
+      "label": "y = 0.00075 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.076165599,
+        1.654381219
+      ]
+    },
+    {
+      "label": "y = 0.0015 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.076165599,
+        1.654381219
+      ]
+    },
+    {
+      "label": "y = 0.00225 m",
+      "source_file": "4-20.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.076165599,
+        1.654381219
+      ]
+    }
+  ],
+  "4-21-redrawn": [
+    {
+      "label": "g = 0.5",
+      "source_file": "4-21.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -103.7,
+        2309.7
+      ],
+      "y_limits": [
+        -0.0082861103047,
+        0.1740301004907
+      ]
+    },
+    {
+      "label": "g = 0.9",
+      "source_file": "4-21.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -103.7,
+        2309.7
+      ],
+      "y_limits": [
+        -0.0082861103047,
+        0.1740301004907
+      ]
+    },
+    {
+      "label": "g = 0.95",
+      "source_file": "4-21.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -103.7,
+        2309.7
+      ],
+      "y_limits": [
+        -0.0082861103047,
+        0.1740301004907
+      ]
+    },
+    {
+      "label": "g = 0",
+      "source_file": "4-21.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        -103.7,
+        2309.7
+      ],
+      "y_limits": [
+        -0.0082861103047,
+        0.1740301004907
+      ]
+    }
+  ],
+  "4-23-p1": [
+    {
+      "label": "DOM",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "FF-PINNs (linear)",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "FF-PINNs (Gauss)",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    }
+  ],
+  "4-23-p2": [
+    {
+      "label": "DOM",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "FF-PINNs (linear)",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "FF-PINNs (Gauss)",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    }
+  ],
+  "4-23-p3": [
+    {
+      "label": "DOM",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "FF-PINNs (linear)",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "FF-PINNs (Gauss)",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-23.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.2,
+        2.1
+      ]
+    }
+  ],
+  "4-23a-redrawn": [
+    {
+      "label": "DOM",
+      "source_file": "4-23a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        0.026
+      ],
+      "y_limits": [
+        -0.11138402393000012,
+        2.7815549773300003
+      ]
+    },
+    {
+      "label": "FF-PINNs (linear)",
+      "source_file": "4-23a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        0.026
+      ],
+      "y_limits": [
+        -0.11138402393000012,
+        2.7815549773300003
+      ]
+    },
+    {
+      "label": "FF-PINNs (Gauss)",
+      "source_file": "4-23a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        0.026
+      ],
+      "y_limits": [
+        -0.11138402393000012,
+        2.7815549773300003
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-23a.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        0.026
+      ],
+      "y_limits": [
+        -0.11138402393000012,
+        2.7815549773300003
+      ]
+    }
+  ],
+  "4-23b-redrawn": [
+    {
+      "label": "DOM",
+      "source_file": "4-23b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        0.026
+      ],
+      "y_limits": [
+        -0.1467906635,
+        3.0826039335
+      ]
+    },
+    {
+      "label": "FF-PINNs (linear)",
+      "source_file": "4-23b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        0.026
+      ],
+      "y_limits": [
+        -0.1467906635,
+        3.0826039335
+      ]
+    },
+    {
+      "label": "FF-PINNs (Gauss)",
+      "source_file": "4-23b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        0.026
+      ],
+      "y_limits": [
+        -0.1467906635,
+        3.0826039335
+      ]
+    },
+    {
+      "label": "PINNs",
+      "source_file": "4-23b.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        0.026
+      ],
+      "y_limits": [
+        -0.1467906635,
+        3.0826039335
+      ]
+    }
+  ],
+  "4-25-redrawn": [
+    {
+      "label": "x=1e-07 m",
+      "source_file": "4-25.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.008173129314761836,
+        1.5366626913423018
+      ]
+    },
+    {
+      "label": "x=1e-05 m",
+      "source_file": "4-25.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.008173129314761836,
+        1.5366626913423018
+      ]
+    },
+    {
+      "label": "x=3e-04 m",
+      "source_file": "4-25.csv",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        6.283185307179586
+      ],
+      "y_limits": [
+        -0.008173129314761836,
+        1.5366626913423018
+      ]
+    }
+  ],
+  "FFPINN-training-loss-redrawn": [
+    {
+      "label": "LPDE",
+      "source_file": "FFPINN_training_loss.txt",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        0.0,
+        30.0
+      ],
+      "y_limits": [
+        1.2211488552697138e-05,
+        7.736297186444709
+      ]
+    },
+    {
+      "label": "LBC",
+      "source_file": "FFPINN_training_loss.txt",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        0.0,
+        30.0
+      ],
+      "y_limits": [
+        1.2211488552697138e-05,
+        7.736297186444709
+      ]
+    },
+    {
+      "label": "LPDE + LBC",
+      "source_file": "FFPINN_training_loss.txt",
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        0.0,
+        30.0
+      ],
+      "y_limits": [
+        1.2211488552697138e-05,
+        7.736297186444709
+      ]
+    }
+  ],
+  "bin1-row1-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin1-row1-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin1-row1-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin1-row2-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin1-row2-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin1-row2-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin1-row3-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin1-row3-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin1-row3-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin1_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.34307915
+      ]
+    }
+  ],
+  "bin2-row1-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin2-row1-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin2-row1-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin2-row2-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin2-row2-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin2-row2-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin2-row3-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin2-row3-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin2-row3-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin2_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        1.120907025
+      ]
+    }
+  ],
+  "bin3-row1-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ],
+  "bin3-row1-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ],
+  "bin3-row1-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ],
+  "bin3-row2-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ],
+  "bin3-row2-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ],
+  "bin3-row2-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ],
+  "bin3-row3-p1": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ],
+  "bin3-row3-p2": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ],
+  "bin3-row3-p3": [
+    {
+      "label": "DO256",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    },
+    {
+      "label": "FF-PINNs",
+      "source_file": "bin3_angular_distribution_filtered.txt",
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.0,
+        256.0
+      ],
+      "y_limits": [
+        0.0,
+        0.663313415625
+      ]
+    }
+  ]
+}

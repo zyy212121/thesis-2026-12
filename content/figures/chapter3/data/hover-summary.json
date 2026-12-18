@@ -1,0 +1,2344 @@
+{
+  "figure_count": 32,
+  "active_figures_only": true,
+  "total_input_points": 6325,
+  "total_mapped_source_points": 6321,
+  "total_visible_source_points": 6321,
+  "excluded_invalid_display_points": 4,
+  "total_interactive_original_points": 1172,
+  "total_hotspots": 1164,
+  "same_series_overlap_pairs": 0,
+  "cross_series_overlap_pairs": 826,
+  "figures": [
+    {
+      "figure_id": "3-04-sod-rho",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 28,
+      "hotspots": 28,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "精确解",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 14,
+          "hotspots": 14,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            178,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            178,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 14,
+          "hotspots": 14,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-04-sod-rho.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-04-sod-rho.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 16
+    },
+    {
+      "figure_id": "3-04-sod-u",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 36,
+      "hotspots": 36,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "精确解",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 17,
+          "hotspots": 17,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            97,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            97,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 19,
+          "hotspots": 19,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            102,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            102,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-04-sod-u.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-04-sod-u.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 22
+    },
+    {
+      "figure_id": "3-04-sod-p",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 30,
+      "hotspots": 30,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "精确解",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 15,
+          "hotspots": 15,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            178,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            178,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 15,
+          "hotspots": 15,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-04-sod-p.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-04-sod-p.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 16
+    },
+    {
+      "figure_id": "3-05-couette",
+      "input_points": 128,
+      "mapped_source_points": 128,
+      "visible_source_points": 128,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 48,
+      "hotspots": 48,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 281.1968503937008,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "解析解",
+          "input_points": 64,
+          "finite_source_points": 64,
+          "mapped_source_points": 64,
+          "visible_source_points": 64,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 24,
+          "hotspots": 24,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            63
+          ],
+          "retained_required_source_indices": [
+            0,
+            63
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 64,
+          "finite_source_points": 64,
+          "mapped_source_points": 64,
+          "visible_source_points": 64,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 24,
+          "hotspots": 24,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            63
+          ],
+          "retained_required_source_indices": [
+            0,
+            63
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-05-couette.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-05-couette.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.62,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 24
+    },
+    {
+      "figure_id": "3-06-dustybox-ug",
+      "input_points": 62,
+      "mapped_source_points": 62,
+      "visible_source_points": 62,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 36,
+      "hotspots": 36,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "解析解",
+          "input_points": 31,
+          "finite_source_points": 31,
+          "mapped_source_points": 31,
+          "visible_source_points": 31,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 18,
+          "hotspots": 18,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 31,
+          "finite_source_points": 31,
+          "mapped_source_points": 31,
+          "visible_source_points": 31,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 18,
+          "hotspots": 18,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-06-dustybox-ug.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-06-dustybox-ug.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 18
+    },
+    {
+      "figure_id": "3-06-dustybox-up",
+      "input_points": 62,
+      "mapped_source_points": 62,
+      "visible_source_points": 62,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 36,
+      "hotspots": 36,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "解析解",
+          "input_points": 31,
+          "finite_source_points": 31,
+          "mapped_source_points": 31,
+          "visible_source_points": 31,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 18,
+          "hotspots": 18,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 31,
+          "finite_source_points": 31,
+          "mapped_source_points": 31,
+          "visible_source_points": 31,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 18,
+          "hotspots": 18,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            30
+          ],
+          "retained_required_source_indices": [
+            0,
+            30
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-06-dustybox-up.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-06-dustybox-up.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 18
+    },
+    {
+      "figure_id": "3-07-dustywave-rho",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 87,
+      "hotspots": 87,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "线性解析解",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 44,
+          "hotspots": 44,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            45,
+            95,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            45,
+            95,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 43,
+          "hotspots": 43,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            45,
+            94,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            45,
+            94,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-07-dustywave-rho.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-07-dustywave-rho.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 70
+    },
+    {
+      "figure_id": "3-07-dustywave-rhop",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 80,
+      "hotspots": 80,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "线性解析解",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 41,
+          "hotspots": 41,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            40,
+            90,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            40,
+            90,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 39,
+          "hotspots": 39,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            53,
+            190,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            53,
+            190,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-07-dustywave-rhop.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-07-dustywave-rhop.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 52
+    },
+    {
+      "figure_id": "3-07-dustywave-u",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 88,
+      "hotspots": 87,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "线性解析解",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 44,
+          "hotspots": 44,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            45,
+            95,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            45,
+            95,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 44,
+          "hotspots": 43,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            44,
+            193,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            44,
+            193,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-07-dustywave-u.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-07-dustywave-u.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 73
+    },
+    {
+      "figure_id": "3-07-dustywave-us",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 87,
+      "hotspots": 87,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "线性解析解",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 44,
+          "hotspots": 44,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            32,
+            82,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            32,
+            82,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 43,
+          "hotspots": 43,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            32,
+            182,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            32,
+            182,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-07-dustywave-us.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-07-dustywave-us.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 44
+    },
+    {
+      "figure_id": "3-07-dustywave-p",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 108,
+      "hotspots": 108,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 281.1968503937008,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "线性解析解",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 54,
+          "hotspots": 54,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            45,
+            95,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            45,
+            95,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 54,
+          "hotspots": 54,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            45,
+            94,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            45,
+            94,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-07-dustywave-p.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-07-dustywave-p.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.62,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 67
+    },
+    {
+      "figure_id": "3-08-windsand-rho_g",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 26,
+      "hotspots": 26,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "文献 UGKWP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 13,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            29,
+            177,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            29,
+            177,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 13,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-08-windsand-rho_g.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-08-windsand-rho_g.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 23
+    },
+    {
+      "figure_id": "3-08-windsand-rho_p",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 37,
+      "hotspots": 37,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "文献 UGKWP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 20,
+          "hotspots": 20,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            87,
+            139,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            87,
+            139,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 17,
+          "hotspots": 17,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            83,
+            142,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            83,
+            142,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-08-windsand-rho_p.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-08-windsand-rho_p.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 30
+    },
+    {
+      "figure_id": "3-08-windsand-u_g",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 39,
+      "hotspots": 38,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "文献 UGKWP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 21,
+          "hotspots": 20,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            131,
+            194,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            131,
+            194,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 18,
+          "hotspots": 18,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            129,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            129,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-08-windsand-u_g.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-08-windsand-u_g.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 25
+    },
+    {
+      "figure_id": "3-08-windsand-u_p",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 40,
+      "hotspots": 38,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "文献 UGKWP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 20,
+          "hotspots": 19,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            125,
+            196,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            125,
+            196,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 20,
+          "hotspots": 19,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            127,
+            192,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            127,
+            192,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-08-windsand-u_p.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-08-windsand-u_p.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 27
+    },
+    {
+      "figure_id": "3-08-windsand-p_g",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 27,
+      "hotspots": 26,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "文献 UGKWP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 14,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            16,
+            174,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            16,
+            174,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 13,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-08-windsand-p_g.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-08-windsand-p_g.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 20
+    },
+    {
+      "figure_id": "3-08-windsand-t_p",
+      "input_points": 400,
+      "mapped_source_points": 400,
+      "visible_source_points": 400,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 32,
+      "hotspots": 32,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "文献 UGKWP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 19,
+          "hotspots": 19,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            104,
+            141,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            104,
+            141,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "GPU-Riemann-UGKP",
+          "input_points": 200,
+          "finite_source_points": 200,
+          "mapped_source_points": 200,
+          "visible_source_points": 200,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 13,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            95,
+            136,
+            199
+          ],
+          "retained_required_source_indices": [
+            0,
+            95,
+            136,
+            199
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-08-windsand-t_p.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-08-windsand-t_p.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 16
+    },
+    {
+      "figure_id": "3-11-block-time",
+      "input_points": 4,
+      "mapped_source_points": 4,
+      "visible_source_points": 4,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 4,
+      "hotspots": 4,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "未分块",
+          "input_points": 4,
+          "finite_source_points": 4,
+          "mapped_source_points": 4,
+          "visible_source_points": 4,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 4,
+          "hotspots": 4,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            2,
+            3
+          ],
+          "retained_required_source_indices": [
+            0,
+            2,
+            3
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-11-block-time.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-11-block-time.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "3-11-block-threshold",
+      "input_points": 8,
+      "mapped_source_points": 8,
+      "visible_source_points": 8,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 8,
+      "hotspots": 8,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "动态重载阈值",
+          "input_points": 4,
+          "finite_source_points": 4,
+          "mapped_source_points": 4,
+          "visible_source_points": 4,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 4,
+          "hotspots": 4,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            3
+          ],
+          "retained_required_source_indices": [
+            0,
+            3
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "最大单元颗粒数",
+          "input_points": 4,
+          "finite_source_points": 4,
+          "mapped_source_points": 4,
+          "visible_source_points": 4,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 4,
+          "hotspots": 4,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            3
+          ],
+          "retained_required_source_indices": [
+            0,
+            3
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-11-block-threshold.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-11-block-threshold.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "3-12-heavy-speedup",
+      "input_points": 7,
+      "mapped_source_points": 7,
+      "visible_source_points": 7,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 7,
+      "hotspots": 7,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 281.1968503937008,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "自适应分块相对未分块",
+          "input_points": 7,
+          "finite_source_points": 7,
+          "mapped_source_points": 7,
+          "visible_source_points": 7,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 7,
+          "hotspots": 7,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            6
+          ],
+          "retained_required_source_indices": [
+            0,
+            6
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-12-heavy-speedup.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-12-heavy-speedup.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.62,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "3-13-heavy-collision-pool",
+      "input_points": 14,
+      "mapped_source_points": 14,
+      "visible_source_points": 14,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 14,
+      "hotspots": 14,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "未分块",
+          "input_points": 7,
+          "finite_source_points": 7,
+          "mapped_source_points": 7,
+          "visible_source_points": 7,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 7,
+          "hotspots": 7,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            6
+          ],
+          "retained_required_source_indices": [
+            0,
+            6
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "自适应分块",
+          "input_points": 7,
+          "finite_source_points": 7,
+          "mapped_source_points": 7,
+          "visible_source_points": 7,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 7,
+          "hotspots": 7,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            1,
+            6
+          ],
+          "retained_required_source_indices": [
+            0,
+            1,
+            6
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-13-heavy-collision-pool.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-13-heavy-collision-pool.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 3
+    },
+    {
+      "figure_id": "3-13-heavy-moments",
+      "input_points": 14,
+      "mapped_source_points": 14,
+      "visible_source_points": 14,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 14,
+      "hotspots": 14,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "未分块",
+          "input_points": 7,
+          "finite_source_points": 7,
+          "mapped_source_points": 7,
+          "visible_source_points": 7,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 7,
+          "hotspots": 7,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            6
+          ],
+          "retained_required_source_indices": [
+            0,
+            6
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "自适应分块",
+          "input_points": 7,
+          "finite_source_points": 7,
+          "mapped_source_points": 7,
+          "visible_source_points": 7,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 7,
+          "hotspots": 7,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            1,
+            6
+          ],
+          "retained_required_source_indices": [
+            0,
+            1,
+            6
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-13-heavy-moments.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-13-heavy-moments.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 3
+    },
+    {
+      "figure_id": "3-14-tgv-gas-energy",
+      "input_points": 84,
+      "mapped_source_points": 84,
+      "visible_source_points": 84,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 44,
+      "hotspots": 44,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "L0",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            20
+          ],
+          "retained_required_source_indices": [
+            0,
+            20
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "L1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            21,
+            41
+          ],
+          "retained_required_source_indices": [
+            21,
+            41
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "T1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            42,
+            62
+          ],
+          "retained_required_source_indices": [
+            42,
+            62
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "S1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            63,
+            83
+          ],
+          "retained_required_source_indices": [
+            63,
+            83
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-14-tgv-gas-energy.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-14-tgv-gas-energy.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 66
+    },
+    {
+      "figure_id": "3-14-tgv-solid-energy",
+      "input_points": 84,
+      "mapped_source_points": 84,
+      "visible_source_points": 84,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 52,
+      "hotspots": 52,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "L0",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 13,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            20
+          ],
+          "retained_required_source_indices": [
+            0,
+            20
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "L1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 13,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            21,
+            41
+          ],
+          "retained_required_source_indices": [
+            21,
+            41
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "T1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 13,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            42,
+            62
+          ],
+          "retained_required_source_indices": [
+            42,
+            62
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "S1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 13,
+          "hotspots": 13,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            63,
+            83
+          ],
+          "retained_required_source_indices": [
+            63,
+            83
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-14-tgv-solid-energy.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-14-tgv-solid-energy.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 78
+    },
+    {
+      "figure_id": "3-14-tgv-mixture-energy",
+      "input_points": 84,
+      "mapped_source_points": 84,
+      "visible_source_points": 84,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 44,
+      "hotspots": 44,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "L0",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            20
+          ],
+          "retained_required_source_indices": [
+            0,
+            20
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "L1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            21,
+            41
+          ],
+          "retained_required_source_indices": [
+            21,
+            41
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "T1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            42,
+            62
+          ],
+          "retained_required_source_indices": [
+            42,
+            62
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "S1",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 21,
+          "visible_source_points": 21,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            63,
+            83
+          ],
+          "retained_required_source_indices": [
+            63,
+            83
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-14-tgv-mixture-energy.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-14-tgv-mixture-energy.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 66
+    },
+    {
+      "figure_id": "3-14-tgv-differences",
+      "input_points": 84,
+      "mapped_source_points": 80,
+      "visible_source_points": 80,
+      "excluded_invalid_display_points": 4,
+      "interactive_original_points": 44,
+      "hotspots": 44,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 217.70078740157481,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "L1 场量差异",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 20,
+          "visible_source_points": 20,
+          "excluded_invalid_display_points": 1,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            22,
+            41
+          ],
+          "retained_required_source_indices": [
+            22,
+            41
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "T1 场量差异",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 20,
+          "visible_source_points": 20,
+          "excluded_invalid_display_points": 1,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            43,
+            62
+          ],
+          "retained_required_source_indices": [
+            43,
+            62
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "S1 场量差异",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 20,
+          "visible_source_points": 20,
+          "excluded_invalid_display_points": 1,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            64,
+            83
+          ],
+          "retained_required_source_indices": [
+            64,
+            83
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "最大总动量漂移",
+          "input_points": 21,
+          "finite_source_points": 21,
+          "mapped_source_points": 20,
+          "visible_source_points": 20,
+          "excluded_invalid_display_points": 1,
+          "interactive_original_points": 11,
+          "hotspots": 11,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            1,
+            20
+          ],
+          "retained_required_source_indices": [
+            1,
+            20
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-14-tgv-differences.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-14-tgv-differences.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.48,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 33
+    },
+    {
+      "figure_id": "3-15-tgv-main-speedup",
+      "input_points": 10,
+      "mapped_source_points": 10,
+      "visible_source_points": 10,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 8,
+      "hotspots": 8,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "L1/L0",
+          "input_points": 10,
+          "finite_source_points": 10,
+          "mapped_source_points": 10,
+          "visible_source_points": 10,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 8,
+          "hotspots": 8,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            9
+          ],
+          "retained_required_source_indices": [
+            0,
+            9
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-15-tgv-main-speedup.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-15-tgv-main-speedup.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "3-15-tgv-incremental-speedup",
+      "input_points": 20,
+      "mapped_source_points": 20,
+      "visible_source_points": 20,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 17,
+      "hotspots": 16,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "T1/L1",
+          "input_points": 10,
+          "finite_source_points": 10,
+          "mapped_source_points": 10,
+          "visible_source_points": 10,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 8,
+          "hotspots": 8,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            1,
+            9
+          ],
+          "retained_required_source_indices": [
+            0,
+            1,
+            9
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "S1/T1",
+          "input_points": 10,
+          "finite_source_points": 10,
+          "mapped_source_points": 10,
+          "visible_source_points": 10,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 9,
+          "hotspots": 8,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            10,
+            18,
+            19
+          ],
+          "retained_required_source_indices": [
+            10,
+            18,
+            19
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-15-tgv-incremental-speedup.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-15-tgv-incremental-speedup.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 8
+    },
+    {
+      "figure_id": "3-15-tgv-directory-cost",
+      "input_points": 20,
+      "mapped_source_points": 20,
+      "visible_source_points": 20,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 16,
+      "hotspots": 16,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "T1 完整目录",
+          "input_points": 10,
+          "finite_source_points": 10,
+          "mapped_source_points": 10,
+          "visible_source_points": 10,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 8,
+          "hotspots": 8,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            9
+          ],
+          "retained_required_source_indices": [
+            0,
+            9
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "S1 分裂式目录",
+          "input_points": 10,
+          "finite_source_points": 10,
+          "mapped_source_points": 10,
+          "visible_source_points": 10,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 8,
+          "hotspots": 8,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            2,
+            3,
+            9
+          ],
+          "retained_required_source_indices": [
+            0,
+            2,
+            3,
+            9
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-15-tgv-directory-cost.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-15-tgv-directory-cost.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 0
+    },
+    {
+      "figure_id": "3-18-nozzle-main-speedup",
+      "input_points": 12,
+      "mapped_source_points": 12,
+      "visible_source_points": 12,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 11,
+      "hotspots": 10,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "L1/L0",
+          "input_points": 6,
+          "finite_source_points": 6,
+          "mapped_source_points": 6,
+          "visible_source_points": 6,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 5,
+          "hotspots": 5,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            20
+          ],
+          "retained_required_source_indices": [
+            0,
+            20
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "S1/L0",
+          "input_points": 6,
+          "finite_source_points": 6,
+          "mapped_source_points": 6,
+          "visible_source_points": 6,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 6,
+          "hotspots": 5,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            3,
+            19,
+            23
+          ],
+          "retained_required_source_indices": [
+            3,
+            19,
+            23
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-18-nozzle-main-speedup.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-18-nozzle-main-speedup.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 5
+    },
+    {
+      "figure_id": "3-18-nozzle-incremental-speedup",
+      "input_points": 12,
+      "mapped_source_points": 12,
+      "visible_source_points": 12,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 11,
+      "hotspots": 10,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "T1/L1",
+          "input_points": 6,
+          "finite_source_points": 6,
+          "mapped_source_points": 6,
+          "visible_source_points": 6,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 6,
+          "hotspots": 5,
+          "grouped_endpoint_extrema_hotspots": 1,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            1,
+            5,
+            17,
+            21
+          ],
+          "retained_required_source_indices": [
+            1,
+            5,
+            17,
+            21
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "S1/T1",
+          "input_points": 6,
+          "finite_source_points": 6,
+          "mapped_source_points": 6,
+          "visible_source_points": 6,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 5,
+          "hotspots": 5,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            2,
+            6,
+            22
+          ],
+          "retained_required_source_indices": [
+            2,
+            6,
+            22
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-18-nozzle-incremental-speedup.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-18-nozzle-incremental-speedup.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 1
+    },
+    {
+      "figure_id": "3-18-case-comparison",
+      "input_points": 16,
+      "mapped_source_points": 16,
+      "visible_source_points": 16,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 13,
+      "hotspots": 13,
+      "min_distance_bp": 9.0,
+      "display_width_bp": 149.6692913385827,
+      "hotspot_size_bp": 8.0,
+      "series": [
+        {
+          "label": "Taylor–Green 涡",
+          "input_points": 10,
+          "finite_source_points": 10,
+          "mapped_source_points": 10,
+          "visible_source_points": 10,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 8,
+          "hotspots": 8,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            9
+          ],
+          "retained_required_source_indices": [
+            0,
+            9
+          ],
+          "same_series_overlap_pairs": 0
+        },
+        {
+          "label": "两相流拉瓦尔喷管",
+          "input_points": 6,
+          "finite_source_points": 6,
+          "mapped_source_points": 6,
+          "visible_source_points": 6,
+          "excluded_invalid_display_points": 0,
+          "interactive_original_points": 5,
+          "hotspots": 5,
+          "grouped_endpoint_extrema_hotspots": 0,
+          "hotspot_size_bp": 8.0,
+          "all_points_retained": false,
+          "required_source_indices": [
+            0,
+            5
+          ],
+          "retained_required_source_indices": [
+            0,
+            5
+          ],
+          "same_series_overlap_pairs": 0
+        }
+      ],
+      "point_map": "plot_data/chapter3/point_maps/3-18-case-comparison.json",
+      "pdf_filename": "content/figures/chapter3/redrawn/3-18-case-comparison.pdf",
+      "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+      "tooltip_line_count": 3,
+      "display_width_fraction": 0.33,
+      "pdf_canvas_width_bp": 391.8,
+      "pdf_canvas_height_bp": 281.64,
+      "cross_series_overlap_pairs": 2
+    }
+  ]
+}

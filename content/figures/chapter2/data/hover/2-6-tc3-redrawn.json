@@ -1,0 +1,1175 @@
+{
+  "figure_id": "2-6-tc3-redrawn",
+  "input_points": 1164,
+  "interactive_original_points": 40,
+  "hotspots": 40,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 222.23622047244098,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "反演重建温度",
+      "input_points": 582,
+      "interactive_original_points": 20,
+      "hotspots": 20,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        581
+      ],
+      "retained_required_source_indices": [
+        0,
+        581
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "标定温度",
+      "input_points": 582,
+      "interactive_original_points": 20,
+      "hotspots": 20,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        581
+      ],
+      "retained_required_source_indices": [
+        0,
+        581
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      20
+    ],
+    [
+      1,
+      21
+    ],
+    [
+      2,
+      22
+    ],
+    [
+      3,
+      23
+    ],
+    [
+      4,
+      24
+    ],
+    [
+      5,
+      25
+    ],
+    [
+      6,
+      26
+    ],
+    [
+      7,
+      27
+    ],
+    [
+      8,
+      28
+    ],
+    [
+      9,
+      29
+    ],
+    [
+      10,
+      30
+    ],
+    [
+      11,
+      31
+    ],
+    [
+      12,
+      32
+    ],
+    [
+      13,
+      33
+    ],
+    [
+      14,
+      34
+    ],
+    [
+      15,
+      35
+    ],
+    [
+      16,
+      36
+    ],
+    [
+      17,
+      37
+    ],
+    [
+      18,
+      38
+    ],
+    [
+      19,
+      39
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.002519685039374,
+      "y_display_bp": 36.81027881067104,
+      "x_normalized": 0.18,
+      "y_normalized": 0.2070447761194029,
+      "tooltip": "反演重建温度\n时间 / s = 0\n温度 / K = 309.7",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 309.7,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 0\n温度 / K = 309.7",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 31,
+      "source_indices": [
+        31
+      ],
+      "x_display_bp": 49.07346141732284,
+      "y_display_bp": 36.95154358396914,
+      "x_normalized": 0.22081666666666666,
+      "y_normalized": 0.2078393404179103,
+      "tooltip": "反演重建温度\n时间 / s = 6.2\n温度 / K = 310.0327238",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.2,
+          "y": 310.0327238,
+          "source_index": 31
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 6.2\n温度 / K = 310.0327238",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 58.144403149606305,
+      "y_display_bp": 40.384898153107706,
+      "x_normalized": 0.2616333333333333,
+      "y_normalized": 0.22715074340298497,
+      "tooltip": "反演重建温度\n时间 / s = 12.4\n温度 / K = 318.1193738",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 12.4,
+          "y": 318.1193738,
+          "source_index": 62
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 12.4\n温度 / K = 318.1193738",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 67.21534488188976,
+      "y_display_bp": 43.01417519063804,
+      "x_normalized": 0.30245,
+      "y_normalized": 0.241939495164179,
+      "tooltip": "反演重建温度\n时间 / s = 18.6\n温度 / K = 324.3121636",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 18.6,
+          "y": 324.3121636,
+          "source_index": 93
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 18.6\n温度 / K = 324.3121636",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 124,
+      "source_indices": [
+        124
+      ],
+      "x_display_bp": 76.28628661417322,
+      "y_display_bp": 45.31363981475426,
+      "x_normalized": 0.3432666666666666,
+      "y_normalized": 0.25487316895522383,
+      "tooltip": "反演重建温度\n时间 / s = 24.8\n温度 / K = 329.7281395",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 24.8,
+          "y": 329.7281395,
+          "source_index": 124
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 24.8\n温度 / K = 329.7281395",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 155,
+      "source_indices": [
+        155
+      ],
+      "x_display_bp": 85.35722834645671,
+      "y_display_bp": 53.24196121506734,
+      "x_normalized": 0.3840833333333334,
+      "y_normalized": 0.299467167761194,
+      "tooltip": "反演重建温度\n时间 / s = 31\n温度 / K = 348.4018765",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 31.0,
+          "y": 348.4018765,
+          "source_index": 155
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 31\n温度 / K = 348.4018765",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 184,
+      "source_indices": [
+        184
+      ],
+      "x_display_bp": 93.84294803149608,
+      "y_display_bp": 62.370036338891616,
+      "x_normalized": 0.4222666666666666,
+      "y_normalized": 0.3508093561791044,
+      "tooltip": "反演重建温度\n时间 / s = 36.8\n温度 / K = 369.9014179",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 36.8,
+          "y": 369.9014179,
+          "source_index": 184
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 36.8\n温度 / K = 369.9014179",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 215,
+      "source_indices": [
+        215
+      ],
+      "x_display_bp": 102.91388976377955,
+      "y_display_bp": 70.34577587424438,
+      "x_normalized": 0.46308333333333335,
+      "y_normalized": 0.3956700651940297,
+      "tooltip": "反演重建温度\n时间 / s = 43\n温度 / K = 388.6868398",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 43.0,
+          "y": 388.6868398,
+          "source_index": 215
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 43\n温度 / K = 388.6868398",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 246,
+      "source_indices": [
+        246
+      ],
+      "x_display_bp": 111.984831496063,
+      "y_display_bp": 77.09814468672025,
+      "x_normalized": 0.5038999999999999,
+      "y_normalized": 0.4336497473432836,
+      "tooltip": "反演重建温度\n时间 / s = 49.2\n温度 / K = 404.5908317",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 49.2,
+          "y": 404.5908317,
+          "source_index": 246
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 49.2\n温度 / K = 404.5908317",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 277,
+      "source_indices": [
+        277
+      ],
+      "x_display_bp": 121.0557732283465,
+      "y_display_bp": 82.71300748560819,
+      "x_normalized": 0.5447166666666667,
+      "y_normalized": 0.4652313611940298,
+      "tooltip": "反演重建温度\n时间 / s = 55.4\n温度 / K = 417.8156325",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 55.4,
+          "y": 417.8156325,
+          "source_index": 277
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 55.4\n温度 / K = 417.8156325",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 308,
+      "source_indices": [
+        308
+      ],
+      "x_display_bp": 130.12671496062993,
+      "y_display_bp": 87.48374346674139,
+      "x_normalized": 0.5855333333333332,
+      "y_normalized": 0.49206506077611933,
+      "tooltip": "反演重建温度\n时间 / s = 61.6\n温度 / K = 429.0522442",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 61.6,
+          "y": 429.0522442,
+          "source_index": 308
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 61.6\n温度 / K = 429.0522442",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 339,
+      "source_indices": [
+        339
+      ],
+      "x_display_bp": 139.1976566929134,
+      "y_display_bp": 91.52254641142731,
+      "x_normalized": 0.62635,
+      "y_normalized": 0.5147818963582087,
+      "tooltip": "反演重建温度\n时间 / s = 67.8\n温度 / K = 438.5649191",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 67.8,
+          "y": 438.5649191,
+          "source_index": 339
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 67.8\n温度 / K = 438.5649191",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 370,
+      "source_indices": [
+        370
+      ],
+      "x_display_bp": 148.26859842519687,
+      "y_display_bp": 95.6951478415449,
+      "x_normalized": 0.6671666666666667,
+      "y_normalized": 0.5382513010149252,
+      "tooltip": "反演重建温度\n时间 / s = 74\n温度 / K = 448.3927323",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 74.0,
+          "y": 448.3927323,
+          "source_index": 370
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 74\n温度 / K = 448.3927323",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 389,
+      "source_indices": [
+        389
+      ],
+      "x_display_bp": 153.82820787401576,
+      "y_display_bp": 105.00663232362533,
+      "x_normalized": 0.6921833333333333,
+      "y_normalized": 0.5906251020895521,
+      "tooltip": "反演重建温度\n时间 / s = 77.8\n温度 / K = 470.3242615",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 77.8,
+          "y": 470.3242615,
+          "source_index": 389
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 77.8\n温度 / K = 470.3242615",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 410,
+      "source_indices": [
+        410
+      ],
+      "x_display_bp": 159.97303937007877,
+      "y_display_bp": 114.39987549185325,
+      "x_normalized": 0.7198333333333333,
+      "y_normalized": 0.6434587668059701,
+      "tooltip": "反演重建温度\n时间 / s = 82\n温度 / K = 492.4483586",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 82.0,
+          "y": 492.4483586,
+          "source_index": 410
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 82\n温度 / K = 492.4483586",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 436,
+      "source_indices": [
+        436
+      ],
+      "x_display_bp": 167.580925984252,
+      "y_display_bp": 123.69902190722934,
+      "x_normalized": 0.7540666666666667,
+      "y_normalized": 0.6957631706268655,
+      "tooltip": "反演重建温度\n时间 / s = 87.2\n温度 / K = 514.3508277",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 87.2,
+          "y": 514.3508277,
+          "source_index": 436
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 87.2\n温度 / K = 514.3508277",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 466,
+      "source_indices": [
+        466
+      ],
+      "x_display_bp": 176.3592566929134,
+      "y_display_bp": 132.85467510512743,
+      "x_normalized": 0.7935666666666665,
+      "y_normalized": 0.7472604759402982,
+      "tooltip": "反演重建温度\n时间 / s = 93.2\n温度 / K = 535.9153243",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 93.2,
+          "y": 535.9153243,
+          "source_index": 466
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 93.2\n温度 / K = 535.9153243",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 497,
+      "source_indices": [
+        497
+      ],
+      "x_display_bp": 185.43019842519686,
+      "y_display_bp": 140.59538992625858,
+      "x_normalized": 0.8343833333333333,
+      "y_normalized": 0.790799254208955,
+      "tooltip": "反演重建温度\n时间 / s = 99.4\n温度 / K = 554.1471877",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 99.4,
+          "y": 554.1471877,
+          "source_index": 497
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 99.4\n温度 / K = 554.1471877",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 528,
+      "source_indices": [
+        528
+      ],
+      "x_display_bp": 194.5011401574803,
+      "y_display_bp": 147.0560725609842,
+      "x_normalized": 0.8751999999999999,
+      "y_normalized": 0.8271383049552239,
+      "tooltip": "反演重建温度\n时间 / s = 105.6\n温度 / K = 569.3641652",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 105.6,
+          "y": 569.3641652,
+          "source_index": 528
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 105.6\n温度 / K = 569.3641652",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "反演重建温度",
+      "anchor_source_index": 581,
+      "source_indices": [
+        581
+      ],
+      "x_display_bp": 210.00952440944886,
+      "y_display_bp": 155.9531923532779,
+      "x_normalized": 0.9449833333333334,
+      "y_normalized": 0.8771814514626866,
+      "tooltip": "反演重建温度\n时间 / s = 116.2\n温度 / K = 590.3197328",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 116.2,
+          "y": 590.3197328,
+          "source_index": 581
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "反演重建温度\n时间 / s = 116.2\n温度 / K = 590.3197328",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.002519685039374,
+      "y_display_bp": 36.81027881067104,
+      "x_normalized": 0.18,
+      "y_normalized": 0.2070447761194029,
+      "tooltip": "标定温度\n时间 / s = 0\n温度 / K = 309.7",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 309.7,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 0\n温度 / K = 309.7",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 31,
+      "source_indices": [
+        31
+      ],
+      "x_display_bp": 49.07346141732284,
+      "y_display_bp": 36.87942337425161,
+      "x_normalized": 0.22081666666666666,
+      "y_normalized": 0.2074336897910446,
+      "tooltip": "标定温度\n时间 / s = 6.2\n温度 / K = 309.8628576",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.2,
+          "y": 309.8628576,
+          "source_index": 31
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 6.2\n温度 / K = 309.8628576",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 58.144403149606305,
+      "y_display_bp": 40.14103905688565,
+      "x_normalized": 0.2616333333333333,
+      "y_normalized": 0.22577912238805967,
+      "tooltip": "标定温度\n时间 / s = 12.4\n温度 / K = 317.5450075",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 12.4,
+          "y": 317.5450075,
+          "source_index": 62
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 12.4\n温度 / K = 317.5450075",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 67.21534488188976,
+      "y_display_bp": 42.78014388691654,
+      "x_normalized": 0.30245,
+      "y_normalized": 0.240623152,
+      "tooltip": "标定温度\n时间 / s = 18.6\n温度 / K = 323.7609449",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 18.6,
+          "y": 323.7609449,
+          "source_index": 93
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 18.6\n温度 / K = 323.7609449",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 124,
+      "source_indices": [
+        124
+      ],
+      "x_display_bp": 76.28628661417322,
+      "y_display_bp": 45.0799334349817,
+      "x_normalized": 0.3432666666666666,
+      "y_normalized": 0.2535586533731343,
+      "tooltip": "标定温度\n时间 / s = 24.8\n温度 / K = 329.1776861",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 24.8,
+          "y": 329.1776861,
+          "source_index": 124
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 24.8\n温度 / K = 329.1776861",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 155,
+      "source_indices": [
+        155
+      ],
+      "x_display_bp": 85.35722834645671,
+      "y_display_bp": 52.47187629888655,
+      "x_normalized": 0.3840833333333334,
+      "y_normalized": 0.29513571295522384,
+      "tooltip": "标定温度\n时间 / s = 31\n温度 / K = 346.5880798",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 31.0,
+          "y": 346.5880798,
+          "source_index": 155
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 31\n温度 / K = 346.5880798",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 184,
+      "source_indices": [
+        184
+      ],
+      "x_display_bp": 93.84294803149608,
+      "y_display_bp": 61.64778618896846,
+      "x_normalized": 0.4222666666666666,
+      "y_normalized": 0.34674695498507446,
+      "tooltip": "标定温度\n时间 / s = 36.8\n温度 / K = 368.2002874",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 36.8,
+          "y": 368.2002874,
+          "source_index": 184
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 36.8\n温度 / K = 368.2002874",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 215,
+      "source_indices": [
+        215
+      ],
+      "x_display_bp": 102.91388976377955,
+      "y_display_bp": 69.66142405043882,
+      "x_normalized": 0.46308333333333335,
+      "y_normalized": 0.39182082865671636,
+      "tooltip": "标定温度\n时间 / s = 43\n温度 / K = 387.074972",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 43.0,
+          "y": 387.074972,
+          "source_index": 215
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 43\n温度 / K = 387.074972",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 246,
+      "source_indices": [
+        246
+      ],
+      "x_display_bp": 111.984831496063,
+      "y_display_bp": 76.42933176804982,
+      "x_normalized": 0.5038999999999999,
+      "y_normalized": 0.4298879116417909,
+      "tooltip": "标定温度\n时间 / s = 49.2\n温度 / K = 403.015563",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 49.2,
+          "y": 403.015563,
+          "source_index": 246
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 49.2\n温度 / K = 403.015563",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 277,
+      "source_indices": [
+        277
+      ],
+      "x_display_bp": 121.0557732283465,
+      "y_display_bp": 82.06542318634482,
+      "x_normalized": 0.5447166666666667,
+      "y_normalized": 0.46158892895522385,
+      "tooltip": "标定温度\n时间 / s = 55.4\n温度 / K = 416.290364",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 55.4,
+          "y": 416.290364,
+          "source_index": 277
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 55.4\n温度 / K = 416.290364",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 308,
+      "source_indices": [
+        308
+      ],
+      "x_display_bp": 130.12671496062993,
+      "y_display_bp": 86.85620455082946,
+      "x_normalized": 0.5855333333333332,
+      "y_normalized": 0.4885353767164178,
+      "tooltip": "标定温度\n时间 / s = 61.6\n温度 / K = 427.574189",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 61.6,
+          "y": 427.574189,
+          "source_index": 308
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 61.6\n温度 / K = 427.574189",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 339,
+      "source_indices": [
+        339
+      ],
+      "x_display_bp": 139.1976566929134,
+      "y_display_bp": 90.90611770378467,
+      "x_normalized": 0.62635,
+      "y_normalized": 0.5113147032835819,
+      "tooltip": "标定温度\n时间 / s = 67.8\n温度 / K = 437.113032",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 67.8,
+          "y": 437.113032,
+          "source_index": 339
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 67.8\n温度 / K = 437.113032",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 370,
+      "source_indices": [
+        370
+      ],
+      "x_display_bp": 148.26859842519687,
+      "y_display_bp": 95.08017490188365,
+      "x_normalized": 0.6671666666666667,
+      "y_normalized": 0.5347922961194028,
+      "tooltip": "标定温度\n时间 / s = 74\n温度 / K = 446.944274",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 74.0,
+          "y": 446.944274,
+          "source_index": 370
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 74\n温度 / K = 446.944274",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 390,
+      "source_indices": [
+        390
+      ],
+      "x_display_bp": 154.12081889763783,
+      "y_display_bp": 104.2127897902663,
+      "x_normalized": 0.6935,
+      "y_normalized": 0.5861600191044775,
+      "tooltip": "标定温度\n时间 / s = 78\n温度 / K = 468.454508",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 78.0,
+          "y": 468.454508,
+          "source_index": 390
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 78\n温度 / K = 468.454508",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 411,
+      "source_indices": [
+        411
+      ],
+      "x_display_bp": 160.2656503937008,
+      "y_display_bp": 113.56645995574756,
+      "x_normalized": 0.72115,
+      "y_normalized": 0.6387710997014924,
+      "tooltip": "标定温度\n时间 / s = 82.2\n温度 / K = 490.485398",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 82.2,
+          "y": 490.485398,
+          "source_index": 411
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 82.2\n温度 / K = 490.485398",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 437,
+      "source_indices": [
+        437
+      ],
+      "x_display_bp": 167.87353700787403,
+      "y_display_bp": 122.85250195432414,
+      "x_normalized": 0.7553833333333333,
+      "y_normalized": 0.6910017958208955,
+      "tooltip": "标定温度\n时间 / s = 87.4\n温度 / K = 512.357002",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 87.4,
+          "y": 512.357002,
+          "source_index": 437
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 87.4\n温度 / K = 512.357002",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 467,
+      "source_indices": [
+        467
+      ],
+      "x_display_bp": 176.65186771653546,
+      "y_display_bp": 131.8963068440851,
+      "x_normalized": 0.7948833333333334,
+      "y_normalized": 0.7418699940298507,
+      "tooltip": "标定温度\n时间 / s = 93.4\n温度 / K = 533.65806",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 93.4,
+          "y": 533.65806,
+          "source_index": 467
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 93.4\n温度 / K = 533.65806",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 498,
+      "source_indices": [
+        498
+      ],
+      "x_display_bp": 185.7228094488189,
+      "y_display_bp": 139.68841407911248,
+      "x_normalized": 0.8356999999999999,
+      "y_normalized": 0.7856978364179104,
+      "tooltip": "标定温度\n时间 / s = 99.6\n温度 / K = 552.010969",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 99.6,
+          "y": 552.010969,
+          "source_index": 498
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 99.6\n温度 / K = 552.010969",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 529,
+      "source_indices": [
+        529
+      ],
+      "x_display_bp": 194.79375118110238,
+      "y_display_bp": 146.11639861444397,
+      "x_normalized": 0.8765166666666666,
+      "y_normalized": 0.8218529719402983,
+      "tooltip": "标定温度\n时间 / s = 105.8\n温度 / K = 567.150932",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 105.8,
+          "y": 567.150932,
+          "source_index": 529
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 105.8\n温度 / K = 567.150932",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "标定温度",
+      "anchor_source_index": 581,
+      "source_indices": [
+        581
+      ],
+      "x_display_bp": 210.00952440944886,
+      "y_display_bp": 154.83424317820288,
+      "x_normalized": 0.9449833333333334,
+      "y_normalized": 0.8708877588059702,
+      "tooltip": "标定温度\n时间 / s = 116.2\n温度 / K = 587.684249",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 116.2,
+          "y": 587.684249,
+          "source_index": 581
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "温度 / K",
+      "source_file": "2-6aa.csv",
+      "display_tooltip": "标定温度\n时间 / s = 116.2\n温度 / K = 587.684249",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter2/point_maps/2-6-tc3-redrawn.json",
+  "pdf_filename": "content/figures/chapter2/redrawn/2-6-tc3-redrawn.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3
+}

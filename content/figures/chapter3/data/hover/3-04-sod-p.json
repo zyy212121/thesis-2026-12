@@ -1,0 +1,945 @@
+{
+  "figure_id": "3-04-sod-p",
+  "input_points": 400,
+  "mapped_source_points": 400,
+  "visible_source_points": 400,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 30,
+  "hotspots": 30,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 149.6692913385827,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "精确解",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 15,
+      "hotspots": 15,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        178,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        178,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "GPU-Riemann-UGKP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 15,
+      "hotspots": 15,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      15
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      2,
+      17
+    ],
+    [
+      3,
+      17
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      4,
+      19
+    ],
+    [
+      5,
+      20
+    ],
+    [
+      6,
+      21
+    ],
+    [
+      7,
+      22
+    ],
+    [
+      8,
+      23
+    ],
+    [
+      9,
+      24
+    ],
+    [
+      10,
+      25
+    ],
+    [
+      11,
+      26
+    ],
+    [
+      12,
+      27
+    ],
+    [
+      13,
+      28
+    ],
+    [
+      14,
+      29
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 97.5750153742268,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.9069347071051376,
+      "tooltip": "精确解\n轴向位置 / m = 0.0025\n压力 / (Pa) = 100000",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 100000.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.0025\n压力 / (Pa) = 100000",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 97.5750153742268,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.9069347071051376,
+      "tooltip": "精确解\n轴向位置 / m = 0.0975\n压力 / (Pa) = 100000",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 100000.0,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.0975\n压力 / (Pa) = 100000",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 97.5750153742268,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.9069347071051376,
+      "tooltip": "精确解\n轴向位置 / m = 0.1925\n压力 / (Pa) = 100000",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 100000.0,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.1925\n压力 / (Pa) = 100000",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 52,
+      "source_indices": [
+        52
+      ],
+      "x_display_bp": 53.65940820573186,
+      "y_display_bp": 88.46420222727103,
+      "x_normalized": 0.3585198254486503,
+      "y_normalized": 0.8222520388910108,
+      "tooltip": "精确解\n轴向位置 / m = 0.2625\n压力 / (Pa) = 89489.17094",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2625,
+          "y": 89489.1709361341,
+          "source_index": 52,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.2625\n压力 / (Pa) = 89489.17094",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 58,
+      "source_indices": [
+        58
+      ],
+      "x_display_bp": 56.59956751598729,
+      "y_display_bp": 78.53870217730098,
+      "x_normalized": 0.3781641979445699,
+      "y_normalized": 0.7299970651544726,
+      "tooltip": "精确解\n轴向位置 / m = 0.2925\n压力 / (Pa) = 78038.46585",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2925,
+          "y": 78038.46585461385,
+          "source_index": 58,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.2925\n压力 / (Pa) = 78038.46585",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 60.029753377951984,
+      "y_display_bp": 68.35324707169087,
+      "x_normalized": 0.4010826325231429,
+      "y_normalized": 0.6353258759416343,
+      "tooltip": "精确解\n轴向位置 / m = 0.3275\n压力 / (Pa) = 66287.85964",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3275,
+          "y": 66287.85964351844,
+          "source_index": 65,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.3275\n压力 / (Pa) = 66287.85964",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 63.949965791625885,
+      "y_display_bp": 58.34933421713101,
+      "x_normalized": 0.427275129184369,
+      "y_normalized": 0.5423420753256821,
+      "tooltip": "精确解\n轴向位置 / m = 0.3675\n压力 / (Pa) = 54746.69243",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3675,
+          "y": 54746.69242956635,
+          "source_index": 73,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.3675\n压力 / (Pa) = 54746.69243",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 82,
+      "source_indices": [
+        82
+      ],
+      "x_display_bp": 68.36020475700906,
+      "y_display_bp": 48.9155214301085,
+      "x_normalized": 0.4567416879282486,
+      "y_normalized": 0.4546572084151422,
+      "tooltip": "精确解\n轴向位置 / m = 0.4125\n压力 / (Pa) = 43863.22989",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4125,
+          "y": 43863.22988615572,
+          "source_index": 82,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.4125\n压力 / (Pa) = 43863.22989",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 73.7504968258107,
+      "y_display_bp": 39.607679438874165,
+      "x_normalized": 0.4927563708374346,
+      "y_normalized": 0.36814320769759007,
+      "tooltip": "精确解\n轴向位置 / m = 0.4675\n压力 / (Pa) = 33125.09548",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4675,
+          "y": 33125.095479785334,
+          "source_index": 93,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.4675\n压力 / (Pa) = 33125.09548",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 83.06100130828625,
+      "y_display_bp": 37.170163416738184,
+      "x_normalized": 0.5549635504078468,
+      "y_normalized": 0.34548712231424217,
+      "tooltip": "精确解\n轴向位置 / m = 0.5625\n压力 / (Pa) = 30313.01781",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5625,
+          "y": 30313.017805064683,
+          "source_index": 112,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.5625\n压力 / (Pa) = 30313.01781",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 131,
+      "source_indices": [
+        131
+      ],
+      "x_display_bp": 92.37150579076183,
+      "y_display_bp": 37.170163416738184,
+      "x_normalized": 0.6171707299782592,
+      "y_normalized": 0.34548712231424217,
+      "tooltip": "精确解\n轴向位置 / m = 0.6575\n压力 / (Pa) = 30313.01781",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6575,
+          "y": 30313.017805064683,
+          "source_index": 131,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.6575\n压力 / (Pa) = 30313.01781",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 150,
+      "source_indices": [
+        150
+      ],
+      "x_display_bp": 101.6820102732374,
+      "y_display_bp": 37.170163416738184,
+      "x_normalized": 0.6793779095486715,
+      "y_normalized": 0.34548712231424217,
+      "tooltip": "精确解\n轴向位置 / m = 0.7525\n压力 / (Pa) = 30313.01781",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7525,
+          "y": 30313.017805064683,
+          "source_index": 150,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.7525\n压力 / (Pa) = 30313.01781",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 169,
+      "source_indices": [
+        169
+      ],
+      "x_display_bp": 110.99251475571296,
+      "y_display_bp": 37.170163416738184,
+      "x_normalized": 0.7415850891190837,
+      "y_normalized": 0.34548712231424217,
+      "tooltip": "精确解\n轴向位置 / m = 0.8475\n压力 / (Pa) = 30313.01781",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8475,
+          "y": 30313.017805064683,
+          "source_index": 169,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.8475\n压力 / (Pa) = 30313.01781",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 178,
+      "source_indices": [
+        178
+      ],
+      "x_display_bp": 115.40275372109612,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.7710516478629632,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "精确解\n轴向位置 / m = 0.8925\n压力 / (Pa) = 10000",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8925,
+          "y": 10000.0,
+          "source_index": 178,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.8925\n压力 / (Pa) = 10000",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 125.69331130699017,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.8398069515986821,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "精确解\n轴向位置 / m = 0.9975\n压力 / (Pa) = 10000",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 10000.0,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.9975\n压力 / (Pa) = 10000",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 97.5750153739,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.9069347071021002,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0025\n压力 / (Pa) = 100000",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 99999.999999623,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0025\n压力 / (Pa) = 100000",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 97.57460056103938,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.9069308515230997,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0975\n压力 / (Pa) = 99999.52144",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 99999.521444416,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0975\n压力 / (Pa) = 99999.52144",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 96.32532467043052,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.8953191529791902,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.1925\n压力 / (Pa) = 98558.27519",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 98558.275188127,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.1925\n压力 / (Pa) = 98558.27519",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 51,
+      "source_indices": [
+        51
+      ],
+      "x_display_bp": 53.169381654022615,
+      "y_display_bp": 86.88264946123827,
+      "x_normalized": 0.355245763365997,
+      "y_normalized": 0.8075519121307735,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.2575\n压力 / (Pa) = 87664.58838",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2575,
+          "y": 87664.588375706,
+          "source_index": 51,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.2575\n压力 / (Pa) = 87664.58838",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 59,
+      "source_indices": [
+        59
+      ],
+      "x_display_bp": 57.08959406769653,
+      "y_display_bp": 77.42864682072539,
+      "x_normalized": 0.3814382600272232,
+      "y_normalized": 0.7196793857175264,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.2975\n压力 / (Pa) = 76757.8335",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2975,
+          "y": 76757.833498731,
+          "source_index": 59,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.2975\n压力 / (Pa) = 76757.8335",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 61.00980648137046,
+      "y_display_bp": 67.59746965406225,
+      "x_normalized": 0.4076307566884495,
+      "y_normalized": 0.6283011189557929,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3375\n压力 / (Pa) = 65415.94546",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3375,
+          "y": 65415.945455521,
+          "source_index": 67,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3375\n压力 / (Pa) = 65415.94546",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 75,
+      "source_indices": [
+        75
+      ],
+      "x_display_bp": 64.93001889504437,
+      "y_display_bp": 58.40342268525358,
+      "x_normalized": 0.43382325334967564,
+      "y_normalized": 0.5428448137450036,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3775\n压力 / (Pa) = 54809.09242",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3775,
+          "y": 54809.092418853,
+          "source_index": 75,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3775\n压力 / (Pa) = 54809.09242",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 84,
+      "source_indices": [
+        84
+      ],
+      "x_display_bp": 69.34025786042753,
+      "y_display_bp": 49.28765313372815,
+      "x_normalized": 0.4632898120935551,
+      "y_normalized": 0.458116077023386,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4225\n压力 / (Pa) = 44292.54532",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4225,
+          "y": 44292.545322978,
+          "source_index": 84,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4225\n压力 / (Pa) = 44292.54532",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 95,
+      "source_indices": [
+        95
+      ],
+      "x_display_bp": 74.73054992922918,
+      "y_display_bp": 40.21045853765573,
+      "x_normalized": 0.4993044950027412,
+      "y_normalized": 0.3737458846052584,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4775\n压力 / (Pa) = 33820.50082",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4775,
+          "y": 33820.500815003,
+          "source_index": 95,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4775\n压力 / (Pa) = 33820.50082",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 114,
+      "source_indices": [
+        114
+      ],
+      "x_display_bp": 84.04105441170475,
+      "y_display_bp": 37.1591405419866,
+      "x_normalized": 0.5615116745731535,
+      "y_normalized": 0.34538466752449964,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.5725\n压力 / (Pa) = 30300.3011",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5725,
+          "y": 30300.301096859,
+          "source_index": 114,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.5725\n压力 / (Pa) = 30300.3011",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 133,
+      "source_indices": [
+        133
+      ],
+      "x_display_bp": 93.3515588941803,
+      "y_display_bp": 37.1660201034777,
+      "x_normalized": 0.6237188541435658,
+      "y_normalized": 0.34544861128163884,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.6675\n压力 / (Pa) = 30308.23781",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6675,
+          "y": 30308.237808292,
+          "source_index": 133,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.6675\n压力 / (Pa) = 30308.23781",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 152,
+      "source_indices": [
+        152
+      ],
+      "x_display_bp": 102.66206337665587,
+      "y_display_bp": 37.175200020261144,
+      "x_normalized": 0.685926033713978,
+      "y_normalized": 0.34553393625040585,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.7625\n压力 / (Pa) = 30318.82836",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7625,
+          "y": 30318.828359824,
+          "source_index": 152,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.7625\n压力 / (Pa) = 30318.82836",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 171,
+      "source_indices": [
+        171
+      ],
+      "x_display_bp": 111.97256785913144,
+      "y_display_bp": 37.18617718574655,
+      "x_normalized": 0.7481332132843903,
+      "y_normalized": 0.34563596618425896,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8575\n压力 / (Pa) = 30331.49233",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8575,
+          "y": 30331.492334835,
+          "source_index": 171,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8575\n压力 / (Pa) = 30331.49233",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 178,
+      "source_indices": [
+        178
+      ],
+      "x_display_bp": 115.40275372109612,
+      "y_display_bp": 26.521096505532324,
+      "x_normalized": 0.7710516478629632,
+      "y_normalized": 0.24650678044069585,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8925\n压力 / (Pa) = 18027.55874",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8925,
+          "y": 18027.558737039,
+          "source_index": 178,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8925\n压力 / (Pa) = 18027.55874",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 125.69331130699017,
+      "y_display_bp": 19.562788342152146,
+      "x_normalized": 0.8398069515986821,
+      "y_normalized": 0.1818310932076566,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.9975\n压力 / (Pa) = 10000",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 10000.000000042,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "压力 / (Pa)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.9975\n压力 / (Pa) = 10000",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-04-sod-p.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-04-sod-p.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.33,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

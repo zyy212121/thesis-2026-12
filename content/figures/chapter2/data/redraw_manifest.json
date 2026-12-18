@@ -1,0 +1,332 @@
+{
+  "source_archive": "source/data.zip",
+  "style": {
+    "size_inches": [
+      5,
+      4
+    ],
+    "ratio": "10:8",
+    "fonts": [
+      "Times New Roman",
+      "SimSun"
+    ],
+    "colors": [
+      "#2469A0",
+      "#D66A28",
+      "#26836B",
+      "#9462A4",
+      "#656565"
+    ],
+    "title_inside": false,
+    "smoothing": false,
+    "point_preservation": "All source rows retained; input duplicate/aggregate CSVs not plotted twice",
+    "heatmap_interpolation": "nearest; original rectangular grid retained"
+  },
+  "plots": [
+    {
+      "figure_id": "2-14-pressure-redrawn",
+      "caption": "燃烧室压强实测历程",
+      "old_asset": "2-14-pressure.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-14-pressure-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-14-pressure-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "原绘图脚本数值",
+      "series_count": 1,
+      "data_points": 31
+    },
+    {
+      "figure_id": "2-2-heat-transfer-coefficient-redrawn",
+      "caption": "局部换热系数",
+      "old_asset": "2-2-thermal-disturbance.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-2-heat-transfer-coefficient-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-2-heat-transfer-coefficient-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "完整CSV；显示单位转换",
+      "series_count": 2,
+      "data_points": 720
+    },
+    {
+      "figure_id": "2-2-transient-heat-flux-redrawn",
+      "caption": "量热仪与原连续壁面的瞬态热流",
+      "old_asset": "2-2-thermal-disturbance.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-2-transient-heat-flux-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-2-transient-heat-flux-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "完整CSV；显示单位转换",
+      "series_count": 2,
+      "data_points": 480
+    },
+    {
+      "figure_id": "2-3a-tc12-inset-redrawn",
+      "caption": "含噪温度输入",
+      "old_asset": "2-3a-tc12-inset.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-3a-tc12-inset-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-3a-tc12-inset-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "已接受数字化恢复中值及±5 K范围；无新拟合",
+      "series_count": 5,
+      "data_points": 1463
+    },
+    {
+      "figure_id": "2-3b-redrawn",
+      "caption": "双侧边界热流反演结果",
+      "old_asset": "2-3b.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-3b-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-3b-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "输入与数字化反演点保持原角色",
+      "series_count": 4,
+      "data_points": 1022
+    },
+    {
+      "figure_id": "2-pb-redrawn",
+      "caption": "时间压缩信息密度 H_t(x)",
+      "old_asset": "2-pb.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-pb-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-pb-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "完整CSV，不裁去x<0的恢复点",
+      "series_count": 1,
+      "data_points": 1223
+    },
+    {
+      "figure_id": "2-5-redrawn",
+      "caption": "石英灯多级辐射加热中的标定热流与反演热流",
+      "old_asset": "2-5.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-5-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-5-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "数字化恢复数据",
+      "series_count": 2,
+      "data_points": 1973,
+      "steady_segments": [
+        {
+          "level_kW_m2": 13.262976,
+          "source_time_interval_s": [
+            6.807367,
+            27.688542
+          ],
+          "display_time_interval_s": [
+            0.0,
+            100.0
+          ]
+        },
+        {
+          "level_kW_m2": 52.556767,
+          "source_time_interval_s": [
+            27.786118,
+            75.207852
+          ],
+          "display_time_interval_s": [
+            0.0,
+            100.0
+          ]
+        },
+        {
+          "level_kW_m2": 109.929704,
+          "source_time_interval_s": [
+            75.305427,
+            115.799295
+          ],
+          "display_time_interval_s": [
+            0.0,
+            100.0
+          ]
+        }
+      ],
+      "display_time_window_s": [
+        0.0,
+        100.0
+      ],
+      "source_data_points": 2366,
+      "full_source_csv_unchanged": true
+    },
+    {
+      "figure_id": "2-6-tc1-redrawn",
+      "caption": "TC1 测点",
+      "old_asset": "2-6bb.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-6-tc1-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-6-tc1-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "原档案T.txt，582点；TC3/TC4与旧图偏差方向差异已在来源记录说明",
+      "series_count": 2,
+      "data_points": 1164
+    },
+    {
+      "figure_id": "2-6-tc2-redrawn",
+      "caption": "TC2 测点",
+      "old_asset": "2-6bb.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-6-tc2-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-6-tc2-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "原档案T.txt，582点；TC3/TC4与旧图偏差方向差异已在来源记录说明",
+      "series_count": 2,
+      "data_points": 1164
+    },
+    {
+      "figure_id": "2-6-tc3-redrawn",
+      "caption": "TC3 测点",
+      "old_asset": "2-6aa.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-6-tc3-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-6-tc3-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "原档案T.txt，582点；TC3/TC4与旧图偏差方向差异已在来源记录说明",
+      "series_count": 2,
+      "data_points": 1164
+    },
+    {
+      "figure_id": "2-6-tc4-redrawn",
+      "caption": "TC4 测点",
+      "old_asset": "2-6aa.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-6-tc4-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-6-tc4-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "原档案T.txt，582点；TC3/TC4与旧图偏差方向差异已在来源记录说明",
+      "series_count": 2,
+      "data_points": 1164
+    },
+    {
+      "figure_id": "2-11-measured-redrawn",
+      "caption": "石墨内部 TC1--TC5 实测温度历程",
+      "old_asset": "2-11-measured.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-11-measured-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-11-measured-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "现存温度历程CSV",
+      "series_count": 5,
+      "data_points": 1505,
+      "series_styles": {
+        "TC1": {
+          "color": "#2469A0",
+          "linestyle": "solid",
+          "markers": "filled_circle",
+          "markevery": 15
+        },
+        "TC2": {
+          "color": "#D66A28",
+          "linestyle": "solid",
+          "markers": "filled_circle",
+          "markevery": 15
+        },
+        "TC3": {
+          "color": "#26836B",
+          "linestyle": "solid",
+          "markers": "filled_circle",
+          "markevery": 15
+        },
+        "TC4": {
+          "color": "#9462A4",
+          "linestyle": "solid",
+          "markers": "filled_circle",
+          "markevery": 15
+        },
+        "TC5": {
+          "color": "#656565",
+          "linestyle": "solid",
+          "markers": "filled_circle",
+          "markevery": 15
+        }
+      }
+    },
+    {
+      "figure_id": "2-14-radiation-redrawn",
+      "caption": "辐射测量组件测量结果",
+      "old_asset": "2-14-radiation.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-14-radiation-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-14-radiation-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "左右探头算术平均，无插值或平滑",
+      "series_count": 1,
+      "data_points": 31
+    },
+    {
+      "figure_id": "2-14-total-redrawn",
+      "caption": "石墨测温反演得到的壁面总热流",
+      "old_asset": "2-14-total.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-14-total-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-14-total-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "原绘图脚本数值",
+      "series_count": 1,
+      "data_points": 61
+    },
+    {
+      "figure_id": "2-11-redrawn",
+      "caption": "温度实测值、重建测点温度与壁面温度",
+      "old_asset": "2-11.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-11-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-11-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "原列完全不变；新T_w来自用户提供数据，4.6 s处峰值769.283559 K",
+      "series_count": 5,
+      "data_points": 1902,
+      "series_styles": {
+        "TC1 实测": {
+          "color": "#2469A0",
+          "linestyle": "solid",
+          "markers": "filled_circle",
+          "markevery": 15
+        },
+        "TC1 重建": {
+          "color": "#2469A0",
+          "linestyle": "solid",
+          "markers": false,
+          "markevery": null
+        },
+        "TC2 实测": {
+          "color": "#D66A28",
+          "linestyle": "solid",
+          "markers": "filled_circle",
+          "markevery": 15
+        },
+        "TC2 重建": {
+          "color": "#D66A28",
+          "linestyle": "solid",
+          "markers": false,
+          "markevery": null
+        },
+        "壁面温度": {
+          "color": "#303030",
+          "linestyle": "solid",
+          "markers": false,
+          "markevery": null
+        }
+      }
+    },
+    {
+      "figure_id": "2-pa-redrawn",
+      "caption": "时空信息密度 H(x,t)",
+      "old_asset": "2-pa.pdf",
+      "pdf": "content/figures/chapter2/redrawn/2-pa-redrawn.pdf",
+      "point_map": "plot_data/chapter2/point_maps/2-pa-redrawn.json",
+      "ratio": "10:8",
+      "provenance": "新补完整CSV，共501501值；原图色系viridis，未经插值",
+      "series_count": 0,
+      "data_points": 501501,
+      "hover_grid_nodes": 257
+    }
+  ],
+  "pending": [],
+  "additional_sources": [
+    {
+      "file": "2-11-with-wall-temperature.csv",
+      "purpose": "User-provided missing wall-temperature series; old 19 columns unchanged"
+    },
+    {
+      "file": "2-pa.csv",
+      "purpose": "User-provided complete H(x,t) grid, 501501 values"
+    }
+  ],
+  "image_only_layout": {
+    "pdf": "content/figures/chapter2/redrawn/2-2-temperature-field-retained.pdf",
+    "size_bp": [
+      360,
+      288
+    ],
+    "numerical_temperature_field": false,
+    "source": "content/figures/chapter2/2-2-thermal-disturbance.pdf",
+    "provenance": "plot_data/chapter2/thermal_field_image_layout_provenance.json",
+    "hover_values": false
+  },
+  "comparison_components_removed": 9
+}

@@ -1,0 +1,862 @@
+{
+  "figure_id": "3-08-windsand-p_g",
+  "input_points": 400,
+  "mapped_source_points": 400,
+  "visible_source_points": 400,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 27,
+  "hotspots": 26,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 149.6692913385827,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "文献 UGKWP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 14,
+      "hotspots": 13,
+      "grouped_endpoint_extrema_hotspots": 1,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        16,
+        174,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        16,
+        174,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "GPU-Riemann-UGKP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 13,
+      "hotspots": 13,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      13
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      4,
+      17
+    ],
+    [
+      5,
+      17
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      6,
+      18
+    ],
+    [
+      6,
+      19
+    ],
+    [
+      7,
+      19
+    ],
+    [
+      7,
+      20
+    ],
+    [
+      8,
+      20
+    ],
+    [
+      8,
+      21
+    ],
+    [
+      9,
+      21
+    ],
+    [
+      9,
+      22
+    ],
+    [
+      10,
+      22
+    ],
+    [
+      10,
+      23
+    ],
+    [
+      11,
+      24
+    ],
+    [
+      12,
+      25
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0,
+        16
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 97.54844921045878,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.9066877814360671,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.0025\n气相压力（无量纲） = 1.140653266",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 1.14065326644,
+          "source_index": 0,
+          "hover_values": {}
+        },
+        {
+          "x": 0.0825,
+          "y": 1.1409907496143108,
+          "source_index": 16,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.0025\n气相压力（无量纲） = 1.140653266",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 97.56764269857742,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.9068661799785469,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.0975\n气相压力（无量纲） = 1.140897091",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 1.1408970908533758,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.0975\n气相压力（无量纲） = 1.140897091",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 97.5207503066881,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.9064303272396004,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.1925\n气相压力（无量纲） = 1.140301394",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 1.1403013935067796,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.1925\n气相压力（无量纲） = 1.140301394",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 55,
+      "source_indices": [
+        55
+      ],
+      "x_display_bp": 55.12948786085958,
+      "y_display_bp": 88.34177941305451,
+      "x_normalized": 0.3683420116966101,
+      "y_normalized": 0.8211141502754815,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.2775\n气相压力（无量纲） = 1.023696367",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2775,
+          "y": 1.023696366859237,
+          "source_index": 55,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.2775\n气相压力（无量纲） = 1.023696367",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 58.55967372282425,
+      "y_display_bp": 78.5180877250857,
+      "x_normalized": 0.391260446275183,
+      "y_normalized": 0.7298054591156696,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3125\n气相压力（无量纲） = 0.8989011317",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3125,
+          "y": 0.8989011317150286,
+          "source_index": 62,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3125\n气相压力（无量纲） = 0.8989011317",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 61.98985958478893,
+      "y_display_bp": 69.30077856479106,
+      "x_normalized": 0.414178880853756,
+      "y_normalized": 0.6441329378095918,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3475\n气相压力（无量纲） = 0.781809075",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3475,
+          "y": 0.7818090750226764,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3475\n气相压力（无量纲） = 0.781809075",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 77,
+      "source_indices": [
+        77
+      ],
+      "x_display_bp": 65.91007199846287,
+      "y_display_bp": 59.91621541603478,
+      "x_normalized": 0.4403713775149823,
+      "y_normalized": 0.5569058336376453,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3875\n气相压力（无量纲） = 0.6625923078",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3875,
+          "y": 0.6625923078363617,
+          "source_index": 77,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3875\n气相压力（无量纲） = 0.6625923078",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 95,
+      "source_indices": [
+        95
+      ],
+      "x_display_bp": 74.73054992922918,
+      "y_display_bp": 50.77187160349168,
+      "x_normalized": 0.4993044950027412,
+      "y_normalized": 0.47191150649877384,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.4775\n气相压力（无量纲） = 0.5464271662",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4775,
+          "y": 0.5464271661999027,
+          "source_index": 95,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.4775\n气相压力（无量纲） = 0.5464271662",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 114,
+      "source_indices": [
+        114
+      ],
+      "x_display_bp": 84.04105441170475,
+      "y_display_bp": 47.21414380958571,
+      "x_normalized": 0.5615116745731535,
+      "y_normalized": 0.4388433404077829,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.5725\n气相压力（无量纲） = 0.5012315828",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5725,
+          "y": 0.5012315828365385,
+          "source_index": 114,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.5725\n气相压力（无量纲） = 0.5012315828",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 133,
+      "source_indices": [
+        133
+      ],
+      "x_display_bp": 93.3515588941803,
+      "y_display_bp": 42.253213057580176,
+      "x_normalized": 0.6237188541435658,
+      "y_normalized": 0.392732763214603,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.6675\n气相压力（无量纲） = 0.4382104153",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6675,
+          "y": 0.4382104152963477,
+          "source_index": 133,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.6675\n气相压力（无量纲） = 0.4382104153",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 152,
+      "source_indices": [
+        152
+      ],
+      "x_display_bp": 102.66206337665587,
+      "y_display_bp": 34.81207615441963,
+      "x_normalized": 0.685926033713978,
+      "y_normalized": 0.3235693068532145,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7625\n气相压力（无量纲） = 0.343681957",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7625,
+          "y": 0.3436819570480644,
+          "source_index": 152,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7625\n气相压力（无量纲） = 0.343681957",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 174,
+      "source_indices": [
+        174
+      ],
+      "x_display_bp": 113.44264751425916,
+      "y_display_bp": 21.16575636620353,
+      "x_normalized": 0.7579553995323501,
+      "y_normalized": 0.1967302692909631,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.8725\n气相压力（无量纲） = 0.1703259784",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8725,
+          "y": 0.1703259783675478,
+          "source_index": 174,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.8725\n气相压力（无量纲） = 0.1703259784",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 125.69331130699017,
+      "y_display_bp": 21.183231140931415,
+      "x_normalized": 0.8398069515986821,
+      "y_normalized": 0.19689269283390365,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.9975\n气相压力（无量纲） = 0.1705479691",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 0.170547969111,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.9975\n气相压力（无量纲） = 0.1705479691",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 95.14718958861255,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.8843686899814553,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.0025\n气相压力（无量纲） = 1.110148873",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 1.1101488727081,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.0025\n气相压力（无量纲） = 1.110148873",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 95.13607209932563,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.8842653557739074,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.0975\n气相压力（无量纲） = 1.110007642",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 1.1100076417194,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.0975\n气相压力（无量纲） = 1.110007642",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 95.009515424889,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.8830890439893572,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.1925\n气相压力（无量纲） = 1.108399929",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 1.1083999294207,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.1925\n气相压力（无量纲） = 1.108399929",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 56,
+      "source_indices": [
+        56
+      ],
+      "x_display_bp": 55.619514412568805,
+      "y_display_bp": 85.37937910064562,
+      "x_normalized": 0.3716160737792633,
+      "y_normalized": 0.7935794002233447,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.2825\n气相压力（无量纲） = 0.9860635242",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2825,
+          "y": 0.98606352420487,
+          "source_index": 56,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.2825\n气相压力（无量纲） = 0.9860635242",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 63,
+      "source_indices": [
+        63
+      ],
+      "x_display_bp": 59.0497002745335,
+      "y_display_bp": 75.21708544214451,
+      "x_normalized": 0.3945345083578364,
+      "y_normalized": 0.6991234907126861,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3175\n气相压力（无量纲） = 0.85696686",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3175,
+          "y": 0.85696686003835,
+          "source_index": 63,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3175\n气相压力（无量纲） = 0.85696686",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 70,
+      "source_indices": [
+        70
+      ],
+      "x_display_bp": 62.47988613649817,
+      "y_display_bp": 65.97441920156737,
+      "x_normalized": 0.4174529429364092,
+      "y_normalized": 0.6132152818579991,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3525\n气相压力（无量纲） = 0.7395526798",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3525,
+          "y": 0.73955267975978,
+          "source_index": 70,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3525\n气相压力（无量纲） = 0.7395526798",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 79,
+      "source_indices": [
+        79
+      ],
+      "x_display_bp": 66.89012510188135,
+      "y_display_bp": 56.1881929118396,
+      "x_normalized": 0.4469195016802888,
+      "y_normalized": 0.5222548219523664,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3975\n气相压力（无量纲） = 0.6152333862",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3975,
+          "y": 0.61523338617927,
+          "source_index": 79,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3975\n气相压力（无量纲） = 0.6152333862",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 98,
+      "source_indices": [
+        98
+      ],
+      "x_display_bp": 76.2006295843569,
+      "y_display_bp": 49.16763159662702,
+      "x_normalized": 0.509126681250701,
+      "y_normalized": 0.4570005076619092,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.4925\n气相压力（无量纲） = 0.5260477085",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4925,
+          "y": 0.52604770853333,
+          "source_index": 98,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.4925\n气相压力（无量纲） = 0.5260477085",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 117,
+      "source_indices": [
+        117
+      ],
+      "x_display_bp": 85.51113406683245,
+      "y_display_bp": 44.38311166102865,
+      "x_normalized": 0.5713338608211133,
+      "y_normalized": 0.4125296236985462,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.5875\n气相压力（无量纲） = 0.4652675752",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5875,
+          "y": 0.46526757522088,
+          "source_index": 117,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.5875\n气相压力（无量纲） = 0.4652675752",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 136,
+      "source_indices": [
+        136
+      ],
+      "x_display_bp": 94.82163854930802,
+      "y_display_bp": 38.16685908572818,
+      "x_normalized": 0.6335410403915256,
+      "y_normalized": 0.3547511525699541,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.6825\n气相压力（无量纲） = 0.386299431",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6825,
+          "y": 0.38629943101492,
+          "source_index": 136,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.6825\n气相压力（无量纲） = 0.386299431",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 155,
+      "source_indices": [
+        155
+      ],
+      "x_display_bp": 104.1321430317836,
+      "y_display_bp": 30.526926188508522,
+      "x_normalized": 0.6957482199619378,
+      "y_normalized": 0.2837399385017983,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7775\n气相压力（无量纲） = 0.2892455685",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7775,
+          "y": 0.289245568508,
+          "source_index": 155,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7775\n气相压力（无量纲） = 0.2892455685",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 168,
+      "source_indices": [
+        168
+      ],
+      "x_display_bp": 110.50248820400371,
+      "y_display_bp": 20.446348611432512,
+      "x_normalized": 0.7383110270364305,
+      "y_normalized": 0.1900435589803362,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.8425\n气相压力（无量纲） = 0.1611869843",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8425,
+          "y": 0.1611869843139,
+          "source_index": 168,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.8425\n气相压力（无量纲） = 0.1611869843",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 125.69331130699017,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.8398069515986821,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.9975\n气相压力（无量纲） = 0.1499626793",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 0.14996267933001,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.9975\n气相压力（无量纲） = 0.1499626793",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-08-windsand-p_g.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-08-windsand-p_g.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.33,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

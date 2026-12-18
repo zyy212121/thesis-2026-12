@@ -1,0 +1,266 @@
+{
+  "2-11-measured-redrawn": [
+    {
+      "legend": "TC1",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC2",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC3",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC4",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC5",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "2-11-redrawn": [
+    {
+      "legend": "TC1 实测",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC1 重建",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC2 实测",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC2 重建",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC3 实测",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC3 重建",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC4 实测",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC4 重建",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "壁面温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "2-14-pressure-redrawn": [
+    {
+      "legend": "燃烧室压强",
+      "x_axis": "时间 / s",
+      "y_axis": "压强 / MPa"
+    }
+  ],
+  "2-14-radiation-redrawn": [
+    {
+      "legend": "辐射热流",
+      "x_axis": "时间 / s",
+      "y_axis": "辐射热流 / (MW/m²)"
+    }
+  ],
+  "2-14-total-redrawn": [
+    {
+      "legend": "壁面总热流",
+      "x_axis": "时间 / s",
+      "y_axis": "壁面总热流 / (MW/m²)"
+    }
+  ],
+  "2-2-heat-transfer-coefficient-redrawn": [
+    {
+      "legend": "安装量热仪",
+      "x_axis": "流向位置 / mm",
+      "y_axis": "换热系数 / [10⁴ W/(m²·K)]"
+    },
+    {
+      "legend": "原连续壁面",
+      "x_axis": "流向位置 / mm",
+      "y_axis": "换热系数 / [10⁴ W/(m²·K)]"
+    }
+  ],
+  "2-2-transient-heat-flux-redrawn": [
+    {
+      "legend": "量热仪表面",
+      "x_axis": "时间 / s",
+      "y_axis": "表面热流 / (MW/m²)"
+    },
+    {
+      "legend": "原连续壁面",
+      "x_axis": "时间 / s",
+      "y_axis": "表面热流 / (MW/m²)"
+    }
+  ],
+  "2-3a-tc12-inset-redrawn": [
+    {
+      "legend": "TC1",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC2",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC3",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC1",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC2",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "2-3b-redrawn": [
+    {
+      "legend": "上表面热流输入",
+      "x_axis": "时间 / s",
+      "y_axis": "热流 / (MW/m²)"
+    },
+    {
+      "legend": "上表面热流反演",
+      "x_axis": "时间 / s",
+      "y_axis": "热流 / (MW/m²)"
+    },
+    {
+      "legend": "下表面热流输入",
+      "x_axis": "时间 / s",
+      "y_axis": "热流 / (MW/m²)"
+    },
+    {
+      "legend": "下表面热流反演",
+      "x_axis": "时间 / s",
+      "y_axis": "热流 / (MW/m²)"
+    }
+  ],
+  "2-5-redrawn": [
+    {
+      "legend": "反演热流",
+      "x_axis": "时间 / s",
+      "y_axis": "热流 / (kW/m²)"
+    },
+    {
+      "legend": "标定热流",
+      "x_axis": "时间 / s",
+      "y_axis": "热流 / (kW/m²)"
+    }
+  ],
+  "2-6-tc1-redrawn": [
+    {
+      "legend": "反演重建温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "标定温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "2-6-tc2-redrawn": [
+    {
+      "legend": "反演重建温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "标定温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "2-6-tc3-redrawn": [
+    {
+      "legend": "反演重建温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "标定温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "2-6-tc4-redrawn": [
+    {
+      "legend": "反演重建温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "标定温度",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ],
+  "2-pa-redrawn": [
+    {
+      "legend": "H",
+      "x_axis": "位置 / mm",
+      "y_axis": "时间 / s"
+    }
+  ],
+  "2-pb-redrawn": [
+    {
+      "legend": "Hₜ(x)",
+      "x_axis": "位置 / mm",
+      "y_axis": "时间累积综合灵敏度 / s"
+    }
+  ],
+  "2-6-measured-only-word20261013": [
+    {
+      "legend": "TC1",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC2",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC3",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    },
+    {
+      "legend": "TC4",
+      "x_axis": "时间 / s",
+      "y_axis": "温度 / K"
+    }
+  ]
+}

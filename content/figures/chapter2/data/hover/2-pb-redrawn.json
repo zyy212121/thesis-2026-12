@@ -1,0 +1,738 @@
+{
+  "figure_id": "2-pb-redrawn",
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64,
+  "input_points": 501,
+  "interactive_original_points": 27,
+  "hotspots": 27,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "Hₜ(x)",
+      "input_points": 501,
+      "interactive_original_points": 27,
+      "hotspots": 27,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        229,
+        500
+      ],
+      "retained_required_source_indices": [
+        0,
+        229,
+        500
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "Hₜ(x)\n位置 / mm = 0\n时间累积综合灵敏度 / s = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 0
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 0\n时间累积综合灵敏度 / s = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 10,
+      "source_indices": [
+        10
+      ],
+      "x_display_bp": 43.823030098406,
+      "y_display_bp": 38.02694807533042,
+      "x_normalized": 0.20129936423963982,
+      "y_normalized": 0.24299736701798402,
+      "tooltip": "Hₜ(x)\n位置 / mm = 1\n时间累积综合灵敏度 / s = 1.536508928",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 1.5365089279718935,
+          "source_index": 10
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 1\n时间累积综合灵敏度 / s = 1.536508928",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 20,
+      "source_indices": [
+        20
+      ],
+      "x_display_bp": 46.65983835411914,
+      "y_display_bp": 47.42196801044853,
+      "x_normalized": 0.21433013132859988,
+      "y_normalized": 0.30303282142238896,
+      "tooltip": "Hₜ(x)\n位置 / mm = 2\n时间累积综合灵敏度 / s = 3.044611448",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0,
+          "y": 3.044611448206376,
+          "source_index": 20
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 2\n时间累积综合灵敏度 / s = 3.044611448",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 30,
+      "source_indices": [
+        30
+      ],
+      "x_display_bp": 49.49664660983227,
+      "y_display_bp": 56.4791236683255,
+      "x_normalized": 0.22736089841755994,
+      "y_normalized": 0.3609092771709882,
+      "tooltip": "Hₜ(x)\n位置 / mm = 3\n时间累积综合灵敏度 / s = 4.498479494",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.0,
+          "y": 4.498479494057264,
+          "source_index": 30
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 3\n时间累积综合灵敏度 / s = 4.498479494",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 41,
+      "source_indices": [
+        41
+      ],
+      "x_display_bp": 52.6171356911167,
+      "y_display_bp": 65.97627739214836,
+      "x_normalized": 0.24169474221541595,
+      "y_normalized": 0.4215973803677616,
+      "tooltip": "Hₜ(x)\n位置 / mm = 4.1\n时间累积综合灵敏度 / s = 6.022976681",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.1000000000000005,
+          "y": 6.022976681382445,
+          "source_index": 41
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 4.1\n时间累积综合灵敏度 / s = 6.022976681",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 53,
+      "source_indices": [
+        53
+      ],
+      "x_display_bp": 56.02130559797246,
+      "y_display_bp": 75.72773875329949,
+      "x_normalized": 0.257331662722168,
+      "y_normalized": 0.483910543933853,
+      "tooltip": "Hₜ(x)\n位置 / mm = 5.3\n时间累积综合灵敏度 / s = 7.588295707",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.300000000000001,
+          "y": 7.588295707449664,
+          "source_index": 53
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 5.3\n时间累积综合灵敏度 / s = 7.588295707",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 59.42547550482821,
+      "y_display_bp": 84.8099032113018,
+      "x_normalized": 0.2729685832289201,
+      "y_normalized": 0.5419468093145768,
+      "tooltip": "Hₜ(x)\n位置 / mm = 6.5\n时间累积综合灵敏度 / s = 9.046178203",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.5,
+          "y": 9.046178202951273,
+          "source_index": 65
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 6.5\n时间累积综合灵敏度 / s = 9.046178203",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 78,
+      "source_indices": [
+        78
+      ],
+      "x_display_bp": 63.11332623725528,
+      "y_display_bp": 93.87213572343107,
+      "x_normalized": 0.28990858044456813,
+      "y_normalized": 0.5998557068519201,
+      "tooltip": "Hₜ(x)\n位置 / mm = 7.8\n时间累积综合灵敏度 / s = 10.50086119",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.800000000000001,
+          "y": 10.50086119296892,
+          "source_index": 78
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 7.8\n时间累积综合灵敏度 / s = 10.50086119",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 67.36853862082498,
+      "y_display_bp": 103.31281150967936,
+      "x_normalized": 0.3094547310780082,
+      "y_normalized": 0.6601829083508229,
+      "tooltip": "Hₜ(x)\n位置 / mm = 9.3\n时间累积综合灵敏度 / s = 12.01629246",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.3,
+          "y": 12.016292458073387,
+          "source_index": 93
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 9.3\n时间累积综合灵敏度 / s = 12.01629246",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 110,
+      "source_indices": [
+        110
+      ],
+      "x_display_bp": 72.1911126555373,
+      "y_display_bp": 112.69827467506937,
+      "x_normalized": 0.3316070351292403,
+      "y_normalized": 0.7201572936976604,
+      "tooltip": "Hₜ(x)\n位置 / mm = 11\n时间累积综合灵敏度 / s = 13.52286091",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 11.0,
+          "y": 13.522860911471208,
+          "source_index": 110
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 11\n时间累积综合灵敏度 / s = 13.52286091",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 130,
+      "source_indices": [
+        130
+      ],
+      "x_display_bp": 77.86472916696356,
+      "y_display_bp": 121.97770934021672,
+      "x_normalized": 0.3576685693071604,
+      "y_normalized": 0.7794541425160131,
+      "tooltip": "Hₜ(x)\n位置 / mm = 13\n时间累积综合灵敏度 / s = 15.01240951",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 13.0,
+          "y": 15.012409512911615,
+          "source_index": 130
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 13\n时间累积综合灵敏度 / s = 15.01240951",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 156,
+      "source_indices": [
+        156
+      ],
+      "x_display_bp": 85.2404306318177,
+      "y_display_bp": 131.2752939454389,
+      "x_normalized": 0.39154856373845653,
+      "y_normalized": 0.8388669719184763,
+      "tooltip": "Hₜ(x)\n位置 / mm = 15.6\n时间累积综合灵敏度 / s = 16.50487157",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 15.6,
+          "y": 16.504871569624925,
+          "source_index": 156
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 15.6\n时间累积综合灵敏度 / s = 16.50487157",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 188,
+      "source_indices": [
+        188
+      ],
+      "x_display_bp": 94.31821705009969,
+      "y_display_bp": 138.62998690548304,
+      "x_normalized": 0.43324701842312857,
+      "y_normalized": 0.8858644596205154,
+      "tooltip": "Hₜ(x)\n位置 / mm = 18.8\n时间累积综合灵敏度 / s = 17.68545778",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 18.8,
+          "y": 17.685457780744436,
+          "source_index": 188
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 18.8\n时间累积综合灵敏度 / s = 17.68545778",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 229,
+      "source_indices": [
+        229
+      ],
+      "x_display_bp": 105.94913089852352,
+      "y_display_bp": 141.92729508978442,
+      "x_normalized": 0.48667316348786477,
+      "y_normalized": 0.9069347071051376,
+      "tooltip": "Hₜ(x)\n位置 / mm = 22.9\n时间累积综合灵敏度 / s = 18.21474658",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 22.9,
+          "y": 18.21474657598659,
+          "source_index": 229
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 22.9\n时间累积综合灵敏度 / s = 18.21474658",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 261,
+      "source_indices": [
+        261
+      ],
+      "x_display_bp": 115.02691731680555,
+      "y_display_bp": 140.1128014472176,
+      "x_normalized": 0.5283716181725371,
+      "y_normalized": 0.8953398460939105,
+      "tooltip": "Hₜ(x)\n位置 / mm = 26.1\n时间累积综合灵敏度 / s = 17.92348137",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 26.1,
+          "y": 17.923481368014464,
+          "source_index": 261
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 26.1\n时间累积综合灵敏度 / s = 17.92348137",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 293,
+      "source_indices": [
+        293
+      ],
+      "x_display_bp": 124.10470373508754,
+      "y_display_bp": 134.7767426781445,
+      "x_normalized": 0.5700700728572091,
+      "y_normalized": 0.8612417052552251,
+      "tooltip": "Hₜ(x)\n位置 / mm = 29.3\n时间累积综合灵敏度 / s = 17.06692931",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 29.3,
+          "y": 17.06692930816433,
+          "source_index": 293
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 29.3\n时间累积综合灵敏度 / s = 17.06692931",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 325,
+      "source_indices": [
+        325
+      ],
+      "x_display_bp": 133.18249015336954,
+      "y_display_bp": 126.18323588783362,
+      "x_normalized": 0.6117685275418812,
+      "y_normalized": 0.8063280287918908,
+      "tooltip": "Hₜ(x)\n位置 / mm = 32.5\n时间累积综合灵敏度 / s = 15.68748687",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 32.5,
+          "y": 15.687486865506324,
+          "source_index": 325
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 32.5\n时间累积综合灵敏度 / s = 15.68748687",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 351,
+      "source_indices": [
+        351
+      ],
+      "x_display_bp": 140.55819161822367,
+      "y_display_bp": 116.95730008530187,
+      "x_normalized": 0.6456485219731772,
+      "y_normalized": 0.7473730449774899,
+      "tooltip": "Hₜ(x)\n位置 / mm = 35.1\n时间累积综合灵敏度 / s = 14.20652598",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 35.1,
+          "y": 14.206525980760233,
+          "source_index": 351
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 35.1\n时间累积综合灵敏度 / s = 14.20652598",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 373,
+      "source_indices": [
+        373
+      ],
+      "x_display_bp": 146.79916978079254,
+      "y_display_bp": 107.65718392378231,
+      "x_normalized": 0.6743162095688893,
+      "y_normalized": 0.6879440385861845,
+      "tooltip": "Hₜ(x)\n位置 / mm = 37.3\n时间累积综合灵敏度 / s = 12.71365755",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 37.3,
+          "y": 12.713657554879159,
+          "source_index": 373
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 37.3\n时间累积综合灵敏度 / s = 12.71365755",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 392,
+      "source_indices": [
+        392
+      ],
+      "x_display_bp": 152.18910546664753,
+      "y_display_bp": 98.5596662701123,
+      "x_normalized": 0.6990746670379135,
+      "y_normalized": 0.6298096641982596,
+      "tooltip": "Hₜ(x)\n位置 / mm = 39.2\n时间累积综合灵敏度 / s = 11.25331054",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 39.2,
+          "y": 11.253310541660719,
+          "source_index": 392
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 39.2\n时间累积综合灵敏度 / s = 11.25331054",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 410,
+      "source_indices": [
+        410
+      ],
+      "x_display_bp": 157.29536032693116,
+      "y_display_bp": 89.04853224962628,
+      "x_normalized": 0.7225300477980416,
+      "y_normalized": 0.5690322250055352,
+      "tooltip": "Hₜ(x)\n位置 / mm = 41\n时间累积综合灵敏度 / s = 9.726569216",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 41.0,
+          "y": 9.726569216401085,
+          "source_index": 410
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 41\n时间累积综合灵敏度 / s = 9.726569216",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 426,
+      "source_indices": [
+        426
+      ],
+      "x_display_bp": 161.83425353607214,
+      "y_display_bp": 79.87258222419214,
+      "x_normalized": 0.7433792751403776,
+      "y_normalized": 0.5103966571011098,
+      "tooltip": "Hₜ(x)\n位置 / mm = 42.6\n时间累积综合灵敏度 / s = 8.253632123",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 42.6,
+          "y": 8.253632122656757,
+          "source_index": 426
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 42.6\n时间累积综合灵敏度 / s = 8.253632123",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 441,
+      "source_indices": [
+        441
+      ],
+      "x_display_bp": 166.08946591964184,
+      "y_display_bp": 70.6540559381424,
+      "x_normalized": 0.7629254257738176,
+      "y_normalized": 0.4514890211041682,
+      "tooltip": "Hₜ(x)\n位置 / mm = 44.1\n时间累积综合灵敏度 / s = 6.773860624",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 44.1,
+          "y": 6.773860624474762,
+          "source_index": 441
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 44.1\n时间累积综合灵敏度 / s = 6.773860624",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 455,
+      "source_indices": [
+        455
+      ],
+      "x_display_bp": 170.06099747764026,
+      "y_display_bp": 61.50856960912596,
+      "x_normalized": 0.7811684996983619,
+      "y_normalized": 0.39304812036063275,
+      "tooltip": "Hₜ(x)\n位置 / mm = 45.5\n时间累积综合灵敏度 / s = 5.305813608",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 45.5,
+          "y": 5.305813608416322,
+          "source_index": 455
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 45.5\n时间累积综合灵敏度 / s = 5.305813608",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 469,
+      "source_indices": [
+        469
+      ],
+      "x_display_bp": 174.03252903563862,
+      "y_display_bp": 51.83278140685582,
+      "x_normalized": 0.7994115736229059,
+      "y_normalized": 0.33121851856567225,
+      "tooltip": "Hₜ(x)\n位置 / mm = 46.9\n时间累积综合灵敏度 / s = 3.75264175",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 46.900000000000006,
+          "y": 3.7526417499347615,
+          "source_index": 469
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 46.9\n时间累积综合灵敏度 / s = 3.75264175",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 482,
+      "source_indices": [
+        482
+      ],
+      "x_display_bp": 177.72037976806567,
+      "y_display_bp": 42.36317709103823,
+      "x_normalized": 0.8163515708385539,
+      "y_normalized": 0.2707064598307085,
+      "tooltip": "Hₜ(x)\n位置 / mm = 48.2\n时间累积综合灵敏度 / s = 2.232566834",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 48.2,
+          "y": 2.2325668344015126,
+          "source_index": 482
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 48.2\n时间累积综合灵敏度 / s = 2.232566834",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Hₜ(x)",
+      "anchor_source_index": 500,
+      "source_indices": [
+        500
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "Hₜ(x)\n位置 / mm = 50\n时间累积综合灵敏度 / s = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 50.0,
+          "y": 0.0,
+          "source_index": 500
+        }
+      ],
+      "x_label": "位置 / mm",
+      "y_label": "时间累积综合灵敏度 / s",
+      "source_file": "2-pb.csv",
+      "display_tooltip": "Hₜ(x)\n位置 / mm = 50\n时间累积综合灵敏度 / s = 0",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "source_archive_sha256": "0a820a549c0d46bd96dca165a427657d5f49bb88e57a68a10d669d809a97d7cb",
+  "source_archive": "data.zip",
+  "source_files_all_byte_identical": true,
+  "source_csv_count": 22,
+  "figure_groups": [
+    {
+      "figure_number": "3-1",
+      "label": "fig:ch3-particle-collision-process",
+      "original_assets": [
+        "ch3-particle-collision-process.pdf"
+      ],
+      "source_csv": [],
+      "status": "示意图，原样保留",
+      "panels": 0,
+      "statistical_intervals": "不适用",
+      "caption": "单元内颗粒统计碰撞、速度重采样与守恒修正过程示意图"
+    },
+    {
+      "figure_number": "3-2",
+      "label": "fig:ch3-gpu-timestep-process",
+      "original_assets": [
+        "ch3gputimestepproces.pdf"
+      ],
+      "source_csv": [],
+      "status": "示意图，原样保留",
+      "panels": 0,
+      "statistical_intervals": "不适用",
+      "caption": "GPU常驻两相流求解器的单时间步计算流程"
+    },
+    {
+      "figure_number": "3-3",
+      "label": "fig:ch3-physical-cases",
+      "original_assets": [
+        "ch3-physical-cases-schematic-row1.pdf",
+        "ch3-physical-cases-schematic-row2.pdf",
+        "ch3-physical-cases-schematic-row3.pdf"
+      ],
+      "source_csv": [],
+      "status": "示意图，原样保留",
+      "panels": 0,
+      "statistical_intervals": "不适用",
+      "caption": "物理一致性验证算例的计算域与初始条件示意图"
+    },
+    {
+      "figure_number": "3-4",
+      "label": "fig:ch3-sod-validation",
+      "original_assets": [
+        "ch3-physical-sod.pdf"
+      ],
+      "source_csv": [
+        "ch3-physical-sod.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 3,
+      "statistical_intervals": "不适用",
+      "caption": "Sod 激波管中密度、轴向速度和压力的数值结果与精确解对比"
+    },
+    {
+      "figure_number": "3-5",
+      "label": "fig:ch3-couette-validation",
+      "original_assets": [
+        "ch3-physical-couette.pdf"
+      ],
+      "source_csv": [
+        "ch3-physical-couette.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 1,
+      "statistical_intervals": "不适用",
+      "caption": "非定常平面 Couette 流轴向速度分布与解析解对比"
+    },
+    {
+      "figure_number": "3-6",
+      "label": "fig:ch3-dustybox-validation",
+      "original_assets": [
+        "ch3-physical-dustybox.pdf"
+      ],
+      "source_csv": [
+        "ch3-physical-dustybox.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 2,
+      "statistical_intervals": "不适用",
+      "caption": "DustyBox 中气相和颗粒轴向速度随时间的松弛过程与解析解对比"
+    },
+    {
+      "figure_number": "3-7",
+      "label": "fig:ch3-dustywave-validation",
+      "original_assets": [
+        "ch3-physical-dustywave-row1.pdf",
+        "ch3-physical-dustywave-row2.pdf",
+        "ch3-physical-dustywave-row3.pdf"
+      ],
+      "source_csv": [
+        "ch3-physical-dustywave.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 5,
+      "statistical_intervals": "不适用",
+      "caption": "DustyWave 在 $t=0.2$ 时的气相和颗粒扰动与线性解析解对比"
+    },
+    {
+      "figure_number": "3-8",
+      "label": "fig:ch3-windsand-validation",
+      "original_assets": [
+        "ch3-physical-windsand.pdf"
+      ],
+      "source_csv": [
+        "ch3-physical-windsand.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 6,
+      "statistical_intervals": "不适用",
+      "caption": "风沙激波管在 $t=0.2$ 时的气相和颗粒宏观状态与文献 UGKWP 结果对比"
+    },
+    {
+      "figure_number": "3-9",
+      "label": "fig:ch3-heavy-cell-splitting",
+      "original_assets": [
+        "ch3-heavy-cell-splitting.pdf"
+      ],
+      "source_csv": [],
+      "status": "示意图，原样保留",
+      "panels": 0,
+      "statistical_intervals": "不适用",
+      "caption": "高负载单元分块前后的线程块任务分配与长尾等待示意图"
+    },
+    {
+      "figure_number": "3-10",
+      "label": "fig:ch3-heavy-nozzle-domain",
+      "original_assets": [
+        "ch3-nozzle-domain.pdf"
+      ],
+      "source_csv": [],
+      "status": "示意图，原样保留",
+      "panels": 0,
+      "statistical_intervals": "不适用",
+      "caption": "高负载单元测试采用的轴对称收缩--扩张拉瓦尔喷管计算域"
+    },
+    {
+      "figure_number": "3-11",
+      "label": "fig:ch3-heavy-threshold-validation",
+      "original_assets": [
+        "gpu295_nozzle_s1_time_vs_block.pdf",
+        "gpu295_nozzle_heavy_threshold_vs_block.pdf"
+      ],
+      "source_csv": [
+        "gpu295_nozzle_s1_time_vs_block.csv",
+        "gpu295_nozzle_heavy_threshold_vs_block.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 2,
+      "statistical_intervals": "不适用",
+      "caption": "线程块规模扫描及高负载单元判据验证"
+    },
+    {
+      "figure_number": "3-12",
+      "label": "fig:ch3-heavy-s2-speedup",
+      "original_assets": [
+        "heavy_laval_s2_speedup.pdf"
+      ],
+      "source_csv": [
+        "heavy_laval_s2_speedup.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 1,
+      "statistical_intervals": "原CSV标准差完整保留",
+      "caption": "局部保守细化下加入分块并行方法相对于未加入该方法时的整步加速比，误差棒表示五次独立重复测试的标准差"
+    },
+    {
+      "figure_number": "3-13",
+      "label": "fig:ch3-heavy-s2-stages",
+      "original_assets": [
+        "heavy_laval_s2_stage_cost.pdf"
+      ],
+      "source_csv": [
+        "heavy_laval_s2_stage_cost.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 2,
+      "statistical_intervals": "原CSV标准差完整保留",
+      "caption": "局部保守细化下加入和未加入分块并行方法时的高负载敏感阶段时间：（a）碰撞池汇总；（b）宏观矩汇总，误差棒表示五次独立重复测试的标准差"
+    },
+    {
+      "figure_number": "3-14",
+      "label": "fig:ch3-tgv-consistency",
+      "original_assets": [
+        "taylor_green_consistency-top.pdf",
+        "taylor_green_consistency-bottom.pdf"
+      ],
+      "source_csv": [
+        "taylor_green_consistency.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 4,
+      "statistical_intervals": "不适用",
+      "caption": "Taylor--Green涡中四个算法层级的匹配时刻数值一致性：（a）归一化气相脉动能；（b）归一化颗粒脉动能；（c）归一化混合物脉动能；（d）L1、T1和S1相对L0的最大场量相对$L_2$差异及四个层级中的最大总动量漂移"
+    },
+    {
+      "figure_number": "3-15",
+      "label": "fig:ch3-tgv-gpu-performance",
+      "original_assets": [
+        "taylor_green_performance.pdf"
+      ],
+      "source_csv": [
+        "taylor_green_l1_vs_l0_speedup.csv",
+        "taylor_green_incremental_speedups.csv",
+        "taylor_green_s1_t1_cost.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 3,
+      "statistical_intervals": "原CSV 95%CI上下界完整保留",
+      "caption": "Taylor--Green涡中GPU算法层级的效率：（a）L1相对L0的整步加速比；（b）T1相对L1和S1相对T1的增量整步加速比；（c）T1与S1的输运前目录构造时间"
+    },
+    {
+      "figure_number": "3-16",
+      "label": "fig:ch3-nozzle-sparse-dense-volume",
+      "original_assets": [
+        "nozzle_sparse_dense_volume_fraction.pdf"
+      ],
+      "source_csv": [],
+      "status": "原始场缺失，保留云图，无数值hover",
+      "panels": 0,
+      "statistical_intervals": "不适用",
+      "caption": "两相流拉瓦尔喷管稀疏组与密集组的固相体积分数分布，上半部为约$8\\times10^3$个颗粒包的稀疏组，下半部为约$4\\times10^6$个颗粒包的密集组"
+    },
+    {
+      "figure_number": "3-17",
+      "label": "fig:ch3-nozzle-sparse-dense-diameter",
+      "original_assets": [
+        "nozzle_sparse_dense_diameter.pdf"
+      ],
+      "source_csv": [],
+      "status": "原始场缺失，保留云图，无数值hover",
+      "panels": 0,
+      "statistical_intervals": "不适用",
+      "caption": "两相流拉瓦尔喷管较少与较多计算颗粒条件下的单元平均颗粒直径分布，上半部约含$8\\times10^3$个计算颗粒，下半部约含$4\\times10^6$个计算颗粒"
+    },
+    {
+      "figure_number": "3-18",
+      "label": "fig:ch3-nozzle-gpu-performance",
+      "original_assets": [
+        "nozzle_static_performance.pdf"
+      ],
+      "source_csv": [
+        "nozzle_state_speedups.csv",
+        "taylor_green_l1_vs_l0_speedup.csv",
+        "nozzle_l1_vs_l0_speedup.csv"
+      ],
+      "status": "数据齐全，重绘",
+      "panels": 3,
+      "statistical_intervals": "原CSV 95%CI上下界完整保留",
+      "caption": "两相流拉瓦尔喷管中GPU算法层级的效率：（a）L1和S1相对L0的整步加速比；（b）T1相对L1和S1相对T1的增量整步加速比；（c）Taylor--Green涡与两相流拉瓦尔喷管中L1/L0随平均单元颗粒数的变化"
+    }
+  ],
+  "source_files": [
+    {
+      "file": "ch3-physical-couette.csv",
+      "source_archive_member": "chapter3/ch3-physical-couette.csv",
+      "sha256": "c9a13d308a133e1389e53083ec30eca627500224277ab9f3505f73dedcf55349",
+      "size": 3373
+    },
+    {
+      "file": "ch3-physical-dustybox.csv",
+      "source_archive_member": "chapter3/ch3-physical-dustybox.csv",
+      "sha256": "2cd91d88f56b5ae4b5e3696a79794b84b1bc87ba8ad75e7910dfce1f4c9a484c",
+      "size": 2615
+    },
+    {
+      "file": "ch3-physical-dustywave-row1.csv",
+      "source_archive_member": "chapter3/ch3-physical-dustywave-row1.csv",
+      "sha256": "f0251e53d9bdb316c0138a06a839eb1a212354c6093e0344664782312d6f843a",
+      "size": 43719
+    },
+    {
+      "file": "ch3-physical-dustywave-row2.csv",
+      "source_archive_member": "chapter3/ch3-physical-dustywave-row2.csv",
+      "sha256": "f0251e53d9bdb316c0138a06a839eb1a212354c6093e0344664782312d6f843a",
+      "size": 43719
+    },
+    {
+      "file": "ch3-physical-dustywave-row3.csv",
+      "source_archive_member": "chapter3/ch3-physical-dustywave-row3.csv",
+      "sha256": "f0251e53d9bdb316c0138a06a839eb1a212354c6093e0344664782312d6f843a",
+      "size": 43719
+    },
+    {
+      "file": "ch3-physical-dustywave.csv",
+      "source_archive_member": "chapter3/ch3-physical-dustywave.csv",
+      "sha256": "b3f73e873930ebaa419ff6e5a8f85412c5d6fc37b5e7f3ade0c067f7cdb04528",
+      "size": 38304
+    },
+    {
+      "file": "ch3-physical-sod.csv",
+      "source_archive_member": "chapter3/ch3-physical-sod.csv",
+      "sha256": "f97b76bcb67ba35cd1c5269e4f5b4174f73ac5ba668b8e96c410112a8cb165fa",
+      "size": 20081
+    },
+    {
+      "file": "ch3-physical-windsand.csv",
+      "source_archive_member": "chapter3/ch3-physical-windsand.csv",
+      "sha256": "8891b5f370f992255001c956b0496996cc4d9f883e3cf8c61a867fe03a0711b8",
+      "size": 44997
+    },
+    {
+      "file": "gpu295_nozzle_heavy_threshold_vs_block.csv",
+      "source_archive_member": "chapter3/gpu295_nozzle_heavy_threshold_vs_block.csv",
+      "sha256": "04faac114941c01cbf883660ada35961f53f9305f621c574ae237e28d3865aeb",
+      "size": 172
+    },
+    {
+      "file": "gpu295_nozzle_s1_time_vs_block.csv",
+      "source_archive_member": "chapter3/gpu295_nozzle_s1_time_vs_block.csv",
+      "sha256": "3da43338e0834f7db52cd8843debc2db682dc4c083681f2da063d34e1e89fcac",
+      "size": 87
+    },
+    {
+      "file": "heavy_laval_s2_speedup.csv",
+      "source_archive_member": "chapter3/heavy_laval_s2_speedup.csv",
+      "sha256": "61710c078de044608e9abf362aa724a4e8cd39959a15f6f455d75bc4bf80ea99",
+      "size": 5446
+    },
+    {
+      "file": "heavy_laval_s2_stage_cost.csv",
+      "source_archive_member": "chapter3/heavy_laval_s2_stage_cost.csv",
+      "sha256": "61710c078de044608e9abf362aa724a4e8cd39959a15f6f455d75bc4bf80ea99",
+      "size": 5446
+    },
+    {
+      "file": "nozzle_l1_vs_l0_speedup.csv",
+      "source_archive_member": "chapter3/nozzle_l1_vs_l0_speedup.csv",
+      "sha256": "c601aafd4c3b5b6eb7d44f64426bde5f9d3889f71113fbfdccad7e86abd5b1ba",
+      "size": 695
+    },
+    {
+      "file": "nozzle_state_speedups.csv",
+      "source_archive_member": "chapter3/nozzle_state_speedups.csv",
+      "sha256": "f1ebd77456882731542b8b6963b70c9b20dc745aa926ab852efe70874e2dd0e9",
+      "size": 2084
+    },
+    {
+      "file": "nozzle_static_performance.csv",
+      "source_archive_member": "chapter3/nozzle_static_performance.csv",
+      "sha256": "2753cb66de102c66a3c2af45ea7df8c94a474e6d4eb34e236bdb64175f7088ea",
+      "size": 5123
+    },
+    {
+      "file": "taylor_green_consistency-bottom.csv",
+      "source_archive_member": "chapter3/taylor_green_consistency-bottom.csv",
+      "sha256": "46d33314a1e30f0bd7ccdb42d0168ff052dffa0447ad4adbc978fb6c21beed89",
+      "size": 40189
+    },
+    {
+      "file": "taylor_green_consistency-top.csv",
+      "source_archive_member": "chapter3/taylor_green_consistency-top.csv",
+      "sha256": "46d33314a1e30f0bd7ccdb42d0168ff052dffa0447ad4adbc978fb6c21beed89",
+      "size": 40189
+    },
+    {
+      "file": "taylor_green_consistency.csv",
+      "source_archive_member": "chapter3/taylor_green_consistency.csv",
+      "sha256": "06f09dad3af7fc6205ab83f218daa726a03459d58deeeac22ca1f3cc474bb2fa",
+      "size": 37653
+    },
+    {
+      "file": "taylor_green_incremental_speedups.csv",
+      "source_archive_member": "chapter3/taylor_green_incremental_speedups.csv",
+      "sha256": "55485ffeb933bbc9c16b50321fe2e1ab0ba7963247275fc70a19d9b34275b608",
+      "size": 2311
+    },
+    {
+      "file": "taylor_green_l1_vs_l0_speedup.csv",
+      "source_archive_member": "chapter3/taylor_green_l1_vs_l0_speedup.csv",
+      "sha256": "fab571cce33e23093a9a053122dd46894dfe7137080267673ed69f732cd677ca",
+      "size": 1147
+    },
+    {
+      "file": "taylor_green_performance.csv",
+      "source_archive_member": "chapter3/taylor_green_performance.csv",
+      "sha256": "76fc04f7b76d733066b62b4e2609170f8087755da76798758503b39503f87f1c",
+      "size": 25360
+    },
+    {
+      "file": "taylor_green_s1_t1_cost.csv",
+      "source_archive_member": "chapter3/taylor_green_s1_t1_cost.csv",
+      "sha256": "5afdc98fb11f014ca884cc167f718dd3f541098a26592c8fc897efa5a4771428",
+      "size": 17481
+    }
+  ],
+  "redraw_policy": "只使用提供的CSV；无新数字化/拟合/插值/平滑；显示单位转换和扰动基态差均明确记录",
+  "missing_data": [
+    {
+      "figure": "3-16",
+      "asset": "nozzle_sparse_dense_volume_fraction.pdf",
+      "missing": "稀疏组和密集组空间节点坐标、固相体积分数字段"
+    },
+    {
+      "figure": "3-17",
+      "asset": "nozzle_sparse_dense_diameter.pdf",
+      "missing": "较少/较多计算颗粒组空间节点坐标、单元平均颗粒直径字段"
+    }
+  ],
+  "source_floating_point_note": "taylor_green_s1_t1_cost.csv 中 ppc=64 的 T1_bin_pre_ms_ci95_high 比中位数小约1e-16；原值逐位保留，未修正。"
+}

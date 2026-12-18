@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1085.864pt" height="389.201pt" viewBox="0 0 1629 584">
+<metadata>{&quot;particles&quot;: [{&quot;id&quot;: &quot;p1&quot;, &quot;position&quot;: [25, 48], &quot;initial_velocity&quot;: [16, -29], &quot;selected&quot;: false}, {&quot;id&quot;: &quot;p2&quot;, &quot;position&quot;: [100, 30], &quot;initial_velocity&quot;: [26, 0], &quot;selected&quot;: false}, {&quot;id&quot;: &quot;p3&quot;, &quot;position&quot;: [64, 83], &quot;initial_velocity&quot;: [21, -23], &quot;selected&quot;: true}, {&quot;id&quot;: &quot;p4&quot;, &quot;position&quot;: [151, 63], &quot;initial_velocity&quot;: [-2, -29], &quot;selected&quot;: false}, {&quot;id&quot;: &quot;p5&quot;, &quot;position&quot;: [27, 111], &quot;initial_velocity&quot;: [10, 31], &quot;selected&quot;: false}, {&quot;id&quot;: &quot;p6&quot;, &quot;position&quot;: [108, 112], &quot;initial_velocity&quot;: [10, -32], &quot;selected&quot;: true}, {&quot;id&quot;: &quot;p7&quot;, &quot;position&quot;: [69, 162], &quot;initial_velocity&quot;: [-10, -28], &quot;selected&quot;: false}, {&quot;id&quot;: &quot;p8&quot;, &quot;position&quot;: [153, 155], &quot;initial_velocity&quot;: [-22, -30], &quot;selected&quot;: false}], &quot;steps&quot;: {&quot;1&quot;: {&quot;p1&quot;: [16, -29], &quot;p2&quot;: [26, 0], &quot;p3&quot;: [21, -23], &quot;p4&quot;: [-2, -29], &quot;p5&quot;: [10, 31], &quot;p6&quot;: [10, -32], &quot;p7&quot;: [-10, -28], &quot;p8&quot;: [-22, -30]}, &quot;2&quot;: {&quot;p1&quot;: [16, -29], &quot;p2&quot;: [26, 0], &quot;p3&quot;: [21, -23], &quot;p4&quot;: [-2, -29], &quot;p5&quot;: [10, 31], &quot;p6&quot;: [10, -32], &quot;p7&quot;: [-10, -28], &quot;p8&quot;: [-22, -30]}, &quot;3&quot;: {&quot;p1&quot;: [16, -29], &quot;p2&quot;: [26, 0], &quot;p3&quot;: [21, -23], &quot;p4&quot;: [-2, -29], &quot;p5&quot;: [10, 31], &quot;p6&quot;: [10, -32], &quot;p7&quot;: [-10, -28], &quot;p8&quot;: [-22, -30]}, &quot;4&quot;: {&quot;p3&quot;: [11.0, -22.0], &quot;p6&quot;: [20.0, -33.0]}, &quot;5&quot;: {&quot;p1&quot;: [16, -29], &quot;p2&quot;: [26, 0], &quot;p3&quot;: [11.0, -22.0], &quot;p4&quot;: [-2, -29], &quot;p5&quot;: [10, 31], &quot;p6&quot;: [20.0, -33.0], &quot;p7&quot;: [-10, -28], &quot;p8&quot;: [-22, -30]}}, &quot;checks&quot;: {&quot;unselected_unchanged&quot;: true, &quot;selection_does_not_change_velocity&quot;: true, &quot;resampled_velocity_reused_exactly&quot;: true, &quot;momentum_conserved&quot;: true, &quot;energy_conserved&quot;: true}, &quot;velocity_scale&quot;: 1.5, &quot;note&quot;: &quot;Equal-mass illustrative sample; final selected velocities include conservation correction in step 4.&quot;}</metadata>
+<defs>
+<radialGradient id="gray"><stop offset="0" stop-color="#dedede"/><stop offset="1" stop-color="#b8bab8"/></radialGradient>
+<radialGradient id="red"><stop offset="0" stop-color="#f5c1b6"/><stop offset="1" stop-color="#e89889"/></radialGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9d8f1"/><stop offset="1" stop-color="#e4effa"/></linearGradient>
+</defs>
+<rect width="1629" height="584" fill="white"/>
+<circle cx="154" cy="63" r="23" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="154" y="74" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-family="Noto Sans, sans-serif">1</text>
+<text x="154" y="131" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" >单元颗粒</text>
+<circle cx="466" cy="63" r="23" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="466" y="74" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-family="Noto Sans, sans-serif">2</text>
+<text x="466" y="131" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" >统计量</text>
+<circle cx="829" cy="63" r="23" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="829" y="74" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-family="Noto Sans, sans-serif">3</text>
+<text x="829" y="131" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" >碰撞池</text>
+<circle cx="1148" cy="63" r="23" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="1148" y="74" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-family="Noto Sans, sans-serif">4</text>
+<text x="1148" y="131" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" >重采样与修正</text>
+<circle cx="1464" cy="63" r="23" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="1464" y="74" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-family="Noto Sans, sans-serif">5</text>
+<text x="1464" y="131" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" >碰撞后状态</text>
+<g id="panel1"><rect x="29" y="158" width="250" height="287" fill="none" stroke="#191919" stroke-width="2.4"/>
+<g id="step1-p1" data-particle-id="p1" data-vx="16" data-vy="-29">
+<path d="M 64.00000,230.00000 L 82.68615,196.13135" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 88.00000,186.50000 L 86.71381,198.35351 L 78.65849,193.90920 Z" fill="#111"/>
+<circle cx="64.0" cy="230.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step1-p2" data-particle-id="p2" data-vx="26" data-vy="0">
+<path d="M 169.00000,203.00000 L 197.00000,203.00000" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 208.00000,203.00000 L 197.00000,207.60000 L 197.00000,198.40000 Z" fill="#111"/>
+<circle cx="169.0" cy="203.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step1-p3" data-particle-id="p3" data-vx="21" data-vy="-23">
+<path d="M 118.60000,282.50000 L 142.68304,256.12334" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 150.10000,248.00000 L 146.08007,259.22498 L 139.28600,253.02170 Z" fill="#111"/>
+<circle cx="118.6" cy="282.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step1-p4" data-particle-id="p4" data-vx="-2" data-vy="-29">
+<path d="M 240.40000,252.50000 L 238.15682,219.97393" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 237.40000,209.00000 L 242.74592,219.65744 L 233.56772,220.29042 Z" fill="#111"/>
+<circle cx="240.39999999999998" cy="252.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step1-p5" data-particle-id="p5" data-vx="10" data-vy="31">
+<path d="M 66.80000,324.50000 L 78.42297,360.53121" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 81.80000,371.00000 L 74.04511,361.94342 L 82.80083,359.11899 Z" fill="#111"/>
+<circle cx="66.8" cy="324.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step1-p6" data-particle-id="p6" data-vx="10" data-vy="-32">
+<path d="M 180.20000,326.00000 L 191.91898,288.49928" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 195.20000,278.00000 L 196.30958,289.87134 L 187.52837,287.12721 Z" fill="#111"/>
+<circle cx="180.2" cy="326.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step1-p7" data-particle-id="p7" data-vx="-10" data-vy="-28">
+<path d="M 125.60000,401.00000 L 114.29970,369.35916" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 110.60000,359.00000 L 118.63171,367.81201 L 109.96769,370.90631 Z" fill="#111"/>
+<circle cx="125.6" cy="401.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step1-p8" data-particle-id="p8" data-vx="-22" data-vy="-30">
+<path d="M 243.20000,390.50000 L 216.70500,354.37045" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 210.20000,345.50000 L 220.41446,351.65018 L 212.99554,357.09073 Z" fill="#111"/>
+<circle cx="243.2" cy="390.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+</g>
+<g id="panel2"><rect x="341" y="158" width="250" height="287" fill="none" stroke="#191919" stroke-width="2.4"/>
+<g id="step2-p1" data-particle-id="p1" data-vx="16" data-vy="-29">
+<path d="M 376.00000,230.00000 L 394.68615,196.13135" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 400.00000,186.50000 L 398.71381,198.35351 L 390.65849,193.90920 Z" fill="#111"/>
+<circle cx="376.0" cy="230.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step2-p2" data-particle-id="p2" data-vx="26" data-vy="0">
+<path d="M 481.00000,203.00000 L 509.00000,203.00000" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 520.00000,203.00000 L 509.00000,207.60000 L 509.00000,198.40000 Z" fill="#111"/>
+<circle cx="481.0" cy="203.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step2-p3" data-particle-id="p3" data-vx="21" data-vy="-23">
+<path d="M 430.60000,282.50000 L 454.68304,256.12334" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 462.10000,248.00000 L 458.08007,259.22498 L 451.28600,253.02170 Z" fill="#111"/>
+<circle cx="430.6" cy="282.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step2-p4" data-particle-id="p4" data-vx="-2" data-vy="-29">
+<path d="M 552.40000,252.50000 L 550.15682,219.97393" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 549.40000,209.00000 L 554.74592,219.65744 L 545.56772,220.29042 Z" fill="#111"/>
+<circle cx="552.4" cy="252.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step2-p5" data-particle-id="p5" data-vx="10" data-vy="31">
+<path d="M 378.80000,324.50000 L 390.42297,360.53121" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 393.80000,371.00000 L 386.04511,361.94342 L 394.80083,359.11899 Z" fill="#111"/>
+<circle cx="378.8" cy="324.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step2-p6" data-particle-id="p6" data-vx="10" data-vy="-32">
+<path d="M 492.20000,326.00000 L 503.91898,288.49928" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 507.20000,278.00000 L 508.30958,289.87134 L 499.52837,287.12721 Z" fill="#111"/>
+<circle cx="492.2" cy="326.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step2-p7" data-particle-id="p7" data-vx="-10" data-vy="-28">
+<path d="M 437.60000,401.00000 L 426.29970,369.35916" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 422.60000,359.00000 L 430.63171,367.81201 L 421.96769,370.90631 Z" fill="#111"/>
+<circle cx="437.6" cy="401.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step2-p8" data-particle-id="p8" data-vx="-22" data-vy="-30">
+<path d="M 555.20000,390.50000 L 528.70500,354.37045" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 522.20000,345.50000 L 532.41446,351.65018 L 524.99554,357.09073 Z" fill="#111"/>
+<circle cx="555.2" cy="390.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+</g>
+<g id="panel3"><rect x="704" y="158" width="250" height="287" fill="none" stroke="#191919" stroke-width="2.4"/>
+<ellipse cx="824.4" cy="304.25" rx="61" ry="60" fill="none" stroke="#cb4c4c" stroke-width="1.8" stroke-dasharray="8 5"/>
+<g id="step3-p1" data-particle-id="p1" data-vx="16" data-vy="-29">
+<path d="M 739.00000,230.00000 L 757.68615,196.13135" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 763.00000,186.50000 L 761.71381,198.35351 L 753.65849,193.90920 Z" fill="#111"/>
+<circle cx="739.0" cy="230.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step3-p2" data-particle-id="p2" data-vx="26" data-vy="0">
+<path d="M 844.00000,203.00000 L 872.00000,203.00000" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 883.00000,203.00000 L 872.00000,207.60000 L 872.00000,198.40000 Z" fill="#111"/>
+<circle cx="844.0" cy="203.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step3-p3" data-particle-id="p3" data-vx="21" data-vy="-23">
+<path d="M 793.60000,282.50000 L 817.68304,256.12334" stroke="#bd2626" stroke-width="2.1" fill="none"/>
+<path d="M 825.10000,248.00000 L 821.08007,259.22498 L 814.28600,253.02170 Z" fill="#bd2626"/>
+<circle cx="793.6" cy="282.5" r="14.4" fill="url(#red)" stroke="#bd2626" stroke-width="1.8"/>
+</g>
+<g id="step3-p4" data-particle-id="p4" data-vx="-2" data-vy="-29">
+<path d="M 915.40000,252.50000 L 913.15682,219.97393" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 912.40000,209.00000 L 917.74592,219.65744 L 908.56772,220.29042 Z" fill="#111"/>
+<circle cx="915.4" cy="252.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step3-p5" data-particle-id="p5" data-vx="10" data-vy="31">
+<path d="M 741.80000,324.50000 L 753.42297,360.53121" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 756.80000,371.00000 L 749.04511,361.94342 L 757.80083,359.11899 Z" fill="#111"/>
+<circle cx="741.8" cy="324.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step3-p6" data-particle-id="p6" data-vx="10" data-vy="-32">
+<path d="M 855.20000,326.00000 L 866.91898,288.49928" stroke="#bd2626" stroke-width="2.1" fill="none"/>
+<path d="M 870.20000,278.00000 L 871.30958,289.87134 L 862.52837,287.12721 Z" fill="#bd2626"/>
+<circle cx="855.2" cy="326.0" r="14.4" fill="url(#red)" stroke="#bd2626" stroke-width="1.8"/>
+</g>
+<g id="step3-p7" data-particle-id="p7" data-vx="-10" data-vy="-28">
+<path d="M 800.60000,401.00000 L 789.29970,369.35916" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 785.60000,359.00000 L 793.63171,367.81201 L 784.96769,370.90631 Z" fill="#111"/>
+<circle cx="800.6" cy="401.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step3-p8" data-particle-id="p8" data-vx="-22" data-vy="-30">
+<path d="M 918.20000,390.50000 L 891.70500,354.37045" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 885.20000,345.50000 L 895.41446,351.65018 L 887.99554,357.09073 Z" fill="#111"/>
+<circle cx="918.2" cy="390.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+</g>
+<g id="panel5"><rect x="1339" y="158" width="250" height="287" fill="none" stroke="#191919" stroke-width="2.4"/>
+<g id="step5-p1" data-particle-id="p1" data-vx="16" data-vy="-29">
+<path d="M 1374.00000,230.00000 L 1392.68615,196.13135" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 1398.00000,186.50000 L 1396.71381,198.35351 L 1388.65849,193.90920 Z" fill="#111"/>
+<circle cx="1374.0" cy="230.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step5-p2" data-particle-id="p2" data-vx="26" data-vy="0">
+<path d="M 1479.00000,203.00000 L 1507.00000,203.00000" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 1518.00000,203.00000 L 1507.00000,207.60000 L 1507.00000,198.40000 Z" fill="#111"/>
+<circle cx="1479.0" cy="203.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step5-p3" data-particle-id="p3" data-vx="11.0" data-vy="-22.0">
+<path d="M 1428.60000,282.50000 L 1440.18065,259.33870" stroke="#bd2626" stroke-width="2.1" fill="none"/>
+<path d="M 1445.10000,249.50000 L 1444.29502,261.39588 L 1436.06629,257.28152 Z" fill="#bd2626"/>
+<circle cx="1428.6" cy="282.5" r="14.4" fill="url(#red)" stroke="#bd2626" stroke-width="1.8"/>
+</g>
+<g id="step5-p4" data-particle-id="p4" data-vx="-2" data-vy="-29">
+<path d="M 1550.40000,252.50000 L 1548.15682,219.97393" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 1547.40000,209.00000 L 1552.74592,219.65744 L 1543.56772,220.29042 Z" fill="#111"/>
+<circle cx="1550.4" cy="252.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step5-p5" data-particle-id="p5" data-vx="10" data-vy="31">
+<path d="M 1376.80000,324.50000 L 1388.42297,360.53121" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 1391.80000,371.00000 L 1384.04511,361.94342 L 1392.80083,359.11899 Z" fill="#111"/>
+<circle cx="1376.8" cy="324.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step5-p6" data-particle-id="p6" data-vx="20.0" data-vy="-33.0">
+<path d="M 1490.20000,326.00000 L 1514.49868,285.90718" stroke="#bd2626" stroke-width="2.1" fill="none"/>
+<path d="M 1520.20000,276.50000 L 1518.43259,288.29136 L 1510.56477,283.52299 Z" fill="#bd2626"/>
+<circle cx="1490.2" cy="326.0" r="14.4" fill="url(#red)" stroke="#bd2626" stroke-width="1.8"/>
+</g>
+<g id="step5-p7" data-particle-id="p7" data-vx="-10" data-vy="-28">
+<path d="M 1435.60000,401.00000 L 1424.29970,369.35916" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 1420.60000,359.00000 L 1428.63171,367.81201 L 1419.96769,370.90631 Z" fill="#111"/>
+<circle cx="1435.6" cy="401.0" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+<g id="step5-p8" data-particle-id="p8" data-vx="-22" data-vy="-30">
+<path d="M 1553.20000,390.50000 L 1526.70500,354.37045" stroke="#111" stroke-width="2.1" fill="none"/>
+<path d="M 1520.20000,345.50000 L 1530.41446,351.65018 L 1522.99554,357.09073 Z" fill="#111"/>
+<circle cx="1553.2" cy="390.5" r="14.4" fill="url(#gray)" stroke="#111" stroke-width="1.8"/>
+</g>
+</g>
+<rect x="602" y="182" width="66" height="236" rx="4" fill="none" stroke="#666" stroke-width="1.7" stroke-dasharray="8 5"/>
+<text x="635" y="235" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-style="italic">M</text>
+<text x="635" y="286" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-style="italic">U<tspan baseline-shift="sub" font-size="21">p</tspan></text>
+<text x="635" y="337" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-style="italic">θ</text>
+<text x="635" y="388" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="32" fill="#111" font-style="italic">d</text>
+<path d="M293,283 h20 v-13 l15,23 -15,23 v-13 h-20 Z" fill="#909090"/>
+<path d="M674,283 h7 v-13 l15,23 -15,23 v-13 h-7 Z" fill="#909090"/>
+<path d="M972,283 h20 v-13 l15,23 -15,23 v-13 h-20 Z" fill="#909090"/>
+<path d="M1295,283 h20 v-13 l15,23 -15,23 v-13 h-20 Z" fill="#909090"/>
+<text x="1151" y="198" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="33" fill="#205e95" font-style="italic">f(v)</text>
+<path d="M1025,329 C1093,328 1102,223 1151,223 C1199,223 1210,328 1277,329 Z" fill="url(#blue)" stroke="#21649a" stroke-width="2.8"/>
+<path d="M1151,225 V329" stroke="#6b9bc7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<path d="M 1151.00000,337.00000 L 1151.00000,357.00000" stroke="#21649a" stroke-width="2.5" fill="none"/>
+<path d="M 1151.00000,368.00000 L 1146.40000,357.00000 L 1155.60000,357.00000 Z" fill="#21649a"/>
+<rect x="1021" y="373" width="258" height="96" fill="none" stroke="#707070" stroke-width="1.7" stroke-dasharray="8 5"/>
+<g id="step4-p3" data-particle-id="p3" data-vx="11.0" data-vy="-22.0">
+<path d="M 1096.00000,433.00000 L 1107.58065,409.83870" stroke="#bd2626" stroke-width="2.1" fill="none"/>
+<path d="M 1112.50000,400.00000 L 1111.69502,411.89588 L 1103.46629,407.78152 Z" fill="#bd2626"/>
+<circle cx="1096" cy="433" r="14.4" fill="url(#red)" stroke="#bd2626" stroke-width="1.8"/>
+</g>
+<g id="step4-p6" data-particle-id="p6" data-vx="20.0" data-vy="-33.0">
+<path d="M 1201.00000,433.00000 L 1225.29868,392.90718" stroke="#bd2626" stroke-width="2.1" fill="none"/>
+<path d="M 1231.00000,383.50000 L 1229.23259,395.29136 L 1221.36477,390.52299 Z" fill="#bd2626"/>
+<circle cx="1201" cy="433" r="14.4" fill="url(#red)" stroke="#bd2626" stroke-width="1.8"/>
+</g>
+<text x="154" y="495" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="25" fill="#111" >单元内的颗粒及其速度</text>
+<text x="466" y="495" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="25" fill="#111" >计算宏观量</text>
+<text x="829" y="495" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="25" fill="#111" >选择颗粒加入碰撞池</text>
+<text x="1148" y="520" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="25" fill="#111" >重采样并作守恒修正</text>
+<text x="1148" y="557" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="25" fill="#111" >生成碰撞后速度</text>
+<text x="1464" y="495" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="25" fill="#111" >合并未碰撞与碰撞颗粒</text>
+<text x="1464" y="534" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="25" fill="#111" >保留各自对应速度</text>
+</svg>

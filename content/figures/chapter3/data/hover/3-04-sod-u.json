@@ -1,0 +1,1133 @@
+{
+  "figure_id": "3-04-sod-u",
+  "input_points": 400,
+  "mapped_source_points": 400,
+  "visible_source_points": 400,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 36,
+  "hotspots": 36,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 149.6692913385827,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "精确解",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 17,
+      "hotspots": 17,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        97,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        97,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "GPU-Riemann-UGKP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 19,
+      "hotspots": 19,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        102,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        102,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      17
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      2,
+      19
+    ],
+    [
+      3,
+      20
+    ],
+    [
+      4,
+      21
+    ],
+    [
+      5,
+      22
+    ],
+    [
+      6,
+      23
+    ],
+    [
+      7,
+      23
+    ],
+    [
+      7,
+      24
+    ],
+    [
+      8,
+      24
+    ],
+    [
+      8,
+      25
+    ],
+    [
+      9,
+      25
+    ],
+    [
+      9,
+      26
+    ],
+    [
+      10,
+      27
+    ],
+    [
+      11,
+      27
+    ],
+    [
+      11,
+      28
+    ],
+    [
+      12,
+      28
+    ],
+    [
+      12,
+      29
+    ],
+    [
+      13,
+      29
+    ],
+    [
+      13,
+      30
+    ],
+    [
+      14,
+      30
+    ],
+    [
+      16,
+      35
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "精确解\n轴向位置 / m = 0.0025\n轴向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 0.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.0025\n轴向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "精确解\n轴向位置 / m = 0.0975\n轴向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 0.0,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.0975\n轴向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "精确解\n轴向位置 / m = 0.1925\n轴向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 0.0,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.1925\n轴向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 53,
+      "source_indices": [
+        53
+      ],
+      "x_display_bp": 54.1494347574411,
+      "y_display_bp": 28.898956654286152,
+      "x_normalized": 0.3617938875313036,
+      "y_normalized": 0.2686083798027459,
+      "tooltip": "精确解\n轴向位置 / m = 0.2675\n轴向速度 / (m/s) = 35.39025272",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2675,
+          "y": 35.39025272417855,
+          "source_index": 53,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.2675\n轴向速度 / (m/s) = 35.39025272",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 59,
+      "source_indices": [
+        59
+      ],
+      "x_display_bp": 57.08959406769653,
+      "y_display_bp": 38.30797193213116,
+      "x_normalized": 0.3814382600272232,
+      "y_normalized": 0.35606276023437955,
+      "tooltip": "精确解\n轴向位置 / m = 0.2975\n轴向速度 / (m/s) = 71.05664363",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2975,
+          "y": 71.05664362830538,
+          "source_index": 59,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.2975\n轴向速度 / (m/s) = 71.05664363",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 60.029753377951984,
+      "y_display_bp": 47.71698720997621,
+      "x_normalized": 0.4010826325231429,
+      "y_normalized": 0.4435171406660135,
+      "tooltip": "精确解\n轴向位置 / m = 0.3275\n轴向速度 / (m/s) = 106.7230345",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3275,
+          "y": 106.72303453243232,
+          "source_index": 65,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.3275\n轴向速度 / (m/s) = 106.7230345",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 71,
+      "source_indices": [
+        71
+      ],
+      "x_display_bp": 62.969912688207415,
+      "y_display_bp": 57.126002487821225,
+      "x_normalized": 0.4207270050190625,
+      "y_normalized": 0.5309715210976471,
+      "tooltip": "精确解\n轴向位置 / m = 0.3575\n轴向速度 / (m/s) = 142.3894254",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3575,
+          "y": 142.38942543655915,
+          "source_index": 71,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.3575\n轴向速度 / (m/s) = 142.3894254",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 77,
+      "source_indices": [
+        77
+      ],
+      "x_display_bp": 65.91007199846287,
+      "y_display_bp": 66.53501776566624,
+      "x_normalized": 0.4403713775149823,
+      "y_normalized": 0.6184259015292809,
+      "tooltip": "精确解\n轴向位置 / m = 0.3875\n轴向速度 / (m/s) = 178.0558163",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3875,
+          "y": 178.05581634068602,
+          "source_index": 77,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.3875\n轴向速度 / (m/s) = 178.0558163",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 83,
+      "source_indices": [
+        83
+      ],
+      "x_display_bp": 68.85023130871829,
+      "y_display_bp": 75.94403304351127,
+      "x_normalized": 0.4600157500109018,
+      "y_normalized": 0.7058802819609146,
+      "tooltip": "精确解\n轴向位置 / m = 0.4175\n轴向速度 / (m/s) = 213.7222072",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4175,
+          "y": 213.7222072448129,
+          "source_index": 83,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.4175\n轴向速度 / (m/s) = 213.7222072",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 89,
+      "source_indices": [
+        89
+      ],
+      "x_display_bp": 71.79039061897373,
+      "y_display_bp": 85.3530483213563,
+      "x_normalized": 0.47966012250682144,
+      "y_normalized": 0.7933346623925484,
+      "tooltip": "精确解\n轴向位置 / m = 0.4475\n轴向速度 / (m/s) = 249.3885981",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4475,
+          "y": 249.3885981489398,
+          "source_index": 89,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.4475\n轴向速度 / (m/s) = 249.3885981",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 97,
+      "source_indices": [
+        97
+      ],
+      "x_display_bp": 75.71060303264765,
+      "y_display_bp": 96.93352663189053,
+      "x_normalized": 0.5058526191680477,
+      "y_normalized": 0.900972234002667,
+      "tooltip": "精确解\n轴向位置 / m = 0.4875\n轴向速度 / (m/s) = 293.2862701",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4875,
+          "y": 293.2862701245426,
+          "source_index": 97,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.4875\n轴向速度 / (m/s) = 293.2862701",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 116,
+      "source_indices": [
+        116
+      ],
+      "x_display_bp": 85.02110751512322,
+      "y_display_bp": 96.93352663189053,
+      "x_normalized": 0.56805979873846,
+      "y_normalized": 0.900972234002667,
+      "tooltip": "精确解\n轴向位置 / m = 0.5825\n轴向速度 / (m/s) = 293.2862701",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5825,
+          "y": 293.2862701245426,
+          "source_index": 116,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.5825\n轴向速度 / (m/s) = 293.2862701",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 135,
+      "source_indices": [
+        135
+      ],
+      "x_display_bp": 94.3316119975988,
+      "y_display_bp": 96.93352663189053,
+      "x_normalized": 0.6302669783088723,
+      "y_normalized": 0.900972234002667,
+      "tooltip": "精确解\n轴向位置 / m = 0.6775\n轴向速度 / (m/s) = 293.2862701",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6775,
+          "y": 293.2862701245426,
+          "source_index": 135,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.6775\n轴向速度 / (m/s) = 293.2862701",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 154,
+      "source_indices": [
+        154
+      ],
+      "x_display_bp": 103.64211648007435,
+      "y_display_bp": 96.93352663189053,
+      "x_normalized": 0.6924741578792846,
+      "y_normalized": 0.900972234002667,
+      "tooltip": "精确解\n轴向位置 / m = 0.7725\n轴向速度 / (m/s) = 293.2862701",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7725,
+          "y": 293.2862701245426,
+          "source_index": 154,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.7725\n轴向速度 / (m/s) = 293.2862701",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 112.95262096254991,
+      "y_display_bp": 96.93352663189053,
+      "x_normalized": 0.7546813374496969,
+      "y_normalized": 0.900972234002667,
+      "tooltip": "精确解\n轴向位置 / m = 0.8675\n轴向速度 / (m/s) = 293.2862701",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8675,
+          "y": 293.2862701245426,
+          "source_index": 173,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.8675\n轴向速度 / (m/s) = 293.2862701",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 178,
+      "source_indices": [
+        178
+      ],
+      "x_display_bp": 115.40275372109612,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.7710516478629632,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "精确解\n轴向位置 / m = 0.8925\n轴向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8925,
+          "y": 0.0,
+          "source_index": 178,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.8925\n轴向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 125.69331130699017,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.8398069515986821,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "精确解\n轴向位置 / m = 0.9975\n轴向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 0.0,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.9975\n轴向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 19.562788342276956,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.18183109320881669,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0025\n轴向速度 / (m/s) = 6.111178455e-10",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 6.111178455365301e-10,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0025\n轴向速度 / (m/s) = 6.111178455e-10",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 19.563125749243444,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.18183422931991186,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0975\n轴向速度 / (m/s) = 0.001278996171",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 0.0012789961707107,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0975\n轴向速度 / (m/s) = 0.001278996171",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 20.585775556675788,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.19133949662648264,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.1925\n轴向速度 / (m/s) = 3.877798134",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 3.8777981337043,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.1925\n轴向速度 / (m/s) = 3.877798134",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 52,
+      "source_indices": [
+        52
+      ],
+      "x_display_bp": 53.65940820573186,
+      "y_display_bp": 29.772164849611794,
+      "x_normalized": 0.3585198254486503,
+      "y_normalized": 0.27672462570680395,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.2625\n轴向速度 / (m/s) = 38.70028931",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2625,
+          "y": 38.700289313077,
+          "source_index": 52,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.2625\n轴向速度 / (m/s) = 38.70028931",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 60,
+      "source_indices": [
+        60
+      ],
+      "x_display_bp": 57.579620619405766,
+      "y_display_bp": 39.147215513780736,
+      "x_normalized": 0.38471232210987644,
+      "y_normalized": 0.36386331377766157,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3025\n轴向速度 / (m/s) = 74.23793187",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3025,
+          "y": 74.237931867615,
+          "source_index": 60,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3025\n轴向速度 / (m/s) = 74.23793187",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 61.00980648137046,
+      "y_display_bp": 48.609408861504384,
+      "x_normalized": 0.4076307566884495,
+      "y_normalized": 0.45181197071076257,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3375\n轴向速度 / (m/s) = 110.1059028",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3375,
+          "y": 110.10590282787,
+          "source_index": 67,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3375\n轴向速度 / (m/s) = 110.1059028",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 74,
+      "source_indices": [
+        74
+      ],
+      "x_display_bp": 64.43999234333513,
+      "y_display_bp": 58.72409669563046,
+      "x_normalized": 0.43054919126702235,
+      "y_normalized": 0.5458253963107554,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3725\n轴向速度 / (m/s) = 148.4472594",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3725,
+          "y": 148.44725944301,
+          "source_index": 74,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3725\n轴向速度 / (m/s) = 148.4472594",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 81,
+      "source_indices": [
+        81
+      ],
+      "x_display_bp": 67.87017820529981,
+      "y_display_bp": 69.21811953390984,
+      "x_normalized": 0.45346762584559525,
+      "y_normalized": 0.643364643347384,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4075\n轴向速度 / (m/s) = 188.2265466",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4075,
+          "y": 188.22654661116,
+          "source_index": 81,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4075\n轴向速度 / (m/s) = 188.2265466",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 87,
+      "source_indices": [
+        87
+      ],
+      "x_display_bp": 70.81033751555526,
+      "y_display_bp": 78.37104410002925,
+      "x_normalized": 0.47311199834151496,
+      "y_normalized": 0.728438726386899,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4375\n轴向速度 / (m/s) = 222.9221843",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4375,
+          "y": 222.92218434276,
+          "source_index": 87,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4375\n轴向速度 / (m/s) = 222.9221843",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 73.7504968258107,
+      "y_display_bp": 87.51596062922044,
+      "x_normalized": 0.4927563708374346,
+      "y_normalized": 0.8134383767799203,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4675\n轴向速度 / (m/s) = 257.5874663",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4675,
+          "y": 257.58746631799,
+          "source_index": 93,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4675\n轴向速度 / (m/s) = 257.5874663",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 102,
+      "source_indices": [
+        102
+      ],
+      "x_display_bp": 78.16073579119386,
+      "y_display_bp": 97.57501537422677,
+      "x_normalized": 0.5222229295813141,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.5125\n轴向速度 / (m/s) = 295.7179367",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5125,
+          "y": 295.71793673036,
+          "source_index": 102,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.5125\n轴向速度 / (m/s) = 295.7179367",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 121,
+      "source_indices": [
+        121
+      ],
+      "x_display_bp": 87.47124027366942,
+      "y_display_bp": 96.92055427202206,
+      "x_normalized": 0.5844301091517263,
+      "y_normalized": 0.9008516592494615,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.6075\n轴向速度 / (m/s) = 293.2370963",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6075,
+          "y": 293.23709630089,
+          "source_index": 121,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.6075\n轴向速度 / (m/s) = 293.2370963",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 140,
+      "source_indices": [
+        140
+      ],
+      "x_display_bp": 96.78174475614499,
+      "y_display_bp": 94.54387881201967,
+      "x_normalized": 0.6466372887221387,
+      "y_normalized": 0.8787610712650852,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.7025\n轴向速度 / (m/s) = 284.2279244",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7025,
+          "y": 284.22792440505,
+          "source_index": 140,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.7025\n轴向速度 / (m/s) = 284.2279244",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 159,
+      "source_indices": [
+        159
+      ],
+      "x_display_bp": 106.09224923862055,
+      "y_display_bp": 96.9664567834158,
+      "x_normalized": 0.708844468292551,
+      "y_normalized": 0.9012783113034386,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.7975\n轴向速度 / (m/s) = 293.4110972",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7975,
+          "y": 293.4110971784,
+          "source_index": 159,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.7975\n轴向速度 / (m/s) = 293.4110972",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 177,
+      "source_indices": [
+        177
+      ],
+      "x_display_bp": 114.91272716938686,
+      "y_display_bp": 77.29939661202599,
+      "x_normalized": 0.7677775857803099,
+      "y_normalized": 0.7184780382238007,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8875\n轴向速度 / (m/s) = 218.8599316",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8875,
+          "y": 218.85993158943,
+          "source_index": 177,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8875\n轴向速度 / (m/s) = 218.8599316",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 178,
+      "source_indices": [
+        178
+      ],
+      "x_display_bp": 115.40275372109612,
+      "y_display_bp": 60.59313290283881,
+      "x_normalized": 0.7710516478629632,
+      "y_normalized": 0.5631976078205589,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8925\n轴向速度 / (m/s) = 155.5321428",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8925,
+          "y": 155.53214282472,
+          "source_index": 178,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8925\n轴向速度 / (m/s) = 155.5321428",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 179,
+      "source_indices": [
+        179
+      ],
+      "x_display_bp": 115.89278027280534,
+      "y_display_bp": 42.26441012257866,
+      "x_normalized": 0.7743257099456164,
+      "y_normalized": 0.392836837057952,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8975\n轴向速度 / (m/s) = 86.05416111",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8975,
+          "y": 86.054161107184,
+          "source_index": 179,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8975\n轴向速度 / (m/s) = 86.05416111",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 180,
+      "source_indices": [
+        180
+      ],
+      "x_display_bp": 116.3828068245146,
+      "y_display_bp": 28.84031697102205,
+      "x_normalized": 0.7775997720282698,
+      "y_normalized": 0.26806333900760076,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.9025\n轴向速度 / (m/s) = 35.16796954",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9025,
+          "y": 35.167969541079,
+          "source_index": 180,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.9025\n轴向速度 / (m/s) = 35.16796954",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 125.69331130699017,
+      "y_display_bp": 19.562788342308565,
+      "x_normalized": 0.8398069515986821,
+      "y_normalized": 0.18183109320911045,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.9975\n轴向速度 / (m/s) = 7.309440332e-10",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 7.3094403319371e-10,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "轴向速度 / (m/s)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.9975\n轴向速度 / (m/s) = 7.309440332e-10",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-04-sod-u.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-04-sod-u.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.33,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

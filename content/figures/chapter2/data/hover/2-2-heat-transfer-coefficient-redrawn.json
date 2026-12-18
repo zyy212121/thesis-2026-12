@@ -1,0 +1,1437 @@
+{
+  "figure_id": "2-2-heat-transfer-coefficient-redrawn",
+  "input_points": 720,
+  "interactive_original_points": 50,
+  "hotspots": 50,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 222.23622047244098,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "安装量热仪",
+      "input_points": 360,
+      "interactive_original_points": 27,
+      "hotspots": 27,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        199,
+        359
+      ],
+      "retained_required_source_indices": [
+        0,
+        199,
+        359
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "原连续壁面",
+      "input_points": 360,
+      "interactive_original_points": 23,
+      "hotspots": 23,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        359
+      ],
+      "retained_required_source_indices": [
+        0,
+        359
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      27
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      2,
+      29
+    ],
+    [
+      3,
+      30
+    ],
+    [
+      4,
+      31
+    ],
+    [
+      5,
+      32
+    ],
+    [
+      6,
+      33
+    ],
+    [
+      7,
+      34
+    ],
+    [
+      8,
+      35
+    ],
+    [
+      9,
+      36
+    ],
+    [
+      10,
+      37
+    ],
+    [
+      11,
+      38
+    ],
+    [
+      12,
+      39
+    ],
+    [
+      16,
+      40
+    ],
+    [
+      16,
+      41
+    ],
+    [
+      17,
+      41
+    ],
+    [
+      17,
+      42
+    ],
+    [
+      25,
+      47
+    ],
+    [
+      25,
+      48
+    ],
+    [
+      26,
+      49
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.74575168503938,
+      "y_display_bp": 158.74280059125502,
+      "x_normalized": 0.18334433333333336,
+      "y_normalized": 0.8928720094197041,
+      "tooltip": "安装量热仪\n流向位置 / mm = 0.254\n换热系数 / [10⁴ W/(m²·K)] = 6.046194078",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.254,
+          "y": 6.046194077712559,
+          "source_index": 0
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 0.254\n换热系数 / [10⁴ W/(m²·K)] = 6.046194078",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 41.20949532849341,
+      "y_display_bp": 146.16808769826136,
+      "x_normalized": 0.18543104828226553,
+      "y_normalized": 0.822143704722895,
+      "tooltip": "安装量热仪\n流向位置 / mm = 0.4124846797\n换热系数 / [10⁴ W/(m²·K)] = 5.462685564",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4124846796657381,
+          "y": 5.462685563963884,
+          "source_index": 1
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 0.4124846797\n换热系数 / [10⁴ W/(m²·K)] = 5.462685564",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 42.1369826154015,
+      "y_display_bp": 130.88154821037406,
+      "x_normalized": 0.18960447818013001,
+      "y_normalized": 0.7361623362527239,
+      "tooltip": "安装量热仪\n流向位置 / mm = 0.729454039\n换热系数 / [10⁴ W/(m²·K)] = 4.753339274",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7294540389972146,
+          "y": 4.753339274084972,
+          "source_index": 3
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 0.729454039\n换热系数 / [10⁴ W/(m²·K)] = 4.753339274",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 43.064469902309575,
+      "y_display_bp": 121.60084598047344,
+      "x_normalized": 0.19377790807799444,
+      "y_normalized": 0.6839616744401983,
+      "tooltip": "安装量热仪\n流向位置 / mm = 1.046423398\n换热系数 / [10⁴ W/(m²·K)] = 4.322683814",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0464233983286908,
+          "y": 4.3226838141316355,
+          "source_index": 5
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 1.046423398\n换热系数 / [10⁴ W/(m²·K)] = 4.322683814",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 44.91944447612573,
+      "y_display_bp": 110.45289627288722,
+      "x_normalized": 0.20212476787372333,
+      "y_normalized": 0.6212584071471388,
+      "tooltip": "安装量热仪\n流向位置 / mm = 1.680362117\n换热系数 / [10⁴ W/(m²·K)] = 3.805381859",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6803621169916434,
+          "y": 3.805381858963895,
+          "source_index": 9
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 1.680362117\n换热系数 / [10⁴ W/(m²·K)] = 3.805381859",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 47.701906336849966,
+      "y_display_bp": 101.25517394922313,
+      "x_normalized": 0.21464505756731664,
+      "y_normalized": 0.5695244779067167,
+      "tooltip": "安装量热仪\n流向位置 / mm = 2.631270195\n换热系数 / [10⁴ W/(m²·K)] = 3.378576943",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.6312701949860724,
+          "y": 3.3785769427304126,
+          "source_index": 15
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 2.631270195\n换热系数 / [10⁴ W/(m²·K)] = 3.378576943",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 53.266830058298424,
+      "y_display_bp": 91.96002064408285,
+      "x_normalized": 0.23968563695450323,
+      "y_normalized": 0.5172425339161051,
+      "tooltip": "安装量热仪\n流向位置 / mm = 4.533086351\n换热系数 / [10⁴ W/(m²·K)] = 2.947250905",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.533086350974931,
+          "y": 2.9472509048078663,
+          "source_index": 27
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 4.533086351\n换热系数 / [10⁴ W/(m²·K)] = 2.947250905",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 47,
+      "source_indices": [
+        47
+      ],
+      "x_display_bp": 62.54170292737921,
+      "y_display_bp": 84.72120481452502,
+      "x_normalized": 0.2814199359331476,
+      "y_normalized": 0.47652675964802454,
+      "tooltip": "安装量热仪\n流向位置 / mm = 7.702779944\n换热系数 / [10⁴ W/(m²·K)] = 2.611345767",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.702779944289694,
+          "y": 2.611345767096202,
+          "source_index": 47
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 7.702779944\n换热系数 / [10⁴ W/(m²·K)] = 2.611345767",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 71.81657579646001,
+      "y_display_bp": 80.85821857408038,
+      "x_normalized": 0.32315423491179207,
+      "y_normalized": 0.454798830733959,
+      "tooltip": "安装量热仪\n流向位置 / mm = 10.87247354\n换热系数 / [10⁴ W/(m²·K)] = 2.432090354",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.872473537604458,
+          "y": 2.4320903535551617,
+          "source_index": 67
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 10.87247354\n换热系数 / [10⁴ W/(m²·K)] = 2.432090354",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 87,
+      "source_indices": [
+        87
+      ],
+      "x_display_bp": 81.09144866554078,
+      "y_display_bp": 78.36515514407562,
+      "x_normalized": 0.3648885338904364,
+      "y_normalized": 0.4407762322534723,
+      "tooltip": "安装量热仪\n流向位置 / mm = 14.04216713\n换热系数 / [10⁴ W/(m²·K)] = 2.316403916",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 14.04216713091922,
+          "y": 2.316403916091146,
+          "source_index": 87
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 14.04216713\n换热系数 / [10⁴ W/(m²·K)] = 2.316403916",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 107,
+      "source_indices": [
+        107
+      ],
+      "x_display_bp": 90.36632153462156,
+      "y_display_bp": 76.58619122451289,
+      "x_normalized": 0.4066228328690808,
+      "y_normalized": 0.43077019050777415,
+      "tooltip": "安装量热仪\n流向位置 / mm = 17.21186072\n换热系数 / [10⁴ W/(m²·K)] = 2.233854072",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 17.211860724233986,
+          "y": 2.2338540716891364,
+          "source_index": 107
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 17.21186072\n换热系数 / [10⁴ W/(m²·K)] = 2.233854072",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 127,
+      "source_indices": [
+        127
+      ],
+      "x_display_bp": 99.64119440370233,
+      "y_display_bp": 75.23478335062018,
+      "x_normalized": 0.44835713184772513,
+      "y_normalized": 0.42316900003227575,
+      "tooltip": "安装量热仪\n流向位置 / mm = 20.38155432\n换热系数 / [10⁴ W/(m²·K)] = 2.17114425",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 20.381554317548748,
+          "y": 2.1711442502662748,
+          "source_index": 127
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 20.38155432\n换热系数 / [10⁴ W/(m²·K)] = 2.17114425",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 147,
+      "source_indices": [
+        147
+      ],
+      "x_display_bp": 108.91606727278312,
+      "y_display_bp": 74.1632030970883,
+      "x_normalized": 0.4900914308263695,
+      "y_normalized": 0.41714174077603333,
+      "tooltip": "安装量热仪\n流向位置 / mm = 23.55124791\n换热系数 / [10⁴ W/(m²·K)] = 2.121419361",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 23.55124791086351,
+          "y": 2.1214193614022747,
+          "source_index": 147
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 23.55124791\n换热系数 / [10⁴ W/(m²·K)] = 2.121419361",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 159,
+      "source_indices": [
+        159
+      ],
+      "x_display_bp": 114.48099099423159,
+      "y_display_bp": 105.20201610825013,
+      "x_normalized": 0.5151320102135561,
+      "y_normalized": 0.5917240666519524,
+      "tooltip": "安装量热仪\n流向位置 / mm = 25.45306407\n换热系数 / [10⁴ W/(m²·K)] = 3.56172355",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 25.453064066852367,
+          "y": 3.5617235498786073,
+          "source_index": 159
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 25.45306407\n换热系数 / [10⁴ W/(m²·K)] = 3.56172355",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 162,
+      "source_indices": [
+        162
+      ],
+      "x_display_bp": 115.8722219245937,
+      "y_display_bp": 94.21888416702554,
+      "x_normalized": 0.5213921550603529,
+      "y_normalized": 0.5299478408983596,
+      "tooltip": "安装量热仪\n流向位置 / mm = 25.92851811\n换热系数 / [10⁴ W/(m²·K)] = 3.052069687",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 25.928518105849584,
+          "y": 3.052069687411467,
+          "source_index": 162
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 25.92851811\n换热系数 / [10⁴ W/(m²·K)] = 3.052069687",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 166,
+      "source_indices": [
+        166
+      ],
+      "x_display_bp": 117.72719649840985,
+      "y_display_bp": 84.29821641445393,
+      "x_normalized": 0.5297390148560817,
+      "y_normalized": 0.4741475997659637,
+      "tooltip": "安装量热仪\n流向位置 / mm = 26.56245682\n换热系数 / [10⁴ W/(m²·K)] = 2.591717698",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 26.56245682451253,
+          "y": 2.5917176980692007,
+          "source_index": 166
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 26.56245682\n换热系数 / [10⁴ W/(m²·K)] = 2.591717698",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 120.97340200258814,
+      "y_display_bp": 74.77486237364106,
+      "x_normalized": 0.5443460194986073,
+      "y_normalized": 0.4205821074906291,
+      "tooltip": "安装量热仪\n流向位置 / mm = 27.67184958\n换热系数 / [10⁴ W/(m²·K)] = 2.149802387",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 27.671849582172705,
+          "y": 2.14980238679769,
+          "source_index": 173
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 27.67184958\n换热系数 / [10⁴ W/(m²·K)] = 2.149802387",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 193,
+      "source_indices": [
+        193
+      ],
+      "x_display_bp": 130.24827487166888,
+      "y_display_bp": 67.64867816891575,
+      "x_normalized": 0.5860803184772515,
+      "y_normalized": 0.3804998462059019,
+      "tooltip": "安装量热仪\n流向位置 / mm = 30.84154318\n换热系数 / [10⁴ W/(m²·K)] = 1.819123731",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 30.841543175487462,
+          "y": 1.81912373119869,
+          "source_index": 193
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 30.84154318\n换热系数 / [10⁴ W/(m²·K)] = 1.819123731",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 133.03073673239314,
+      "y_display_bp": 28.79279412459122,
+      "x_normalized": 0.5986006081708449,
+      "y_normalized": 0.16194926542229504,
+      "tooltip": "安装量热仪\n流向位置 / mm = 31.79245125\n换热系数 / [10⁴ W/(m²·K)] = 0.01608143973",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 31.792451253481897,
+          "y": 0.01608143973393397,
+          "source_index": 199
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 31.79245125\n换热系数 / [10⁴ W/(m²·K)] = 0.01608143973",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 208,
+      "source_indices": [
+        208
+      ],
+      "x_display_bp": 137.20442952347952,
+      "y_display_bp": 38.575316494292785,
+      "x_normalized": 0.617381042711235,
+      "y_normalized": 0.21697248772211516,
+      "tooltip": "安装量热仪\n流向位置 / mm = 33.21881337\n换热系数 / [10⁴ W/(m²·K)] = 0.4700230237",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 33.21881337047354,
+          "y": 0.47002302370744964,
+          "source_index": 208
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 33.21881337\n换热系数 / [10⁴ W/(m²·K)] = 0.4700230237",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 221,
+      "source_indices": [
+        221
+      ],
+      "x_display_bp": 143.23309688838202,
+      "y_display_bp": 47.85896705606781,
+      "x_normalized": 0.6445083370473538,
+      "y_normalized": 0.26918973285681563,
+      "tooltip": "安装量热仪\n流向位置 / mm = 35.27911421\n换热系数 / [10⁴ W/(m²·K)] = 0.9008152961",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 35.279114206128135,
+          "y": 0.9008152960687287,
+          "source_index": 221
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 35.27911421\n换热系数 / [10⁴ W/(m²·K)] = 0.9008152961",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 241,
+      "source_indices": [
+        241
+      ],
+      "x_display_bp": 152.50796975746277,
+      "y_display_bp": 55.511483145285865,
+      "x_normalized": 0.686242636025998,
+      "y_normalized": 0.3122324245080119,
+      "tooltip": "安装量热仪\n流向位置 / mm = 38.4488078\n换热系数 / [10⁴ W/(m²·K)] = 1.255917502",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 38.448807799442896,
+          "y": 1.2559175021910982,
+          "source_index": 241
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 38.4488078\n换热系数 / [10⁴ W/(m²·K)] = 1.255917502",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 261,
+      "source_indices": [
+        261
+      ],
+      "x_display_bp": 161.7828426265436,
+      "y_display_bp": 59.04159571169464,
+      "x_normalized": 0.7279769350046427,
+      "y_normalized": 0.3320880569455613,
+      "tooltip": "安装量热仪\n流向位置 / mm = 41.61850139\n换热系数 / [10⁴ W/(m²·K)] = 1.41972647",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 41.61850139275767,
+          "y": 1.419726469800881,
+          "source_index": 261
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 41.61850139\n换热系数 / [10⁴ W/(m²·K)] = 1.41972647",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 281,
+      "source_indices": [
+        281
+      ],
+      "x_display_bp": 171.05771549562434,
+      "y_display_bp": 60.67003981899615,
+      "x_normalized": 0.7697112339832869,
+      "y_normalized": 0.34124747807772243,
+      "tooltip": "安装量热仪\n流向位置 / mm = 44.78819499\n换热系数 / [10⁴ W/(m²·K)] = 1.495291694",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 44.788194986072426,
+          "y": 1.49529169414121,
+          "source_index": 281
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 44.78819499\n换热系数 / [10⁴ W/(m²·K)] = 1.495291694",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 301,
+      "source_indices": [
+        301
+      ],
+      "x_display_bp": 180.33258836470512,
+      "y_display_bp": 61.42124255282365,
+      "x_normalized": 0.8114455329619312,
+      "y_normalized": 0.3454727272980709,
+      "tooltip": "安装量热仪\n流向位置 / mm = 47.95788858\n换热系数 / [10⁴ W/(m²·K)] = 1.53015",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 47.95788857938719,
+          "y": 1.5301500002090844,
+          "source_index": 301
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 47.95788858\n换热系数 / [10⁴ W/(m²·K)] = 1.53015",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 321,
+      "source_indices": [
+        321
+      ],
+      "x_display_bp": 189.60746123378595,
+      "y_display_bp": 61.76777305072632,
+      "x_normalized": 0.8531798319405758,
+      "y_normalized": 0.3474218385701106,
+      "tooltip": "安装量热仪\n流向位置 / mm = 51.12758217\n换热系数 / [10⁴ W/(m²·K)] = 1.546230168",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 51.12758217270196,
+          "y": 1.5462301682034123,
+          "source_index": 321
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 51.12758217\n换热系数 / [10⁴ W/(m²·K)] = 1.546230168",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "安装量热仪",
+      "anchor_source_index": 359,
+      "source_indices": [
+        359
+      ],
+      "x_display_bp": 207.22971968503938,
+      "y_display_bp": 61.99628942443527,
+      "x_normalized": 0.9324749999999999,
+      "y_normalized": 0.34870716220695497,
+      "tooltip": "安装量热仪\n流向位置 / mm = 57.15\n换热系数 / [10⁴ W/(m²·K)] = 1.556834088",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 57.15,
+          "y": 1.5568340882073788,
+          "source_index": 359
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "安装量热仪\n流向位置 / mm = 57.15\n换热系数 / [10⁴ W/(m²·K)] = 1.556834088",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.74575168503938,
+      "y_display_bp": 158.74280059125502,
+      "x_normalized": 0.18334433333333336,
+      "y_normalized": 0.8928720094197041,
+      "tooltip": "原连续壁面\n流向位置 / mm = 0.254\n换热系数 / [10⁴ W/(m²·K)] = 6.046194078",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.254,
+          "y": 6.046194077712559,
+          "source_index": 0
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 0.254\n换热系数 / [10⁴ W/(m²·K)] = 6.046194078",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 41.20949532849341,
+      "y_display_bp": 146.16808769826136,
+      "x_normalized": 0.18543104828226553,
+      "y_normalized": 0.822143704722895,
+      "tooltip": "原连续壁面\n流向位置 / mm = 0.4124846797\n换热系数 / [10⁴ W/(m²·K)] = 5.462685564",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4124846796657381,
+          "y": 5.462685563963884,
+          "source_index": 1
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 0.4124846797\n换热系数 / [10⁴ W/(m²·K)] = 5.462685564",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 42.1369826154015,
+      "y_display_bp": 130.88154821037406,
+      "x_normalized": 0.18960447818013001,
+      "y_normalized": 0.7361623362527239,
+      "tooltip": "原连续壁面\n流向位置 / mm = 0.729454039\n换热系数 / [10⁴ W/(m²·K)] = 4.753339274",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7294540389972146,
+          "y": 4.753339274084972,
+          "source_index": 3
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 0.729454039\n换热系数 / [10⁴ W/(m²·K)] = 4.753339274",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 43.064469902309575,
+      "y_display_bp": 121.60084598047344,
+      "x_normalized": 0.19377790807799444,
+      "y_normalized": 0.6839616744401983,
+      "tooltip": "原连续壁面\n流向位置 / mm = 1.046423398\n换热系数 / [10⁴ W/(m²·K)] = 4.322683814",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0464233983286908,
+          "y": 4.3226838141316355,
+          "source_index": 5
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 1.046423398\n换热系数 / [10⁴ W/(m²·K)] = 4.322683814",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 44.91944447612573,
+      "y_display_bp": 110.45289627288722,
+      "x_normalized": 0.20212476787372333,
+      "y_normalized": 0.6212584071471388,
+      "tooltip": "原连续壁面\n流向位置 / mm = 1.680362117\n换热系数 / [10⁴ W/(m²·K)] = 3.805381859",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6803621169916434,
+          "y": 3.805381858963895,
+          "source_index": 9
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 1.680362117\n换热系数 / [10⁴ W/(m²·K)] = 3.805381859",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 47.701906336849966,
+      "y_display_bp": 101.25517394922313,
+      "x_normalized": 0.21464505756731664,
+      "y_normalized": 0.5695244779067167,
+      "tooltip": "原连续壁面\n流向位置 / mm = 2.631270195\n换热系数 / [10⁴ W/(m²·K)] = 3.378576943",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.6312701949860724,
+          "y": 3.3785769427304126,
+          "source_index": 15
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 2.631270195\n换热系数 / [10⁴ W/(m²·K)] = 3.378576943",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 53.266830058298424,
+      "y_display_bp": 91.96002064408285,
+      "x_normalized": 0.23968563695450323,
+      "y_normalized": 0.5172425339161051,
+      "tooltip": "原连续壁面\n流向位置 / mm = 4.533086351\n换热系数 / [10⁴ W/(m²·K)] = 2.947250905",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.533086350974931,
+          "y": 2.9472509048078663,
+          "source_index": 27
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 4.533086351\n换热系数 / [10⁴ W/(m²·K)] = 2.947250905",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 47,
+      "source_indices": [
+        47
+      ],
+      "x_display_bp": 62.54170292737921,
+      "y_display_bp": 84.72120481452502,
+      "x_normalized": 0.2814199359331476,
+      "y_normalized": 0.47652675964802454,
+      "tooltip": "原连续壁面\n流向位置 / mm = 7.702779944\n换热系数 / [10⁴ W/(m²·K)] = 2.611345767",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.702779944289694,
+          "y": 2.611345767096202,
+          "source_index": 47
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 7.702779944\n换热系数 / [10⁴ W/(m²·K)] = 2.611345767",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 71.81657579646001,
+      "y_display_bp": 80.85821857408038,
+      "x_normalized": 0.32315423491179207,
+      "y_normalized": 0.454798830733959,
+      "tooltip": "原连续壁面\n流向位置 / mm = 10.87247354\n换热系数 / [10⁴ W/(m²·K)] = 2.432090354",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.872473537604458,
+          "y": 2.4320903535551617,
+          "source_index": 67
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 10.87247354\n换热系数 / [10⁴ W/(m²·K)] = 2.432090354",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 87,
+      "source_indices": [
+        87
+      ],
+      "x_display_bp": 81.09144866554078,
+      "y_display_bp": 78.36515514407562,
+      "x_normalized": 0.3648885338904364,
+      "y_normalized": 0.4407762322534723,
+      "tooltip": "原连续壁面\n流向位置 / mm = 14.04216713\n换热系数 / [10⁴ W/(m²·K)] = 2.316403916",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 14.04216713091922,
+          "y": 2.316403916091146,
+          "source_index": 87
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 14.04216713\n换热系数 / [10⁴ W/(m²·K)] = 2.316403916",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 107,
+      "source_indices": [
+        107
+      ],
+      "x_display_bp": 90.36632153462156,
+      "y_display_bp": 76.58619122451289,
+      "x_normalized": 0.4066228328690808,
+      "y_normalized": 0.43077019050777415,
+      "tooltip": "原连续壁面\n流向位置 / mm = 17.21186072\n换热系数 / [10⁴ W/(m²·K)] = 2.233854072",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 17.211860724233986,
+          "y": 2.2338540716891364,
+          "source_index": 107
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 17.21186072\n换热系数 / [10⁴ W/(m²·K)] = 2.233854072",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 127,
+      "source_indices": [
+        127
+      ],
+      "x_display_bp": 99.64119440370233,
+      "y_display_bp": 75.23478335062018,
+      "x_normalized": 0.44835713184772513,
+      "y_normalized": 0.42316900003227575,
+      "tooltip": "原连续壁面\n流向位置 / mm = 20.38155432\n换热系数 / [10⁴ W/(m²·K)] = 2.17114425",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 20.381554317548748,
+          "y": 2.1711442502662748,
+          "source_index": 127
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 20.38155432\n换热系数 / [10⁴ W/(m²·K)] = 2.17114425",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 147,
+      "source_indices": [
+        147
+      ],
+      "x_display_bp": 108.91606727278312,
+      "y_display_bp": 74.1632030970883,
+      "x_normalized": 0.4900914308263695,
+      "y_normalized": 0.41714174077603333,
+      "tooltip": "原连续壁面\n流向位置 / mm = 23.55124791\n换热系数 / [10⁴ W/(m²·K)] = 2.121419361",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 23.55124791086351,
+          "y": 2.1214193614022747,
+          "source_index": 147
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 23.55124791\n换热系数 / [10⁴ W/(m²·K)] = 2.121419361",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 167,
+      "source_indices": [
+        167
+      ],
+      "x_display_bp": 118.19094014186392,
+      "y_display_bp": 73.28654260279454,
+      "x_normalized": 0.5318257298050141,
+      "y_normalized": 0.41221083610379927,
+      "tooltip": "原连续壁面\n流向位置 / mm = 26.7209415\n换热系数 / [10⁴ W/(m²·K)] = 2.080739398",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 26.72094150417828,
+          "y": 2.0807393978563438,
+          "source_index": 167
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 26.7209415\n换热系数 / [10⁴ W/(m²·K)] = 2.080739398",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 187,
+      "source_indices": [
+        187
+      ],
+      "x_display_bp": 127.46581301094467,
+      "y_display_bp": 72.5520744272491,
+      "x_normalized": 0.5735600287836583,
+      "y_normalized": 0.408079712844593,
+      "tooltip": "原连续壁面\n流向位置 / mm = 29.8906351\n换热系数 / [10⁴ W/(m²·K)] = 2.046657631",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 29.89063509749304,
+          "y": 2.046657630967892,
+          "source_index": 187
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 29.8906351\n换热系数 / [10⁴ W/(m²·K)] = 2.046657631",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 207,
+      "source_indices": [
+        207
+      ],
+      "x_display_bp": 136.74068588002547,
+      "y_display_bp": 71.92509699500162,
+      "x_normalized": 0.6152943277623026,
+      "y_normalized": 0.4045531869315655,
+      "tooltip": "原连续壁面\n流向位置 / mm = 33.06032869\n换热系数 / [10⁴ W/(m²·K)] = 2.017563792",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 33.0603286908078,
+          "y": 2.0175637921854155,
+          "source_index": 207
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 33.06032869\n换热系数 / [10⁴ W/(m²·K)] = 2.017563792",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 227,
+      "source_indices": [
+        227
+      ],
+      "x_display_bp": 146.01555874910625,
+      "y_display_bp": 71.38171411654801,
+      "x_normalized": 0.6570286267409471,
+      "y_normalized": 0.40149685076537683,
+      "tooltip": "原连续壁面\n流向位置 / mm = 36.23002228\n换热系数 / [10⁴ W/(m²·K)] = 1.992349019",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 36.23002228412256,
+          "y": 1.9923490188143584,
+          "source_index": 227
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 36.23002228\n换热系数 / [10⁴ W/(m²·K)] = 1.992349019",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 247,
+      "source_indices": [
+        247
+      ],
+      "x_display_bp": 155.29043161818703,
+      "y_display_bp": 70.9048614217724,
+      "x_normalized": 0.6987629257195914,
+      "y_normalized": 0.39881472331017453,
+      "tooltip": "原连续壁面\n流向位置 / mm = 39.39971588\n换热系数 / [10⁴ W/(m²·K)] = 1.970221467",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 39.39971587743732,
+          "y": 1.9702214673089398,
+          "source_index": 247
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 39.39971588\n换热系数 / [10⁴ W/(m²·K)] = 1.970221467",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 267,
+      "source_indices": [
+        267
+      ],
+      "x_display_bp": 164.5653044872678,
+      "y_display_bp": 70.48198421232283,
+      "x_normalized": 0.7404972246982359,
+      "y_normalized": 0.396436188835964,
+      "tooltip": "原连续壁面\n流向位置 / mm = 42.56940947\n换热系数 / [10⁴ W/(m²·K)] = 1.950598558",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 42.56940947075209,
+          "y": 1.9505985578967024,
+          "source_index": 267
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 42.56940947\n换热系数 / [10⁴ W/(m²·K)] = 1.950598558",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 287,
+      "source_indices": [
+        287
+      ],
+      "x_display_bp": 173.84017735634862,
+      "y_display_bp": 70.10361244769834,
+      "x_normalized": 0.7822315236768803,
+      "y_normalized": 0.39430798172024195,
+      "tooltip": "原连续壁面\n流向位置 / mm = 45.73910306\n换热系数 / [10⁴ W/(m²·K)] = 1.933040849",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 45.73910306406686,
+          "y": 1.933040849191996,
+          "source_index": 287
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 45.73910306\n换热系数 / [10⁴ W/(m²·K)] = 1.933040849",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 307,
+      "source_indices": [
+        307
+      ],
+      "x_display_bp": 183.11505022542937,
+      "y_display_bp": 69.76245006759834,
+      "x_normalized": 0.8239658226555246,
+      "y_normalized": 0.3923890642088731,
+      "tooltip": "原连续壁面\n流向位置 / mm = 48.90879666\n换热系数 / [10⁴ W/(m²·K)] = 1.91720978",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 48.90879665738162,
+          "y": 1.9172097797232028,
+          "source_index": 307
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 48.90879666\n换热系数 / [10⁴ W/(m²·K)] = 1.91720978",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 327,
+      "source_indices": [
+        327
+      ],
+      "x_display_bp": 192.38992309451012,
+      "y_display_bp": 69.45277273499326,
+      "x_normalized": 0.8657001216341688,
+      "y_normalized": 0.3906472389342467,
+      "tooltip": "原连续壁面\n流向位置 / mm = 52.07849025\n换热系数 / [10⁴ W/(m²·K)] = 1.902839721",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 52.078490250696376,
+          "y": 1.9028397212075343,
+          "source_index": 327
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 52.07849025\n换热系数 / [10⁴ W/(m²·K)] = 1.902839721",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 359,
+      "source_indices": [
+        359
+      ],
+      "x_display_bp": 207.22971968503938,
+      "y_display_bp": 69.01172347957014,
+      "x_normalized": 0.9324749999999999,
+      "y_normalized": 0.3881664931399432,
+      "tooltip": "原连续壁面\n流向位置 / mm = 57.15\n换热系数 / [10⁴ W/(m²·K)] = 1.882373568",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 57.15,
+          "y": 1.8823735684045306,
+          "source_index": 359
+        }
+      ],
+      "x_label": "流向位置 / mm",
+      "y_label": "换热系数 / [10⁴ W/(m²·K)]",
+      "source_file": "2-2-heat-transfer-coefficient.csv",
+      "display_tooltip": "原连续壁面\n流向位置 / mm = 57.15\n换热系数 / [10⁴ W/(m²·K)] = 1.882373568",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter2/point_maps/2-2-heat-transfer-coefficient-redrawn.json",
+  "pdf_filename": "content/figures/chapter2/redrawn/2-2-heat-transfer-coefficient-redrawn.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3
+}

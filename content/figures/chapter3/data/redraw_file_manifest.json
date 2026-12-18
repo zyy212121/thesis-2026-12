@@ -1,0 +1,562 @@
+{
+  "files": [
+    {
+      "path": "content/figures/chapter3/redrawn/3-04-sod-p.pdf",
+      "sha256": "f2c964086ff74f294479306a613a7068dbac1a6a38b861815115636fd24e20f5",
+      "size": 31475
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-04-sod-rho.pdf",
+      "sha256": "d54868147da50415bc81fe4ae465752683615770d03323bbeb1288396e98ec74",
+      "size": 33939
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-04-sod-u.pdf",
+      "sha256": "c74217e9e5a0975a7cac6552e7623f6b746d2bcde6c0f5cf0de7c0185674de19",
+      "size": 33250
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-05-couette.pdf",
+      "sha256": "34784885b4feb8d37a0246db3784147ede36cf7a2cadbbf3c8766a48c68d5ade",
+      "size": 32247
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-06-dustybox-ug.pdf",
+      "sha256": "c0145cfddb21f0901ae49f067cdf62eb107641b1687f0eb7f22892f248468d0e",
+      "size": 33603
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-06-dustybox-up.pdf",
+      "sha256": "feb70ef98ca2eeb49fdb0dd08d0eb296d58f441859998bc3b40ef69c5eac4087",
+      "size": 33585
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-07-dustywave-p.pdf",
+      "sha256": "cd79bfec04ecdb759117694da1497de5eafe78d7c567dc9fe6187ae899299294",
+      "size": 33269
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-07-dustywave-rho.pdf",
+      "sha256": "0a3deff614f5eb984cd978fe25c81bad1e2fc11955266df878a81c85d20b6856",
+      "size": 33436
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-07-dustywave-rhop.pdf",
+      "sha256": "31e15b26804dd89f05e3cf4a206d4477207f44709d4cd311b819a985cb51115c",
+      "size": 33891
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-07-dustywave-u.pdf",
+      "sha256": "facfad8f654ef5457d55470238fcc05b70ed509caf2ca941d4759d9098093162",
+      "size": 32877
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-07-dustywave-us.pdf",
+      "sha256": "925ad368bd4b3e1615adbdb35736da7f7678d94a00aaf5626f084b0184220f99",
+      "size": 33141
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-08-windsand-p_g.pdf",
+      "sha256": "7cbee21b4a7eb1feb780cdcf7357e6566e49b0fb3b82e7a7b616175b217e1007",
+      "size": 33049
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-08-windsand-rho_g.pdf",
+      "sha256": "38cd5a59912a654b590f52059a840b8abecda30564699f493f9324d9c68bd2eb",
+      "size": 33909
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-08-windsand-rho_p.pdf",
+      "sha256": "1e82877c04477241abeca82775e5566a40ead966b61b0541d21547b1f60315f6",
+      "size": 36309
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-08-windsand-t_p.pdf",
+      "sha256": "b2f539f2ec44e453fc29f183b42600f41cd5a9d4fc69790e4764fdf64424b4a2",
+      "size": 34654
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-08-windsand-u_g.pdf",
+      "sha256": "728d3fbe7fdff6fdfbc188a36c2928f287ff10a3d82180772a38c4e14e4842d7",
+      "size": 33588
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-08-windsand-u_p.pdf",
+      "sha256": "bbdf6abca7fd883946cb4982295e3d15849b5b043202e731958e89f11a0e7916",
+      "size": 35889
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-11-block-threshold.pdf",
+      "sha256": "183e7ca2d59ab1bef3a2284509ddf2c110e9a41a5706f7d1135d74818563893e",
+      "size": 28259
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-11-block-time.pdf",
+      "sha256": "5da79a191b73ed0dd33fd039721d36aa58096bfbc76e3fd0a4c8b230e2eba26f",
+      "size": 28814
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-12-heavy-speedup.pdf",
+      "sha256": "ad3f1c9a335b2dc7f14b70c68a78d6488a7c5a63c220d05fbd687b11452cd497",
+      "size": 29061
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-13-heavy-collision-pool.pdf",
+      "sha256": "8366a292d054dc25038b3805ce738c84eb6d049c974c15ad90ab508fc583daf3",
+      "size": 30537
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-13-heavy-moments.pdf",
+      "sha256": "e05ebe463c9c46dd7501967a6235bd228d1ce2aab9f6479dc0c08095de06ae40",
+      "size": 30540
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-14-tgv-differences.pdf",
+      "sha256": "39a902c8c5edd6a8ebd9b73c09ce1f5c1037f309da66a3b77dd1c19b7016b928",
+      "size": 28666
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-14-tgv-gas-energy.pdf",
+      "sha256": "f12ffc1a2103de1b7919f4804557965ce9bec95cd3a5223ec21a32166c357236",
+      "size": 27983
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-14-tgv-mixture-energy.pdf",
+      "sha256": "40e50e43f9f3e951f916c6e47370df467247a81e7a39f7acea0bc6735e484422",
+      "size": 28884
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-14-tgv-solid-energy.pdf",
+      "sha256": "41c450458003d94c24a6250e2ea12416efd745236d83e7b397559287b46c6ffc",
+      "size": 28340
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-15-tgv-directory-cost.pdf",
+      "sha256": "27cbb1447a7b3e3e0cac336b391efc80227d0da73917c6140da3e06b1c7c63fe",
+      "size": 28368
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-15-tgv-incremental-speedup.pdf",
+      "sha256": "e3644c09f10e0638afd9ea521b385d3f5d3996b3e85340ab84f0e6fd0a1142cb",
+      "size": 27861
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-15-tgv-main-speedup.pdf",
+      "sha256": "64e3d5208d900c98cd3cb6c2aacb20137afc9f65d0d7ffbac91a46e842d04453",
+      "size": 25132
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-18-case-comparison.pdf",
+      "sha256": "fb6cc1d2fa42fac0322a2d2e357e3aa3d54098d0d386973469ed49f3d2532667",
+      "size": 32614
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-18-nozzle-incremental-speedup.pdf",
+      "sha256": "e6fd8e407bf7b57b6ddab8b9e3ec47c3122f088d52fb1079f16508b92321c54c",
+      "size": 25825
+    },
+    {
+      "path": "content/figures/chapter3/redrawn/3-18-nozzle-main-speedup.pdf",
+      "sha256": "5fb2cf36a3a0ba05a6d489c624a480d3ce69aaa5af53cd5e0acf2e5e33b9fb3f",
+      "size": 25614
+    },
+    {
+      "path": "content/thesis/graduate/chapter3.tex",
+      "sha256": "a910caf190eebd88f3f007c874943a8022a22d06b6b16e87ce3a7d5717f98fa0",
+      "size": 114222
+    },
+    {
+      "path": "plot_data/chapter3/baseline/chapter3.tex",
+      "sha256": "8a29e7ce67098a8a61db0e94511444a928e1ae0fd31279990087b4f62c6cd8a9",
+      "size": 107414
+    },
+    {
+      "path": "plot_data/chapter3/ch3-physical-couette.csv",
+      "sha256": "c9a13d308a133e1389e53083ec30eca627500224277ab9f3505f73dedcf55349",
+      "size": 3373
+    },
+    {
+      "path": "plot_data/chapter3/ch3-physical-dustybox.csv",
+      "sha256": "2cd91d88f56b5ae4b5e3696a79794b84b1bc87ba8ad75e7910dfce1f4c9a484c",
+      "size": 2615
+    },
+    {
+      "path": "plot_data/chapter3/ch3-physical-dustywave-row1.csv",
+      "sha256": "f0251e53d9bdb316c0138a06a839eb1a212354c6093e0344664782312d6f843a",
+      "size": 43719
+    },
+    {
+      "path": "plot_data/chapter3/ch3-physical-dustywave-row2.csv",
+      "sha256": "f0251e53d9bdb316c0138a06a839eb1a212354c6093e0344664782312d6f843a",
+      "size": 43719
+    },
+    {
+      "path": "plot_data/chapter3/ch3-physical-dustywave-row3.csv",
+      "sha256": "f0251e53d9bdb316c0138a06a839eb1a212354c6093e0344664782312d6f843a",
+      "size": 43719
+    },
+    {
+      "path": "plot_data/chapter3/ch3-physical-dustywave.csv",
+      "sha256": "b3f73e873930ebaa419ff6e5a8f85412c5d6fc37b5e7f3ade0c067f7cdb04528",
+      "size": 38304
+    },
+    {
+      "path": "plot_data/chapter3/ch3-physical-sod.csv",
+      "sha256": "f97b76bcb67ba35cd1c5269e4f5b4174f73ac5ba668b8e96c410112a8cb165fa",
+      "size": 20081
+    },
+    {
+      "path": "plot_data/chapter3/ch3-physical-windsand.csv",
+      "sha256": "8891b5f370f992255001c956b0496996cc4d9f883e3cf8c61a867fe03a0711b8",
+      "size": 44997
+    },
+    {
+      "path": "plot_data/chapter3/figure_component_audit.json",
+      "sha256": "831ac75582701a87c49c9cb35a41e0d45e25087e9e64dfa4c976e0a5d22ef859",
+      "size": 5041
+    },
+    {
+      "path": "plot_data/chapter3/gpu295_nozzle_heavy_threshold_vs_block.csv",
+      "sha256": "04faac114941c01cbf883660ada35961f53f9305f621c574ae237e28d3865aeb",
+      "size": 172
+    },
+    {
+      "path": "plot_data/chapter3/gpu295_nozzle_s1_time_vs_block.csv",
+      "sha256": "3da43338e0834f7db52cd8843debc2db682dc4c083681f2da063d34e1e89fcac",
+      "size": 87
+    },
+    {
+      "path": "plot_data/chapter3/heavy_laval_s2_speedup.csv",
+      "sha256": "61710c078de044608e9abf362aa724a4e8cd39959a15f6f455d75bc4bf80ea99",
+      "size": 5446
+    },
+    {
+      "path": "plot_data/chapter3/heavy_laval_s2_stage_cost.csv",
+      "sha256": "61710c078de044608e9abf362aa724a4e8cd39959a15f6f455d75bc4bf80ea99",
+      "size": 5446
+    },
+    {
+      "path": "plot_data/chapter3/hover-summary.json",
+      "sha256": "1d88218c21dae971159d7cce0ed87fea49ca42a6448d079711e4704b527ff5cf",
+      "size": 70524
+    },
+    {
+      "path": "plot_data/chapter3/nozzle_l1_vs_l0_speedup.csv",
+      "sha256": "c601aafd4c3b5b6eb7d44f64426bde5f9d3889f71113fbfdccad7e86abd5b1ba",
+      "size": 695
+    },
+    {
+      "path": "plot_data/chapter3/nozzle_state_speedups.csv",
+      "sha256": "f1ebd77456882731542b8b6963b70c9b20dc745aa926ab852efe70874e2dd0e9",
+      "size": 2084
+    },
+    {
+      "path": "plot_data/chapter3/nozzle_static_performance.csv",
+      "sha256": "2753cb66de102c66a3c2af45ea7df8c94a474e6d4eb34e236bdb64175f7088ea",
+      "size": 5123
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-04-sod-p.json",
+      "sha256": "680a7450593fc4cc5dbc03c4c6242202fc0ff098dd7035319c1a4c191d3bb595",
+      "size": 125144
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-04-sod-rho.json",
+      "sha256": "ed08b70164556a65f2eee36a0ccab073b4172a92bcd582dc3dce1f9c068ba431",
+      "size": 125001
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-04-sod-u.json",
+      "sha256": "cb98ab24fb36d5a8e3a59c50312f5fb33b727217f8486869dac9b564984d1f66",
+      "size": 124625
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-05-couette.json",
+      "sha256": "96c659734ae3173ee2928ef926f70831d5598c707103496f67956f62d94e54ba",
+      "size": 44145
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-06-dustybox-ug.json",
+      "sha256": "cab748a3979cfecca1cc17e423e4740952be19b8105fa93a6514fd4e53e6f184",
+      "size": 21328
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-06-dustybox-up.json",
+      "sha256": "e15884f4386975942f883b4675387e1c03852424fa51fb40111c997dc508cc23",
+      "size": 21384
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-07-dustywave-p.json",
+      "sha256": "5b2b9cb09da73c67d6da4e646b9535029900f31a32807d85700ef681f9390cdc",
+      "size": 128073
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-07-dustywave-rho.json",
+      "sha256": "44f1cc928b7458b1901d32a2db8b37dbe954161b3c677b7f4a298b5e4158a03a",
+      "size": 128148
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-07-dustywave-rhop.json",
+      "sha256": "d7103da810f8f6d7f0d9692118f7e956fe9633f41ff12fbf29a98e3de1c5acf0",
+      "size": 126809
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-07-dustywave-u.json",
+      "sha256": "1a68e5d514104e5c0fa02e7fcf765df913dff9dda5ed734f6564beb1fe32fe26",
+      "size": 127969
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-07-dustywave-us.json",
+      "sha256": "09752c5db10e08a2140737059e85afd8adf28b42862365a1147a622f30c95568",
+      "size": 127954
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-08-windsand-p_g.json",
+      "sha256": "d8acc9b3504e3916a1c1021373d039fc277009ec0bc1985b3876448efc7e4cda",
+      "size": 126893
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-08-windsand-rho_g.json",
+      "sha256": "35845f2792c564b4c8f703059f51201b7e8b570c73c5366cdc1750c60db4359c",
+      "size": 126978
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-08-windsand-rho_p.json",
+      "sha256": "56242397c8758d2b93858a802361d3e6e6f744c98a1a9aea11cedc07c7576edb",
+      "size": 124156
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-08-windsand-t_p.json",
+      "sha256": "06409a68403718f5709d7ecc13cbce1c67f78cd0dbd9854c04cf460b27d769a4",
+      "size": 127736
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-08-windsand-u_g.json",
+      "sha256": "ac092d2ebac88d7a4b8ab0d4e6a8ee6c18f040c96c77cf18fc190d6b1e60c4bd",
+      "size": 127473
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-08-windsand-u_p.json",
+      "sha256": "1d9385ea56e5cec21a192216fbea694e1f61c1ebf4798b87ab02140eda21b253",
+      "size": 127466
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-11-block-threshold.json",
+      "sha256": "70ca5a7d91ea3d22ada925343687cac1e2626660aaa21a19cf16788f154ac24e",
+      "size": 4518
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-11-block-time.json",
+      "sha256": "077f2673f3555a5bb99ac69bc27000f3b2b799ed7bdaacc262ff9922ce381f5a",
+      "size": 2453
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-12-heavy-speedup.json",
+      "sha256": "5604d6140b6cb21aaa00de07e828fd17ec437d54d13f13f69eda33948531a367",
+      "size": 5015
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-13-heavy-collision-pool.json",
+      "sha256": "5c5015f2c75c3f3571f3d814a67fc0e20542772633766f0539ed53d537bb1f37",
+      "size": 10298
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-13-heavy-moments.json",
+      "sha256": "a943c4db7cee60dd468f288e69365edc67c0f3c906f16a05547ec542df538851",
+      "size": 10222
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-14-tgv-differences.json",
+      "sha256": "be43c4f1b5d9209c1d94d2559ee4ef00a8cf6fa1d579170ed7bf2175c68b1847",
+      "size": 30203
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-14-tgv-gas-energy.json",
+      "sha256": "ccd1b02d7e0213c77314a4944d35d34334de5270cf3f297c6c98b9fae6c6ca58",
+      "size": 29462
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-14-tgv-mixture-energy.json",
+      "sha256": "98cbec8a174a447c5e6de42345be3d3260eae0c922ad1376252e11fd46571a18",
+      "size": 29491
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-14-tgv-solid-energy.json",
+      "sha256": "37999f012497eebddbec363d58741476bdbdc7b8906f2aeeb0bdd15b47af2436",
+      "size": 29475
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-15-tgv-directory-cost.json",
+      "sha256": "667814fa54868a3fe8ca52fa2b8452b683400f8f6422dbc11354e45965b7f884",
+      "size": 13349
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-15-tgv-incremental-speedup.json",
+      "sha256": "d325ac571529d0b24b8bda682a71e33a691e925b9dddce0c19a20010f4929a4c",
+      "size": 13819
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-15-tgv-main-speedup.json",
+      "sha256": "fc3b6042917026d5e2a81f33832702aeb8cda7985f6775e11ffa8f6eced2ba98",
+      "size": 7063
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-18-case-comparison.json",
+      "sha256": "8d887ea1a43de581746459c7c749945ea4b998b460da1ee7f7f4860fb6a5dd0c",
+      "size": 11493
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-18-nozzle-incremental-speedup.json",
+      "sha256": "26b722db98a4ec2652295f401407358efbeb4c242371ddd566f2ffa03ec000d6",
+      "size": 9210
+    },
+    {
+      "path": "plot_data/chapter3/point_maps/3-18-nozzle-main-speedup.json",
+      "sha256": "6aeb9c6cb494afcb685024fb24fc5001803bbf080df71d3a51b4cbf73b8c32d8",
+      "size": 9197
+    },
+    {
+      "path": "plot_data/chapter3/redraw_manifest.json",
+      "sha256": "fe2744aa3b4b5d059cfd3f538d92bbb2470a34a97a21bd06a919a46f3660f9b6",
+      "size": 14326
+    },
+    {
+      "path": "plot_data/chapter3/source_inventory.json",
+      "sha256": "110c4a29d116e4df788fd837fd7fc62b1972f1f1feba6853aa2d72c8f21486a0",
+      "size": 15157
+    },
+    {
+      "path": "plot_data/chapter3/source_validation.json",
+      "sha256": "1568f52687d8fd94a77263139b4cd1f2a3214adc12a1442206f875eb5c2f3d55",
+      "size": 1004
+    },
+    {
+      "path": "plot_data/chapter3/taylor_green_consistency-bottom.csv",
+      "sha256": "46d33314a1e30f0bd7ccdb42d0168ff052dffa0447ad4adbc978fb6c21beed89",
+      "size": 40189
+    },
+    {
+      "path": "plot_data/chapter3/taylor_green_consistency-top.csv",
+      "sha256": "46d33314a1e30f0bd7ccdb42d0168ff052dffa0447ad4adbc978fb6c21beed89",
+      "size": 40189
+    },
+    {
+      "path": "plot_data/chapter3/taylor_green_consistency.csv",
+      "sha256": "06f09dad3af7fc6205ab83f218daa726a03459d58deeeac22ca1f3cc474bb2fa",
+      "size": 37653
+    },
+    {
+      "path": "plot_data/chapter3/taylor_green_incremental_speedups.csv",
+      "sha256": "55485ffeb933bbc9c16b50321fe2e1ab0ba7963247275fc70a19d9b34275b608",
+      "size": 2311
+    },
+    {
+      "path": "plot_data/chapter3/taylor_green_l1_vs_l0_speedup.csv",
+      "sha256": "fab571cce33e23093a9a053122dd46894dfe7137080267673ed69f732cd677ca",
+      "size": 1147
+    },
+    {
+      "path": "plot_data/chapter3/taylor_green_performance.csv",
+      "sha256": "76fc04f7b76d733066b62b4e2609170f8087755da76798758503b39503f87f1c",
+      "size": 25360
+    },
+    {
+      "path": "plot_data/chapter3/taylor_green_s1_t1_cost.csv",
+      "sha256": "5afdc98fb11f014ca884cc167f718dd3f541098a26592c8fc897efa5a4771428",
+      "size": 17481
+    },
+    {
+      "path": "scripts/build_chapter3_hover_overlays.py",
+      "sha256": "f4a6b94d03da9378f7c184a9676f8244bdaf2b17a5e888859728a0a8fb476b92",
+      "size": 14803
+    },
+    {
+      "path": "scripts/redraw_chapter3.py",
+      "sha256": "59ed45747db0446b7c12a2596904bd6c15d1c434eddb5a65ac905b89a929db93",
+      "size": 18922
+    },
+    {
+      "path": "scripts/test_chapter3_hover.py",
+      "sha256": "2300a003cc49ea6379fef8d31b11b6cddb2c70d0723295da2bb00500f6f6537b",
+      "size": 3527
+    },
+    {
+      "path": "scripts/update_chapter3_figures.py",
+      "sha256": "34d704bf89de57a57d29c6173f3dc0611273a3de5ead367dbe074b0cc18e8173",
+      "size": 4995
+    },
+    {
+      "path": "scripts/update_chapter3_hover.py",
+      "sha256": "2a8fbce6a41c1b497c77402dc5eea6b48196b36bcb021f58e5fc714ac94563c8",
+      "size": 4026
+    },
+    {
+      "path": "scripts/verify_chapter3_pdf_hover.py",
+      "sha256": "6c0bbf02d55cf339a8ae0e8d335fbca8a6ebe5400cbfca6fc5bed5709482a2f0",
+      "size": 7291
+    },
+    {
+      "path": "scripts/verify_chapter3_redraw.py",
+      "sha256": "bab4795ca6ffba09e325f6b2c1bd4ca73494b30b6801f6056cf90143dc93e326",
+      "size": 3990
+    }
+  ],
+  "unchanged_original_assets": [
+    "content/references/reference.bib",
+    "fonts/timesi.ttf",
+    "fonts/timesbi.ttf",
+    "fonts/timesbd.ttf",
+    "fonts/times.ttf",
+    "fonts/simsun.ttc",
+    "fonts/simkai.ttf",
+    "fonts/simhei.ttf",
+    "fonts/simfang.ttf",
+    "fonts/consolaz.ttf",
+    "fonts/consolai.ttf",
+    "fonts/consolab.ttf",
+    "fonts/consola.ttf",
+    "content/figures/frontmatter/声明.pdf",
+    "content/figures/frontmatter/博士论文封面.pdf",
+    "content/figures/frontmatter/博士论文封底.pdf",
+    "content/figures/chapter3/taylor_green_performance.pdf",
+    "content/figures/chapter3/taylor_green_consistency-top.pdf",
+    "content/figures/chapter3/taylor_green_consistency-bottom.pdf",
+    "content/figures/chapter3/nozzle_static_performance.pdf",
+    "content/figures/chapter3/nozzle_sparse_dense_volume_fraction.pdf",
+    "content/figures/chapter3/nozzle_sparse_dense_diameter.pdf",
+    "content/figures/chapter3/heavy_laval_s2_stage_cost.pdf",
+    "content/figures/chapter3/heavy_laval_s2_speedup.pdf",
+    "content/figures/chapter3/gpu295_nozzle_s1_time_vs_block.pdf",
+    "content/figures/chapter3/gpu295_nozzle_heavy_threshold_vs_block.pdf",
+    "content/figures/chapter3/ch3gputimestepproces.pdf",
+    "content/figures/chapter3/ch3-physical-windsand.pdf",
+    "content/figures/chapter3/ch3-physical-sod.pdf",
+    "content/figures/chapter3/ch3-physical-dustywave-row3.pdf",
+    "content/figures/chapter3/ch3-physical-dustywave-row2.pdf",
+    "content/figures/chapter3/ch3-physical-dustywave-row1.pdf",
+    "content/figures/chapter3/ch3-physical-dustybox.pdf",
+    "content/figures/chapter3/ch3-physical-couette.pdf",
+    "content/figures/chapter3/ch3-physical-cases-schematic-row3.pdf",
+    "content/figures/chapter3/ch3-physical-cases-schematic-row2.pdf",
+    "content/figures/chapter3/ch3-physical-cases-schematic-row1.pdf",
+    "content/figures/chapter3/ch3-particle-collision-process.pdf",
+    "content/figures/chapter3/ch3-nozzle-domain.pdf",
+    "content/figures/chapter3/ch3-heavy-cell-splitting.pdf",
+    "build-provenance.json",
+    "thesis-setup.tex",
+    "nwputhesis.cls",
+    "latexmkrc",
+    "content/thesis/graduate/info.tex"
+  ],
+  "changed_original_files": [
+    [
+      "main.tex",
+      "modified"
+    ],
+    [
+      "content/thesis/graduate/chapter3.tex",
+      "modified"
+    ]
+  ],
+  "excludes": "QA PNGs and diagnostic original renders are local inspection products, not required for compilation or reproduction."
+}

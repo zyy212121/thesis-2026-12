@@ -1,0 +1,2520 @@
+\chapter{考虑颗粒碰撞的两相流输运建模与GPU并行计算}\label{chap:conservative_wall}
+
+\section{引言}\label{sec:ch3-intro}
+
+含铝固体发动机内，凝相颗粒在燃烧室、收敛段和喉部同时经历惯性聚集、气--粒交换、颗粒间碰撞以及壁面撞击。目前，固体发动机凝相颗粒输运的工程数值研究仍广泛采用以离散相模型（Discrete Phase Model，DPM）为代表的欧拉–拉格朗日方法，这种方法一般忽略颗粒碰撞，认为颗粒输运彼此独立，以较低计算代价保留颗粒轨迹、速度、粒径和材料温度等离散状态。对于仅关注颗粒宏观输运的计算，独立颗粒近似能够显著降低计算成本；但当研究目标进一步延伸至近壁颗粒沉积、有限接触及颗粒–壁面传热时，颗粒在近壁面的堆积、反射和相互碰撞会显著改变其与壁面的接触和传热状态；已有近壁颗粒研究表明，即使整体颗粒体积浓度不高，局部颗粒聚集和颗粒间碰撞仍可能显著改变颗粒沉积、再悬浮及近壁运动状态，使独立颗粒假设在壁面邻域失效\cite{Yang2025ParticleSpatialBehavior,ref043,ref044,ref045}。因此，对于面向颗粒--壁面运动与传热的工程两相流计算，需要在可承受的计算代价下同时描述颗粒运动及颗粒间碰撞。
+
+
+离散元法（Discrete Element Method，DEM）能够通过逐颗粒接触检测和接触动力学推进直接计算颗粒间碰撞，是处理颗粒相互作用的一种直接数值方法。然而，在典型的 CFD--DEM 计算中，需要反复执行颗粒邻域搜索、接触判定、接触力计算及碰撞过程推进；随着颗粒数量增加，这些操作会迅速成为主要计算负担。对于同时包含大尺度可压缩气相输运以及百万至千万级计算颗粒的固体发动机工程问题，DEM 将带来较高的计算和存储代价。另一方面，精细计算单次颗粒碰撞还需要给定颗粒温度、材料物性以及碰撞相关参数，而现有固体发动机内部测试手段难以在单颗粒尺度同步、准确获得这些信息。因此，在当前可获得的物理输入和碰撞模型精度条件下，DEM 的高计算成本对应的单次碰撞过程高解析精细程度并不必然带来相应的工程预测精度提升。
+
+为解决上述颗粒碰撞描述能力与工程计算代价之间的矛盾，本章采用统一气体动理学颗粒（unified gas-kinetic particle，UGKP）方法。与 DEM 对颗粒对进行逐一接触搜索和碰撞计算不同，UGKP 将颗粒碰撞处理为颗粒运动与网格单元内统计碰撞相结合的过程：计算颗粒仍逐个推进，并保留位置、速度、粒径和温度等状态；颗粒间碰撞则根据所在网格单元内的颗粒状态，以局部碰撞概率和碰撞压力等方式进行统计计算。由此，大量颗粒对之间的接触搜索可转化为逐颗粒运动计算和单元内统计计算，从而降低大规模颗粒碰撞问题的计算代价。连续气相采用显式黎曼通量有限体积方法推进，并与颗粒进行双向动量和热量交换，由此形成适用于固体发动机大规模颗粒输运的气固双向耦合欧拉--拉格朗日计算框架。
+
+
+在高性能计算实现方面，UGKP 的主要计算过程由大量相互独立的颗粒运动计算和网格单元内统计计算组成，具有较好的 GPU 并行特征。为进一步提高百万至千万颗粒规模下的计算效率，本章将气相、颗粒及气固耦合数据在时间推进过程中保持于 GPU 端，并针对颗粒碰撞、颗粒统计和气固耦合过程中反复出现的颗粒--单元数据访问，构建单元--颗粒压缩稀疏张量（Cell--Particle Compressed Sparse Tensor，CP-CST），其主要数据结构基于现有GPU上两相流计算通用的颗粒--单元归属目录，用于统一管理网格单元与颗粒的对应关系。CP-CST在此基础上经过了与动理学颗粒输运的生命周期协同与线程优化，使得颗粒和单元的数据交互效率进一步提高。
+
+由于喷管的收敛--扩张结构，颗粒在喷管收缩段、喉部的近壁区域可能发生明显的局部聚集，使少数网格单元包含远多于其他单元的计算颗粒。此时，单个高负载单元会显著延长对应线程块的计算时间，并使其他并行任务完成后空闲等待。针对这一问题，本章进一步依据 GPU 的实际并行处理能力识别颗粒数量过多、计算耗时突出的高负载单元，并将其颗粒区间拆分为多个可同时处理的任务，从而改善局部颗粒聚集条件下的负载均衡和并行计算效率。
+
+在完成颗粒碰撞输运模型与 GPU 并行计算方法构建后，本章从物理一致性和工程规模计算效率两个方面开展验证。首先利用典型单相和气固两相算例，依次检验连续气相推进、颗粒运动以及气--粒双向动量和热量交换的计算结果；随后通过近均匀颗粒分布的 Taylor--Green 涡和颗粒高度非均匀分布的两相流拉瓦尔喷管，评价 CP-CST 数据组织方法及高负载单元并行处理方法在不同颗粒规模下的计算效率提升。本章将为第四章的颗粒辐射输运模型和第五章的颗粒近壁面有限接触传热模型提供统一、高效、高保真的两相流输运计算框架。
+
+
+\section{考虑颗粒碰撞的动理学颗粒输运控制方程}\label{sec:ch3-formulation}
+
+
+
+本节建立考虑颗粒间碰撞的气固两相流控制方程，主要解决三个问题：首先，在有限体积框架下计算可压缩气相，并考虑颗粒占据空间对气相输运的影响；其次，在逐颗粒跟踪位置、速度、粒径和温度的同时，以单元内统计方式描述颗粒间碰撞；最后，通过气固双向动量和热量交换实现两相耦合。对于局部颗粒浓度过高的情况，进一步通过颗粒堆积压力限制颗粒体积浓度继续超过允许的最大堆积水平。
+
+\subsection{连续气相}\label{sec:ch3-gas}
+
+连续气相部分用于计算发动机内气体的质量、动量和能量输运。与常规单相有限体积计算相比，还需额外考虑颗粒占据部分空间后气体实际可用体积的时间空间离散。
+
+\subsubsection{气相控制方程与体积分数耦合}
+
+气相守恒变量定义为
+\begin{equation}
+	\mathbf{Q}_g
+	=
+	\begin{pmatrix}
+		\rho_g\\
+		\rho_g\mathbf{U}_g\\
+		\rho_gE_g
+	\end{pmatrix},
+	\qquad
+	E_g
+	=
+	e_g+\frac{1}{2}\mathbf{U}_g\cdot\mathbf{U}_g
+	\label{eq:ch3-gas-state}
+\end{equation}
+其中 $\rho_g$、$\mathbf{U}_g$ 和 $E_g$ 分别为
+气体密度、
+速度和单位质量总能。采用量热完全气体状态方程
+\begin{equation}
+	p_g=(\gamma_g-1)\rho_ge_g,
+	\qquad
+	T_g=\frac{p_g}{\rho_gR_g},
+	\qquad
+	a_g=\sqrt{\frac{\gamma_gp_g}{\rho_g}}
+	\label{eq:ch3-gas-eos}
+\end{equation}
+
+
+单元颗粒质量浓度以及气、固两相体积浓度定义为
+\begin{equation}
+	\rho_p
+	=
+	\frac{1}{V_c}
+	\sum_{i\in\mathcal{I}_c}m_i,
+	\qquad
+	\varepsilon_s=\frac{\rho_p}{\rho_s},
+	\qquad
+	\varepsilon_g=1-\varepsilon_s
+	\label{eq:ch3-phase-volume-fraction}
+\end{equation}
+其中 $\rho_s$ 为颗粒材料密度，
+$\mathcal{I}_c$ 表示单元 $c$ 内的
+计算颗粒集合。
+$\rho_p$ 表示单元内颗粒总质量与单元体积之比，也可理解为颗粒体积浓度 $\varepsilon_s$ 与颗粒材料密度 $\rho_s$ 的乘积。
+
+为考虑颗粒占据空间引起的气相有效体积变化，气相控制方程写为
+\begin{equation}
+	\frac{\partial\mathbf{Q}_g}{\partial t}
+	+
+	\nabla\cdot\mathbf{F}^{\mathrm{inv}}
+	=
+	\nabla\cdot\mathbf{F}^{\mathrm{vis}}
+	+
+	\mathbf{S}_{\varepsilon}
+	+
+	\mathbf{S}_{gp}
+	+
+	\mathbf{S}_{g}
+	\label{eq:ch3-gas-governing}
+\end{equation}
+其中气相体积分数变化产生的源项为
+\begin{equation}
+	\mathbf{S}_{\varepsilon}
+	=
+	C_{\varepsilon_g}
+	\begin{pmatrix}
+		\rho_g\\
+		\rho_g\mathbf{U}_g\\
+		\rho_gE_g
+	\end{pmatrix}
+	\label{eq:ch3-gas-volume-source}
+\end{equation}
+且
+\begin{equation}
+	C_{\varepsilon_g}
+	=
+	-
+	\frac{
+		\displaystyle
+		\frac{\partial\varepsilon_g}{\partial t}
+		+
+		\mathbf{U}_g\cdot\nabla\varepsilon_g
+	}{
+		\varepsilon_g
+	}
+	\label{eq:ch3-cepsg}
+\end{equation}
+
+上述源项用于修正颗粒体积浓度变化对气体质量、动量和能量输运的影响。
+相应三个守恒方程可写为
+\begin{equation}
+	\frac{\partial\rho_g}{\partial t}
+	+
+	\nabla\cdot(\rho_g\mathbf{U}_g)
+	=
+	C_{\varepsilon_g}\rho_g
+	\label{eq:ch3-gas-mass}
+\end{equation}
+\begin{equation}
+	\frac{\partial(\rho_g\mathbf{U}_g)}{\partial t}
+	+
+	\nabla\cdot
+	\left(
+	\rho_g\mathbf{U}_g\mathbf{U}_g
+	+
+	p_g\mathbf{I}
+	\right)
+	=
+	\nabla\cdot\boldsymbol{\tau}_{\mathrm{eff}}
+	+
+	C_{\varepsilon_g}\rho_g\mathbf{U}_g
+	+
+	\mathbf{S}_{m,gp}
+	+
+	\rho_g\mathbf{g}
+	\label{eq:ch3-gas-momentum}
+\end{equation}
+\begin{equation}
+	\frac{\partial(\rho_gE_g)}{\partial t}
+	+
+	\nabla\cdot
+	\left[
+	(\rho_gE_g+p_g)\mathbf{U}_g
+	\right]
+	=
+	\nabla\cdot
+	\left(
+	\boldsymbol{\tau}_{\mathrm{eff}}\cdot\mathbf{U}_g
+	+
+	\kappa_{\mathrm{eff}}\nabla T_g
+	\right)
+	+
+	C_{\varepsilon_g}\rho_gE_g
+	+
+	S_{E,gp}
+	+
+	\rho_g\mathbf{U}_g\cdot\mathbf{g}
+	\label{eq:ch3-gas-energy}
+\end{equation}
+$\mathbf{S}_{m,gp}$ 和 $S_{E,gp}$ 分别表示气固动量和能量交换。
+
+\subsubsection{黏性与湍流闭合}
+
+Newtonian 黏性应力写为
+\begin{equation}
+	\boldsymbol{\tau}_{\mathrm{eff}}
+	=
+	\mu_{\mathrm{eff}}
+	\left[
+	\nabla\mathbf{U}_g
+	+
+	(\nabla\mathbf{U}_g)^T
+	-
+	\frac{2}{3}
+	(\nabla\cdot\mathbf{U}_g)\mathbf{I}
+	\right]
+	\label{eq:ch3-gas-stress}
+\end{equation}
+有效动力黏度和热导率为
+\begin{equation}
+	\mu_{\mathrm{eff}}
+	=
+	\mu_g+\mu_t,
+	\qquad
+	\kappa_{\mathrm{eff}}
+	=
+	c_{p,g}
+	\left(
+	\frac{\mu_g}{Pr_g}
+	+
+	\frac{\mu_t}{Pr_t}
+	\right)
+	\label{eq:ch3-effective-transport}
+\end{equation}
+其中层流计算取 $\mu_t=0$。
+
+
+
+考虑固体发动机工程计算中的高 Reynolds 数流动以及近壁区域的网格尺度，计算采用 $k$--$\omega$ SST 湍流模型\cite{Menter1994SST}，并结合高 Reynolds 数壁面函数处理近壁湍流。其输运方程写为
+\begin{equation}
+	\frac{\partial(\rho_g k)}{\partial t}
+	+
+	\nabla\cdot(\rho_g\mathbf{U}_g k)
+	=
+	P_k
+	-
+	\beta^{*}\rho_g k\omega
+	+
+	\nabla\cdot
+	\left[
+	(\mu_g+\sigma_k\mu_t)\nabla k
+	\right],
+	\label{eq:ch3-sst-k}
+\end{equation}
+\begin{equation}
+	\frac{\partial(\rho_g\omega)}{\partial t}
+	+
+	\nabla\cdot(\rho_g\mathbf{U}_g\omega)
+	=
+	\alpha
+	\frac{\omega}{k}P_k
+	-
+	\beta\rho_g\omega^2
+	+
+	\nabla\cdot
+	\left[
+	(\mu_g+\sigma_{\omega}\mu_t)\nabla\omega
+	\right]
+	+
+	2(1-F_1)
+	\rho_g\sigma_{\omega 2}
+	\frac{1}{\omega}
+	\nabla k\cdot\nabla\omega ,
+	\label{eq:ch3-sst-omega}
+\end{equation}
+其中 $k$ 和 $\omega$ 分别为湍动能和比耗散率，$P_k$ 为湍动能生成项，$F_1$ 为 SST 混合函数。模型通过 $F_1$ 在近壁区域和远离壁面区域之间平滑切换相应模型系数。湍流黏度取为
+\begin{equation}
+	\mu_t
+	=
+	\rho_g
+	\frac{a_1 k}
+	{\max(a_1\omega,\;S F_2)},
+	\label{eq:ch3-sst-mut}
+\end{equation}
+
+其中 $S$ 为应变率张量的特征量，$F_2$ 为第二混合函数。
+近壁区域采用高 Reynolds 数壁面函数，利用首层网格中心与壁面之间的对数速度分布计算壁面剪切作用。
+定义摩擦速度和无量纲壁面距离分别为
+
+\begin{equation}
+	u_{\tau}=\sqrt{\frac{\tau_w}{\rho_g}},
+	\qquad
+	y^{+}=\frac{\rho_g u_{\tau}y}{\mu_g},
+\end{equation}
+
+其中 $\tau_w$ 为壁面剪切应力，$y$ 为首层网格中心到壁面的法向距离。
+在高 Reynolds 数条件下，首层网格位于对数律区域，其切向速度满足
+
+\begin{equation}
+	\frac{U_t}{u_{\tau}}
+	=
+	\frac{1}{\kappa}
+	\ln(Ey^{+}),
+\end{equation}
+
+其中 $U_t$ 为首层网格中心的壁面切向速度，
+$\kappa$ 为 von K\'arm\'an 常数，$E$ 为壁面函数常数。
+由上述关系求得摩擦速度 $u_{\tau}$ 和壁面剪切应力 $\tau_w$，
+从而在不直接解析黏性底层的情况下给出近壁湍流的壁面作用。
+
+
+\subsubsection{有限体积离散}
+
+连续相采用单元中心有限体积离散，
+\begin{equation}
+	\frac{d\mathbf{Q}_{g,c}}{dt}
+	=
+	-\frac{1}{V_c}
+	\sum_{f\in\partial c}
+	A_f
+	\left(
+	\widehat{\mathbf{F}}^{\mathrm{inv}}_f
+	-
+	\widehat{\mathbf{F}}^{\mathrm{vis}}_f
+	\right)
+	+
+	\mathbf{S}_c
+	\label{eq:ch3-gas-fvm}
+\end{equation}
+
+
+
+计算采用 MUSCL 方法重构单元面两侧状态。对于单元中心原始变量 $\mathbf{W}_c$，面 $f$ 处的重构状态写为
+\begin{equation}
+	\mathbf{W}_{c,f}
+	=
+	\mathbf{W}_c
+	+
+	\phi_c
+	\nabla\mathbf{W}_c
+	\cdot
+	(\mathbf{x}_f-\mathbf{x}_c),
+	\label{eq:ch3-muscl-reconstruction}
+\end{equation}
+其中 $\nabla\mathbf{W}_c$ 为单元梯度，$\phi_c\in[0,1]$ 为 Barth--Jespersen 限制系数。该限制器根据相邻单元变量的局部最大值和最小值限制线性外推幅度，使重构后的面状态不产生新的局部极值；$\phi_c=1$ 时恢复线性重构，$\phi_c=0$ 时退化为一阶常值重构。由此在平滑区域保持较高空间精度，同时在激波和强梯度区域抑制非物理振荡。
+
+由 MUSCL 重构得到的左右状态分别记为 $\mathbf{W}_L$ 和 $\mathbf{W}_R$。无黏界面通量采用 SLAU2.2 \cite{Kitamura2013SLAU2,Chakravarthy2014SLAU22} 方法计算。SLAU2 类方法将界面通量分解为质量对流部分和压力部分，其基本形式为
+\begin{equation}
+	\widehat{\mathbf{F}}^{\mathrm{inv}}_f
+	=
+	\frac{\dot{m}_f+|\dot{m}_f|}{2}
+	\boldsymbol{\Psi}_L
+	+
+	\frac{\dot{m}_f-|\dot{m}_f|}{2}
+	\boldsymbol{\Psi}_R
+	+
+	\widetilde{p}_f
+	\begin{pmatrix}
+		0\\
+		\mathbf{n}_f\\
+		0
+	\end{pmatrix},
+	\label{eq:ch3-slau22-flux}
+\end{equation}
+\begin{equation}
+	\boldsymbol{\Psi}
+	=
+	\begin{pmatrix}
+		1\\
+		\mathbf{U}\\
+		H
+	\end{pmatrix},
+	\qquad
+	H=E+\frac{p}{\rho},
+	\label{eq:ch3-slau22-psi}
+\end{equation}
+
+
+其中 $\dot{m}_f$ 为面质量通量，$\widetilde{p}_f$ 为界面压力，
+$\mathbf{n}_f$ 为面单位法向。
+记左右重构状态的法向速度和 Mach 数分别为
+
+\begin{equation}
+	U_{n,L}=\mathbf{U}_L\cdot\mathbf{n}_f,
+	\qquad
+	U_{n,R}=\mathbf{U}_R\cdot\mathbf{n}_f,
+	\qquad
+	M_L=\frac{U_{n,L}}{a_f},
+	\qquad
+	M_R=\frac{U_{n,R}}{a_f},
+	\label{eq:ch3-slau22-mach}
+\end{equation}
+
+其中 $a_f$ 为界面特征声速。
+SLAU2.2 的质量通量写为
+
+\begin{equation}
+	\dot{m}_f
+	=
+	\frac{1}{2}
+	\left[
+	\rho_L
+	\left(
+	U_{n,L}
+	+
+	|\widetilde U_n|_{L}
+	\right)
+	+
+	\rho_R
+	\left(
+	U_{n,R}
+	-
+	|\widetilde U_n|_{R}
+	\right)
+	-
+	\frac{\chi_{\rho}}{a_f}
+	(p_R-p_L)
+	\right],
+	\label{eq:ch3-slau22-mass}
+\end{equation}
+
+其中密度加权的界面法向速度幅值为
+
+\begin{equation}
+	|\widetilde U_n|
+	=
+	\frac{
+		\rho_L|U_{n,L}|
+		+
+		\rho_R|U_{n,R}|
+	}{
+		\rho_L+\rho_R
+	},
+	\label{eq:ch3-slau22-un}
+\end{equation}
+
+并定义
+
+\begin{equation}
+	g
+	=
+	-
+	\max\!\left[\min(M_L,0),-1\right]
+	\min\!\left[\max(M_R,0),1\right],
+	\label{eq:ch3-slau22-g}
+\end{equation}
+\begin{equation}
+	|\widetilde U_n|_{L}
+	=
+	(1-g)|\widetilde U_n|
+	+
+	g|U_{n,L}|,
+	\qquad
+	|\widetilde U_n|_{R}
+	=
+	(1-g)|\widetilde U_n|
+	+
+	g|U_{n,R}|.
+	\label{eq:ch3-slau22-un-lr}
+\end{equation}
+
+
+记 $M_{L,\rho}$ 和 $M_{R,\rho}$ 分别为左右状态速度在各自密度梯度方向上的 Mach 数，
+则定义
+
+\begin{equation}
+	\widetilde M_{\rho}
+	=
+	\min
+	\left[
+	1,\,
+	\sqrt{
+		\frac{
+			M_{L,\rho}^{\,2}
+			+
+			M_{R,\rho}^{\,2}
+		}{2}
+	}
+	\right],
+	\qquad
+	\chi_{\rho}
+	=
+	(1-\widetilde M_{\rho})^2 .
+	\label{eq:ch3-slau22-chi}
+\end{equation}
+
+当流动方向与激波对应的密度梯度方向不一致时，
+压力跳变耗散不再仅由总速度大小决定，
+而能够根据局部密度梯度方向自适应调整，
+从而抑制高阶 MUSCL 计算中斜激波后可能出现的横向数值振荡。
+
+
+
+界面压力采用 SLAU2 的压力通量形式
+
+\begin{equation}
+	\widetilde p_f
+	=
+	\frac{p_L+p_R}{2}
+	+
+	\frac{
+		\mathcal{P}^{+}(M_L)
+		-
+		\mathcal{P}^{-}(M_R)
+	}{2}
+	(p_L-p_R)
+	+
+	\bar{\rho}\,a_f
+	\sqrt{
+		\frac{K_L+K_R}{2}
+	}
+	\left[
+	\mathcal{P}^{+}(M_L)
+	+
+	\mathcal{P}^{-}(M_R)
+	-
+	1
+	\right],
+	\label{eq:ch3-slau22-pressure}
+\end{equation}
+其中
+\begin{equation}
+	\bar{\rho}
+	=
+	\frac{\rho_L+\rho_R}{2},
+	\qquad
+	K_L=\frac{1}{2}|\mathbf{U}_L|^2,
+	\qquad
+	K_R=\frac{1}{2}|\mathbf{U}_R|^2 .
+	\label{eq:ch3-slau22-pressure-aux}
+\end{equation}
+
+压力分裂函数定义为
+
+\begin{equation}
+	\mathcal{P}^{\pm}(M)
+	=
+	\begin{cases}
+		\displaystyle
+		\frac{M\pm|M|}{2M},
+		& |M|\ge1,
+		\\[3mm]
+		\displaystyle
+		\frac{1}{4}
+		(2\mp M)(M\pm1)^2,
+		& |M|<1 .
+	\end{cases}
+	\label{eq:ch3-slau22-pressure-split}
+\end{equation}
+
+
+上述压力通量中的最后一项随局部流动速度增强，
+用于提高跨声速及强激波区域的压力耗散和激波稳定性；
+在低速区域该项相应减弱，以保持低数值耗散特性。
+
+
+黏性通量由面上速度梯度和温度梯度计算。完成无黏通量、黏性通量及源项计算后，气相守恒量采用一阶显式 Euler 格式推进，
+\begin{equation}
+	\mathbf{Q}_{g,c}^{\,n+1}
+	=
+	\mathbf{Q}_{g,c}^{\,n}
+	+
+	\Delta t\,
+	\mathbf{R}_{g,c}^{\,n},
+	\label{eq:ch3-euler-update}
+\end{equation}
+其中 $\mathbf{R}_{g,c}$ 表示式~\eqref{eq:ch3-gas-fvm} 右端的空间离散结果。时间步同时满足对流 Courant 数、黏性扩散和热扩散稳定性限制。
+
+\subsection{动理学颗粒相}\label{subsec:ch3-phi-split}
+
+颗粒相部分用于逐个计算颗粒的位置、速度、粒径和温度，并在此基础上考虑颗粒间碰撞。与逐颗粒对搜索碰撞不同，动理学颗粒碰撞首先由同一网格单元内的计算颗粒得到局部平均状态和速度分散程度，再据此确定颗粒发生碰撞的概率以及碰撞引起的单颗粒动量变化。
+
+颗粒速度分布函数定义为
+$f_p(\mathbf{x},\mathbf{u},t)$，使
+$f_p\,\mathrm{d}\mathbf{x}\,\mathrm{d}\mathbf{u}$ 表示相空间微元内的颗粒质量。
+颗粒在物理空间和速度空间中的迁移满足相空间内的质量守恒，其一般形式为
+\begin{equation}
+	\frac{\partial f_p}{\partial t}
+	+
+	\nabla_{\mathbf{x}}\!\cdot(\mathbf{u}f_p)
+	+
+	\nabla_{\mathbf{u}}\!\cdot(\mathbf{a}_pf_p)
+	=
+	Q_{\mathrm{coll}},
+	\label{eq:ch3-particle-general-kinetic-equation}
+\end{equation}
+其中，$\mathbf{a}_p$ 为颗粒在速度空间中的加速度，
+$Q_{\mathrm{coll}}$ 表示颗粒间碰撞引起的局部速度分布变化。
+式~\eqref{eq:ch3-particle-general-kinetic-equation}
+左端三项分别表示颗粒分布的时间变化、物理空间输运和速度空间迁移。
+
+采用单松弛时间闭合，将其写为 $Q_{\mathrm{coll}}=(g_p-f_p)/\tau_{\mathrm{coll}}$，其中 $g_p$ 为局部平衡分布，$\tau_{\mathrm{coll}}$ 为碰撞弛豫时间\cite{YangEtAl2022UGKWPDisperse}。相应的颗粒动理学方程为
+\begin{equation}
+	\frac{\partial f_p}{\partial t}
+	+\nabla_{\mathbf{x}}\!\cdot(\mathbf{u}f_p)
+	+\nabla_{\mathbf{u}}\!\cdot(\mathbf{a}_pf_p)
+	=
+	\frac{g_p-f_p}{\tau_{\mathrm{coll}}},
+	\label{eq:ch3-particle-kinetic-equation}
+\end{equation}
+其中颗粒在速度空间中的加速度为
+\begin{equation}
+	\mathbf{a}_p(\mathbf{x},\mathbf{u},t)
+	=
+	\frac{\mathbf{U}_g(\mathbf{x},t)-\mathbf{u}}{\tau_{st}}
+	+\mathbf{g}
+	-\frac{\nabla p_g}{\rho_s}.
+	\label{eq:ch3-particle-kinetic-acceleration}
+\end{equation}
+式~\eqref{eq:ch3-particle-kinetic-equation} 左端表示颗粒在物理空间中的输运以及气相阻力、重力和气相压力梯度作用下的速度空间迁移，右端表示颗粒间碰撞使速度分布向局部平衡分布 $g_p$ 弛豫。
+计算中以拉格朗日计算颗粒离散表示颗粒分布，通过特征线推进处理物理空间输运和外力作用，通过单元内概率采样处理局部碰撞弛豫。有限尺寸碰撞压力和最大堆积约束分别由后述的压力子步和输运速度投影处理。
+
+\subsubsection{颗粒输运与气相作用}
+
+
+计算中采用结构数组（structure of arrays, SoA）保存计算颗粒状态。
+对于颗粒 $i$，其常驻状态包括位置
+$\mathbf{x}_i$、当前速度 $\mathbf{u}_i$、上一时间层速度
+$\mathbf{u}_i^{\mathrm{old}}$、
+颗粒温度
+$T_i$、未由当前颗粒速度直接表示的速度波动统计量
+$\theta_i$、粒径 $d_i$、
+颗粒质量
+$m_i$、所在单元编号
+$c_i$。
+其中，$T_i$ 为颗粒材料温度，单位为 $\mathrm{K}$；$\theta_i$ 具有速度平方的量纲，对应的未显式表示速度波动能为 $3m_i\theta_i/2$。计算颗粒的质量 $m_i$ 用于对单元内颗粒状态进行质量加权统计。
+
+在不含局部碰撞项的输运子步内，式~\eqref{eq:ch3-particle-kinetic-equation} 描述相空间中的质量输运。物理空间通量对应的迁移速度为 $\mathbf u$，速度空间通量对应的迁移速度为 $\mathbf a_p$，因而计算颗粒沿下列特征方程运动：
+\begin{equation}
+	\frac{d\mathbf{x}_i}{dt}
+	=
+	\mathbf{u}_i
+	\label{eq:ch3-particle-position}
+\end{equation}
+\begin{equation}
+	\frac{d\mathbf{u}_i}{dt}
+	=
+	\frac{
+		\mathbf{U}_g(\mathbf{x}_i)-\mathbf{u}_i
+	}{\tau_{st,i}}
+	+
+	\mathbf{g}
+	-
+	\frac{\nabla p_g}{\rho_s}
+	\label{eq:ch3-particle-momentum}
+\end{equation}
+
+
+记颗粒速度受气体阻力作用的特征变化率为
+\begin{equation}
+	\beta_i=\tau_{st,i}^{-1}
+\end{equation}
+其中 $\tau_{st,i}$ 为颗粒速度松弛时间，表示颗粒速度在气体阻力作用下向气相速度变化的特征时间尺度。同时将重力和气相压力梯度对颗粒速度的作用合并表示：
+\begin{equation}
+	\mathbf{a}_i
+	=
+	\mathbf{g}
+	-
+	\frac{\nabla p_g}{\rho_s}
+\end{equation}
+在该子步内冻结气相状态、$\beta_i$ 和 $\mathbf a_i$，颗粒速度方程成为关于 $\mathbf u_i$ 的线性常微分方程，其积分结果为
+\begin{equation}
+	\mathbf{u}_i^{*}
+	=
+	\mathbf{U}_g
+	+
+	\left(
+	\mathbf{u}_i^{n}
+	-
+	\mathbf{U}_g
+	\right)
+	e^{-\beta_i\Delta t}
+	+
+	\mathbf{a}_i
+	\frac{
+		1-e^{-\beta_i\Delta t}
+	}{\beta_i}
+	\label{eq:ch3-particle-drag-update}
+\end{equation}
+颗粒位置采用松弛前后速度的时间中心值，
+\begin{equation}
+	\mathbf{x}_i^{n+1}
+	=
+	\mathbf{x}_i^n
+	+
+	\frac{\Delta t}{2}
+	\left(
+	\mathbf{u}_i^n
+	+
+	\mathbf{u}_i^{*}
+	\right)
+	\label{eq:ch3-particle-position-update}
+\end{equation}
+
+颗粒 Reynolds 数定义为
+\begin{equation}
+	Re_i
+	=
+	\frac{
+		\rho_gd_i
+		|\mathbf{U}_g-\mathbf{u}_i|
+	}{\mu_g}
+	\label{eq:ch3-particle-reynolds}
+\end{equation}
+Schiller--Naumann 阻力模型采用
+\begin{equation}
+	C_D
+	=
+	\begin{cases}
+		\displaystyle
+		\frac{24}{Re_i}
+		\left(
+		1+0.15Re_i^{0.687}
+		\right),
+		&Re_i<1000\\[2mm]
+		0.44,
+		&Re_i\ge1000
+	\end{cases}
+	\label{eq:ch3-schiller-naumann}
+\end{equation}
+\begin{equation}
+	\beta_i
+	=
+	\frac{
+		3C_D\rho_g
+		|\mathbf{U}_g-\mathbf{u}_i|
+	}{
+		4\rho_sd_i
+	}
+	\label{eq:ch3-schiller-beta}
+\end{equation}
+\cite{SchillerNaumann1933}。
+
+高浓度颗粒流还可采用 Gidaspow--Ergun--Wen--Yu 阻力闭合
+\cite{Gidaspow1994MultiphaseFlow}。令 $\alpha_g=\varepsilon_g$，
+\begin{equation}
+	(C_DRe)_G
+	=
+	\begin{cases}
+		(C_DRe)_{WY}\alpha_g^{-2.65},
+		&\alpha_g\ge0.8\\[1mm]
+		\displaystyle
+		\frac{4}{3}
+		\left[
+		150\frac{1-\alpha_g}{\alpha_g}
+		+
+		1.75Re_i
+		\right],
+		&\alpha_g<0.8
+	\end{cases}
+	\label{eq:ch3-gidaspow}
+\end{equation}
+其中
+\begin{equation}
+	(C_DRe)_{WY}
+	=
+	\begin{cases}
+		24
+		\left[
+		1+
+		0.15(\alpha_gRe_i)^{0.687}
+		\right],
+		&\alpha_gRe_i<1000\\
+		0.44\alpha_gRe_i,
+		&\alpha_gRe_i\ge1000
+	\end{cases}
+	\label{eq:ch3-wen-yu}
+\end{equation}
+对应
+\begin{equation}
+	\beta_i
+	=
+	\frac{
+		3(C_DRe)_G\mu_g
+	}{
+		4\rho_sd_i^2
+	}
+	\label{eq:ch3-gidaspow-beta}
+\end{equation}
+
+
+颗粒温度随气固对流换热的变化满足
+\begin{equation}
+	\frac{dT_i}{dt}
+	=
+	\frac{T_g-T_i}{\tau_{T,i}}
+	\label{eq:ch3-particle-temperature}
+\end{equation}
+气粒对流换热采用 Ranz--Marshall 关系
+\cite{RanzMarshall1952}，
+\begin{equation}
+	Nu_i
+	=
+	2
+	+
+	0.6Re_i^{1/2}Pr_g^{1/3}
+	\label{eq:ch3-ranz-marshall}
+\end{equation}
+\begin{equation}
+	\tau_{T,i}^{-1}
+	=
+	\frac{
+		6Nu_i\kappa_g
+	}{
+		\rho_{p,T}c_{p,p}d_i^2
+	}
+	\label{eq:ch3-particle-thermal-rate}
+\end{equation}
+其中 $\rho_{p,T}$ 和 $c_{p,p}$ 分别为
+换热计算采用的颗粒材料密度和颗粒比热。
+对应解析更新为
+\begin{equation}
+	T_i^{*}
+	=
+	T_g
+	+
+	\left(
+	T_i^n-T_g
+	\right)
+	\exp
+	\left(
+	-\frac{\Delta t}{\tau_{T,i}}
+	\right)
+	\label{eq:ch3-particle-temperature-update}
+\end{equation}
+
+
+\subsubsection{颗粒碰撞的统计实现}
+
+局部碰撞子步保持颗粒位置不变，式~\eqref{eq:ch3-particle-kinetic-equation} 的碰撞项给出速度分布的变化：
+\begin{equation}
+	\left.\frac{\partial f_p}{\partial t}\right|_{\mathrm{coll}}
+	=
+	\frac{g_p-f_p}{\tau_{\mathrm{coll}}}.
+	\label{eq:ch3-particle-collision-operator}
+\end{equation}
+记 $\rho_p$ 为颗粒质量浓度，$\mathbf U_p$ 为颗粒平均速度，$\Theta$ 为三维速度涨落的平均单分量方差，即颗粒动理学温度。局部平衡分布采用 Maxwell 型分布
+\begin{equation}
+	g_p
+	=
+	\rho_p
+	\left(\frac{1}{2\pi\Theta}\right)^{3/2}
+	\exp\!\left[
+	-\frac{|\mathbf{u}-\mathbf{U}_p|^2}{2\Theta}
+	\right],
+	\qquad
+	\rho_p=\varepsilon_s\rho_s .
+	\label{eq:ch3-particle-equilibrium-distribution}
+\end{equation}
+其密度、平均速度和速度分散程度由分布函数的矩定义为
+\begin{equation}
+	\rho_p=\int f_p\,\mathrm{d}\mathbf{u},
+	\qquad
+	\rho_p\mathbf{U}_p=\int \mathbf{u}f_p\,\mathrm{d}\mathbf{u},
+	\qquad
+	3\rho_p\Theta
+	=
+	\int |\mathbf{u}-\mathbf{U}_p|^2 f_p\,\mathrm{d}\mathbf{u}.
+	\label{eq:ch3-particle-distribution-moments}
+\end{equation}
+令 $\mathbf c_p=\mathbf u-\mathbf U_p$ 表示相对于颗粒平均速度的涨落速度。颗粒单位质量机械能记为 $E_p$，由速度二阶矩得到
+\begin{equation}
+	\rho_p E_p
+	=\frac12\int |\mathbf u|^2 f_p\,\mathrm d\mathbf u
+	=\frac12\rho_p|\mathbf U_p|^2+\frac32\rho_p\Theta.
+	\label{eq:ch3-rev-continuous-mechanical-energy}
+\end{equation}
+这里的机械能包含颗粒群平均运动能和速度涨落能，颗粒材料温度对应的内能由前述温度方程处理。
+当 $g_p$ 与 $f_p$ 具有式~\eqref{eq:ch3-particle-distribution-moments} 所给出的相同矩时，局部弛豫保持质量、动量和机械能，满足弹性碰撞的矩约束
+\begin{equation}
+	\int
+	\begin{pmatrix}
+		1\\ \mathbf u\\ \tfrac12|\mathbf u|^2
+	\end{pmatrix}
+	Q_{\mathrm{coll}}\,\mathrm d\mathbf u
+	=\mathbf 0.
+	\label{eq:ch3-rev-collision-invariants}
+\end{equation}
+定义由颗粒速度涨落产生的动量通量张量 $\mathbf P_{\mathrm{kin}}$ 和机械能通量 $\mathbf q_{\mathrm{kin}}$：
+\begin{equation}
+	\mathbf P_{\mathrm{kin}}
+	=\int\mathbf c_p\mathbf c_p f_p\,\mathrm d\mathbf u,
+	\qquad
+	\mathbf q_{\mathrm{kin}}
+	=\frac12\int |\mathbf c_p|^2\mathbf c_p f_p\,\mathrm d\mathbf u.
+	\label{eq:ch3-rev-kinetic-flux-moments}
+\end{equation}
+分别用 $1$、$\mathbf u$ 和 $|\mathbf u|^2/2$ 乘式~\eqref{eq:ch3-particle-kinetic-equation}，在速度空间积分，并对外力项分部积分。在速度空间无穷远边界项消失的条件下，得到
+\begin{align}
+	\frac{\partial\rho_p}{\partial t}
+	+\nabla\cdot(\rho_p\mathbf U_p)&=0,
+	\label{eq:ch3-rev-particle-mass-moment}\\
+	\frac{\partial(\rho_p\mathbf U_p)}{\partial t}
+	+\nabla\cdot(\rho_p\mathbf U_p\mathbf U_p+\mathbf P_{\mathrm{kin}})
+	&=\int\mathbf a_p f_p\,\mathrm d\mathbf u,
+	\label{eq:ch3-rev-particle-momentum-moment}\\
+	\frac{\partial(\rho_p E_p)}{\partial t}
+	+\nabla\cdot\bigl(\rho_p E_p\mathbf U_p
+	+\mathbf P_{\mathrm{kin}}\cdot\mathbf U_p+\mathbf q_{\mathrm{kin}}\bigr)
+	&=\int\mathbf u\cdot\mathbf a_p f_p\,\mathrm d\mathbf u.
+	\label{eq:ch3-rev-particle-energy-moment}
+\end{align}
+上述关系对应特征输运、外力作用和局部弹性碰撞。外力加速度随颗粒速度变化，因此源项保留速度积分形式。它们将分布函数的演化与颗粒质量、动量和机械能联系起来；计算中通过颗粒推进和单元内离散统计实现这些矩关系。
+
+
+在单元 $c$ 内，以 $V_c$ 表示单元体积，$\mathcal I_c$ 表示该单元的计算颗粒集合。由质量加权求和得到连续矩的离散表示，其中颗粒总质量和平均速度为
+
+\begin{equation}
+	M_c
+	=
+	\sum_{i\in\mathcal{I}_c}m_i,
+	\qquad
+	\mathbf{U}_{p,c}
+	=
+	\frac{1}{M_c}
+	\sum_{i\in\mathcal{I}_c}
+	m_i\mathbf{u}_i
+	\label{eq:ch3-particle-cell-moments}
+\end{equation}
+颗粒机械能密度为
+\begin{equation}
+	\rho_{p,c}E_{p,c}
+	=
+	\frac{1}{V_c}
+	\sum_{i\in\mathcal{I}_c}
+	m_i
+	\left[
+	\frac{1}{2}
+	|\mathbf{u}_i|^2
+	+
+	\frac{3}{2}\theta_i
+	\right]
+	\label{eq:ch3-particle-mechanical-energy}
+\end{equation}
+
+
+将单元机械能分解为平均运动能和速度涨落能，可得单元颗粒动理学温度 $\Theta_c$：
+\begin{equation}
+	\Theta_c
+	=
+	\frac{1}{3M_c}
+	\sum_{i\in\mathcal{I}_c}
+	m_i
+	\left[
+	|\mathbf{u}_i-\mathbf{U}_{p,c}|^2
+	+
+	3\theta_i
+	\right]
+	\label{eq:ch3-granular-temperature}
+\end{equation}
+
+式~\eqref{eq:ch3-granular-temperature} 中，$|\mathbf u_i-\mathbf U_{p,c}|^2$ 对应计算颗粒速度显式表示的涨落，$3\theta_i$ 对应未显式表示的部分。两者共同恢复连续分布的二阶中心矩，因而有
+\begin{equation}
+	\rho_{p,c}E_{p,c}
+	=\frac12\rho_{p,c}|\mathbf U_{p,c}|^2
+	+\frac32\rho_{p,c}\Theta_c,
+	\qquad \rho_{p,c}=\frac{M_c}{V_c}.
+	\label{eq:ch3-rev-discrete-energy-decomposition}
+\end{equation}
+$\Theta_c$ 具有速度平方的量纲，表征颗粒群平动速度的分散程度，其物理意义与分子尺度的热力学温度相似，因此命名为动理学温度。
+
+质量加权平均粒径为
+\begin{equation}
+	d_c
+	=
+	\frac{
+		\sum_{i\in\mathcal{I}_c}m_id_i
+	}{M_c}
+	\label{eq:ch3-particle-mean-diameter}
+\end{equation}
+
+以单元质量加权平均粒径 $d_c$ 作为碰撞闭合中的等效粒径，局部碰撞弛豫时间采用\cite{YangShyyXu2022GasParticleUGKWP}
+\begin{equation}
+	\tau_{\mathrm{coll},c}
+	=
+	\frac{
+		\sqrt{\pi}\,d_c
+	}{
+		12\varepsilon_{s,c}
+		g_0(\varepsilon_{s,c})
+		\sqrt{\Theta_c}
+	}
+	\label{eq:ch3-collision-time}
+\end{equation}
+其中 $g_0$ 为径向分布函数。
+
+\begin{equation}
+	g_0(\varepsilon_{s,c})
+	=
+	\frac{2-\eta_c}{2(1-\eta_c)^3},
+	\qquad
+	\eta_c
+	=
+	\frac{\varepsilon_{s,c}}{\varepsilon_{s,\max}}
+	\label{eq:ch3-radial-distribution-closure}
+\end{equation}
+其中 $\varepsilon_{s,\max}$ 为颗粒体积堆积极限，对球形颗粒取0.63。对应的局部碰撞弛豫速率为
+\begin{equation}
+	\nu_{\mathrm{coll},c}
+	=\tau_{\mathrm{coll},c}^{-1}
+	=\frac{12\varepsilon_{s,c}g_0(\varepsilon_{s,c})\sqrt{\Theta_c}}
+	{\sqrt{\pi}\,d_c}.
+	\label{eq:ch3-rev-collision-rate}
+\end{equation}
+在该闭合下，体积浓度和径向分布函数共同表征局部碰撞增强，$\sqrt{\Theta_c}$ 给出相对运动的速度尺度，$d_c/\sqrt{\Theta_c}$ 给出时间尺度。固定体积浓度和速度分散时，减小等效粒径会提高碰撞弛豫速率。
+
+
+在碰撞子步内冻结局部平衡分布和碰撞时间，对式~\eqref{eq:ch3-particle-collision-operator} 解析积分可得
+\begin{equation}
+	f_{p,c}(t+\Delta t)
+	=
+	\exp\!\left(-\frac{\Delta t}{\tau_{\mathrm{coll},c}}\right)
+	f_{p,c}^{\mathrm{tr}}
+	+
+	\left[1-
+	\exp\!\left(-\frac{\Delta t}{\tau_{\mathrm{coll},c}}\right)\right]
+	g_{p,c},
+	\label{eq:ch3-particle-collision-relaxation-solution}
+\end{equation}
+其中 $f_{p,c}^{\mathrm{tr}}$ 表示进入当前碰撞子步的分布。两项系数分别给出保留输入分布和按平衡分布更新的质量比例，其和为 $1$。因此，在时间间隔 $\Delta t$ 内选取计算颗粒参与统计碰撞的概率为
+\begin{equation}
+	P_{\mathrm{coll},c}
+	=
+	1-
+	\exp
+	\left(
+	-\frac{\Delta t}
+	{\tau_{\mathrm{coll},c}}
+	\right)
+	\label{eq:ch3-collision-probability}
+\end{equation}
+
+这一概率也可由局部常速率泊松过程得到：在实际计算过程中，时间 $\Delta t$ 内未发生统计碰撞的概率为 $\exp(-\nu_{\mathrm{coll},c}\Delta t)$，其余颗粒进入碰撞分支。对每个计算颗粒生成随机数 $r_{i,c}\sim\mathcal U[0,1)$，并用 $r_{i,c}<P_{\mathrm{coll},c}$ 选择入池颗粒。
+
+\begin{equation}
+	r_{i,c}\sim\mathcal{U}[0,1),
+	\qquad
+	\begin{cases}
+		i\in\mathcal{C}_{c}^{\mathrm{coll}}, & r_{i,c}<P_{\mathrm{coll},c},\\
+		i\notin\mathcal{C}_{c}^{\mathrm{coll}}, & r_{i,c}\ge P_{\mathrm{coll},c},
+	\end{cases}
+	\label{eq:ch3-collision-uniform-selection}
+\end{equation}
+记 $\mathbb E[\cdot]$ 为对随机选择取期望，由各颗粒相同的入池概率可得
+\begin{equation}
+	\mathbb E\!\left[\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i\right]
+	=P_{\mathrm{coll},c}M_c.
+	\label{eq:ch3-rev-collision-selected-mass}
+\end{equation}
+随机选择在统计期望上恢复了解析解中的碰撞质量比例。当碰撞子步时长远小于局部碰撞弛豫时间时，大部分颗粒保留原速度；子步时长相对弛豫时间增大时，进入碰撞分支的颗粒比例增加。
+
+
+
+以下给出弹性碰撞的碰撞池目标矩及其重采样关系。碰撞概率由全单元统计量确定，重采样的守恒目标由本次实际入池的颗粒确定。碰撞池为空时跳过本次重采样；对非空碰撞池，先由入池前的颗粒状态计算质量、目标平均速度和目标速度涨落能：
+\begin{align}
+	M_c^{\mathrm{coll}}
+	&=\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i,
+	\qquad
+	\mathbf U_c^{\mathrm{tar}}
+	=\frac{1}{M_c^{\mathrm{coll}}}
+	\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i\mathbf u_i,
+	\label{eq:ch3-rev-pool-mass-momentum}\\
+	E_{\Theta,c}^{\mathrm{tar}}
+	&=\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i
+	\left[\frac12|\mathbf u_i-\mathbf U_c^{\mathrm{tar}}|^2
+	+\frac32\theta_i\right],
+	\qquad
+	\Theta_c^{\mathrm{tar}}=\frac{2E_{\Theta,c}^{\mathrm{tar}}}{3M_c^{\mathrm{coll}}}.
+	\label{eq:ch3-rev-pool-target-energy}
+\end{align}
+以 $\boldsymbol\xi_i$ 表示三维标准正态随机向量，从目标 Maxwell 分布生成临时速度
+\begin{equation}
+	\mathbf{u}_i^{s}
+	=
+	\mathbf{U}_{c}^{\mathrm{tar}}
+	+
+	\sqrt{\Theta_{c}^{\mathrm{tar}}}\,
+	\boldsymbol{\xi}_i,
+	\qquad
+	\boldsymbol{\xi}_i
+	\sim
+	\mathcal{N}
+	(\mathbf{0},\mathbf{I})
+	\label{eq:ch3-collision-sampling}
+\end{equation}
+
+有限随机样本的质量加权均值和速度涨落能通常与目标值存在偏差。先计算临时速度的加权均值 $\mathbf U_c^s$，并定义中心化速度 $\mathbf v_i^s$ 和样本涨落能 $E_c^s$：
+\begin{equation}
+	\begin{aligned}
+		\mathbf U_c^s&=\frac{1}{M_c^{\mathrm{coll}}}
+		\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i\mathbf u_i^s,
+		&\mathbf v_i^s&=\mathbf u_i^s-\mathbf U_c^s,\\
+		E_c^s&=\frac12\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i|\mathbf v_i^s|^2,
+		&\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i\mathbf v_i^s&=\mathbf0.
+	\end{aligned}
+	\label{eq:ch3-rev-sample-centering}
+\end{equation}
+以 $\alpha_{s,c}$ 表示对中心化速度施加的共同缩放系数，碰撞后速度写为
+\begin{equation}
+	\mathbf u_i^{\mathrm{new}}
+	=\mathbf U_c^{\mathrm{tar}}+\alpha_{s,c}\mathbf v_i^s,
+	\qquad i\in\mathcal C_c^{\mathrm{coll}}.
+	\label{eq:ch3-rev-conservative-velocity-map}
+\end{equation}
+由于中心化速度的加权和为零，修正后的碰撞池总动量恒为 $M_c^{\mathrm{coll}}\mathbf U_c^{\mathrm{tar}}$；其显式速度涨落能为 $\alpha_{s,c}^2E_c^s$。若以 $\theta_i^{\mathrm{new}}$ 表示碰撞后保留的未显式速度波动，二阶矩守恒要求
+\begin{equation}
+	\alpha_{s,c}^2E_c^s
+	+\frac32\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i\theta_i^{\mathrm{new}}
+	=E_{\Theta,c}^{\mathrm{tar}}.
+	\label{eq:ch3-rev-resampling-energy-balance}
+\end{equation}
+该式给出速度缩放与未显式速度波动之间的能量约束。对给定的 $\theta_i^{\mathrm{new}}$，当 $E_c^s>0$ 且剩余目标能非负时，缩放系数由此确定为
+\begin{equation}
+	\alpha_{s,c}
+	=\left[
+	\frac{E_{\Theta,c}^{\mathrm{tar}}
+		-\tfrac32\sum_{i\in\mathcal C_c^{\mathrm{coll}}}m_i\theta_i^{\mathrm{new}}}
+	{E_c^s}
+	\right]^{1/2}.
+	\label{eq:ch3-rev-resampling-scale-relation}
+\end{equation}
+上述约束确定总速度涨落能的守恒。未入池颗粒保持原状态，因而碰撞池的动量和机械能守恒对应当前单元局部弹性碰撞子步的守恒。
+碰撞池只有一个计算颗粒时，中心化速度恒为零，故 $E_c^s=0$。保持动量和机械能要求
+\begin{equation}
+	\mathbf u_i^{\mathrm{new}}=\mathbf U_c^{\mathrm{tar}},
+	\qquad
+	\theta_i^{\mathrm{new}}
+	=\frac{2E_{\Theta,c}^{\mathrm{tar}}}{3m_i}.
+	\label{eq:ch3-rev-single-particle-pool}
+\end{equation}
+
+若考虑非弹性碰撞，采用恢复系数 $e\in[0,1]$ 描述碰撞造成的
+速度涨落机械能耗散。碰撞前的速度涨落机械能记为
+$E_{\Theta,c}^{-}$，则三维非弹性碰撞对应的能量损失为
+\begin{equation}
+	\Delta E_{\Theta,c}^{\mathrm{inel}}
+	=
+	(1-e^2)E_{\Theta,c}^{-},
+\end{equation}
+碰撞后的目标速度涨落机械能及动理学温度分别为
+\begin{equation}
+	E_{\Theta,c}^{\mathrm{tar}}
+	=
+	e^2 E_{\Theta,c}^{-},
+	\qquad
+	\Theta_c^{\mathrm{tar}}
+	=
+	e^2\Theta_c^{-},
+	\qquad
+	\theta_i^{\mathrm{new}}
+	=
+	e^2\theta_i^{-}.
+	\label{eq:ch3-collision-inelastic-energy}
+\end{equation}
+当 $e=1$ 时恢复为弹性碰撞。
+
+
+
+上述单元内统计碰撞过程如图~\ref{fig:ch3-particle-collision-process}所示。入池概率确定参与碰撞的颗粒比例，目标矩和恢复系数确定碰撞后应保持的平均运动和速度涨落能，随机采样与守恒修正共同构造碰撞后状态。增加计算颗粒数量能够降低有限采样对局部速度分布的影响；统计样本（颗粒数）不足时，碰撞池矩能够满足守恒要求，但局部分布仍可能存在采样噪声。
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{content/figures/chapter3/ch3-particle-collision-process.pdf}
+	\caption{单元内颗粒统计碰撞、速度重采样与守恒修正过程示意图}
+	\label{fig:ch3-particle-collision-process}
+\end{figure}
+
+
+\subsubsection{颗粒碰撞压力}
+
+颗粒速度涨落通过式~\eqref{eq:ch3-rev-kinetic-flux-moments} 中的 $\mathbf P_{\mathrm{kin}}$ 传递动量，其中 $\operatorname{tr}$ 表示张量的迹：
+\begin{equation}
+	p_{\mathrm{kin}}
+	=\frac13\operatorname{tr}(\mathbf P_{\mathrm{kin}})
+	=\rho_p\Theta.
+	\label{eq:ch3-rev-kinetic-pressure}
+\end{equation}
+有限尺寸颗粒发生接触碰撞时，两颗粒质心相距约一个粒径。若两颗粒质心位于控制面两侧，碰撞冲量可在颗粒质心不穿过控制面的情况下跨控制面传递动量，因此形成单元间的碰撞应力。用 $p_{\mathrm{coll}}$ 表示这一碰撞传递贡献，则颗粒压力可分解为 $p_{\mathrm{kin}}+p_{\mathrm{coll}}$ \cite{Lun1984KineticGranular}。
+同样记 $e\in[0,1]$ 为颗粒碰撞恢复系数，考虑非弹性碰撞的碰撞压力为	\cite{YangEtAl2022UGKWPDisperse,YangShyyXu2022GasParticleUGKWP}：
+
+\begin{equation}
+	p_{\mathrm{coll}}
+	=
+	2(1+e)
+	\rho_s
+	\varepsilon_s^2
+	g_0(\varepsilon_s)
+	\Theta
+	\label{eq:ch3-collisional-pressure}
+\end{equation}
+
+
+碰撞压力的分裂子步保持颗粒质量不变，动量和机械能的连续更新关系为
+\begin{equation}
+	\left.\frac{\partial(\rho_p\mathbf U_p)}{\partial t}\right|_{\mathrm{coll\,pressure}}
+	=-\nabla p_{\mathrm{coll}},
+	\qquad
+	\left.\frac{\partial(\rho_p E_p)}{\partial t}\right|_{\mathrm{coll\,pressure}}
+	=-\nabla\cdot(p_{\mathrm{coll}}\mathbf U_p).
+	\label{eq:ch3-rev-pressure-substep}
+\end{equation}
+在单元控制体内积分，利用散度定理转化为面通量，并在持续时间 $\delta t$ 内作显式更新。记 $\mathbf S_{cf}$ 为单元 $c$ 的面外法向面积向量，面压力和速度分别为 $p_{\mathrm{coll},f}$ 与 $\mathbf U_{p,f}$；以 $\chi_f$ 同时限制动量和压力功通量，得到
+\begin{equation}
+	\Delta(\rho_p\mathbf{U}_p)_c
+	=
+	-
+	\frac{\delta t}{V_c}
+	\sum_{f\in\partial c}
+	\chi_f
+	p_{\mathrm{coll},f}
+	\mathbf{S}_{cf}
+	\label{eq:ch3-pcoll-momentum}
+\end{equation}
+\begin{equation}
+	\Delta(\rho_pE_p)_c
+	=
+	-
+	\frac{\delta t}{V_c}
+	\sum_{f\in\partial c}
+	\chi_f
+	p_{\mathrm{coll},f}
+	\mathbf{U}_{p,f}\cdot\mathbf{S}_{cf}
+	\label{eq:ch3-pcoll-energy}
+\end{equation}
+其中 $\chi_f\in[0,1]$ 为压力作用限制系数，用于控制单步速度修正并保持修正后的颗粒
+速度脉动能
+非负。
+
+碰撞压力不改变单元内的颗粒总质量。记碰撞压力作用前后的颗粒平均速度和
+速度脉动强度分别为
+$\mathbf{U}_{p,c}^{-}$、$\mathbf{U}_{p,c}^{+}$ 和
+$\Theta_c^{-}$、$\Theta_c^{+}$。
+由压力子步的守恒量增量恢复单元平均速度和动理学温度：
+\begin{equation}
+	\begin{aligned}
+		\mathbf U_{p,c}^{+}
+		&=\mathbf U_{p,c}^{-}
+		+\frac{\Delta(\rho_p\mathbf U_p)_c}{\rho_{p,c}},\\
+		\Theta_c^{+}
+		&=\frac23\left[
+		E_{p,c}^{-}+\frac{\Delta(\rho_p E_p)_c}{\rho_{p,c}}
+		-\frac12|\mathbf U_{p,c}^{+}|^2
+		\right].
+	\end{aligned}
+	\label{eq:ch3-rev-pressure-target-moments}
+\end{equation}
+这里 $E_{p,c}^{-}$ 为压力作用前的单位质量机械能。
+
+当 $\Theta_c^{-}>0$ 时，定义速度波动修正系数
+\begin{equation}
+	\alpha_c
+	=
+	\sqrt{
+		\frac{\Theta_c^{+}}
+		{\Theta_c^{-}}
+	}
+	\label{eq:ch3-pcoll-scale}
+\end{equation}
+则计算颗粒的速度及未由颗粒速度直接表示的速度波动能更新为
+\begin{equation}
+	\mathbf{u}_i^{+}
+	=
+	\mathbf{U}_{p,c}^{+}
+	+
+	\alpha_c
+	\left(
+	\mathbf{u}_i^{-}
+	-
+	\mathbf{U}_{p,c}^{-}
+	\right),
+	\qquad
+	\theta_i^{+}
+	=
+	\alpha_c^2\theta_i^{-}
+	\label{eq:ch3-pcoll-particle-projection}
+\end{equation}
+将式~\eqref{eq:ch3-pcoll-particle-projection} 代入离散矩，有
+\begin{equation}
+	\begin{aligned}
+		\frac1{M_c}\sum_{i\in\mathcal I_c}m_i\mathbf u_i^{+}
+		&=\mathbf U_{p,c}^{+},\\
+		\frac1{3M_c}\sum_{i\in\mathcal I_c}m_i
+		\left[|\mathbf u_i^{+}-\mathbf U_{p,c}^{+}|^2+3\theta_i^{+}\right]
+		&=\alpha_c^2\Theta_c^{-}=\Theta_c^{+}.
+	\end{aligned}
+	\label{eq:ch3-rev-pressure-map-moments}
+\end{equation}
+当 $\Theta_c^{-}$ 趋近于 $0$ 时，式~\eqref{eq:ch3-pcoll-scale} 会引起数值奇异，此时不再按比例缩放原有速度涨落，而令	
+\begin{equation}
+	\mathbf u_i^{+}
+	=
+	\mathbf U_{p,c}^{+},
+	\qquad
+	\theta_i^{+}
+	=
+	\Theta_c^{+}.
+	\label{eq:ch3-pcoll-zero-theta-limit}
+\end{equation}
+将压力子步产生的速度涨落机械能保存在 $\theta_i$ 中，从而保持更新后的单元动量、能量和动理学温度与目标矩一致。
+
+
+
+\subsubsection{颗粒最大体积浓度约束}
+
+最大堆积约束用于限制颗粒输运造成的过度聚集，由独立的压力型投影修正颗粒体积通量。当局部颗粒大量聚集时，需要避免一个时间步内的数值输运使颗粒体积浓度继续超过允许的堆积极限。为此引入颗粒堆积压力\cite{JohnsonJackson1987FrictionalCollisional,Andrews1996MPPIC,Snider2001MPPIC,YangShyyXu2022GasParticleUGKWP}，在颗粒发生空间迁移前对其输运速度进行修正。
+
+
+在这一子步中，记颗粒体积浓度为 $\varepsilon_m$，对应前述 $\varepsilon_s$；以 $\mathbf U_m$ 表示用于体积分数输运的颗粒速度。颗粒材料密度保持不变时，质量守恒给出
+\begin{equation}
+	\frac{\partial\varepsilon_m}{\partial t}
+	+\nabla\cdot(\varepsilon_m\mathbf U_m)=0.
+	\label{eq:ch3-rev-packing-continuity}
+\end{equation}
+利用未施加堆积修正的输运速度 $\mathbf U_m^{*}$，通过有限体积通量预测下一时刻的局部体积浓度：
+
+
+\begin{equation}
+	\varepsilon_{m,c}^{*}
+	=
+	\varepsilon_{m,c}^{n}
+	-
+	\frac{\Delta t}{V_c}
+	\sum_{f\in\partial c}
+	\Phi_{m,f}^{*}
+	\label{eq:ch3-packing-prediction}
+\end{equation}
+其中
+\begin{equation}
+	\Phi_{m,f}^{*}
+	=
+	\varepsilon_{m,f}^{\mathrm{up}}
+	\mathbf{U}_{m,f}^{*}
+	\cdot\mathbf{S}_f
+	\label{eq:ch3-packing-predictor-flux}
+\end{equation}
+
+
+
+设最大允许体积浓度为 $\varepsilon_{\max}$，其对应前述 $\varepsilon_{s,\max}$。引入具有压力量纲的非负约束乘子 $\lambda$，要求
+\begin{equation}
+	\lambda_c\ge0,
+	\qquad
+	\varepsilon_{m,c}^{n+1}
+	\le
+	\varepsilon_{\max},
+	\qquad
+	\lambda_c
+	\left(
+	\varepsilon_{\max}
+	-
+	\varepsilon_{m,c}^{n+1}
+	\right)
+	=0
+	\label{eq:ch3-packing-complementarity}
+\end{equation}
+
+当修正后的体积浓度低于上限时，互补条件给出 $\lambda_c=0$；当 $\lambda_c>0$ 时，该单元预测体积浓度达到上限。
+记 $\Delta\mathbf J_m$ 为体积浓度通量向量 $\varepsilon_m\mathbf U_m$ 的修正量。采用压力梯度驱动的通量修正
+\begin{equation}
+	\Delta\mathbf J_m=-\frac{\Delta t}{\rho_s}\nabla\lambda,
+	\qquad
+	\Delta\mathbf U_m
+	=\frac{\Delta\mathbf J_m}{\varepsilon_m}
+	=-\frac{\Delta t}{\rho_s\varepsilon_m}\nabla\lambda,
+	\quad \varepsilon_m>0.
+	\label{eq:ch3-rev-packing-continuous-correction}
+\end{equation}
+将通量修正代入体积浓度更新关系，得到
+\begin{equation}
+	\varepsilon_m^{n+1}
+	=\varepsilon_m^{*}-\Delta t\,\nabla\cdot\Delta\mathbf J_m
+	=\varepsilon_m^{*}+\frac{\Delta t^2}{\rho_s}\nabla^2\lambda.
+	\label{eq:ch3-rev-packing-continuous-projection}
+\end{equation}
+以 $\delta_f$ 表示面法向梯度离散中的逆长度几何系数，令 $a_f=|\mathbf S_f|\delta_f$。对上式作有限体积离散，可得
+\begin{equation}
+	\varepsilon_{m,c}^{n+1}
+	=\varepsilon_{m,c}^{*}
+	-\frac{\Delta t^2}{\rho_s V_c}
+	\sum_{f\in\partial c}a_f(\lambda_c-\lambda_{nb(f)}),
+	\label{eq:ch3-rev-packing-discrete-corrected-fraction}
+\end{equation}
+其中 $nb(f)$ 表示通过内部面 $f$ 与单元 $c$ 相邻的单元。对约束激活的单元，取 $\varepsilon_{m,c}^{n+1}=\varepsilon_{\max}$，即得到
+\begin{equation}
+	\sum_{f\in\partial c}
+	a_f
+	\left(
+	\lambda_c-\lambda_{nb(f)}
+	\right)
+	=
+	\frac{\rho_sV_c}{\Delta t^2}
+	\left(
+	\varepsilon_{m,c}^{*}
+	-
+	\varepsilon_{\max}
+	\right),
+	\qquad
+	a_f=|\mathbf{S}_f|\delta_f
+	\label{eq:ch3-packing-projection}
+\end{equation}
+式~\eqref{eq:ch3-packing-projection} 与非负性及互补条件共同确定约束乘子。以 $\mathrm{own}$ 和 $\mathrm{nei}$ 分别表示内部面的拥有者单元和相邻单元，面法向由 $\mathrm{own}$ 指向 $\mathrm{nei}$。对式~\eqref{eq:ch3-rev-packing-continuous-correction} 的通量修正进行面法向离散，得到
+\begin{equation}
+	\Delta\Phi_{m,f}
+	=
+	\frac{\Delta t}{\rho_s}
+	a_f
+	\left(
+	\lambda_{\mathrm{own}}
+	-
+	\lambda_{\mathrm{nei}}
+	\right)
+	\label{eq:ch3-packing-volume-correction}
+\end{equation}
+在 $\varepsilon_{m,f}>0$ 的有颗粒面上，将体积浓度修正通量除以面体积浓度，得到速度修正通量
+\begin{equation}
+	\Delta\Phi_{u,f}
+	=
+	\frac{
+		\Delta\Phi_{m,f}
+	}{
+		\varepsilon_{m,f}
+	}
+	\label{eq:ch3-packing-velocity-correction}
+\end{equation}
+
+该修正在预测颗粒体积浓度超过允许上限时抑制进一步的物理堆积。
+
+\subsection{气固动量与热量交换}
+
+前述颗粒运动方程给出了气体对单个颗粒的阻力和换热作用。为了保证两相计算中的作用与反作用以及热量交换保持一致，还需要在网格单元尺度同步更新气相和颗粒相的平均速度与温度。
+
+\subsubsection{气固动量交换}
+
+
+对于单元平均状态，以气体和颗粒的速度差表示两相相对运动，
+\begin{equation}
+	\mathbf{w}
+	=
+	\mathbf{U}_g-\mathbf{U}_p
+\end{equation}
+
+其中 $\rho_p$ 为前述单元颗粒质量浓度，$\beta_c$ 为单元内颗粒阻力作用强度的平均值。
+相对速度在一个时间步内衰减为
+\begin{equation}
+	\mathbf{w}^{+}
+	=
+	\mathbf{w}^{-}
+	\exp
+	\left[
+	-\beta_c
+	\left(
+	1+\frac{\rho_p}{\rho_g}
+	\right)
+	\Delta t
+	\right]
+	\label{eq:ch3-coupled-relative-velocity}
+\end{equation}
+同时保持单元平均总动量
+\begin{equation}
+	\mathbf{P}_c
+	=
+	\rho_g\mathbf{U}_g
+	+
+	\rho_p\mathbf{U}_p
+	\label{eq:ch3-coupled-total-momentum}
+\end{equation}
+不变。因此，
+\begin{equation}
+	\mathbf{U}_p^{+}
+	=
+	\frac{
+		\mathbf{P}_c
+		-
+		\rho_g\mathbf{w}^{+}
+	}{
+		\rho_g+\rho_p
+	},
+	\qquad
+	\mathbf{U}_g^{+}
+	=
+	\mathbf{U}_p^{+}
+	+
+	\mathbf{w}^{+}
+	\label{eq:ch3-coupled-velocity-update}
+\end{equation}
+
+阻力同时耗散颗粒
+未由计算颗粒速度直接表示的速度脉动能。
+其衰减因子为
+\begin{equation}
+	\alpha_{\Theta}
+	=
+	\exp(-2\beta_c\Delta t)
+	\label{eq:ch3-theta-drag-decay}
+\end{equation}
+
+气固相对运动以及颗粒速度波动因阻力作用损失的机械能均转化为气相内部能，从而保持两相总能量一致。
+
+
+\subsubsection{气固热量交换}
+
+气体与颗粒之间的对流换热同时改变两相温度。计算在一个时间步内同时考虑气体和颗粒的有限热容量，使颗粒获得的热量与气体失去的热量守恒。
+
+定义气相和颗粒相单位体积热容
+\begin{equation}
+	C_g
+	=
+	\rho_gc_{v,g},
+	\qquad
+	C_p
+	=
+	\varepsilon_s\rho_{p,T}c_{p,p}
+	\label{eq:ch3-phase-heat-capacity}
+\end{equation}
+以及等效有限热容
+\begin{equation}
+	C_{\mathrm{eff}}
+	=
+	\frac{
+		C_gC_p
+	}{
+		C_g+C_p
+	}
+	\label{eq:ch3-effective-heat-capacity}
+\end{equation}
+
+
+记单颗粒换热关系对应的温度变化率为
+\begin{equation}
+	r_T=\tau_T^{-1}
+\end{equation}
+其中 $\tau_T$ 为气固温差在对流换热作用下衰减的特征时间，即温度松弛时间。则考虑气相和颗粒相有限热容后，两相温差满足
+\begin{equation}
+	\frac{d(T_g-T_p)}{dt}
+	=
+	-
+	r_T
+	\left(
+	1+\frac{C_p}{C_g}
+	\right)
+	(T_g-T_p)
+	\label{eq:ch3-coupled-temperature-difference}
+\end{equation}
+一个时间步内颗粒相获得的
+热量密度
+为
+\begin{equation}
+	\Delta H_p
+	=
+	C_{\mathrm{eff}}
+	(T_g-T_p)
+	\left\{
+	1-
+	\exp
+	\left[
+	-
+	r_T
+	\left(
+	1+\frac{C_p}{C_g}
+	\right)
+	\Delta t
+	\right]
+	\right\}
+	\label{eq:ch3-finite-capacity-heat-exchange}
+\end{equation}
+气相同步失去等量能量，
+\begin{equation}
+	\Delta H_g=-\Delta H_p
+	\label{eq:ch3-gas-solid-heat-conservation}
+\end{equation}
+
+
+
+
+\section{GPU上的数据结构与计算流程}\label{sec:ch3-sod-validation}
+
+为执行前述气相推进、颗粒碰撞与气固耦合，采用 OpenFOAM 前端与 CUDA 常驻后端相结合的计算结构，使气相、颗粒及耦合状态在时间推进期间保持 GPU 常驻。以下按照单时间步的实际执行顺序给出数据结构、颗粒--单元交互和并行调度流程。
+
+\subsection{GPU常驻数据与颗粒状态}\label{subsec:ch3-gpu-resident}
+
+连续气相采用单元中心结构数组保存守恒状态
+$\mathbf{Q}_g=(\rho_g,\rho_gU_{g,x},\rho_gU_{g,y},\rho_gU_{g,z},\rho_gE_g)$，
+并同时保存由守恒量恢复的原始状态
+$\mathbf{W}_g=(U_{g,x},U_{g,y},U_{g,z},p_g,T_g)$。
+启用湍流和两相模型时，湍流变量、气相体积分数及颗粒宏观矩等单元量同样保持 GPU 常驻。
+网格拓扑和几何信息在初始化阶段转换为连续数组，供气相有限体积计算和颗粒局部面追踪直接访问。
+
+除逐颗粒物理状态外，GPU 端还维护颗粒--单元目录、碰撞池、压紧缓冲区和分段汇总任务队列等辅助数据结构。颗粒主状态与压紧目标状态采用双缓冲组织，压紧完成后交换活动缓冲区。
+
+从GPU线程映射关系看，气相单元守恒量、源项及湍流变量的更新以一个网格单元对应一个线程；无黏和黏性界面通量以一个网格面对应一个线程；颗粒阻力、气固换热、颗粒位置推进及常规边界事件处理以一个计算颗粒对应一个线程。对于颗粒--单元的数据交互计算，一个非空单元颗粒段对应一个线程块，块内线程共同遍历该单元颗粒并完成并行汇总。部分局部物理过程根据单次计算的数据规模采用更小的固定线程组协同，例如第五章中的有限接触、铺展、回缩和冷壁导热过程计算采用8线程协同执行，其具体数据组织和线程安排将在第五章相应方法部分详细说明。
+
+\subsection{单时间步的GPU执行流程}\label{subsec:ch3-gpu-timestep}
+
+一个完整的基础气固时间步依次执行气相推进、气固双向耦合、颗粒注入、输运前颗粒--单元目录构建、第一碰撞压力半步、
+动理学统计碰撞、
+逐颗粒阻力与
+换热、
+颗粒堆积压力修正、
+颗粒输运及壁面事件处理、输运后颗粒--单元目录重建、
+颗粒宏观矩恢复、
+第二碰撞压力半步以及
+颗粒线程压紧。
+颗粒--单元目录在颗粒负载足够大时开启，其
+生命周期随物理时间步同步管理，
+并由多个单元局部计算阶段复用。一个时间步内各物理计算步骤与颗粒--单元目录操作的执行关系如图~\ref{fig:ch3-gpu-timestep-process}所示。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{content/figures/chapter3/ch3gputimestepproces.pdf}
+	\caption{GPU常驻两相流求解器的单时间步计算流程}
+	\label{fig:ch3-gpu-timestep-process}
+\end{figure}
+
+\subsubsection{气相推进与气固动量、热量交换}
+
+记上标 $n$ 为当前时间步初始状态。时间步首先在 GPU 上推进气相守恒量
+$\mathbf{Q}_g=(\rho_g,\rho_g\mathbf{U}_g,\rho_gE_g)^{\mathrm T}$，
+按照前述有限体积离散和一阶显式Euler时间推进
+完成对流、黏性、热传导及湍流输运，并施加重力源项，可统一写为
+\begin{equation}
+	\mathbf{Q}_g^{*}
+	=
+	\mathbf{Q}_g^{n}
+	+
+	\Delta t\,\mathcal{L}_g(\mathbf{Q}_g^{n})
+	\label{eq:ch3-gpu-gas-advance}
+\end{equation}
+其中 $\mathcal{L}_g$ 表示本时间步的气相有限体积离散算子。随后由
+$\mathbf{Q}_g^{*}$ 恢复 $\mathbf{U}_g^{*}$、$p_g^{*}$ 和 $T_g^{*}$，
+并计算单元压力梯度 $(\nabla p_g)^{*}$。
+
+进入颗粒推进前，利用时间步初始的颗粒宏观矩与当前气相状态执行单元尺度气固动量和
+热量交换，
+同时施加
+气相体积分数变化引起的气相体积修正
+\begin{equation}
+	\mathbf{Q}_g^{c}
+	=
+	\left(1+\Delta t\,C_{\varepsilon_g}^{n}\right)\mathbf{Q}_g^{*}
+	+
+	\Delta\mathbf{Q}_{gp}^{n}
+	\label{eq:ch3-gpu-gas-particle-coupling}
+\end{equation}
+其中 $\Delta\mathbf{Q}_{gp}^{n}$ 表示由气固动量交换和
+热量交换
+产生的气相守恒量增量。气固相对速度和温差分别按照前述有限时间松弛关系更新。
+
+\subsubsection{颗粒注入与输运前颗粒--单元目录}
+
+完成
+气固动量和热量交换
+后，根据各入口边界给定的质量流率、粒径、速度和温度生成新
+计算颗粒。
+新颗粒从当前活动颗粒区间尾部连续追加，一个时间步输运前的颗粒数组可表示为
+\begin{equation}
+	\mathcal{P}_{\mathrm{pre}}^{\,n+1}
+	=
+	\mathcal{P}_{\mathrm{base}}^{\,n+1}
+	\oplus
+	\mathcal{P}_{\mathrm{inj}}^{\,n+1}
+	\label{eq:ch3-gpu-pre-particle-layout}
+\end{equation}
+其中 $\mathcal{P}_{\mathrm{base}}^{\,n+1}$ 为上一时间步
+删除失活颗粒并连续重排压紧
+后保留下来的常驻颗粒，
+$\mathcal{P}_{\mathrm{inj}}^{\,n+1}$ 为当前时间步新追加的颗粒。
+
+UGKP 在碰撞压力、统计碰撞池和宏观矩恢复中均需要以单元为单位访问颗粒。提出
+单元--颗粒压缩稀疏张量（Cell--Particle Compressed Sparse Tensor, CP-CST），其构造一个单元--颗粒索引目录，用于管理颗粒和单元的数据交互。其数据结构记为
+\begin{equation}
+	\mathcal{D}
+	=
+	\left\{
+	\mathbf{O},\mathbf{J};\mathcal{P}
+	\right\}
+	\label{eq:ch3-gpu-cpcst-triplet}
+\end{equation}
+其中 $\mathcal P$ 为原有 SoA 颗粒状态，$\mathbf O$ 为长度 $N_c+1$ 的单元偏移数组，
+$\mathbf J$ 为长度不超过 $N_p$ 的颗粒索引数组。
+
+记 $\mathcal I_{\mathrm{act}}$ 为当前仍参与计算的颗粒索引集合。
+
+对每个单元，目录满足
+\begin{align}
+	N_c^{(p)}
+	&=
+	\sum_{i\in\mathcal I_{\mathrm{act}}}
+	\mathbb I(c_i=c)
+	\label{eq:ch3-gpu-cpcst-count}\\
+	O_0
+	&=0,
+	\qquad
+	O_{c+1}=O_c+N_c^{(p)},
+	\label{eq:ch3-gpu-cpcst-offset}\\
+	J_{[O_c,O_{c+1})}
+	&=
+	\left\{i\in\mathcal I_{\mathrm{act}}\mid c_i=c\right\}
+	\label{eq:ch3-gpu-cpcst-index}
+\end{align}
+
+目录通过“单元计数--排他前缀和--颗粒索引写入”三步构造。
+其中排他前缀和即依次累加前面各单元的颗粒数量，用于确定各单元颗粒段在索引数组中的起始位置。
+前缀和由 NVIDIA CUB 并行算法库完成，$\mathbf J$ 仅重排颗粒索引，
+每个区间 $[O_c,O_{c+1})$ 形成一个可独立遍历的单元颗粒段，
+颗粒物理状态仍保留在原 SoA 中。
+
+CP-CST 在每个非空颗粒段上配置一个线程块。线程以步长方式读取
+$\mathbf J$ 指向的颗粒，将质量、三个动量分量、机械能、质量加权粒径、
+颗粒热量
+和颗粒计数保存在寄存器中，再经线程束和线程块两级
+并行汇总
+合并，最后仅由一个线程写回该单元的
+统计结果。碰撞池构造、宏观矩恢复、两个半步碰撞压力和单元局部压紧共享相同的分段关系，目录建立成本由多个下游阶段共同承担。
+
+常规 CP-CST 构造在计数阶段由每个有效颗粒对 $N_c^{(p)}$ 执行一次原子加，
+在索引写入阶段再由每个颗粒对单元写指针执行一次原子加。
+当多个线程同时更新同一单元时，这些原子操作会产生等待。
+线程束聚合构造保留式~\eqref{eq:ch3-gpu-cpcst-count}--\eqref{eq:ch3-gpu-cpcst-index}
+的目录定义，在每个线程束内部按
+颗粒实际所属单元编号
+合并这两类原子操作。
+
+设线程束 $w$ 中参与目录构造的有效线程集合为
+\begin{equation}
+	\mathcal{L}_w
+	=
+	\left\{\ell\mid i_{w,\ell}\in\mathcal I_{\mathrm{act}}\right\}
+	\label{eq:ch3-gpu-warp-active-lanes}
+\end{equation}
+这些线程中出现的不同单元编号构成集合
+\begin{equation}
+	\mathcal{C}_w
+	=
+	\left\{c_{w,\ell}\mid \ell\in\mathcal{L}_w\right\}
+	\label{eq:ch3-gpu-warp-distinct-cells}
+\end{equation}
+对于任意 $c\in\mathcal{C}_w$，属于该单元的线程组成同值组
+\begin{equation}
+	G_{w,c}
+	=
+	\left\{\ell\in\mathcal{L}_w\mid c_{w,\ell}=c\right\}
+	\label{eq:ch3-gpu-warp-cell-group}
+\end{equation}
+硬件同值匹配指令生成
+用于标记 $G_{w,c}$ 中参与操作线程的掩码，
+并选取最低有效线程作为组长。计数阶段仅由组长执行
+\begin{equation}
+	N_c^{(p)}\mathrel{+}=|G_{w,c}|
+	\label{eq:ch3-gpu-warp-count-reservation}
+\end{equation}
+索引写入阶段，组长通过一次原子加为整个组预留连续区间
+\begin{equation}
+	b_{w,c}
+	=
+	\operatorname{atomicAdd}(W_c,|G_{w,c}|)
+	\label{eq:ch3-gpu-warp-scatter-reservation}
+\end{equation}
+其中 $W_c$ 为从 $O_c$ 初始化的单元写指针。
+组长将 $b_{w,c}$ 广播给组内线程，线程 $\ell$ 计算其
+在该组中的连续写入序号
+\begin{equation}
+	r_{w,\ell}
+	=
+	\left|\left\{k<\ell\mid k\in G_{w,c}\right\}\right|,
+	\qquad
+	J_{b_{w,c}+r_{w,\ell}}=i_{w,\ell}
+	\label{eq:ch3-gpu-warp-lane-rank}
+\end{equation}
+未聚合路径中每个有效线程分别执行一次原子操作，线程束 $w$ 在单个阶段的原子操作数为
+$|\mathcal L_w|$；采用
+线程束内同单元聚合
+后，每个同值组只由组长执行一次原子操作，相应操作数变为
+\begin{equation}
+	A_w^{\mathrm{agg}}
+	=
+	|\mathcal C_w|,
+	\qquad
+	|\mathcal C_w|\leq|\mathcal L_w|
+	\label{eq:ch3-gpu-warp-atomic-count}
+\end{equation}
+当线程束内的颗粒
+所属单元编号
+高度无序时，$|\mathcal C_w|$ 退化为 $|\mathcal L_w|$；
+时间步末的单元局部压紧恢复颗粒所属单元编号的局部连续性，使后续线程束聚合能够降低 CP-CST 的目录构造成本。
+
+颗粒输运会改变 $c_i$，因此一个时间步内设置两个有效期明确的目录：
+输运前目录 $\mathcal D_{\mathrm{pre}}$ 服务第一次碰撞压力半步和
+统计碰撞颗粒集合构造，
+颗粒运动开始后失效；输运后目录 $\mathcal D_{\mathrm{post}}$ 在运动结束后完整重建，
+服务单元颗粒统计、第二次压力半步和按单元连续重排。
+
+输运后的单元局部压紧已经把第 $n$ 步存活颗粒按 cell 连续写入备用 SoA，
+并同步保存各单元的基区间偏移 $O_c^{\mathrm{base}}$。
+分裂式输运前目录将下一时间步的目录写为
+\begin{equation}
+	\mathcal D_{\mathrm{pre}}^{n+1}
+	=
+	\mathcal D_{\mathrm{base}}^{n+1}
+	\oplus
+	\mathcal D_{\mathrm{inj}}^{n+1}
+	=
+	\mathcal K\!\left(\mathcal D_{\mathrm{post}}^n\right)
+	\oplus
+	\mathcal D_{\mathrm{inj}}^{n+1}
+	\label{eq:ch3-gpu-split-dpre}
+\end{equation}
+其中
+$\mathcal K$ 表示删除失活颗粒并将存活颗粒按单元连续重排。
+基区间中第 $c$ 个单元的颗粒索引可由
+\begin{equation}
+	i\in[O_c^{\mathrm{base}},O_{c+1}^{\mathrm{base}})
+	\label{eq:ch3-gpu-base-direct-index}
+\end{equation}
+直接得到，无需为基颗粒重新计数和写入 $\mathbf J$。
+
+注入尾区间单独执行计数、前缀和及
+按颗粒实际所属单元编号进行的线程束聚合写入，
+形成间接索引目录 $\mathcal D_{\mathrm{inj}}$。碰撞池和颗粒前半步压力分别遍历基区间和注入区间，并把两部分贡献累加到同一单元结果；
+无注入时 $\mathcal D_{\mathrm{inj}}$ 退化为空目录。
+
+设输运前基颗粒数和新增颗粒数分别为 $N_{\mathrm{base}}$ 和 $N_{\mathrm{inj}}$，
+完整构造的主要工作量为
+\begin{equation}
+	W_{\mathrm{full}}
+	=
+	\mathcal O(N_{\mathrm{base}}+N_{\mathrm{inj}})
+	+
+	\mathcal O(N_c)
+	\label{eq:ch3-gpu-dpre-full-work}
+\end{equation}
+分裂式构造仅对新增尾部重新建立目录：
+\begin{equation}
+	W_{\mathrm{split}}
+	=
+	\mathcal O(N_{\mathrm{inj}})
+	+
+	\mathcal O(N_c),
+	\qquad N_{\mathrm{inj}}>0
+	\label{eq:ch3-gpu-dpre-split-work}
+\end{equation}
+无边界注入时，输运前基区间可直接继承，不再发生与 $N_{\mathrm{base}}$ 成比例的目录构造工作。
+颗粒迁移改变单元归属后，分裂式输运前目录失效，并根据新的颗粒--单元归属关系完整重建
+$\mathcal D_{\mathrm{post}}$。
+
+\subsubsection{第一碰撞压力半步与统计碰撞}
+
+输运前目录建立完成后，根据式~\eqref{eq:ch3-collisional-pressure} 计算单元碰撞压力，
+并按照式~\eqref{eq:ch3-pcoll-momentum}--\eqref{eq:ch3-pcoll-particle-projection}
+作用第一个 $\Delta t/2$ 半步。
+随后按照式~\eqref{eq:ch3-collision-time} 和式~\eqref{eq:ch3-collision-probability}
+确定
+各计算颗粒是否在当前时间步被选中参与统计碰撞。
+
+统计碰撞所需的质量、动量、机械能和粒径等单元量通过 $\mathcal D_{\mathrm{pre}}$
+按单元颗粒段并行汇总得到。颗粒数量特别多、计算耗时明显高于其他单元的高负载单元，
+将在后续章节中进一步采用分块并行处理。
+
+入池颗粒
+按照式~\eqref{eq:ch3-collision-sampling} 重新采样速度，并执行守恒矩修正。该阶段直接复用 $\mathcal D_{\mathrm{pre}}$。
+
+\subsubsection{颗粒阻力、换热与堆积压力修正}
+
+完成统计碰撞后，颗粒读取当前位置所属单元的冻结气相状态，执行阻力、气相压力梯度、重力和
+颗粒温度的解析更新。
+更新前的颗粒速度保存在 $\mathbf u_i^{\mathrm{old}}$ 中，
+随后得到当前速度 $\mathbf u_i$，二者在颗粒空间迁移时组成时间中心输运速度。
+
+在颗粒发生空间迁移之前，可选执行
+颗粒堆积压力修正。
+首先
+并行汇总各单元的颗粒质量和动量，
+并按照式~\eqref{eq:ch3-packing-prediction} 预测颗粒体积分数 $\varepsilon_m^{*}$。
+将满足 $\varepsilon_{m,c}^{*}>\varepsilon_{\max}$ 的单元作为初始活动单元，
+随后沿内部面邻接关系向外扩展有限层数，形成
+需要进行体积浓度修正的局部区域。
+
+在该区域内，按照式~\eqref{eq:ch3-packing-complementarity}
+和式~\eqref{eq:ch3-packing-projection} 对约束乘子 $\lambda$ 进行投影 Jacobi 迭代，
+每次迭代后将 $\lambda$ 限制在非负区间。
+投影完成后，根据式~\eqref{eq:ch3-packing-volume-correction}
+和式~\eqref{eq:ch3-packing-velocity-correction} 构造面修正通量，并修正颗粒输运速度。
+
+\subsubsection{颗粒迁移与壁面事件}
+
+完成速度松弛和
+颗粒堆积压力修正
+后，颗粒执行局部穿面输运。
+空间推进速度采用
+\begin{equation}
+	\mathbf{u}_{i,\mathrm{tr}}
+	=
+	\frac{1}{2}
+	\left(
+	\mathbf{u}_i^{\mathrm{old}}
+	+
+	\mathbf{u}_i
+	\right)
+	\label{eq:ch3-gpu-tracking-centered-velocity}
+\end{equation}
+颗粒从当前单元出发，根据轨迹与单元面的最早交点依次处理内部面、周期面、壁面和开边界，
+直至耗尽本时间步剩余输运时间或离开计算域。
+内部面只更新单元 ID 并继续使用剩余时间；周期面同时执行周期位置映射；
+颗粒撞击壁面后按照给定恢复系数修正法向速度，并从撞击位置继续推进；
+从出口离开计算域的颗粒不再参与后续计算，并在时间步末的颗粒重排过程中删除。
+
+\subsubsection{输运后目录与单元颗粒统计}
+
+颗粒迁移会改变所在单元编号 $c_i$，因此 $\mathcal D_{\mathrm{pre}}$ 在空间迁移开始后失效。
+颗粒输运结束后，根据当前颗粒--单元归属关系重新建立完整的输运后目录
+$\mathcal D_{\mathrm{post}}$。
+
+$\mathcal D_{\mathrm{post}}$ 建立后，每个非空单元的颗粒区间可独立进行统计。
+常规单元由一个线程块处理对应颗粒段，块内线程共同完成颗粒信息的读取和汇总。
+对于颗粒数量特别多、计算耗时突出的高负载单元，将通过与$\mathcal D_{\mathrm{pre}}$相同的方式，根据GPU并行能力
+把一个单元的长颗粒区间拆分为多个可同时执行的任务，从而减少其他线程块等待少数高负载单元完成的时间。
+
+随后由 $\mathcal D_{\mathrm{post}}$
+并行汇总
+颗粒质量、三个动量分量、机械能、质量加权粒径、
+颗粒热量
+和颗粒计数，并据此恢复 $\varepsilon_s$、$\mathbf U_p$、
+$\Theta$、
+$T_p$ 和 $d_{\mathrm{mean}}$ 等单元颗粒状态。
+
+\subsubsection{第二碰撞压力半步与颗粒连续重排}
+\label{subsubsec:ch3-particle-compaction}
+
+完成各单元颗粒统计后，
+根据迁移后的颗粒状态重新计算式~\eqref{eq:ch3-collisional-pressure} 中的碰撞压力，
+并按照式~\eqref{eq:ch3-pcoll-momentum}--\eqref{eq:ch3-pcoll-particle-projection}
+作用第二个 $\Delta t/2$ 半步。
+采用单元局部目录的执行路径在该阶段继续复用 $\mathcal D_{\mathrm{post}}$。
+
+随后执行颗粒线程压紧。
+颗粒迁移过程中由开边界流出、无效轨迹或其他删除操作产生的
+不再参与计算的颗粒会在当前颗粒数组中留下空槽。
+
+对于采用 CP-CST 的执行路径，首先由 $\mathcal D_{\mathrm{post}}$
+统计各单元的存活颗粒数，并通过并行前缀和得到
+连续重排后的单元目标偏移
+$\mathbf O^{\mathrm{compact}}$。
+各单元随后遍历自身的 $\mathcal D_{\mathrm{post}}$ 区间，
+为存活颗粒确定单元内部连续写入位置，并将需要跨时间步保存的颗粒状态写入备用 SoA；
+完成缓冲区交换后，存活颗粒重新按所属单元连续排列，
+并由此形成下一时间步可直接继承的基准颗粒区间。对于不构建 CP-CST 的基础执行路径，
+只需筛选当前仍参与计算的颗粒并连续写入备用 SoA，不要求颗粒按照所属单元排列。
+
+采用 CP-CST 时，
+连续重排得到的单元偏移
+同时作为下一时间步常驻颗粒的基准区间，
+并按照式~\eqref{eq:ch3-gpu-split-dpre}
+与新注入颗粒目录共同组成下一时间步的输运前颗粒--单元目录。
+
+\section{物理一致性验证}\label{subsec:ch3-validate1}
+
+基础求解器的物理一致性采用由单相到两相、由均匀松弛到非均匀输运的分层算例进行检验。首先利用 Sod 激波管和非定常平面 Couette 流分别考察连续气相求解器对可压缩波传播和黏性动量扩散的计算能力；随后采用 DustyBox、DustyWave 和风沙激波管检验颗粒动力学、气固动量交换、颗粒热量输运及双向耦合。这些算例均直接使用与后续工程计算相同的 GPU 常驻基础求解路径。五个算例的计算域、初始状态及离散规模如图~\ref{fig:ch3-physical-cases} 所示。
+
+为统一各算例的误差评价指标，本文对各物理量均采用相对 $L_1$ 误差百分比
+\begin{equation}
+	E_{L_1}(q)
+	=
+	\frac{\sum_i\left|q_i^{\mathrm{num}}-q_i^{\mathrm{ref}}\right|}
+	{\sum_i\left|q_i^{\mathrm{ref}}\right|}
+	\times 100\%
+	\label{eq:ch3-relative-l1-error}
+\end{equation}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.98\linewidth]{content/figures/chapter3/ch3-physical-cases-schematic-row1.pdf}
+\end{figure}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.98\linewidth]{content/figures/chapter3/ch3-physical-cases-schematic-row2.pdf}
+\end{figure}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.98\linewidth]{content/figures/chapter3/ch3-physical-cases-schematic-row3.pdf}
+	\caption{物理一致性验证算例的计算域与初始条件示意图}
+	\label{fig:ch3-physical-cases}
+\end{figure}
+
+\subsection{连续气相一致性}
+
+Sod 激波管用于检验连续气相求解器对强间断传播的解析能力。计算域长度为 $1~\mathrm{m}$，采用 200 个轴向单元，初始间断位于 $x=0.5~\mathrm{m}$。左右状态分别为
+\begin{equation}
+	(\rho,U_x,p)_L
+	=
+	(1,0,10^5),
+	\qquad
+	(\rho,U_x,p)_R
+	=
+	(0.125,0,10^4)
+	\label{eq:ch3-sod-initial-state}
+\end{equation}
+图~\ref{fig:ch3-sod-validation} 给出了密度、轴向速度和压力分布。数值结果能够正确恢复稀疏波、接触间断和激波的位置及各平台区状态，并与精确 Riemann 解保持良好一致。密度、压力和轴向速度的相对 $L_1$ 误差分别为 $1.788\%$、$1.894\%$ 和 $3.770\%$。计算过程中总质量和总能量的相对变化分别为 $0$ 和 $7.11\times10^{-8}$，表明当前 GPU 有限体积推进能够在强间断条件下保持守恒。
+
+\begin{figure}[!htpb]
+	\centering
+	\includegraphics[width=0.98\linewidth]{content/figures/chapter3/ch3-physical-sod.pdf}
+	\caption{Sod 激波管中密度、轴向速度和压力的数值结果与精确解对比}
+	\label{fig:ch3-sod-validation}
+\end{figure}
+
+进一步采用非定常平面 Couette 流检验黏性动量输运。两平板间距为 $H=1~\mathrm{m}$，运动壁面速度为 $U_w=1~\mathrm{m/s}$，运动黏度为 $\nu=0.1~\mathrm{m^2/s}$，壁面法向采用 64 个计算单元。流体由静止状态开始运动，其瞬态解析解为
+\begin{equation}
+	\frac{U_x(y,t)}{U_w}
+	=
+	\frac{y}{H}
+	+
+	\frac{2}{\pi}
+	\sum_{n=1}^{\infty}
+	\frac{(-1)^n}{n}
+	\sin\left(\frac{n\pi y}{H}\right)
+	\exp\left(
+	-\frac{n^2\pi^2\nu t}{H^2}
+	\right)
+	\label{eq:ch3-couette-analytical}
+\end{equation}
+图~\ref{fig:ch3-couette-validation} 表明数值速度剖面与解析结果基本重合。轴向速度的相对 $L_1$ 误差为 $0.2520\%$。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.62\linewidth]{content/figures/chapter3/ch3-physical-couette.pdf}
+	\caption{非定常平面 Couette 流轴向速度分布与解析解对比}
+	\label{fig:ch3-couette-validation}
+\end{figure}
+
+\subsection{气固双向耦合一致性}
+
+DustyBox 算例用于隔离空间输运，直接检验气固阻力松弛以及作用力与反作用力的恢复。计算域长度为 $1~\mathrm{m}$，采用 100 个轴向单元。气相密度和单元颗粒质量浓度分别为 $1.0~\mathrm{kg/m^3}$ 和 $0.1~\mathrm{kg/m^3}$，颗粒材料密度为 $1000~\mathrm{kg/m^3}$，粒径为 $10^{-4}~\mathrm{m}$，气体动力黏度为 $10^{-2}~\mathrm{Pa\,s}$。初始气相轴向速度为 $1~\mathrm{m/s}$，颗粒初始静止，阻力采用 Schiller--Naumann 模型\cite{SchillerNaumann1933}。
+
+由于该问题在空间上保持均匀，气相减速和颗粒加速仅由气固动量交换决定。图~\ref{fig:ch3-dustybox-validation} 表明，两相速度在整个松弛过程中均紧密跟随相应的均匀非线性解析解。气相和颗粒轴向速度的相对 $L_1$ 误差分别为 $0.005275\%$ 和 $0.02470\%$。在 $t=3\times10^{-4}~\mathrm{s}$ 时，计算得到的气相和颗粒速度分别为 $0.909401$ 和 $0.906806~\mathrm{m/s}$，对应解析值分别为 $0.909328$ 和 $0.906720~\mathrm{m/s}$。这说明颗粒阻力推进和气相反作用力恢复采用了一致的动量交换尺度。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.98\linewidth]{content/figures/chapter3/ch3-physical-dustybox.pdf}
+	\caption{DustyBox 中气相和颗粒轴向速度随时间的松弛过程与解析解对比}
+	\label{fig:ch3-dustybox-validation}
+\end{figure}
+
+DustyWave 算例进一步检验小扰动条件下气固声学模态的振幅和相位传播。计算域为 $x\in[0,4]$，采用 400 个轴向单元和周期边界；平衡态满足 $\rho_{g,0}=\rho_{p,0}=p_{g,0}=1$，比热比为 $1.4$，初始扰动幅值和波长分别为 $0.01$ 和 $1$，气固速度响应时间为 $0.2$。在 $t=0.2$ 时截取 $x\in[1,3]$ 的数值结果，并与线性两流体矩阵解析解比较。
+
+图~\ref{fig:ch3-dustywave-validation} 给出了气相密度扰动、颗粒密度扰动、气相速度、颗粒速度和气相压力扰动。对应的相对 $L_1$ 误差分别为 $0.5174\%$、$7.770\%$、$0.8228\%$、$0.3964\%$ 和 $0.5961\%$。除受有限计算颗粒采样影响的颗粒密度噪声扰动外，其余场量均准确恢复了解析解的振幅和相位。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.88\linewidth]{content/figures/chapter3/ch3-physical-dustywave-row1.pdf}
+	
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.88\linewidth]{content/figures/chapter3/ch3-physical-dustywave-row2.pdf}
+	
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.88\linewidth]{content/figures/chapter3/ch3-physical-dustywave-row3.pdf}
+	\caption{DustyWave 在 $t=0.2$ 时的气相和颗粒扰动与线性解析解对比}
+	\label{fig:ch3-dustywave-validation}
+\end{figure}
+
+风沙激波管进一步用于检验强非均匀条件下气相波传播、颗粒输运以及气固动量和热量交换。算例采用无量纲计算域 $x\in[0,1]$，并划分为 100 个单元，初始间断位于 $x=0.5$。左右气相状态分别为
+\begin{equation}
+	(\rho_g,U_g,p_g)_L=(1,0,1),
+	\qquad
+	(\rho_g,U_g,p_g)_R=(0.125,0,0.1)
+	\label{eq:ch3-windsand-gas-initial-state}
+\end{equation}
+单元颗粒质量浓度在两侧均为 $0.5$，颗粒温度分别为 $1.0$ 和 $0.8$。速度和温度松弛时间分别取 $0.2$ 和 $0.1$，计算采用 $2\times10^5$ 个计算颗粒，并与 Yang 等人的统一气体动理学波粒（unified gas-kinetic wave-particle，UGKWP）结果\cite{YangEtAl2022UGKWPDisperse}在 $t=0.2$ 时进行比较。
+
+图~\ref{fig:ch3-windsand-validation} 给出了气体密度、单元颗粒质量浓度、气相速度、颗粒速度、气相压力和颗粒温度。气相波系以及颗粒密度和速度响应与文献结果整体一致。相对于文献曲线，气体密度、单元颗粒质量浓度、气相速度、颗粒速度和气相压力的相对 $L_1$ 误差分别为 $0.3491\%$、$1.044\%$、$2.169\%$、$6.863\%$ 和 $4.202\%$，且上述各场的空间变化位置和主要幅值均得到正确恢复。
+
+颗粒温度的差异相对更明显，其相对 $L_1$ 误差为 $5.510\%$，但曲线相关系数仍达到 $0.99525$。当前计算得到的温度峰值为 $1.28779$，位于 $x=0.683$；文献峰值为 $1.46833$，位于 $x=0.705$。这一差异与两种颗粒热量输运离散方式有关。当前方法中每个计算颗粒独立携带颗粒温度并随颗粒迁移，因此单元尺度颗粒热量对流通量包含速度--温度相关项，
+\begin{equation}
+	F_{T,p}
+	=
+	\rho_p c_{p,p}
+	\left\langle
+	u_pT_p
+	\right\rangle
+	=
+	\rho_p c_{p,p}
+	\left(
+	U_pT_p
+	+
+	\left\langle
+	u_p'T_p'
+	\right\rangle
+	\right)
+	\label{eq:ch3-particle-temperature-covariance-validation}
+\end{equation}
+而参考 UGKWP 结果采用单元平均颗粒温度输运离散，并不显式包含上述计算颗粒速度--温度协方差。因此两者在温度峰值附近存在可辨识的幅值差异，但气固热量交换所决定的整体降温、升温区间及空间演化趋势保持一致。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.98\linewidth]{content/figures/chapter3/ch3-physical-windsand.pdf}
+	\caption{风沙激波管在 $t=0.2$ 时的气相和颗粒宏观状态与文献 UGKWP 结果对比}
+	\label{fig:ch3-windsand-validation}
+\end{figure}
+
+五个物理一致性验证算例的相对 $L_1$ 误差汇总于表~\ref{tab:ch3-physical-relative-l1}。
+\begin{table}[!htbp]
+	\centering
+	\caption{物理一致性验证算例的相对 $L_1$ 误差}
+	\label{tab:ch3-physical-relative-l1}
+	\renewcommand{\arraystretch}{1.18}
+	\setlength{\tabcolsep}{8pt}
+	\begin{tabularx}{\textwidth}{L L C}
+		\toprule
+		算例 & 物理量 & 相对 $L_1$ 误差（\%） \\
+		\midrule
+		Sod 激波管 & 密度 & $1.788$ \\
+		& 压力 & $1.894$ \\
+		& 轴向速度 & $3.770$ \\
+		\addlinespace[0.25em]
+		Couette 流 & 轴向速度 & $0.2520$ \\
+		\addlinespace[0.25em]
+		DustyBox & 气相速度 & $0.005275$ \\
+		& 颗粒速度 & $0.02470$ \\
+		\addlinespace[0.25em]
+		DustyWave & 气相密度扰动 & $0.5174$ \\
+		& 单元颗粒质量浓度扰动 & $7.770$ \\
+		& 气相速度 & $0.8228$ \\
+		& 颗粒速度 & $0.3964$ \\
+		& 气相压力扰动 & $0.5961$ \\
+		\addlinespace[0.25em]
+		风沙激波管 & 气体密度 & $0.3491$ \\
+		& 单元颗粒质量浓度 & $1.044$ \\
+		& 气相速度 & $2.169$ \\
+		& 颗粒速度 & $6.863$ \\
+		& 气相压力 & $4.202$ \\
+		& 颗粒温度 & $5.510$ \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\FloatBarrier
+
+\section{高负载网格单元的识别与分块并行}
+\label{sec:ch3-heavy-adaptive}
+
+颗粒--单元交互计算中，不同网格单元之间的任务相互独立，通常由不同线程块并行处理。对于颗粒分布较为均匀的情况，各线程块的计算量接近，能够较充分地利用GPU并行能力；但当颗粒在少数网格单元内大量聚集时，这些单元包含的颗粒数量和计算时间会明显高于其他单元。本文将这类颗粒数量多、计算耗时突出的网格单元称为高负载单元。
+
+由于常规执行方式下一个单元的颗粒区间主要由一个线程块处理，当高负载单元的计算时间明显长于其他单元时，多数线程块完成各自任务后仍需等待少数高负载单元结束，从而形成长尾等待并降低整体并行效率。原生CUDA线程块调度并不会自动将一个单元内部的长颗粒区间拆分到多个线程块同时计算。针对这一问题，本节基于CP-CST中已有的单元--颗粒分段关系，根据GPU实际并行处理能力识别高负载单元，并将其颗粒区间进一步拆分为多个能够同时执行的任务，以提高局部颗粒聚集条件下的并行度和计算效率。高负载单元引起的线程长尾等待及分块后的并行任务分配方式如图~\ref{fig:ch3-heavy-cell-splitting}所示。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.96\textwidth]{content/figures/chapter3/ch3-heavy-cell-splitting.pdf}
+	\caption{高负载单元分块前后的线程块任务分配与长尾等待示意图}
+	\label{fig:ch3-heavy-cell-splitting}
+\end{figure}
+
+\subsection{高负载单元自适应识别}
+
+将颗粒--单元汇总的线程块规模统一记为 $B$，设备的流式多处理器数量记为 $N_{\mathrm{SM}}$。对于采用 $B$ 个线程的内核 $k$，其在单个流式多处理器上的可驻留线程块数受硬件块数、线程数、寄存器和共享内存共同限制：
+\begin{equation}
+	\beta_k(B)
+	=
+	\min\!\left\{
+	B_{\mathrm{SM}}^{\max},
+	\left\lfloor\frac{T_{\mathrm{SM}}^{\max}}{B}\right\rfloor,
+	\left\lfloor\frac{R_{\mathrm{SM}}^{\max}}{\widehat R_k(B)}\right\rfloor,
+	\left\lfloor\frac{M_{\mathrm{SM}}^{\max}}{\widehat M_k(B)}\right\rfloor
+	\right\}
+	\label{eq:ch3-gpu-kernel-resident-blocks}
+\end{equation}
+其中，$B_{\mathrm{SM}}^{\max}$ 和 $T_{\mathrm{SM}}^{\max}$ 分别为单个流式多处理器可驻留的最大线程块数和最大线程数，$R_{\mathrm{SM}}^{\max}$ 与 $M_{\mathrm{SM}}^{\max}$ 分别为其寄存器和共享内存容量；$\widehat R_k(B)$ 和 $\widehat M_k(B)$ 分别为按硬件粒度取整后的单线程块寄存器数和共享内存用量。
+
+设 $\mathcal K_{\mathrm L}$ 包含完整碰撞池、分裂式碰撞池和宏观矩三个
+常规汇总核，高负载阈值所采用的线程块并发度
+取为
+\begin{equation}
+	\beta_{\mathrm L}
+	=
+	\min_{k\in\mathcal K_{\mathrm L}}\beta_k(B)
+	\label{eq:ch3-gpu-light-resident-blocks}
+\end{equation}
+对于当前目录 $\mathcal D$ 中的 $N_{\mathcal D}$ 个颗粒，定义
+\begin{equation}
+	R_{\mathcal D}
+	=
+	\max\!\left(
+	1,
+	\left\lceil
+	\frac{N_{\mathcal D}}{B N_{\mathrm{SM}}\beta_{\mathrm L}}
+	\right\rceil
+	\right),
+	\qquad
+	\Theta_{\mathcal D}=B R_{\mathcal D}
+	\label{eq:ch3-gpu-dynamic-heavy-threshold}
+\end{equation}
+$R_{\mathcal D}$ 表示将当前目录中的全部颗粒平均分配到GPU能够同时驻留的线程块后，每个线程需要依次处理的颗粒轮次；$\Theta_{\mathcal D}$ 则表示在这一整体并行时间尺度下，一个线程块所对应的颗粒处理量。
+
+完整目录中的单元颗粒数由偏移数组直接给出；对于分裂式输运前目录，单元颗粒数由原有颗粒区间和当前时间步新注入颗粒区间共同确定：
+\begin{equation}
+	n_c^{\mathcal D}
+	=
+	\begin{cases}
+		O_{c+1}-O_c,
+		& \mathcal D=\mathcal D_{\mathrm{post}}
+		\text{ 或完整构造的 }\mathcal D_{\mathrm{pre}}\\[2mm]
+		\bigl(O_{c+1}^{\mathrm{base}}-O_c^{\mathrm{base}}\bigr)
+		+
+		\bigl(O_{c+1}^{\mathrm{inj}}-O_c^{\mathrm{inj}}\bigr),
+		& \mathcal D=\mathcal D_{\mathrm{pre}}^{\mathrm{split}}
+	\end{cases}
+	\label{eq:ch3-gpu-heavy-cell-occupancy}
+\end{equation}
+
+当单元颗粒数满足 $n_c^{\mathcal D}\leq\Theta_{\mathcal D}$ 时，该单元的计算量不超过当前GPU整体并行处理能力对应的单线程块任务尺度。将颗粒数超过该阈值的单元定义为高负载单元，其集合为
+\begin{equation}
+	\mathcal H_{\mathcal D}
+	=
+	\left\{c\mid n_c^{\mathcal D}>\Theta_{\mathcal D}\right\}
+	\label{eq:ch3-gpu-dynamic-heavy-cell-set}
+\end{equation}
+在未进一步分块的情况下，高负载单元仍由单个线程块处理，因此其完成时间可能明显晚于其他单元，并使已经完成任务的线程块处于等待状态。
+
+启用高负载单元分块后，
+完整目录中的每个非空单元均以 $\Theta_{\mathcal D}$ 为任务粒度生成分块任务，其任务数为
+\begin{equation}
+	K_c
+	=
+	\left\lceil\frac{n_c^{\mathcal D}}{\Theta_{\mathcal D}}\right\rceil
+	\label{eq:ch3-gpu-heavy-task-count}
+\end{equation}
+其中，普通单元生成一个任务，
+高负载单元
+的连续区间分解为多个任务；两类任务由同一个汇总核同步并行处理。
+
+完整目录中第 $k$ 个任务覆盖
+\begin{equation}
+	I_{c,k}
+	=
+	\left[
+	O_c+k\Theta_{\mathcal D},
+	\min\!\left(O_c+(k+1)\Theta_{\mathcal D},O_{c+1}\right)
+	\right),
+	\qquad 0\leq k<K_c
+	\label{eq:ch3-gpu-heavy-task-interval}
+\end{equation}
+该汇总核采用持久线程块调度。设 $\mathcal K_{\mathrm H}$ 包含
+高负载碰撞池汇总核和高负载宏观矩汇总核，
+工作线程块总数由两者中较小的驻留能力确定：
+\begin{equation}
+	\beta_{\mathrm H}
+	=
+	\min_{k\in\mathcal K_{\mathrm H}}\beta_k(B),
+	\qquad
+	N_{\mathrm{worker}}
+	=
+	N_{\mathrm{SM}}\beta_{\mathrm H}
+	\label{eq:ch3-gpu-heavy-worker-grid}
+\end{equation}
+每个工作线程块通过全局任务游标领取一个尚未处理的分块。当 $K_c=1$ 时，汇总结果直接写入单元最终数组；当 $K_c>1$ 时，各分块结果写入任务独占的中间位置，全部分块处理完成后再对该单元执行二级合并：
+\begin{equation}
+	\boldsymbol S_c
+	=
+	\sum_{k=0}^{K_c-1}\boldsymbol S_{c,k},
+	\qquad K_c>1
+	\label{eq:ch3-gpu-heavy-partial-finalization}
+\end{equation}
+宏观矩汇总在该阶段完成体积归一化，碰撞池汇总则写回质量、动量、能量、粒径统计量和颗粒计数。
+
+\subsection{两相流拉瓦尔喷管测试工况}
+\label{subsec:ch3-heavy-nozzle-condition}
+
+为验证高负载单元判据及分块并行方法，采用两相流拉瓦尔喷管构造具有明显局部颗粒聚集特征的计算负载。轴对称计算域如图~\ref{fig:ch3-heavy-nozzle-domain} 所示，其轴向长度为 $0.64~\mathrm{m}$，入口半径为 $0.038~\mathrm{m}$，收缩段由 $x=0.1~\mathrm{m}$ 延伸至 $x=0.17~\mathrm{m}$；半径为 $0.0138~\mathrm{m}$ 的等截面喉部长度为 $0.0127~\mathrm{m}$，随后扩张至出口半径 $0.038~\mathrm{m}$。总单元数为 $7600$。入口气体温度和压力分别为 $3600~\mathrm{K}$ 和 $4.479~\mathrm{MPa}$，出口远场压力为 $0.101325~\mathrm{MPa}$，壁面采用无滑移和 $1000~\mathrm{K}$ 恒温条件。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.96\textwidth]{content/figures/chapter3/ch3-nozzle-domain.pdf}
+	\caption{高负载单元测试采用的轴对称收缩--扩张拉瓦尔喷管计算域}
+	\label{fig:ch3-heavy-nozzle-domain}
+\end{figure}
+
+计算首先建立 $t=0.1~\mathrm{s}$ 的近稳态纯气相初场，随后由入口动态注入颗粒。颗粒材料密度为 $2800~\mathrm{kg/m^3}$，粒径采用以 $209.206~\upmu\mathrm{m}$ 为中心、宽度参数为 $0.3$ 的截断对数正态分布，截断范围为 $10$--$400~\upmu\mathrm{m}$；入口固相质量分数 $Y_s=0.43$ 按气体瞬时密度换算为颗粒体积分数。计算持续到$t=0.11~\mathrm{s}$ 并生成瞬时场基线，基线状态共有$3\,790\,500$ 个计算颗粒，平均每单元 $498.75$ 个颗粒，喉部附近颗粒体积浓度最大的单元含有 $11\,000$ 个颗粒。
+
+\subsection{高负载单元判据验证}
+
+为检验式~\eqref{eq:ch3-gpu-dynamic-heavy-threshold}--\eqref{eq:ch3-gpu-dynamic-heavy-cell-set} 对高负载单元的识别能力，首先在未加入本节分块并行方法时
+扫描颗粒--单元汇总线程块规模 $B=32$、$64$、$128$ 和 $256$；每个配置均经过一次预热和五次独立测量。计时窗口内观测到的最大单元颗粒数为 $11\,498.5$。线程块扫描时间和按硬件驻留能力计算的动态阈值如图~\ref{fig:ch3-heavy-threshold-validation} 所示。
+
+\begin{figure}[!htbp]
+	\centering
+	\captionsetup[subfigure]{justification=centering}
+	\begin{subfigure}[b]{0.48\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{content/figures/chapter3/gpu295_nozzle_s1_time_vs_block.pdf}
+		\caption{未加入分块并行方法时的每步总时间}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.48\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{content/figures/chapter3/gpu295_nozzle_heavy_threshold_vs_block.pdf}
+		\caption{动态阈值与最大单元颗粒数}
+	\end{subfigure}
+	\caption{线程块规模扫描及高负载单元判据验证}
+	\label{fig:ch3-heavy-threshold-validation}
+\end{figure}
+
+测试设备使用NVIDIA RTX 4060 Laptop，具有 $N_{\mathrm{SM}}=24$ 个流式多处理器。依据式~\eqref{eq:ch3-gpu-kernel-resident-blocks} 和式~\eqref{eq:ch3-gpu-light-resident-blocks}，四种线程块规模对应的
+常规汇总核可驻留线程块数
+$\beta_{\mathrm L}$ 以及由式~\eqref{eq:ch3-gpu-dynamic-heavy-threshold} 得到的阈值列于表~\ref{tab:ch3-heavy-threshold-evaluation}。
+
+\begin{table}[htbp]
+	\centering
+	\caption{不同线程块规模下的高负载阈值及判定}
+	\label{tab:ch3-heavy-threshold-evaluation}
+	\renewcommand{\arraystretch}{1.14}
+	\setlength{\tabcolsep}{6pt}
+	\begin{tabularx}{\textwidth}{
+			>{\hsize=0.55\hsize\centering\arraybackslash}X
+			>{\hsize=0.65\hsize\centering\arraybackslash}X
+			>{\hsize=1.55\hsize\centering\arraybackslash}X
+			>{\hsize=0.65\hsize\centering\arraybackslash}X
+			>{\hsize=1.00\hsize\centering\arraybackslash}X
+			>{\hsize=1.60\hsize\centering\arraybackslash}X}
+		\toprule
+		$B$ & $\beta_{\mathrm L}$ & $B N_{\mathrm{SM}}\beta_{\mathrm L}$ & $R_{\mathcal D}$ & $\Theta_{\mathcal D}$ & $11\,000>\Theta_{\mathcal D}$ \\
+		\midrule
+		$32$  & $24$ & $18\,432$ & $207$ & $6\,624$  & 是 \\
+		$64$  & $19$ & $29\,184$ & $131$ & $8\,384$  & 是 \\
+		$128$ & $10$ & $30\,720$ & $124$ & $15\,872$ & 否 \\
+		$256$ & $5$  & $30\,720$ & $124$ & $31\,744$ & 否 \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+动态判据将 $B=32$ 和 $64$ 下的 $11\,000$ 颗粒单元识别为高负载单元，而在 $B=128$ 和 $256$ 下判定其未超过相应的高负载阈值。
+实测总时间由 $B=32$ 向 $128$ 持续下降，并在 $B=128$ 取得最低值，
+与判据所反映的高负载单元消失位置一致；
+继续增大至 $B=256$ 后，总时间因单个流式多处理器的驻留线程块数降低和
+颗粒数量较少单元中的线程利用率下降
+而重新升高。
+结果表明，该动态阈值能够根据当前颗粒负载和GPU并行处理能力识别需要进一步分块处理的高负载单元。
+
+\subsection{高负载单元分块效率}
+
+在上述工况上采用局部保守细化，改变喉部附近高负载单元中的计算颗粒数量，并直接比较加入和未加入本节分块并行方法时的计算效率，以验证高负载单元分块算法。
+细化倍数取 $k\in\{1,2,4,8,16,32,64\}$；
+将高负载单元中的每个原始计算颗粒复制为 $k$ 个计算颗粒，复制其位置、速度、颗粒温度、颗粒脉动能和粒径等物理状态，并将每个复制后计算颗粒对应的质量改为 $m_i/k$，从而保持细化前后的总质量、动量、平动能和随机能不变。
+七个细化层级的
+高负载单元
+初始颗粒数依次为 $11\,000$、$22\,000$、$44\,000$、$88\,000$、$176\,000$、$352\,000$ 和 $704\,000$，初始总颗粒数由 $3\,790\,500$ 增至 $4\,483\,500$，其他单元和后续入口注入状态保持不变。
+
+每个细化层级均从相同的重启物理状态出发，计算线程采用前述 $B=64$ 配置。每个细化倍率下，加入和未加入分块并行方法的两组计算均进行五次独立重复测试；每次测试首先对CUDA事件计时结果取中位数，再由五次独立测试结果得到总体中位数。图~\ref{fig:ch3-heavy-s2-speedup} 中数据点为加入本节分块并行方法相对于未加入该方法时整步加速比的中位数，误差棒表示五次独立测试的样本标准差，加速比大于1表示采用分块并行方法后整步计算时间降低。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.62\textwidth]{content/figures/chapter3/heavy_laval_s2_speedup.pdf}
+	\caption{局部保守细化下加入分块并行方法相对于未加入该方法时的整步加速比，误差棒表示五次独立重复测试的标准差}
+	\label{fig:ch3-heavy-s2-speedup}
+\end{figure}
+
+图~\ref{fig:ch3-heavy-s2-speedup} 表明，加入本节分块并行方法后，七个测试负载下相对于未加入该方法的中位整步加速比均大于 $1$。
+高负载单元
+初始颗粒数由 $11\,000$ 增至 $704\,000$ 时，
+相应整步加速比
+最高达到 $1.2217$。
+这说明高负载单元分块在长尾效应初次出现时既可以灵敏的进行有效分块调度并获得正的整步收益，并随着高负载单元颗粒数增加，并行调度的加速效应也体现的更为明显。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{content/figures/chapter3/heavy_laval_s2_stage_cost.pdf}
+	\caption{局部保守细化下加入和未加入分块并行方法时的高负载敏感阶段时间：（a）碰撞池汇总；（b）宏观矩汇总，误差棒表示五次独立重复测试的标准差}
+	\label{fig:ch3-heavy-s2-stages}
+\end{figure}
+
+
+图~\ref{fig:ch3-heavy-s2-stages} 进一步给出了高负载单元颗粒数增加时两个主要计算阶段的时间变化。
+高负载单元
+初始颗粒数由 $11\,000$ 增至 $704\,000$ 时，
+未加入本节分块并行方法时，碰撞池汇总时间由 $0.739$ 增至 $7.346~\mathrm{ms}$，宏观矩汇总时间由 $1.624$ 增至 $14.325~\mathrm{ms}$；加入本节方法后，对应时间仅由 $0.896$ 增至 $1.004~\mathrm{ms}$ 和由 $1.576$ 增至 $1.784~\mathrm{ms}$。
+加入本节分块并行方法后，
+普通单元生成一个分块任务，
+高负载单元
+生成多个粒度受 $\Theta_{\mathcal D}$ 控制的分块任务，各驻留线程块在同一个汇总核内持续领取和处理任务，单个
+高负载单元颗粒区间
+的工作量增长被分散到多个同时驻留的线程块，
+因此，碰撞池和宏观矩两个受高负载影响明显的计算阶段，其耗时随单元颗粒数增加仅缓慢增长，避免由少数颗粒数量特别多的单元决定整个汇总核的计算时间。
+上述结果表明，高负载单元分块能够以较低的额外调度成本改善局部颗粒聚集条件下的负载均衡。
+
+
+\FloatBarrier
+
+\section{算法加速性验证}\label{subsec:ch3-gpu-efficiency}
+
+
+为了对~\ref{sec:ch3-sod-validation}节提出的GPU数据结构设计进行加速性隔离验证并定量评估计算效率，将所提出的数据结构优化分离为 CP-CST、线程束聚合和输运前目录复用三个独立模块，并进一步组织为四个递进的算法层级。如表~\ref{tab:ch3-gpu-method-levels} 所示，以 $(C,W,D_s)$ 表示三个二元算法因素：$C$ 表示 CP-CST 单元局部路径，$W$ 表示基于真实单元 ID 的线程束聚合构造，$D_s$ 表示压紧播种的分裂式 $\mathcal D_{\mathrm{pre}}$。L0 是颗粒中心全局原子累加路径；L1、T1 和 S1 依次引入 CP-CST、线程束聚合与分裂式输运前目录。
+
+\begin{table}[htbp]
+	\centering
+	\caption{GPU颗粒--单元计算的方法层级}
+	\label{tab:ch3-gpu-method-levels}
+	\renewcommand{\arraystretch}{1.16}
+	\setlength{\tabcolsep}{4pt}
+	\begin{tabularx}{\textwidth}{
+			>{\hsize=1.00\hsize\centering\arraybackslash}X
+			>{\hsize=1.00\hsize\centering\arraybackslash}X
+			>{\hsize=1.40\hsize\raggedright\arraybackslash}X
+			>{\hsize=0.80\hsize\centering\arraybackslash}X
+			>{\hsize=0.80\hsize\centering\arraybackslash}X}
+		\toprule
+		层级 &
+		
+		$(C,W,D_s)$
+		& 颗粒--单元执行方式 & $\mathcal D_{\mathrm{pre}}$ & $\mathcal D_{\mathrm{post}}$ \\
+		\midrule
+		L0 &
+		
+		$(0,0,0)$
+		& 颗粒中心全局原子累加 & 无 & 无 \\
+		L1 &
+		
+		$(1,0,0)$
+		& CP-CST 单元分段汇总 & 完整构造 & 完整构造 \\
+		T1 &
+		
+		$(1,1,0)$
+		& L1 加真实单元 ID 线程束聚合构造 & 完整构造 & 完整构造 \\
+		S1 &
+		
+		$(1,1,1)$
+		& T1 加基区间直访与注入尾构表 & 分裂构造 & 完整构造 \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+L1/L0、T1/L1 和 S1/T1 依次隔离检验 CP-CST 分段路径、线程束聚合构造与分裂式输运前目录；本章将“B/A 加速比”定义为
+\begin{equation}
+	S_{B/A}=\frac{T_A}{T_B}
+	\label{eq:ch3-gpu-speedup-definition}
+\end{equation}
+其中 $T_A$ 和 $T_B$ 为相同物理状态与时间步数下两个层级的整步 CUDA 事件时间；$S_{B/A}>1$ 表示层级 B 更快。
+
+
+案例设计采用 Taylor--Green 涡和\ref{subsec:ch3-heavy-nozzle-condition}节中使用的工程拉瓦尔两相流喷管两个算例，分别代表近均匀颗粒分布和高度非均匀颗粒分布。通过改变计算颗粒数量，并相应调整每个计算颗粒对应的质量，在构建不同颗粒数负载的情况下保证物理颗粒浓度、总质量及宏观初始状态保持不变。每个案例首先核验不同算法层级下的物理一致性，在确保数据结构变化不改变守恒量及主要物理场分布的基础上进一步开展效率评估。评估效率时，每个案例均先执行一次预热，再按交错或随机化的层级顺序进行五次独立测量；图中的数据点为五次配对测试的中位数，阴影为配对 bootstrap $95\%$ 置信区间。
+
+
+\subsection{Taylor--Green涡的数值一致性与层级效率}
+
+Taylor--Green 涡用于考察周期边界、近均匀颗粒分布和零注入条件下的目录构造与生命周期复用开销。计算域为 $[0,2\pi]^3$，三个方向均采用周期边界，均匀网格包含 $32^3=32768$ 个单元。气相初始温度和压力分别为 $T_0=300~\mathrm{K}$ 和 $p_0=101325~\mathrm{Pa}$，初始密度由 $\rho_0=p_0/(RT_0)$ 确定。在标准涡旋场上叠加体积平均速度 $\boldsymbol U_b=(1,0.5,0.25)~\mathrm{m/s}$，速度幅值取 $U_0=5~\mathrm{m/s}$，初始场为
+\begin{align}
+	u(x,y,z)&=U_{b,x}+U_0\sin x\cos y\cos z\nonumber\\
+	v(x,y,z)&=U_{b,y}-U_0\cos x\sin y\cos z\nonumber\\
+	w(x,y,z)&=U_{b,z}\nonumber\\
+	p(x,y,z)&=p_0+\frac{\rho_0U_0^2}{16}
+	[\cos(2x)+\cos(2y)][\cos(2z)+2]
+	\label{eq:ch3-tgv-initial-field}
+\end{align}
+颗粒材料密度和直径分别为 $1000~\mathrm{kg/m^3}$ 和 $10^{-3}~\mathrm{m}$，物理颗粒体积分数固定为 $0.01$。
+
+
+首先使用相同初始颗粒文件、时间步和写出时刻直接核验 L0、L1、T1 和 S1 四个层级的瞬态演化。一致性计算采用每单元 $16$ 个计算颗粒，共 $524288$ 个计算颗粒，固定时间步为 $10^{-4}~\mathrm{s}$，计算区间为 $0\leq t\leq0.05~\mathrm{s}$，每隔 $0.0025~\mathrm{s}$ 保存一次结果。气相、颗粒相和混合物脉动能均扣除各相质量加权平均速度，颗粒脉动能同时包含平均速度涨落对应的平动能和颗粒随机能。
+
+图~\ref{fig:ch3-tgv-consistency}(a)--(c) 中四个层级的曲线在图示尺度内重合。全部 $21$ 个匹配时刻中，L1、T1 和 S1 相对 L0 的最大场量差异为 $6.709\times10^{-9}$，最大混合物脉动能差异为 $5.447\times10^{-12}$；颗粒相质量在输出精度下无漂移，气相质量和总动量的最大相对漂移分别为 $5.029\times10^{-6}$ 和 $1.612\times10^{-5}$。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.96\textwidth]{content/figures/chapter3/taylor_green_consistency-top.pdf}
+	
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.96\textwidth]{content/figures/chapter3/taylor_green_consistency-bottom.pdf}
+	\caption{Taylor--Green涡中四个算法层级的匹配时刻数值一致性：（a）归一化气相脉动能；（b）归一化颗粒脉动能；（c）归一化混合物脉动能；（d）L1、T1和S1相对L0的最大场量相对$L_2$差异及四个层级中的最大总动量漂移}
+	\label{fig:ch3-tgv-consistency}
+\end{figure}
+
+
+在上述数值一致性核验基础上，性能测试将平均单元颗粒数由 $4$ 依次增加至 $960$。图~\ref{fig:ch3-tgv-gpu-performance}(a) 表明，CP-CST 的固定组织成本随平均单元颗粒数增加而逐渐被摊销。每单元 $96$ 个颗粒时，L1/L0 为 $0.985\,[0.966,1.000]$；每单元 $192$ 个颗粒时上升至 $1.182\,[1.170,1.195]$，实测收益转折位于每单元约 $100$ 个颗粒。每单元 $960$ 个颗粒时，L1/L0 达到 $1.434\,[1.426,1.448]$。低负载下，单元扫描、目录构造和分段汇总的固定开销尚未被摊销；颗粒数增加后，CP-CST 对碰撞池和宏观矩汇总中全局原子竞争的削减开始占据主导。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=\textwidth]{content/figures/chapter3/taylor_green_performance.pdf}
+	\caption{Taylor--Green涡中GPU算法层级的效率：（a）L1相对L0的整步加速比；（b）T1相对L1和S1相对T1的增量整步加速比；（c）T1与S1的输运前目录构造时间}
+	\label{fig:ch3-tgv-gpu-performance}
+\end{figure}
+
+图~\ref{fig:ch3-tgv-gpu-performance}(b) 给出了后续两层的增量收益。每单元 $16$ 个颗粒时，T1/L1 和 S1/T1 分别为 $1.0032\,[1.0026,1.0041]$ 和 $1.0009\,[1.0004,1.0061]$；每单元 $960$ 个颗粒时分别增至 $1.0250\,[1.0177,1.0260]$ 和 $1.0251\,[1.0174,1.0361]$。线程束聚合通过合并同一线程束内相同单元 ID 的原子更新降低目录构造成本，其收益受线程束宽度限制并随局部相干性提高而趋于稳定，当线程内的颗粒排列恢复完全局部相关时，加速收益达到上限。分裂式目录则消除存量基颗粒在下一时间步输运前的重复计数和索引写入。图~\ref{fig:ch3-tgv-gpu-performance}(c) 中，T1 的完整 $\mathcal D_{\mathrm{pre}}$ 构造时间随颗粒数增加，而零注入条件下 S1 直接继承压紧后的基区间，附加构造时间保持接近零，随着颗粒数量增长，S1的加速比不会出现明显的收益边界。
+
+
+\subsection{两相流拉瓦尔喷管的计算结果与层级效率}
+
+
+两相流拉瓦尔喷管沿用第~\ref{subsec:ch3-heavy-nozzle-condition}节给出的计算域、网格、边界条件及颗粒物性设置，本节进一步利用其开放边界、持续颗粒注入和高度非均匀颗粒分布特征，评价 L0、L1、T1 和 S1 四个数据结构层级在工程颗粒负载下的计算效率。
+
+
+图~\ref{fig:ch3-nozzle-sparse-dense-volume} 和图~\ref{fig:ch3-nozzle-sparse-dense-diameter} 给出了从$t=0.10~\mathrm{s}$的纯气相瞬态注入颗粒，并计算到$t=0.11~\mathrm{s}$ 时稀疏组与密集组的两相流计算结果对比。其中，上半部分为稀疏组，大约包含$8\times10^3$个计算颗粒，下半部分为密集组，大约包含$4\times10^6$个计算颗粒。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.94\textwidth]{content/figures/chapter3/nozzle_sparse_dense_volume_fraction.pdf}
+	\caption{两相流拉瓦尔喷管稀疏组与密集组的固相体积分数分布，上半部为约$8\times10^3$个颗粒包的稀疏组，下半部为约$4\times10^6$个颗粒包的密集组}
+	\label{fig:ch3-nozzle-sparse-dense-volume}
+\end{figure}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=\textwidth]{content/figures/chapter3/nozzle_sparse_dense_diameter.pdf}
+	\caption{两相流拉瓦尔喷管较少与较多计算颗粒条件下的单元平均颗粒直径分布，上半部约含$8\times10^3$个计算颗粒，下半部约含$4\times10^6$个计算颗粒}
+	\label{fig:ch3-nozzle-sparse-dense-diameter}
+\end{figure}
+
+
+图~\ref{fig:ch3-nozzle-sparse-dense-volume} 表明，两组固相质量及总体分布模态一致。计算颗粒较少时，局部体积分数受有限采样影响，峰值约为 $0.21$；计算颗粒较多时，分布更加连续平滑，局部峰值约为 $0.066$。图~\ref{fig:ch3-nozzle-sparse-dense-diameter} 中，稀疏颗粒条件下的单元平均粒径存在明显离散噪声，而密集颗粒条件下能够更清晰地分辨不同粒径颗粒在收缩段、喉部和扩张段中的响应差异：喉部上游的粒径分布较为均匀；大粒径颗粒受连续相收敛拖拽作用较弱，倾向于在喉部壁面附近聚集，并在下游形成大粒径颗粒环带；小粒径颗粒主要分布于该环带内侧。增加计算颗粒数量提高了拉格朗日采样分辨率，并降低了单元统计噪声。
+
+
+性能测试以 $t=0.11~\mathrm{s}$ 时稀疏组全计算域状态为起点，将计算颗粒数量分别扩展为原来的 $q=1$、$10$、$100$、$500$、$1000$ 和 $1250$ 倍，并将每个计算颗粒对应的质量相应调整为原值的 $1/q$。总计算颗粒数由 $7581$ 增至 $9\,476\,250$，平均单元颗粒数由 $0.9975$ 增至 $1246.875$，而固相总质量、入口颗粒质量流率和归一化空间分布保持不变。每个算法层级均从对应负载的同一重启文件出发，采用 $\Delta t=5\times10^{-8}~\mathrm{s}$ 推进 $200$ 步。
+
+图~\ref{fig:ch3-nozzle-gpu-performance}(a) 显示，平均每单元 $0.9975$ 个颗粒时，L1/L0 为 $0.3272$，其 $95\%$ 置信区间为 $[0.3180,0.3307]$；S1/L0 为 $0.3241$，区间为 $[0.3147,0.3283]$。平均每单元 $1246.875$ 个颗粒时，L1/L0 达到 $1.6001$，区间为 $[1.5964,1.6150]$；S1/L0 达到 $1.7130$，区间为 $[1.7018,1.7211]$。图~\ref{fig:ch3-nozzle-gpu-performance}(b) 中，T1/L1 在最大负载下达到 $1.0470$，区间为 $[1.0392,1.0539]$；S1/T1 达到 $1.0173$，区间为 $[1.0092,1.0287]$。L1的颗粒--单元的目录结构是GPU上常用的两相交互数据管理优化形式，而S1数据结构的调度优化和算法协同设计（从L1到T1再到S1）使得计算效率在现有方案上提高了11\%左右，这证明所提出的软硬件协同优化能够在现有方法上基于UGKP颗粒的特性进一步提高计算效率。
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=\textwidth]{content/figures/chapter3/nozzle_static_performance.pdf}
+	\caption{两相流拉瓦尔喷管中GPU算法层级的效率：（a）L1和S1相对L0的整步加速比；（b）T1相对L1和S1相对T1的增量整步加速比；（c）Taylor--Green涡与两相流拉瓦尔喷管中L1/L0随平均单元颗粒数的变化}
+	\label{fig:ch3-nozzle-gpu-performance}
+\end{figure}
+
+设 $n_{p,c}$ 为单元 $c$ 内的颗粒数，$N_c$ 为单元总数，则平均单元颗粒数 $\bar n_p$ 和单元颗粒数变异系数 $C_V$ 定义为
+\begin{equation}
+	\bar n_p=\frac{1}{N_c}\sum_{c=1}^{N_c}n_{p,c},
+	\qquad
+	C_V=
+	\frac{
+		\left[
+		N_c^{-1}\sum_{c=1}^{N_c}
+		\left(n_{p,c}-\bar n_p\right)^2
+		\right]^{1/2}
+	}{\bar n_p}
+	\label{eq:ch3-particle-occupancy-cv}
+\end{equation}
+其中，$C_V$ 是单元颗粒数标准差与平均值之比；$C_V=0$ 表示各单元颗粒数完全相同，数值越大表示颗粒在网格单元间的分布越不均匀。
+
+图~\ref{fig:ch3-nozzle-gpu-performance}(c) 进一步表明，近均匀 Taylor--Green 负载和高度非均匀喷管负载的 L1/L0 均在平均每单元约 $10^2$ 个颗粒处跨越 $1$。在该转折附近，Taylor--Green 涡的平均和最大单元颗粒数分别为 $96$ 和 $113.5$，单元颗粒数变异系数为 $0.0363$；喷管中的对应数值分别为 $99.75$、$2300$ 和 $1.9751$。尽管喷管案例中颗粒分布的非均匀程度远超Taylor--Green 涡，两个算例仍具有接近的L1/L0收益转折，证明案例本身并没有触发颗粒-单元交互长尾效应，交互工作线程能够满足近似的完全并行。该结果进一步说明，CUDA本身具备一定的线程并行调度能力，在颗粒负载没有超出\ref{sec:ch3-heavy-adaptive}节提出的高负载长尾阈值的前提下，计算效率的降低和单元颗粒数的提高具有近似线性相关性。
+
+\FloatBarrier
+
+
+\section{小结}\label{sec}
+
+本章围绕考虑颗粒碰撞的气固两相流输运建模、工程尺度大规模颗粒负载的高效并行GPU实现开展研究。建立了GPU--Riemann--UGKP两相流跨尺度输运框架。气相采用显式黎曼通量有限体积框架，并考虑颗粒占据空间引起的气相体积分数变化；颗粒相采用气体动理学颗粒（unified gas-kinetic particle，UGKP）方法，将单个时间步内发生碰撞的颗粒组织为临时碰撞池，并同步汇总碰撞颗粒的质量、动量、机械能、粒径矩和颗粒热量。
+碰撞后颗粒速度依据碰撞池平均速度和动理学温度（速度分布函数）从 Maxwell 分布重新采样，颗粒温度按照碰撞池热量守恒恢复为质量加权平均温度，粒径则由原颗粒身份继承。相间耦合方面，模型同时考虑了气相与颗粒相之间的双向动量交换、热量交换以及颗粒占据空间引起的气相体积分数变化修正。
+
+通过强间断传播、黏性扩散、均匀气固松弛、小扰动两相波传播、风沙激波管等经典算例，对求解器的连续相推进、颗粒输运和相间耦合链路进行了分层验证；提出的高负载单元判据可以准确地识别颗粒--单元数据交互过程中的线程长尾效应，而自适应高负载单元分块并行则可以有效的针对不同GPU线程能力进行负载均衡；通过Taylor--Green涡和两相流拉瓦尔喷管，验证了所提出的GPU并行线程数据结构优化将现有的目录数据结构组织方案计算效率在工程计算规模中进一步提高了11\%；对于湍流模块，将在第六章通过跨声速流固耦合传热实验进行进一步验证与分析。

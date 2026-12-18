@@ -1,0 +1,165 @@
+{
+  "baseline_sha256": "8a29e7ce67098a8a61db0e94511444a928e1ae0fd31279990087b4f62c6cd8a9",
+  "output_sha256": "d8cf5b0bcb4543275899937a80911686bed12fc5231df25e5686553a8ae00ca2",
+  "all_175_labels_unchanged": true,
+  "outside_figure_nonwhitespace_unchanged": true,
+  "groups": [
+    {
+      "figure_number": 4,
+      "label": "\\label{fig:ch3-sod-validation}",
+      "new_panels": [
+        "3-04-sod-rho",
+        "3-04-sod-u",
+        "3-04-sod-p"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/ch3-physical-sod.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 5,
+      "label": "\\label{fig:ch3-couette-validation}",
+      "new_panels": [
+        "3-05-couette"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/ch3-physical-couette.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 6,
+      "label": "\\label{fig:ch3-dustybox-validation}",
+      "new_panels": [
+        "3-06-dustybox-ug",
+        "3-06-dustybox-up"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/ch3-physical-dustybox.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 7,
+      "label": "\\label{fig:ch3-dustywave-validation}",
+      "new_panels": [
+        "3-07-dustywave-rho",
+        "3-07-dustywave-rhop",
+        "3-07-dustywave-u",
+        "3-07-dustywave-us",
+        "3-07-dustywave-p"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/ch3-physical-dustywave-row1.pdf",
+        "content/figures/chapter3/ch3-physical-dustywave-row2.pdf",
+        "content/figures/chapter3/ch3-physical-dustywave-row3.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 8,
+      "label": "\\label{fig:ch3-windsand-validation}",
+      "new_panels": [
+        "3-08-windsand-rho_g",
+        "3-08-windsand-rho_p",
+        "3-08-windsand-u_g",
+        "3-08-windsand-u_p",
+        "3-08-windsand-p_g",
+        "3-08-windsand-t_p"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/ch3-physical-windsand.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 11,
+      "label": "\\label{fig:ch3-heavy-threshold-validation}",
+      "new_panels": [
+        "3-11-block-time",
+        "3-11-block-threshold"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/gpu295_nozzle_s1_time_vs_block.pdf",
+        "content/figures/chapter3/gpu295_nozzle_heavy_threshold_vs_block.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 12,
+      "label": "\\label{fig:ch3-heavy-s2-speedup}",
+      "new_panels": [
+        "3-12-heavy-speedup"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/heavy_laval_s2_speedup.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 13,
+      "label": "\\label{fig:ch3-heavy-s2-stages}",
+      "new_panels": [
+        "3-13-heavy-collision-pool",
+        "3-13-heavy-moments"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/heavy_laval_s2_stage_cost.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 14,
+      "label": "\\label{fig:ch3-tgv-consistency}",
+      "new_panels": [
+        "3-14-tgv-gas-energy",
+        "3-14-tgv-solid-energy",
+        "3-14-tgv-mixture-energy",
+        "3-14-tgv-differences"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/taylor_green_consistency-top.pdf",
+        "content/figures/chapter3/taylor_green_consistency-bottom.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 15,
+      "label": "\\label{fig:ch3-tgv-gpu-performance}",
+      "new_panels": [
+        "3-15-tgv-main-speedup",
+        "3-15-tgv-incremental-speedup",
+        "3-15-tgv-directory-cost"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/taylor_green_performance.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    },
+    {
+      "figure_number": 18,
+      "label": "\\label{fig:ch3-nozzle-gpu-performance}",
+      "new_panels": [
+        "3-18-nozzle-main-speedup",
+        "3-18-nozzle-incremental-speedup",
+        "3-18-case-comparison"
+      ],
+      "old_comparison_assets": [
+        "content/figures/chapter3/nozzle_static_performance.pdf"
+      ],
+      "caption_unchanged": true,
+      "old_comparison_caption_and_label_removed": true
+    }
+  ]
+}

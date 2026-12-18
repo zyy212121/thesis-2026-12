@@ -1,0 +1,1651 @@
+{
+  "figure_id": "2-2-transient-heat-flux-redrawn",
+  "input_points": 480,
+  "interactive_original_points": 58,
+  "hotspots": 58,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 222.23622047244098,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "量热仪表面",
+      "input_points": 240,
+      "interactive_original_points": 32,
+      "hotspots": 32,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        138,
+        239
+      ],
+      "retained_required_source_indices": [
+        0,
+        138,
+        239
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "原连续壁面",
+      "input_points": 240,
+      "interactive_original_points": 26,
+      "hotspots": 26,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        64,
+        239
+      ],
+      "retained_required_source_indices": [
+        0,
+        64,
+        239
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      32
+    ],
+    [
+      1,
+      33
+    ],
+    [
+      2,
+      34
+    ],
+    [
+      3,
+      35
+    ],
+    [
+      4,
+      36
+    ],
+    [
+      4,
+      37
+    ],
+    [
+      5,
+      37
+    ],
+    [
+      5,
+      38
+    ],
+    [
+      6,
+      38
+    ],
+    [
+      6,
+      39
+    ],
+    [
+      7,
+      39
+    ],
+    [
+      7,
+      40
+    ],
+    [
+      8,
+      40
+    ],
+    [
+      8,
+      41
+    ],
+    [
+      9,
+      41
+    ],
+    [
+      9,
+      42
+    ],
+    [
+      10,
+      42
+    ],
+    [
+      10,
+      43
+    ],
+    [
+      11,
+      43
+    ],
+    [
+      12,
+      44
+    ],
+    [
+      31,
+      57
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.00251968503936,
+      "y_display_bp": 28.841322834645677,
+      "x_normalized": 0.1799999999999999,
+      "y_normalized": 0.16222222222222224,
+      "tooltip": "量热仪表面\n时间 / s = 1e-05\n表面热流 / (MW/m²) = 0.2",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1e-05,
+          "y": 0.2,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 1e-05\n表面热流 / (MW/m²) = 0.2",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 13,
+      "source_indices": [
+        13
+      ],
+      "x_display_bp": 49.55216815471286,
+      "y_display_bp": 28.920893164304022,
+      "x_normalized": 0.22297071129707102,
+      "y_normalized": 0.16266977713411504,
+      "tooltip": "量热仪表面\n时间 / s = 1.91225019e-05\n表面热流 / (MW/m²) = 0.2402799421",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9122501903967224e-05,
+          "y": 0.24027994207034903,
+          "source_index": 13
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 1.91225019e-05\n表面热流 / (MW/m²) = 0.2402799421",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 26,
+      "source_indices": [
+        26
+      ],
+      "x_display_bp": 59.10181662438638,
+      "y_display_bp": 29.000463493962357,
+      "x_normalized": 0.2659414225941422,
+      "y_normalized": 0.16311733204600778,
+      "tooltip": "量热仪表面\n时间 / s = 3.656700791e-05\n表面热流 / (MW/m²) = 0.2805598841",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.656700790672301e-05,
+          "y": 0.28055988414069805,
+          "source_index": 26
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 3.656700791e-05\n表面热流 / (MW/m²) = 0.2805598841",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 39,
+      "source_indices": [
+        39
+      ],
+      "x_display_bp": 68.65146509405987,
+      "y_display_bp": 29.707984921978817,
+      "x_normalized": 0.3089121338912132,
+      "y_normalized": 0.1670968893978223,
+      "tooltip": "量热仪表面\n时间 / s = 6.992526783e-05\n表面热流 / (MW/m²) = 0.6387200458",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.992526783186954e-05,
+          "y": 0.6387200458040023,
+          "source_index": 39
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 6.992526783e-05\n表面热流 / (MW/m²) = 0.6387200458",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 52,
+      "source_indices": [
+        52
+      ],
+      "x_display_bp": 78.20111356372959,
+      "y_display_bp": 40.33019706188294,
+      "x_normalized": 0.3518828451882673,
+      "y_normalized": 0.22684306914590124,
+      "tooltip": "量热仪表面\n时间 / s = 0.0001337146067\n表面热流 / (MW/m²) = 6.015876223",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.000133714606725,
+          "y": 6.015876223131108,
+          "source_index": 52
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0001337146067\n表面热流 / (MW/m²) = 6.015876223",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 55,
+      "source_indices": [
+        55
+      ],
+      "x_display_bp": 80.40487859519439,
+      "y_display_bp": 52.34537852271295,
+      "x_normalized": 0.3617991631799067,
+      "y_normalized": 0.2944242077834708,
+      "tooltip": "量热仪表面\n时间 / s = 0.000155292581\n表面热流 / (MW/m²) = 12.0981787",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001552925810205,
+          "y": 12.098178700512365,
+          "source_index": 55
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.000155292581\n表面热流 / (MW/m²) = 12.0981787",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 56,
+      "source_indices": [
+        56
+      ],
+      "x_display_bp": 81.13946693900864,
+      "y_display_bp": 63.987929571755316,
+      "x_normalized": 0.36510460251042004,
+      "y_normalized": 0.35990943238081613,
+      "tooltip": "量热仪表面\n时间 / s = 0.0001632330118\n表面热流 / (MW/m²) = 17.99184891",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001632330117696,
+          "y": 17.991848914273447,
+          "source_index": 56
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0001632330118\n表面热流 / (MW/m²) = 17.99184891",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 81.87405528283459,
+      "y_display_bp": 75.63048062079768,
+      "x_normalized": 0.3684100418409861,
+      "y_normalized": 0.4253946569781615,
+      "tooltip": "量热仪表面\n时间 / s = 0.0001715794532\n表面热流 / (MW/m²) = 23.88551913",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001715794531606,
+          "y": 23.885519128034527,
+          "source_index": 57
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0001715794532\n表面热流 / (MW/m²) = 23.88551913",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 58,
+      "source_indices": [
+        58
+      ],
+      "x_display_bp": 82.60864362665608,
+      "y_display_bp": 87.27303166984007,
+      "x_normalized": 0.371715481171532,
+      "y_normalized": 0.49087988157550694,
+      "tooltip": "量热仪表面\n时间 / s = 0.0001803526654\n表面热流 / (MW/m²) = 29.77918934",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001803526653569,
+          "y": 29.779189341795618,
+          "source_index": 58
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0001803526654\n表面热流 / (MW/m²) = 29.77918934",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 59,
+      "source_indices": [
+        59
+      ],
+      "x_display_bp": 83.3432319704764,
+      "y_display_bp": 98.9155827188822,
+      "x_normalized": 0.3750209205020727,
+      "y_normalized": 0.556365106172851,
+      "tooltip": "量热仪表面\n时间 / s = 0.00018957447\n表面热流 / (MW/m²) = 35.67285956",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001895744700322,
+          "y": 35.67285955555658,
+          "source_index": 59
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.00018957447\n表面热流 / (MW/m²) = 35.67285956",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 60,
+      "source_indices": [
+        60
+      ],
+      "x_display_bp": 84.07782031429888,
+      "y_display_bp": 110.55813376792455,
+      "x_normalized": 0.37832635983262314,
+      "y_normalized": 0.6218503307701962,
+      "tooltip": "量热仪表面\n时间 / s = 0.0001992678046\n表面热流 / (MW/m²) = 41.56652977",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001992678046475,
+          "y": 41.56652976931766,
+          "source_index": 60
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0001992678046\n表面热流 / (MW/m²) = 41.56652977",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 61,
+      "source_indices": [
+        61
+      ],
+      "x_display_bp": 84.81240865811881,
+      "y_display_bp": 121.175583180519,
+      "x_normalized": 0.3816317991631621,
+      "y_normalized": 0.6815697218646325,
+      "tooltip": "量热仪表面\n时间 / s = 0.0002094567795\n表面热流 / (MW/m²) = 46.94127497",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0002094567795035,
+          "y": 46.941274967816916,
+          "source_index": 61
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0002094567795\n表面热流 / (MW/m²) = 46.94127497",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 85.5469970019372,
+      "y_display_bp": 131.71165259893723,
+      "x_normalized": 0.3849372384936941,
+      "y_normalized": 0.7408313793254423,
+      "tooltip": "量热仪表面\n时间 / s = 0.0002201667377\n表面热流 / (MW/m²) = 52.27482414",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0002201667377105,
+          "y": 52.2748241392898,
+          "source_index": 62
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0002201667377\n表面热流 / (MW/m²) = 52.27482414",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 63,
+      "source_indices": [
+        63
+      ],
+      "x_display_bp": 86.28158534575951,
+      "y_display_bp": 142.24772201735544,
+      "x_normalized": 0.38824267782424376,
+      "y_normalized": 0.8000930367862519,
+      "tooltip": "量热仪表面\n时间 / s = 0.0002314243182\n表面热流 / (MW/m²) = 57.60837331",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0002314243182245,
+          "y": 57.608373310762666,
+          "source_index": 63
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0002314243182\n表面热流 / (MW/m²) = 57.60837331",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 76,
+      "source_indices": [
+        76
+      ],
+      "x_display_bp": 95.83123381543527,
+      "y_display_bp": 145.15269162752134,
+      "x_normalized": 0.431213389121325,
+      "y_normalized": 0.8164324615883294,
+      "tooltip": "量热仪表面\n时间 / s = 0.0004425411966\n表面热流 / (MW/m²) = 59.07892154",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0004425411965873,
+          "y": 59.07892154294964,
+          "source_index": 76
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0004425411966\n表面热流 / (MW/m²) = 59.07892154",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 89,
+      "source_indices": [
+        89
+      ],
+      "x_display_bp": 105.38088228511126,
+      "y_display_bp": 149.73365347160134,
+      "x_normalized": 0.4741841004184073,
+      "y_normalized": 0.8421987488880637,
+      "tooltip": "量热仪表面\n时间 / s = 0.0008462494874\n表面热流 / (MW/m²) = 61.3978874",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0008462494874326,
+          "y": 61.39788739992573,
+          "source_index": 89
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0008462494874\n表面热流 / (MW/m²) = 61.3978874",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 102,
+      "source_indices": [
+        102
+      ],
+      "x_display_bp": 114.93053075478461,
+      "y_display_bp": 153.34649993105614,
+      "x_normalized": 0.5171548117154777,
+      "y_normalized": 0.8625197301606844,
+      "tooltip": "量热仪表面\n时间 / s = 0.001618240743\n表面热流 / (MW/m²) = 63.22677571",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0016182407434661,
+          "y": 63.2267757144616,
+          "source_index": 102
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.001618240743\n表面热流 / (MW/m²) = 63.22677571",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 115,
+      "source_indices": [
+        115
+      ],
+      "x_display_bp": 124.48017922445865,
+      "y_display_bp": 156.52552659629174,
+      "x_normalized": 0.5601255230125513,
+      "y_normalized": 0.8804006287968151,
+      "tooltip": "量热仪表面\n时间 / s = 0.00309448117\n表面热流 / (MW/m²) = 64.83605659",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0030944811698009,
+          "y": 64.83605659171336,
+          "source_index": 115
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.00309448117\n表面热流 / (MW/m²) = 64.83605659",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 138,
+      "source_indices": [
+        138
+      ],
+      "x_display_bp": 141.37571113234267,
+      "y_display_bp": 159.16016626874134,
+      "x_normalized": 0.6361506276150621,
+      "y_normalized": 0.8952195434794034,
+      "tooltip": "量热仪表面\n时间 / s = 0.009743285156\n表面热流 / (MW/m²) = 66.16975891",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.009743285155519,
+          "y": 66.16975891314631,
+          "source_index": 138
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.009743285156\n表面热流 / (MW/m²) = 66.16975891",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 151,
+      "source_indices": [
+        151
+      ],
+      "x_display_bp": 150.92535960201627,
+      "y_display_bp": 157.44645753644642,
+      "x_normalized": 0.6791213389121338,
+      "y_normalized": 0.8855805390416265,
+      "tooltip": "量热仪表面\n时间 / s = 0.01863159889\n表面热流 / (MW/m²) = 65.30224851",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0186315988937309,
+          "y": 65.30224851374638,
+          "source_index": 151
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.01863159889\n表面热流 / (MW/m²) = 65.30224851",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 164,
+      "source_indices": [
+        164
+      ],
+      "x_display_bp": 160.47500807168979,
+      "y_display_bp": 147.65925235368258,
+      "x_normalized": 0.7220920502092049,
+      "y_normalized": 0.830530977577491,
+      "tooltip": "量热仪表面\n时间 / s = 0.03562827853\n表面热流 / (MW/m²) = 60.34778798",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0356282785319323,
+          "y": 60.347787981974186,
+          "source_index": 164
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.03562827853\n表面热流 / (MW/m²) = 60.34778798",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 167.08630316607912,
+      "y_display_bp": 137.96094175442107,
+      "x_normalized": 0.7518410041841002,
+      "y_normalized": 0.7759814166494594,
+      "tooltip": "量热仪表面\n时间 / s = 0.05580979269\n表面热流 / (MW/m²) = 55.4383275",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0558097926870473,
+          "y": 55.438327498451336,
+          "source_index": 173
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.05580979269\n表面热流 / (MW/m²) = 55.4383275",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 178,
+      "source_indices": [
+        178
+      ],
+      "x_display_bp": 170.75924488518436,
+      "y_display_bp": 128.7231125567636,
+      "x_normalized": 0.76836820083682,
+      "y_normalized": 0.7240219004530265,
+      "tooltip": "量热仪表面\n时间 / s = 0.0716138195\n表面热流 / (MW/m²) = 50.76197104",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0716138194979997,
+          "y": 50.76197104077238,
+          "source_index": 178
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.0716138195\n表面热流 / (MW/m²) = 50.76197104",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 183,
+      "source_indices": [
+        183
+      ],
+      "x_display_bp": 174.4321866042895,
+      "y_display_bp": 119.4852833591062,
+      "x_normalized": 0.7848953974895396,
+      "y_normalized": 0.6720623842565939,
+      "tooltip": "量热仪表面\n时间 / s = 0.09189317674\n表面热流 / (MW/m²) = 46.08561458",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0918931767378225,
+          "y": 46.085614583093445,
+          "source_index": 183
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.09189317674\n表面热流 / (MW/m²) = 46.08561458",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 188,
+      "source_indices": [
+        188
+      ],
+      "x_display_bp": 178.10512832339472,
+      "y_display_bp": 108.36882224988969,
+      "x_normalized": 0.8014225941422594,
+      "y_normalized": 0.6095362291726895,
+      "tooltip": "量热仪表面\n时间 / s = 0.1179151732\n表面热流 / (MW/m²) = 40.45826063",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1179151732188305,
+          "y": 40.458260625542046,
+          "source_index": 188
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.1179151732\n表面热流 / (MW/m²) = 40.45826063",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 192,
+      "source_indices": [
+        192
+      ],
+      "x_display_bp": 181.0434816986789,
+      "y_display_bp": 98.70463170464805,
+      "x_normalized": 0.8146443514644351,
+      "y_normalized": 0.5551785814594982,
+      "tooltip": "量热仪表面\n时间 / s = 0.1439457463\n表面热流 / (MW/m²) = 35.56607233",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1439457463120356,
+          "y": 35.566072331354825,
+          "source_index": 192
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.1439457463\n表面热流 / (MW/m²) = 35.56607233",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 196,
+      "source_indices": [
+        196
+      ],
+      "x_display_bp": 183.98183507396308,
+      "y_display_bp": 89.04044115940641,
+      "x_normalized": 0.8278661087866109,
+      "y_normalized": 0.5008209337463069,
+      "tooltip": "量热仪表面\n时间 / s = 0.1757227447\n表面热流 / (MW/m²) = 30.67388404",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1757227447130611,
+          "y": 30.67388403716761,
+          "source_index": 196
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.1757227447\n表面热流 / (MW/m²) = 30.67388404",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 200,
+      "source_indices": [
+        200
+      ],
+      "x_display_bp": 186.92018844924723,
+      "y_display_bp": 79.67575606020534,
+      "x_normalized": 0.8410878661087867,
+      "y_normalized": 0.4481478980498015,
+      "tooltip": "量热仪表面\n时间 / s = 0.2145147307\n表面热流 / (MW/m²) = 25.93331082",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2145147307274741,
+          "y": 25.933310824482128,
+          "source_index": 200
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.2145147307\n表面热流 / (MW/m²) = 25.93331082",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 205,
+      "source_indices": [
+        205
+      ],
+      "x_display_bp": 190.59313016835242,
+      "y_display_bp": 68.66142124761384,
+      "x_normalized": 0.8576150627615062,
+      "y_normalized": 0.38619616720020894,
+      "tooltip": "量热仪表面\n时间 / s = 0.2752602808\n表面热流 / (MW/m²) = 20.35765505",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2752602807919885,
+          "y": 20.3576550480188,
+          "source_index": 205
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.2752602808\n表面热流 / (MW/m²) = 20.35765505",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 210,
+      "source_indices": [
+        210
+      ],
+      "x_display_bp": 194.26607188745763,
+      "y_display_bp": 57.647086435022274,
+      "x_normalized": 0.874142259414226,
+      "y_normalized": 0.32424443635061595,
+      "tooltip": "量热仪表面\n时间 / s = 0.3532075486\n表面热流 / (MW/m²) = 14.78199927",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3532075486132591,
+          "y": 14.781999271555426,
+          "source_index": 210
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.3532075486\n表面热流 / (MW/m²) = 14.78199927",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 217,
+      "source_indices": [
+        217
+      ],
+      "x_display_bp": 199.40819029420484,
+      "y_display_bp": 48.186108494824474,
+      "x_normalized": 0.8972803347280334,
+      "y_normalized": 0.2710297875408654,
+      "tooltip": "量热仪表面\n时间 / s = 0.5007615509\n表面热流 / (MW/m²) = 9.992680879",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5007615508860791,
+          "y": 9.99268087867788,
+          "source_index": 217
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 0.5007615509\n表面热流 / (MW/m²) = 9.992680879",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "量热仪表面",
+      "anchor_source_index": 239,
+      "source_indices": [
+        239
+      ],
+      "x_display_bp": 215.56913385826772,
+      "y_display_bp": 36.94059842519686,
+      "x_normalized": 0.9699999999999999,
+      "y_normalized": 0.2077777777777778,
+      "tooltip": "量热仪表面\n时间 / s = 1.5\n表面热流 / (MW/m²) = 4.3",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 4.3,
+          "source_index": 239
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "量热仪表面\n时间 / s = 1.5\n表面热流 / (MW/m²) = 4.3",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.00251968503936,
+      "y_display_bp": 28.841322834645677,
+      "x_normalized": 0.1799999999999999,
+      "y_normalized": 0.16222222222222224,
+      "tooltip": "原连续壁面\n时间 / s = 1e-05\n表面热流 / (MW/m²) = 0.2",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1e-05,
+          "y": 0.2,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 1e-05\n表面热流 / (MW/m²) = 0.2",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 13,
+      "source_indices": [
+        13
+      ],
+      "x_display_bp": 49.55216815471286,
+      "y_display_bp": 28.920893164304022,
+      "x_normalized": 0.22297071129707102,
+      "y_normalized": 0.16266977713411504,
+      "tooltip": "原连续壁面\n时间 / s = 1.91225019e-05\n表面热流 / (MW/m²) = 0.2402799421",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9122501903967224e-05,
+          "y": 0.24027994207034903,
+          "source_index": 13
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 1.91225019e-05\n表面热流 / (MW/m²) = 0.2402799421",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 26,
+      "source_indices": [
+        26
+      ],
+      "x_display_bp": 59.10181662438638,
+      "y_display_bp": 29.000463493962357,
+      "x_normalized": 0.2659414225941422,
+      "y_normalized": 0.16311733204600778,
+      "tooltip": "原连续壁面\n时间 / s = 3.656700791e-05\n表面热流 / (MW/m²) = 0.2805598841",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.656700790672301e-05,
+          "y": 0.28055988414069805,
+          "source_index": 26
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 3.656700791e-05\n表面热流 / (MW/m²) = 0.2805598841",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 39,
+      "source_indices": [
+        39
+      ],
+      "x_display_bp": 68.65146509405987,
+      "y_display_bp": 29.516808127622667,
+      "x_normalized": 0.3089121338912132,
+      "y_normalized": 0.16602158766511116,
+      "tooltip": "原连续壁面\n时间 / s = 6.992526783e-05\n表面热流 / (MW/m²) = 0.5419428899",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.992526783186954e-05,
+          "y": 0.5419428898600016,
+          "source_index": 39
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 6.992526783e-05\n表面热流 / (MW/m²) = 0.5419428899",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 52,
+      "source_indices": [
+        52
+      ],
+      "x_display_bp": 78.20111356372959,
+      "y_display_bp": 37.3872033067126,
+      "x_normalized": 0.3518828451882673,
+      "y_normalized": 0.21028977200044727,
+      "tooltip": "原连续壁面\n时间 / s = 0.0001337146067\n表面热流 / (MW/m²) = 4.52607948",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.000133714606725,
+          "y": 4.526079480040252,
+          "source_index": 52
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0001337146067\n表面热流 / (MW/m²) = 4.52607948",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 55,
+      "source_indices": [
+        55
+      ],
+      "x_display_bp": 80.40487859519439,
+      "y_display_bp": 47.9182960436094,
+      "x_normalized": 0.3617991631799067,
+      "y_normalized": 0.269523437390979,
+      "tooltip": "原连续壁面\n时间 / s = 0.000155292581\n表面热流 / (MW/m²) = 9.857109365",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001552925810205,
+          "y": 9.857109365188109,
+          "source_index": 55
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.000155292581\n表面热流 / (MW/m²) = 9.857109365",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 56,
+      "source_indices": [
+        56
+      ],
+      "x_display_bp": 81.13946693900864,
+      "y_display_bp": 58.875991148590465,
+      "x_normalized": 0.36510460251042004,
+      "y_normalized": 0.3311565899531865,
+      "tooltip": "原连续壁面\n时间 / s = 0.0001632330118\n表面热流 / (MW/m²) = 15.4040931",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001632330117696,
+          "y": 15.404093095786777,
+          "source_index": 56
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0001632330118\n表面热流 / (MW/m²) = 15.4040931",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 81.87405528283459,
+      "y_display_bp": 69.83368625357153,
+      "x_normalized": 0.3684100418409861,
+      "y_normalized": 0.39278974251539395,
+      "tooltip": "原连续壁面\n时间 / s = 0.0001715794532\n表面热流 / (MW/m²) = 20.95107683",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001715794531606,
+          "y": 20.95107682638545,
+          "source_index": 57
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0001715794532\n表面热流 / (MW/m²) = 20.95107683",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 58,
+      "source_indices": [
+        58
+      ],
+      "x_display_bp": 82.60864362665608,
+      "y_display_bp": 80.79138135855257,
+      "x_normalized": 0.371715481171532,
+      "y_normalized": 0.45442289507760125,
+      "tooltip": "原连续壁面\n时间 / s = 0.0001803526654\n表面热流 / (MW/m²) = 26.49806056",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001803526653569,
+          "y": 26.49806055698411,
+          "source_index": 58
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0001803526654\n表面热流 / (MW/m²) = 26.49806056",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 59,
+      "source_indices": [
+        59
+      ],
+      "x_display_bp": 83.3432319704764,
+      "y_display_bp": 91.7490764635334,
+      "x_normalized": 0.3750209205020727,
+      "y_normalized": 0.5160560476398074,
+      "tooltip": "原连续壁面\n时间 / s = 0.00018957447\n表面热流 / (MW/m²) = 32.04504429",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001895744700322,
+          "y": 32.04504428758266,
+          "source_index": 59
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.00018957447\n表面热流 / (MW/m²) = 32.04504429",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 60,
+      "source_indices": [
+        60
+      ],
+      "x_display_bp": 84.07782031429888,
+      "y_display_bp": 102.70677156851447,
+      "x_normalized": 0.37832635983262314,
+      "y_normalized": 0.5776892002020149,
+      "tooltip": "原连续壁面\n时间 / s = 0.0001992678046\n表面热流 / (MW/m²) = 37.59202802",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0001992678046475,
+          "y": 37.59202801818134,
+          "source_index": 60
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0001992678046\n表面热流 / (MW/m²) = 37.59202802",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 85.5469970019372,
+      "y_display_bp": 118.08506130462769,
+      "x_normalized": 0.3849372384936941,
+      "y_normalized": 0.664186631310574,
+      "tooltip": "原连续壁面\n时间 / s = 0.0002201667377\n表面热流 / (MW/m²) = 45.37679682",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0002201667377105,
+          "y": 45.37679681795165,
+          "source_index": 62
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0002201667377\n表面热流 / (MW/m²) = 45.37679682",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 87.01617368958435,
+      "y_display_bp": 130.39297933603316,
+      "x_normalized": 0.3915481171548048,
+      "y_normalized": 0.7334143094386076,
+      "tooltip": "原连续壁面\n时间 / s = 0.0002432575221\n表面热流 / (MW/m²) = 51.60728785",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0002432575221063,
+          "y": 51.60728784947468,
+          "source_index": 64
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0002432575221\n表面热流 / (MW/m²) = 51.60728785",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 75,
+      "source_indices": [
+        75
+      ],
+      "x_display_bp": 95.0966454716167,
+      "y_display_bp": 116.74826142959715,
+      "x_normalized": 0.42790794979079216,
+      "y_normalized": 0.6566676056529388,
+      "tooltip": "原连续壁面\n时间 / s = 0.0004210138861\n表面热流 / (MW/m²) = 44.70008451",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0004210138861061,
+          "y": 44.70008450876449,
+          "source_index": 75
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0004210138861\n表面热流 / (MW/m²) = 44.70008451",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 88,
+      "source_indices": [
+        88
+      ],
+      "x_display_bp": 104.64629394128922,
+      "y_display_bp": 112.74620417226384,
+      "x_normalized": 0.47087866108785886,
+      "y_normalized": 0.6341574515429026,
+      "tooltip": "原连续壁面\n时间 / s = 0.0008050838839\n表面热流 / (MW/m²) = 42.67417064",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.000805083883866,
+          "y": 42.674170638861234,
+          "source_index": 88
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.0008050838839\n表面热流 / (MW/m²) = 42.67417064",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 101,
+      "source_indices": [
+        101
+      ],
+      "x_display_bp": 114.19594241096378,
+      "y_display_bp": 105.0063598671674,
+      "x_normalized": 0.5138493723849348,
+      "y_normalized": 0.5906235696185099,
+      "tooltip": "原连续壁面\n时间 / s = 0.00153952181\n表面热流 / (MW/m²) = 38.75612127",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0015395218102082,
+          "y": 38.75612126566588,
+          "source_index": 101
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.00153952181\n表面热流 / (MW/m²) = 38.75612127",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 111,
+      "source_indices": [
+        111
+      ],
+      "x_display_bp": 121.54182584917427,
+      "y_display_bp": 95.76853066950997,
+      "x_normalized": 0.5469037656903745,
+      "y_normalized": 0.5386640534220771,
+      "tooltip": "原连续壁面\n时间 / s = 0.002534887571\n表面热流 / (MW/m²) = 34.07976481",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025348875705469,
+          "y": 34.07976480798694,
+          "source_index": 111
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.002534887571\n表面热流 / (MW/m²) = 34.07976481",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 123,
+      "source_indices": [
+        123
+      ],
+      "x_display_bp": 130.35688597502713,
+      "y_display_bp": 86.29880093539592,
+      "x_normalized": 0.5865690376569035,
+      "y_normalized": 0.4854001788723817,
+      "tooltip": "原连续壁面\n时间 / s = 0.004611541583\n表面热流 / (MW/m²) = 29.2860161",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0046115415834666,
+          "y": 29.286016098514345,
+          "source_index": 123
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.004611541583\n表面热流 / (MW/m²) = 29.2860161",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 136,
+      "source_indices": [
+        136
+      ],
+      "x_display_bp": 139.90653444470064,
+      "y_display_bp": 76.72573131811008,
+      "x_normalized": 0.6295397489539746,
+      "y_normalized": 0.4315550540940325,
+      "tooltip": "原连续壁面\n时间 / s = 0.008818421271\n表面热流 / (MW/m²) = 24.43995487",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0088184212710064,
+          "y": 24.439954868462916,
+          "source_index": 136
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.008818421271\n表面热流 / (MW/m²) = 24.43995487",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 149,
+      "source_indices": [
+        149
+      ],
+      "x_display_bp": 149.45618291437412,
+      "y_display_bp": 67.3522329530843,
+      "x_normalized": 0.6725104602510457,
+      "y_normalized": 0.37883244689987705,
+      "tooltip": "原连续壁面\n时间 / s = 0.01686302775\n表面热流 / (MW/m²) = 19.69492022",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0168630277544805,
+          "y": 19.694920220988934,
+          "source_index": 149
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.01686302775\n表面热流 / (MW/m²) = 19.69492022",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 162,
+      "source_indices": [
+        162
+      ],
+      "x_display_bp": 159.00583138404775,
+      "y_display_bp": 58.29536664125496,
+      "x_normalized": 0.7154811715481172,
+      "y_normalized": 0.32789078281955863,
+      "tooltip": "原连续壁面\n时间 / s = 0.03224632803\n表面热流 / (MW/m²) = 15.11017045",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0322463280341707,
+          "y": 15.110170453760269,
+          "source_index": 162
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.03224632803\n表面热流 / (MW/m²) = 15.11017045",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 175,
+      "source_indices": [
+        175
+      ],
+      "x_display_bp": 168.5554798537212,
+      "y_display_bp": 51.381483028770724,
+      "x_normalized": 0.7584518828451882,
+      "y_normalized": 0.28900263714630636,
+      "tooltip": "原连续壁面\n时间 / s = 0.06166304692\n表面热流 / (MW/m²) = 11.61023734",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0616630469229381,
+          "y": 11.610237343167569,
+          "source_index": 175
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.06166304692\n表面热流 / (MW/m²) = 11.61023734",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 188,
+      "source_indices": [
+        188
+      ],
+      "x_display_bp": 178.10512832339472,
+      "y_display_bp": 45.18800968538271,
+      "x_normalized": 0.8014225941422594,
+      "y_normalized": 0.25416654398931776,
+      "tooltip": "原连续壁面\n时间 / s = 0.1179151732\n表面热流 / (MW/m²) = 8.474988959",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1179151732188305,
+          "y": 8.474988959038596,
+          "source_index": 188
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.1179151732\n表面热流 / (MW/m²) = 8.474988959",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 201,
+      "source_indices": [
+        201
+      ],
+      "x_display_bp": 187.65477679306824,
+      "y_display_bp": 41.108114775933466,
+      "x_normalized": 0.8443933054393304,
+      "y_normalized": 0.23121858066466258,
+      "tooltip": "原连续壁面\n时间 / s = 0.2254833124\n表面热流 / (MW/m²) = 6.40967226",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2254833124383711,
+          "y": 6.4096722598196285,
+          "source_index": 201
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.2254833124\n表面热流 / (MW/m²) = 6.40967226",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 214,
+      "source_indices": [
+        214
+      ],
+      "x_display_bp": 197.20442526274178,
+      "y_display_bp": 37.64462195327762,
+      "x_normalized": 0.8873640167364018,
+      "y_normalized": 0.21173766068178929,
+      "tooltip": "原连续壁面\n时间 / s = 0.4311805071\n表面热流 / (MW/m²) = 4.656389461",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4311805071415597,
+          "y": 4.656389461361032,
+          "source_index": 214
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 0.4311805071\n表面热流 / (MW/m²) = 4.656389461",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "原连续壁面",
+      "anchor_source_index": 239,
+      "source_indices": [
+        239
+      ],
+      "x_display_bp": 215.56913385826772,
+      "y_display_bp": 32.79218897637797,
+      "x_normalized": 0.9699999999999999,
+      "y_normalized": 0.18444444444444452,
+      "tooltip": "原连续壁面\n时间 / s = 1.5\n表面热流 / (MW/m²) = 2.2",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 2.2,
+          "source_index": 239
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "表面热流 / (MW/m²)",
+      "source_file": "2-2-transient-heat-flux.csv",
+      "display_tooltip": "原连续壁面\n时间 / s = 1.5\n表面热流 / (MW/m²) = 2.2",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter2/point_maps/2-2-transient-heat-flux-redrawn.json",
+  "pdf_filename": "content/figures/chapter2/redrawn/2-2-transient-heat-flux-redrawn.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3
+}

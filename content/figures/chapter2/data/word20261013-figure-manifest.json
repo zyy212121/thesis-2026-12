@@ -1,0 +1,36 @@
+[
+  {
+    "figure_id": "2-6-measured-only-word20261013",
+    "caption": "石英灯多级辐射加热中的TC1–TC4实测温度",
+    "old_asset": "2-6aa.pdf;2-6bb.pdf",
+    "pdf": "content/figures/chapter2/redrawn/2-6-measured-only-word20261013.pdf",
+    "point_map": "plot_data/chapter2/point_maps/2-6-measured-only-word20261013.json",
+    "ratio": "10:8",
+    "provenance": "2-6aa/2-6bb的calibration列；原T.txt逐值一致，不含重建温度",
+    "series_count": 4,
+    "data_points": 2328
+  },
+  {
+    "figure_id": "2-3b-redrawn",
+    "caption": "双侧边界热流及固定尺度误差包络",
+    "old_asset": "2-3b.pdf",
+    "pdf": "content/figures/chapter2/redrawn/2-3b-redrawn.pdf",
+    "point_map": "plot_data/chapter2/point_maps/2-3b-redrawn.json",
+    "ratio": "10:8",
+    "provenance": "输入与已接受数字化点不变；阴影半宽由20点最大绝对偏差计算",
+    "series_count": 4,
+    "data_points": 1022
+  },
+  {
+    "figure_id": "2-5-loading-timeline-word20261013",
+    "caption": "石英灯加载过程（候选）",
+    "old_asset": "2-5.pdf",
+    "pdf": "plot_data/chapter2/qa/loading-timeline-candidate/2-5-loading-timeline-word20261013.pdf",
+    "point_map": "plot_data/chapter2/qa/loading-timeline-candidate/2-5-loading-timeline-word20261013.json",
+    "ratio": "10:8",
+    "provenance": "仅候选；原控制时间和标定差异待核实",
+    "series_count": 1,
+    "data_points": 1183,
+    "status": "local_review_only"
+  }
+]

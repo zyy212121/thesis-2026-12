@@ -1,0 +1,891 @@
+{
+  "figure_id": "3-04-sod-rho",
+  "input_points": 400,
+  "mapped_source_points": 400,
+  "visible_source_points": 400,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 28,
+  "hotspots": 28,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 149.6692913385827,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "精确解",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 14,
+      "hotspots": 14,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        178,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        178,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "GPU-Riemann-UGKP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 14,
+      "hotspots": 14,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      14
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      3,
+      17
+    ],
+    [
+      4,
+      18
+    ],
+    [
+      5,
+      19
+    ],
+    [
+      6,
+      20
+    ],
+    [
+      7,
+      21
+    ],
+    [
+      8,
+      21
+    ],
+    [
+      8,
+      22
+    ],
+    [
+      9,
+      22
+    ],
+    [
+      9,
+      23
+    ],
+    [
+      10,
+      24
+    ],
+    [
+      11,
+      25
+    ],
+    [
+      12,
+      26
+    ],
+    [
+      13,
+      27
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 97.5750153742268,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.9069347071051376,
+      "tooltip": "精确解\n轴向位置 / m = 0.0025\n密度 / (kg/m³) = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 1.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.0025\n密度 / (kg/m³) = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 97.5750153742268,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.9069347071051376,
+      "tooltip": "精确解\n轴向位置 / m = 0.0975\n密度 / (kg/m³) = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 1.0,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.0975\n密度 / (kg/m³) = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 97.5750153742268,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.9069347071051376,
+      "tooltip": "精确解\n轴向位置 / m = 0.1925\n密度 / (kg/m³) = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 1.0,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.1925\n密度 / (kg/m³) = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 54.63946130915033,
+      "y_display_bp": 88.15144237919748,
+      "x_normalized": 0.3650679496139568,
+      "y_normalized": 0.8193450164312249,
+      "tooltip": "精确解\n轴向位置 / m = 0.2725\n密度 / (kg/m³) = 0.8943034101",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2725,
+          "y": 0.8943034100634425,
+          "source_index": 54,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.2725\n密度 / (kg/m³) = 0.8943034101",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 58.55967372282425,
+      "y_display_bp": 78.3135691969969,
+      "x_normalized": 0.391260446275183,
+      "y_normalized": 0.7279045119248503,
+      "tooltip": "精确解\n轴向位置 / m = 0.3125\n密度 / (kg/m³) = 0.7839599503",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3125,
+          "y": 0.7839599503019072,
+          "source_index": 62,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.3125\n密度 / (kg/m³) = 0.7839599503",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 71,
+      "source_indices": [
+        71
+      ],
+      "x_display_bp": 62.969912688207415,
+      "y_display_bp": 68.43253824050511,
+      "x_normalized": 0.4207270050190625,
+      "y_normalized": 0.6360628669909184,
+      "tooltip": "精确解\n轴向位置 / m = 0.3575\n密度 / (kg/m³) = 0.6731324247",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3575,
+          "y": 0.6731324247222117,
+          "source_index": 71,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.3575\n密度 / (kg/m³) = 0.6731324247",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 81,
+      "source_indices": [
+        81
+      ],
+      "x_display_bp": 67.87017820529981,
+      "y_display_bp": 58.7984043482771,
+      "x_normalized": 0.45346762584559525,
+      "y_normalized": 0.5465160668572092,
+      "tooltip": "精确解\n轴向位置 / m = 0.4075\n密度 / (kg/m³) = 0.5650741437",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4075,
+          "y": 0.565074143650071,
+          "source_index": 81,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.4075\n密度 / (kg/m³) = 0.5650741437",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 92,
+      "source_indices": [
+        92
+      ],
+      "x_display_bp": 73.26047027410145,
+      "y_display_bp": 49.67294715619335,
+      "x_normalized": 0.48948230875478127,
+      "y_normalized": 0.461697286004739,
+      "tooltip": "精确解\n轴向位置 / m = 0.4625\n密度 / (kg/m³) = 0.4627212774",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4625,
+          "y": 0.4627212773514763,
+          "source_index": 92,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.4625\n密度 / (kg/m³) = 0.4627212774",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 111,
+      "source_indices": [
+        111
+      ],
+      "x_display_bp": 82.57097475657703,
+      "y_display_bp": 46.42747364525476,
+      "x_normalized": 0.5516894883251937,
+      "y_normalized": 0.4315314432757197,
+      "tooltip": "精确解\n轴向位置 / m = 0.5575\n密度 / (kg/m³) = 0.4263194282",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5575,
+          "y": 0.4263194281784952,
+          "source_index": 111,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.5575\n密度 / (kg/m³) = 0.4263194282",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 130,
+      "source_indices": [
+        130
+      ],
+      "x_display_bp": 91.8814792390526,
+      "y_display_bp": 46.42747364525476,
+      "x_normalized": 0.6138966678956059,
+      "y_normalized": 0.4315314432757197,
+      "tooltip": "精确解\n轴向位置 / m = 0.6525\n密度 / (kg/m³) = 0.4263194282",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6525,
+          "y": 0.4263194281784952,
+          "source_index": 130,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.6525\n密度 / (kg/m³) = 0.4263194282",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 141,
+      "source_indices": [
+        141
+      ],
+      "x_display_bp": 97.27177130785424,
+      "y_display_bp": 32.09589498474539,
+      "x_normalized": 0.649911350804792,
+      "y_normalized": 0.29832310049480204,
+      "tooltip": "精确解\n轴向位置 / m = 0.7075\n密度 / (kg/m³) = 0.2655737117",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7075,
+          "y": 0.2655737117053071,
+          "source_index": 141,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.7075\n密度 / (kg/m³) = 0.2655737117",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 160,
+      "source_indices": [
+        160
+      ],
+      "x_display_bp": 106.58227579032979,
+      "y_display_bp": 32.09589498474539,
+      "x_normalized": 0.7121185303752042,
+      "y_normalized": 0.29832310049480204,
+      "tooltip": "精确解\n轴向位置 / m = 0.8025\n密度 / (kg/m³) = 0.2655737117",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8025,
+          "y": 0.2655737117053071,
+          "source_index": 160,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.8025\n密度 / (kg/m³) = 0.2655737117",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 178,
+      "source_indices": [
+        178
+      ],
+      "x_display_bp": 115.40275372109612,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.7710516478629632,
+      "y_normalized": 0.18183109320731822,
+      "tooltip": "精确解\n轴向位置 / m = 0.8925\n密度 / (kg/m³) = 0.125",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8925,
+          "y": 0.125,
+          "source_index": 178,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.8925\n密度 / (kg/m³) = 0.125",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "精确解",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 125.69331130699017,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.8398069515986821,
+      "y_normalized": 0.18183109320731822,
+      "tooltip": "精确解\n轴向位置 / m = 0.9975\n密度 / (kg/m³) = 0.125",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 0.125,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "精确解\n轴向位置 / m = 0.9975\n密度 / (kg/m³) = 0.125",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 97.57501537398696,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.9069347071029084,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0025\n密度 / (kg/m³) = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 0.99999999999731,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0025\n密度 / (kg/m³) = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 97.57471061297575,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.9069318744275829,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0975\n密度 / (kg/m³) = 0.9999965817",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 0.99999658173975,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.0975\n密度 / (kg/m³) = 0.9999965817",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 96.6537963964241,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.8983722133088634,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.1925\n密度 / (kg/m³) = 0.9896674324",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 0.98966743244946,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.1925\n密度 / (kg/m³) = 0.9896674324",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 54.63946130915033,
+      "y_display_bp": 86.91750433421545,
+      "x_normalized": 0.3650679496139568,
+      "y_normalized": 0.8078758792231026,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.2725\n密度 / (kg/m³) = 0.8804633259",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2725,
+          "y": 0.88046332588132,
+          "source_index": 54,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.2725\n密度 / (kg/m³) = 0.8804633259",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 59.53972682624274,
+      "y_display_bp": 77.15488600984976,
+      "x_normalized": 0.3978085704404896,
+      "y_normalized": 0.7171348492921297,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3225\n密度 / (kg/m³) = 0.7709639389",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3225,
+          "y": 0.77096393894158,
+          "source_index": 64,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3225\n密度 / (kg/m³) = 0.7709639389",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 74,
+      "source_indices": [
+        74
+      ],
+      "x_display_bp": 64.43999234333513,
+      "y_display_bp": 67.25331124843142,
+      "x_normalized": 0.43054919126702235,
+      "y_normalized": 0.6251022549677988,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3725\n密度 / (kg/m³) = 0.6599059901",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3725,
+          "y": 0.65990599013216,
+          "source_index": 74,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.3725\n密度 / (kg/m³) = 0.6599059901",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 84,
+      "source_indices": [
+        84
+      ],
+      "x_display_bp": 69.34025786042753,
+      "y_display_bp": 58.08751374822423,
+      "x_normalized": 0.4632898120935551,
+      "y_normalized": 0.5399085213121737,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4225\n密度 / (kg/m³) = 0.5571006593",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4225,
+          "y": 0.55710065925268,
+          "source_index": 84,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4225\n密度 / (kg/m³) = 0.5571006593",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 96,
+      "source_indices": [
+        96
+      ],
+      "x_display_bp": 75.2205764809384,
+      "y_display_bp": 48.5994083009276,
+      "x_normalized": 0.5025785570853945,
+      "y_normalized": 0.45171901806870757,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4825\n密度 / (kg/m³) = 0.450680261",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4825,
+          "y": 0.45068026103783,
+          "source_index": 96,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.4825\n密度 / (kg/m³) = 0.450680261",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 115,
+      "source_indices": [
+        115
+      ],
+      "x_display_bp": 84.53108096341398,
+      "y_display_bp": 46.19726315633492,
+      "x_normalized": 0.5647857366558067,
+      "y_normalized": 0.42939169590760196,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.5775\n密度 / (kg/m³) = 0.4237373435",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5775,
+          "y": 0.42373734347885,
+          "source_index": 115,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.5775\n密度 / (kg/m³) = 0.4237373435",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 134,
+      "source_indices": [
+        134
+      ],
+      "x_display_bp": 93.84158544588955,
+      "y_display_bp": 45.58149418389628,
+      "x_normalized": 0.626992916226219,
+      "y_normalized": 0.4236682814605613,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.6725\n密度 / (kg/m³) = 0.4168307614",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6725,
+          "y": 0.41683076137779,
+          "source_index": 134,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.6725\n密度 / (kg/m³) = 0.4168307614",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 141,
+      "source_indices": [
+        141
+      ],
+      "x_display_bp": 97.27177130785424,
+      "y_display_bp": 36.46995002537192,
+      "x_normalized": 0.649911350804792,
+      "y_normalized": 0.3389788186816547,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.7075\n密度 / (kg/m³) = 0.3146339463",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7075,
+          "y": 0.31463394631408,
+          "source_index": 141,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.7075\n密度 / (kg/m³) = 0.3146339463",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 160,
+      "source_indices": [
+        160
+      ],
+      "x_display_bp": 106.58227579032979,
+      "y_display_bp": 32.10102611540375,
+      "x_normalized": 0.7121185303752042,
+      "y_normalized": 0.2983707930364113,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8025\n密度 / (kg/m³) = 0.2656312634",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8025,
+          "y": 0.26563126344427,
+          "source_index": 160,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8025\n密度 / (kg/m³) = 0.2656312634",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 179,
+      "source_indices": [
+        179
+      ],
+      "x_display_bp": 115.89278027280534,
+      "y_display_bp": 22.577405447056528,
+      "x_normalized": 0.7743257099456164,
+      "y_normalized": 0.20985118493487512,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8975\n密度 / (kg/m³) = 0.1588125197",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8975,
+          "y": 0.15881251974434,
+          "source_index": 179,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.8975\n密度 / (kg/m³) = 0.1588125197",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 125.69331130699017,
+      "y_display_bp": 19.562788342148732,
+      "x_normalized": 0.8398069515986821,
+      "y_normalized": 0.18183109320762486,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.9975\n密度 / (kg/m³) = 0.125",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 0.12500000000037,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置 / m",
+      "y_label": "密度 / (kg/m³)",
+      "source_file": "ch3-physical-sod.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置 / m = 0.9975\n密度 / (kg/m³) = 0.125",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-04-sod-rho.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-04-sod-rho.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.33,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

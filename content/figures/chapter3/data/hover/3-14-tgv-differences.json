@@ -1,0 +1,1433 @@
+{
+  "figure_id": "3-14-tgv-differences",
+  "input_points": 84,
+  "mapped_source_points": 80,
+  "visible_source_points": 80,
+  "excluded_invalid_display_points": 4,
+  "interactive_original_points": 44,
+  "hotspots": 44,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "L1 场量差异",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 20,
+      "visible_source_points": 20,
+      "excluded_invalid_display_points": 1,
+      "interactive_original_points": 11,
+      "hotspots": 11,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        22,
+        41
+      ],
+      "retained_required_source_indices": [
+        22,
+        41
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "T1 场量差异",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 20,
+      "visible_source_points": 20,
+      "excluded_invalid_display_points": 1,
+      "interactive_original_points": 11,
+      "hotspots": 11,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        43,
+        62
+      ],
+      "retained_required_source_indices": [
+        43,
+        62
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "S1 场量差异",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 20,
+      "visible_source_points": 20,
+      "excluded_invalid_display_points": 1,
+      "interactive_original_points": 11,
+      "hotspots": 11,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        64,
+        83
+      ],
+      "retained_required_source_indices": [
+        64,
+        83
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "最大总动量漂移",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 20,
+      "visible_source_points": 20,
+      "excluded_invalid_display_points": 1,
+      "interactive_original_points": 11,
+      "hotspots": 11,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        1,
+        20
+      ],
+      "retained_required_source_indices": [
+        1,
+        20
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      11
+    ],
+    [
+      0,
+      22
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      1,
+      23
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      2,
+      24
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      3,
+      25
+    ],
+    [
+      4,
+      15
+    ],
+    [
+      4,
+      26
+    ],
+    [
+      5,
+      16
+    ],
+    [
+      5,
+      27
+    ],
+    [
+      6,
+      17
+    ],
+    [
+      6,
+      28
+    ],
+    [
+      7,
+      18
+    ],
+    [
+      7,
+      29
+    ],
+    [
+      8,
+      19
+    ],
+    [
+      8,
+      30
+    ],
+    [
+      9,
+      20
+    ],
+    [
+      9,
+      31
+    ],
+    [
+      10,
+      21
+    ],
+    [
+      10,
+      32
+    ],
+    [
+      11,
+      22
+    ],
+    [
+      12,
+      23
+    ],
+    [
+      13,
+      24
+    ],
+    [
+      14,
+      25
+    ],
+    [
+      15,
+      26
+    ],
+    [
+      16,
+      27
+    ],
+    [
+      17,
+      28
+    ],
+    [
+      18,
+      29
+    ],
+    [
+      19,
+      30
+    ],
+    [
+      20,
+      31
+    ],
+    [
+      21,
+      32
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 22,
+      "source_indices": [
+        22
+      ],
+      "x_display_bp": 48.07824248197569,
+      "y_display_bp": 28.45496486125924,
+      "x_normalized": 0.22084551487307988,
+      "y_normalized": 0.18183109320731808,
+      "tooltip": "L1 场量差异\n时间 / s = 0.0025\n相对差异 = 5.749319102e-10",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 5.749319101754922e-10,
+          "source_index": 22,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.0025\n相对差异 = 5.749319102e-10",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 23,
+      "source_indices": [
+        23
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 38.640137432511374,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.24691573035819347,
+      "tooltip": "L1 场量差异\n时间 / s = 0.005\n相对差异 = 1.441604617e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.005,
+          "y": 1.441604617010747e-09,
+          "source_index": 23,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.005\n相对差异 = 1.441604617e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 25,
+      "source_indices": [
+        25
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 45.53987860234946,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.29100601428144973,
+      "tooltip": "L1 场量差异\n时间 / s = 0.01\n相对差异 = 2.687177556e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.01,
+          "y": 2.6871775556303122e-09,
+          "source_index": 25,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.01\n相对差异 = 2.687177556e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 49.18613863037701,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.31430611147879534,
+      "tooltip": "L1 场量差异\n时间 / s = 0.015\n相对差异 = 3.734387405e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.015,
+          "y": 3.7343874050549594e-09,
+          "source_index": 27,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.015\n相对差异 = 3.734387405e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 29,
+      "source_indices": [
+        29
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 50.8776271889803,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.3251149532840175,
+      "tooltip": "L1 场量差异\n时间 / s = 0.02\n相对差异 = 4.350316983e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.02,
+          "y": 4.350316982711081e-09,
+          "source_index": 29,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.02\n相对差异 = 4.350316983e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 31,
+      "source_indices": [
+        31
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 52.30416438679781,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.334230719880279,
+      "tooltip": "L1 场量差异\n时间 / s = 0.025\n相对差异 = 4.94808438e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.025,
+          "y": 4.9480843804300345e-09,
+          "source_index": 31,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.025\n相对差异 = 4.94808438e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 33,
+      "source_indices": [
+        33
+      ],
+      "x_display_bp": 126.09046951408672,
+      "y_display_bp": 53.169280263645575,
+      "x_normalized": 0.579191609819481,
+      "y_normalized": 0.33975892792429613,
+      "tooltip": "L1 场量差异\n时间 / s = 0.03\n相对差异 = 5.349918611e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.03,
+          "y": 5.349918610692792e-09,
+          "source_index": 33,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.03\n相对差异 = 5.349918611e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 35,
+      "source_indices": [
+        35
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 53.99855402433307,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.34505809997420595,
+      "tooltip": "L1 场量差异\n时间 / s = 0.035\n相对差异 = 5.765704018e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.035,
+          "y": 5.765704018365792e-09,
+          "source_index": 35,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.035\n相对差异 = 5.765704018e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 37,
+      "source_indices": [
+        37
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 54.55156699914856,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.3485919280516194,
+      "tooltip": "L1 场量差异\n时间 / s = 0.04\n相对差异 = 6.06078499e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.04,
+          "y": 6.060784990320622e-09,
+          "source_index": 37,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.04\n相对差异 = 6.06078499e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 39,
+      "source_indices": [
+        39
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 55.081188540226314,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.35197628168796585,
+      "tooltip": "L1 场量差异\n时间 / s = 0.045\n相对差异 = 6.357531683e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.045,
+          "y": 6.357531682632598e-09,
+          "source_index": 39,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.045\n相对差异 = 6.357531683e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1 场量差异",
+      "anchor_source_index": 41,
+      "source_indices": [
+        41
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 55.57646336005312,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.3551411551069373,
+      "tooltip": "L1 场量差异\n时间 / s = 0.05\n相对差异 = 6.648166617e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.05,
+          "y": 6.648166616693633e-09,
+          "source_index": 41,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "L1 场量差异\n时间 / s = 0.05\n相对差异 = 6.648166617e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 43,
+      "source_indices": [
+        43
+      ],
+      "x_display_bp": 48.07824248197569,
+      "y_display_bp": 28.45496486125924,
+      "x_normalized": 0.22084551487307988,
+      "y_normalized": 0.18183109320731808,
+      "tooltip": "T1 场量差异\n时间 / s = 0.0025\n相对差异 = 5.749319102e-10",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 5.749319101754922e-10,
+          "source_index": 43,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.0025\n相对差异 = 5.749319102e-10",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 44,
+      "source_indices": [
+        44
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 38.64013743231658,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.2469157303569487,
+      "tooltip": "T1 场量差异\n时间 / s = 0.005\n相对差异 = 1.441604617e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.005,
+          "y": 1.4416046169854023e-09,
+          "source_index": 44,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.005\n相对差异 = 1.441604617e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 46,
+      "source_indices": [
+        46
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 45.93080133598122,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.29350406368556736,
+      "tooltip": "T1 场量差异\n时间 / s = 0.01\n相对差异 = 2.783680717e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.01,
+          "y": 2.783680716868857e-09,
+          "source_index": 46,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.01\n相对差异 = 2.783680717e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 48,
+      "source_indices": [
+        48
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 49.34294241184052,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.31530810895591643,
+      "tooltip": "T1 场量差异\n时间 / s = 0.015\n相对差异 = 3.787613285e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.015,
+          "y": 3.7876132851323745e-09,
+          "source_index": 48,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.015\n相对差异 = 3.787613285e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 50,
+      "source_indices": [
+        50
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 50.90598200838038,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.32529614443411564,
+      "tooltip": "T1 场量差异\n时间 / s = 0.02\n相对差异 = 4.361464389e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.02,
+          "y": 4.361464388618717e-09,
+          "source_index": 50,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.02\n相对差异 = 4.361464389e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 52,
+      "source_indices": [
+        52
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 52.304989540632704,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.33423599272544313,
+      "tooltip": "T1 场量差异\n时间 / s = 0.025\n相对差异 = 4.948452898e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.025,
+          "y": 4.9484528981588774e-09,
+          "source_index": 52,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.025\n相对差异 = 4.948452898e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 126.09046951408672,
+      "y_display_bp": 53.13134342839367,
+      "x_normalized": 0.579191609819481,
+      "y_normalized": 0.33951650639046843,
+      "tooltip": "T1 场量差异\n时间 / s = 0.03\n相对差异 = 5.331631918e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.03,
+          "y": 5.331631917758826e-09,
+          "source_index": 54,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.03\n相对差异 = 5.331631918e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 56,
+      "source_indices": [
+        56
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 54.09350652090043,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.3456648593336988,
+      "tooltip": "T1 场量差异\n时间 / s = 0.035\n相对差异 = 5.815327952e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.035,
+          "y": 5.815327952240427e-09,
+          "source_index": 56,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.035\n相对差异 = 5.815327952e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 58,
+      "source_indices": [
+        58
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 54.50696225899274,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.3483068976991201,
+      "tooltip": "T1 场量差异\n时间 / s = 0.04\n相对差异 = 6.036434585e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.04,
+          "y": 6.036434585278447e-09,
+          "source_index": 58,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.04\n相对差异 = 6.036434585e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 60,
+      "source_indices": [
+        60
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 55.11686377745843,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.3522042513030392,
+      "tooltip": "T1 场量差异\n时间 / s = 0.045\n相对差异 = 6.378035039e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.045,
+          "y": 6.378035039409826e-09,
+          "source_index": 60,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.045\n相对差异 = 6.378035039e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "T1 场量差异",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 55.614013548463795,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.3553811059148945,
+      "tooltip": "T1 场量差异\n时间 / s = 0.05\n相对差异 = 6.670736034e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.05,
+          "y": 6.670736034082313e-09,
+          "source_index": 62,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "T1 场量差异\n时间 / s = 0.05\n相对差异 = 6.670736034e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 48.07824248197569,
+      "y_display_bp": 28.45496486125924,
+      "x_normalized": 0.22084551487307988,
+      "y_normalized": 0.18183109320731808,
+      "tooltip": "S1 场量差异\n时间 / s = 0.0025\n相对差异 = 5.749319102e-10",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 5.749319101754922e-10,
+          "source_index": 64,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.0025\n相对差异 = 5.749319102e-10",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 38.640137432351416,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.2469157303571713,
+      "tooltip": "S1 场量差异\n时间 / s = 0.005\n相对差异 = 1.441604617e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.005,
+          "y": 1.441604616989935e-09,
+          "source_index": 65,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.005\n相对差异 = 1.441604617e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 45.746085928497855,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.29232370712428885,
+      "tooltip": "S1 场量差异\n时间 / s = 0.01\n相对差异 = 2.737657432e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.01,
+          "y": 2.737657432465804e-09,
+          "source_index": 67,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.01\n相对差异 = 2.737657432e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 49.37393302774591,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.3155061432039544,
+      "tooltip": "S1 场量差异\n时间 / s = 0.015\n相对差异 = 3.798222263e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.015,
+          "y": 3.7982222630804254e-09,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.015\n相对差异 = 3.798222263e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 71,
+      "source_indices": [
+        71
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 50.806374628514895,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.3246596397376324,
+      "tooltip": "S1 场量差异\n时间 / s = 0.02\n相对差异 = 4.322430363e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.02,
+          "y": 4.322430363130448e-09,
+          "source_index": 71,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.02\n相对差异 = 4.322430363e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 52.09034627673201,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.33286439309371113,
+      "tooltip": "S1 场量差异\n时间 / s = 0.025\n相对差异 = 4.853511202e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.025,
+          "y": 4.853511201627391e-09,
+          "source_index": 73,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.025\n相对差异 = 4.853511202e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 75,
+      "source_indices": [
+        75
+      ],
+      "x_display_bp": 126.09046951408672,
+      "y_display_bp": 53.084395404724994,
+      "x_normalized": 0.579191609819481,
+      "y_normalized": 0.3392165021378109,
+      "tooltip": "S1 场量差异\n时间 / s = 0.03\n相对差异 = 5.309088079e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.03,
+          "y": 5.3090880785048405e-09,
+          "source_index": 75,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.03\n相对差异 = 5.309088079e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 77,
+      "source_indices": [
+        77
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 53.99793632496098,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.34505415279125745,
+      "tooltip": "S1 场量差异\n时间 / s = 0.035\n相对差异 = 5.765382587e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.035,
+          "y": 5.765382587489266e-09,
+          "source_index": 77,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.035\n相对差异 = 5.765382587e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 79,
+      "source_indices": [
+        79
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 54.640434090925616,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.34915980084734294,
+      "tooltip": "S1 场量差异\n时间 / s = 0.04\n相对差异 = 6.109592076e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.04,
+          "y": 6.1095920755657395e-09,
+          "source_index": 79,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.04\n相对差异 = 6.109592076e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 81,
+      "source_indices": [
+        81
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 55.12910788622197,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.3522824928223199,
+      "tooltip": "S1 场量差异\n时间 / s = 0.045\n相对差异 = 6.385087234e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.045,
+          "y": 6.385087233611637e-09,
+          "source_index": 81,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.045\n相对差异 = 6.385087234e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "S1 场量差异",
+      "anchor_source_index": 83,
+      "source_indices": [
+        83
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 55.67702105274119,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.3557837324315282,
+      "tooltip": "S1 场量差异\n时间 / s = 0.05\n相对差异 = 6.708778764e-09",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.05,
+          "y": 6.708778763672701e-09,
+          "source_index": 83,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "S1 场量差异\n时间 / s = 0.05\n相对差异 = 6.708778764e-09",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 48.07824248197569,
+      "y_display_bp": 65.86467585286266,
+      "x_normalized": 0.22084551487307988,
+      "y_normalized": 0.4208842313622759,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.0025\n相对差异 = 1.682559835e-08",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 1.6825598346590188e-08,
+          "source_index": 1,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.0025\n相对差异 = 1.682559835e-08",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 87.2601065457921,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.5576039416660967,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.005\n相对差异 = 1.160407301e-07",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.005,
+          "y": 1.160407300583753e-07,
+          "source_index": 2,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.005\n相对差异 = 1.160407301e-07",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 110.36676677451338,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.705258641302669,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.01\n相对差异 = 9.33954482e-07",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.01,
+          "y": 9.339544820221368e-07,
+          "source_index": 67,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.01\n相对差异 = 9.33954482e-07",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 68,
+      "source_indices": [
+        68
+      ],
+      "x_display_bp": 76.44632503910698,
+      "y_display_bp": 119.49092189493972,
+      "x_normalized": 0.35115318576268034,
+      "y_normalized": 0.7635632327238672,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.0125\n相对差异 = 2.127975384e-06",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0125,
+          "y": 2.127975383891592e-06,
+          "source_index": 68,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.0125\n相对差异 = 2.127975384e-06",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 90.63036631767264,
+      "y_display_bp": 129.2168332366513,
+      "x_normalized": 0.4163070212074806,
+      "y_normalized": 0.825713128192851,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.0175\n相对差异 = 5.119111849e-06",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0175,
+          "y": 5.119111848768747e-06,
+          "source_index": 7,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.0175\n相对差异 = 5.119111849e-06",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 51,
+      "source_indices": [
+        51
+      ],
+      "x_display_bp": 104.81440759623827,
+      "y_display_bp": 133.78210280758137,
+      "x_normalized": 0.4814608566522807,
+      "y_normalized": 0.8548858212858055,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.0225\n相对差异 = 7.729300301e-06",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0225,
+          "y": 7.729300301429023e-06,
+          "source_index": 51,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.0225\n相对差异 = 7.729300301e-06",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 11,
+      "source_indices": [
+        11
+      ],
+      "x_display_bp": 118.99844887480391,
+      "y_display_bp": 137.0955905636707,
+      "x_normalized": 0.5466146920970809,
+      "y_normalized": 0.8760594584333623,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.0275\n相对差异 = 1.04236414e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0275,
+          "y": 1.04236413984329e-05,
+          "source_index": 11,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.0275\n相对差异 = 1.04236414e-05",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 13,
+      "source_indices": [
+        13
+      ],
+      "x_display_bp": 133.18249015336954,
+      "y_display_bp": 139.3363319505949,
+      "x_normalized": 0.6117685275418812,
+      "y_normalized": 0.8903781004687995,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.0325\n相对差异 = 1.275998434e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0325,
+          "y": 1.2759984338297462e-05,
+          "source_index": 13,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.0325\n相对差异 = 1.275998434e-05",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 147.3665314319352,
+      "y_display_bp": 140.6958649897954,
+      "x_normalized": 0.6769223629866814,
+      "y_normalized": 0.8990657013839515,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.0375\n相对差异 = 1.442580189e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0375,
+          "y": 1.4425801887192978e-05,
+          "source_index": 15,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.0375\n相对差异 = 1.442580189e-05",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 17,
+      "source_indices": [
+        17
+      ],
+      "x_display_bp": 161.55057271050086,
+      "y_display_bp": 141.3631177229616,
+      "x_normalized": 0.7420761984314818,
+      "y_normalized": 0.9033295370452762,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.0425\n相对差异 = 1.532125603e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0425,
+          "y": 1.5321256028901704e-05,
+          "source_index": 17,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.0425\n相对差异 = 1.532125603e-05",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "最大总动量漂移",
+      "anchor_source_index": 20,
+      "source_indices": [
+        20
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 141.9272950897844,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "最大总动量漂移\n时间 / s = 0.05\n相对差异 = 1.612161389e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.05,
+          "y": 1.612161388908315e-05,
+          "source_index": 20,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "display_tooltip": "最大总动量漂移\n时间 / s = 0.05\n相对差异 = 1.612161389e-05",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-14-tgv-differences.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-14-tgv-differences.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.48,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

@@ -1,0 +1,535 @@
+{
+  "figure_id": "2-14-radiation-redrawn",
+  "input_points": 31,
+  "interactive_original_points": 19,
+  "hotspots": 19,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 281.1968503937008,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "辐射热流",
+      "input_points": 31,
+      "interactive_original_points": 19,
+      "hotspots": 19,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        5,
+        30
+      ],
+      "retained_required_source_indices": [
+        0,
+        5,
+        30
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 52.94053654681163,
+      "y_display_bp": 36.75432961245986,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "辐射热流\n时间 / s = 0\n辐射热流 / (MW/m²) = 0.022067031",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.022067031000000004,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 0\n辐射热流 / (MW/m²) = 0.022067031",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 65.15457209224317,
+      "y_display_bp": 39.287336028009584,
+      "x_normalized": 0.2317044874472133,
+      "y_normalized": 0.19436238762887165,
+      "tooltip": "辐射热流\n时间 / s = 0.4\n辐射热流 / (MW/m²) = 0.0417354385",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4,
+          "y": 0.041735438500000006,
+          "source_index": 2
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 0.4\n辐射热流 / (MW/m²) = 0.0417354385",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 71.26158986495892,
+      "y_display_bp": 55.091251864958174,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.27254755176840845,
+      "tooltip": "辐射热流\n时间 / s = 0.6\n辐射热流 / (MW/m²) = 0.1644504284",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6000000000000001,
+          "y": 0.16445042843,
+          "source_index": 3
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 0.6\n辐射热流 / (MW/m²) = 0.1644504284",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 77.36860763767469,
+      "y_display_bp": 88.07983206910477,
+      "x_normalized": 0.2751403777437468,
+      "y_normalized": 0.4357487219468411,
+      "tooltip": "辐射热流\n时间 / s = 0.8\n辐射热流 / (MW/m²) = 0.4206017095",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8,
+          "y": 0.4206017095,
+          "source_index": 4
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 0.8\n辐射热流 / (MW/m²) = 0.4206017095",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 83.47562541039045,
+      "y_display_bp": 183.32275615763814,
+      "x_normalized": 0.2968583228920135,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "辐射热流\n时间 / s = 1\n辐射热流 / (MW/m²) = 1.160148452",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 1.16014845165,
+          "source_index": 5
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 1\n辐射热流 / (MW/m²) = 1.160148452",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 95.68966095582196,
+      "y_display_bp": 170.15118937890213,
+      "x_normalized": 0.34029421318854697,
+      "y_normalized": 0.8417723055082694,
+      "tooltip": "辐射热流\n时间 / s = 1.4\n辐射热流 / (MW/m²) = 1.05787325",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.4,
+          "y": 1.05787324965,
+          "source_index": 7
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 1.4\n辐射热流 / (MW/m²) = 1.05787325",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 101.79667872853773,
+      "y_display_bp": 159.79435001086983,
+      "x_normalized": 0.3620121583368137,
+      "y_normalized": 0.7905349290054617,
+      "tooltip": "辐射热流\n时间 / s = 1.6\n辐射热流 / (MW/m²) = 0.9774539756",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6,
+          "y": 0.9774539756,
+          "source_index": 8
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 1.6\n辐射热流 / (MW/m²) = 0.9774539756",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 10,
+      "source_indices": [
+        10
+      ],
+      "x_display_bp": 114.01071427396926,
+      "y_display_bp": 147.7838760834272,
+      "x_normalized": 0.4054480486333472,
+      "y_normalized": 0.7311166882922766,
+      "tooltip": "辐射热流\n时间 / s = 2\n辐射热流 / (MW/m²) = 0.884194482",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0,
+          "y": 0.88419448205,
+          "source_index": 10
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 2\n辐射热流 / (MW/m²) = 0.884194482",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 12,
+      "source_indices": [
+        12
+      ],
+      "x_display_bp": 126.22474981940078,
+      "y_display_bp": 146.95434223380767,
+      "x_normalized": 0.4488839389298807,
+      "y_normalized": 0.7270128167669568,
+      "tooltip": "辐射热流\n时间 / s = 2.4\n辐射热流 / (MW/m²) = 0.8777532785",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4000000000000004,
+          "y": 0.87775327855,
+          "source_index": 12
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 2.4\n辐射热流 / (MW/m²) = 0.8777532785",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 14,
+      "source_indices": [
+        14
+      ],
+      "x_display_bp": 138.4387853648323,
+      "y_display_bp": 147.09461451954408,
+      "x_normalized": 0.49231982922641426,
+      "y_normalized": 0.7277067721004121,
+      "tooltip": "辐射热流\n时间 / s = 2.8\n辐射热流 / (MW/m²) = 0.8788424714",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.8000000000000003,
+          "y": 0.8788424713999999,
+          "source_index": 14
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 2.8\n辐射热流 / (MW/m²) = 0.8788424714",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 16,
+      "source_indices": [
+        16
+      ],
+      "x_display_bp": 150.65282091026384,
+      "y_display_bp": 151.6547676404109,
+      "x_normalized": 0.5357557195229476,
+      "y_normalized": 0.7502667707700351,
+      "tooltip": "辐射热流\n时间 / s = 3.2\n辐射热流 / (MW/m²) = 0.9142513631",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.2,
+          "y": 0.9142513631,
+          "source_index": 16
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 3.2\n辐射热流 / (MW/m²) = 0.9142513631",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 18,
+      "source_indices": [
+        18
+      ],
+      "x_display_bp": 162.86685645569534,
+      "y_display_bp": 150.4582462743331,
+      "x_normalized": 0.5791916098194811,
+      "y_normalized": 0.7443473378669225,
+      "tooltip": "辐射热流\n时间 / s = 3.6\n辐射热流 / (MW/m²) = 0.9049605576",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.6,
+          "y": 0.9049605576499999,
+          "source_index": 18
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 3.6\n辐射热流 / (MW/m²) = 0.9049605576",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 20,
+      "source_indices": [
+        20
+      ],
+      "x_display_bp": 175.08089200112687,
+      "y_display_bp": 151.89443803931653,
+      "x_normalized": 0.6226275001160145,
+      "y_normalized": 0.7514524686484061,
+      "tooltip": "辐射热流\n时间 / s = 4\n辐射热流 / (MW/m²) = 0.9161123671",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.0,
+          "y": 0.9161123670999999,
+          "source_index": 20
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 4\n辐射热流 / (MW/m²) = 0.9161123671",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 22,
+      "source_indices": [
+        22
+      ],
+      "x_display_bp": 187.29492754655843,
+      "y_display_bp": 153.96963760331525,
+      "x_normalized": 0.6660633904125483,
+      "y_normalized": 0.7617189000953647,
+      "tooltip": "辐射热流\n时间 / s = 4.4\n辐射热流 / (MW/m²) = 0.9322259744",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.4,
+          "y": 0.9322259744,
+          "source_index": 22
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 4.4\n辐射热流 / (MW/m²) = 0.9322259744",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 24,
+      "source_indices": [
+        24
+      ],
+      "x_display_bp": 199.50896309198995,
+      "y_display_bp": 139.0291802157724,
+      "x_normalized": 0.7094992807090816,
+      "y_normalized": 0.6878054393292808,
+      "tooltip": "辐射热流\n时间 / s = 4.8\n辐射热流 / (MW/m²) = 0.8162156073",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.800000000000001,
+          "y": 0.8162156073,
+          "source_index": 24
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 4.8\n辐射热流 / (MW/m²) = 0.8162156073",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 26,
+      "source_indices": [
+        26
+      ],
+      "x_display_bp": 211.72299863742145,
+      "y_display_bp": 141.33736988615007,
+      "x_normalized": 0.7529351710056151,
+      "y_normalized": 0.6992245198980183,
+      "tooltip": "辐射热流\n时间 / s = 5.2\n辐射热流 / (MW/m²) = 0.8341383472",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.2,
+          "y": 0.83413834715,
+          "source_index": 26
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 5.2\n辐射热流 / (MW/m²) = 0.8341383472",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 28,
+      "source_indices": [
+        28
+      ],
+      "x_display_bp": 223.93703418285298,
+      "y_display_bp": 141.9579056407968,
+      "x_normalized": 0.7963710613021485,
+      "y_normalized": 0.7022944356285282,
+      "tooltip": "辐射热流\n时间 / s = 5.6\n辐射热流 / (MW/m²) = 0.8389567124",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.6000000000000005,
+          "y": 0.8389567124,
+          "source_index": 28
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 5.6\n辐射热流 / (MW/m²) = 0.8389567124",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 29,
+      "source_indices": [
+        29
+      ],
+      "x_display_bp": 230.04405195556876,
+      "y_display_bp": 126.79479552365116,
+      "x_normalized": 0.8180890064504154,
+      "y_normalized": 0.6272794668317947,
+      "tooltip": "辐射热流\n时间 / s = 5.8\n辐射热流 / (MW/m²) = 0.7212174809",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.800000000000001,
+          "y": 0.7212174808999999,
+          "source_index": 29
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 5.8\n辐射热流 / (MW/m²) = 0.7212174809",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "辐射热流",
+      "anchor_source_index": 30,
+      "source_indices": [
+        30
+      ],
+      "x_display_bp": 236.15106972828448,
+      "y_display_bp": 106.79079214688912,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.5283156211877035,
+      "tooltip": "辐射热流\n时间 / s = 6\n辐射热流 / (MW/m²) = 0.5658894535",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.0,
+          "y": 0.5658894534500001,
+          "source_index": 30
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "辐射热流 / (MW/m²)",
+      "source_file": "2-14-radiation.csv",
+      "display_tooltip": "辐射热流\n时间 / s = 6\n辐射热流 / (MW/m²) = 0.5658894535",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter2/point_maps/2-14-radiation-redrawn.json",
+  "pdf_filename": "content/figures/chapter2/redrawn/2-14-radiation-redrawn.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64,
+  "display_width_fraction": 0.62
+}

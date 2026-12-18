@@ -1,0 +1,27 @@
+{
+  "library_file_id": "libfile_d4eb269f3898819182777ac884e65f81",
+  "uploaded_filename": "已粘贴的文本(20261011-150005).txt",
+  "source_sha256": "84e478e8b312cdcac006856bfb00d3e0e41629cc3ea0cb12cd34984a611cbeef",
+  "rows": 332,
+  "original_columns_unchanged": true,
+  "added_columns": [
+    "Tw_reconstructed_K",
+    "Tw_source"
+  ],
+  "valid_wall_temperature_rows": 31,
+  "time_range_s": [
+    0,
+    6
+  ],
+  "time_step_s": 0.2,
+  "temperature_start_K": 319.393964,
+  "temperature_end_K": 678.360253,
+  "peak": {
+    "time_s": 4.6,
+    "Tw_reconstructed_K": 769.283559
+  },
+  "declared_source": [
+    "sourceData.rar/sourceData/sourceData_igniton/caltemp.txt:column10"
+  ],
+  "source_verification": "User-supplied CSV. Original archive path is declared in Tw_source; underlying caltemp.txt not independently inspected."
+}

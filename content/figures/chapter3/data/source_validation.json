@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "panels": 32,
+  "series": 69,
+  "source_points": 6325,
+  "visible_points": 6321,
+  "points_with_original_statistical_interval": 125,
+  "source_csv_files": 22,
+  "all_source_csv_hashes_unchanged": true,
+  "all_points_exact_source_or_documented_unit_transform": true,
+  "all_panels_360x288_bp": true,
+  "all_visible_points_inside_axes_and_media_box": true,
+  "all_175_original_labels_unchanged": true,
+  "outside_figure_text_unchanged": true,
+  "log_axis_masked_original_zero_points": [
+    {
+      "figure_id": "3-14-tgv-differences",
+      "label": "L1 场量差异",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "figure_id": "3-14-tgv-differences",
+      "label": "T1 场量差异",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "figure_id": "3-14-tgv-differences",
+      "label": "S1 场量差异",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "figure_id": "3-14-tgv-differences",
+      "label": "最大总动量漂移",
+      "x": 0.0,
+      "y": 0.0
+    }
+  ]
+}

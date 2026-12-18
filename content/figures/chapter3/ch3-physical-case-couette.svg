@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80.000000mm" height="43.076923mm" viewBox="0 0 520.000000 280.000000">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#2D333B" stroke-width="1.6" stroke-linejoin="round"/></marker>
+  <marker id="blue-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#3F6FAE"/></marker>
+  <marker id="red-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#C84950"/></marker>
+</defs>
+<rect x="0" y="0" width="520" height="280" fill="white"/>
+<g fill="#2D333B" stroke-linecap="round" stroke-linejoin="round">
+<text xml:space="preserve" x="286.0000" y="27.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">运动壁面 </tspan><tspan font-family="Liberation Serif"><tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">w</tspan> = 1 m/s</tspan></text>
+<line x1="179.0000" y1="52.0000" x2="459.0000" y2="52.0000" stroke="#C84950" stroke-width="2.5" marker-end="url(#red-arrow)"/>
+<rect x="78" y="84" width="420" height="117" fill="#ECF2F7" stroke="none" stroke-width="1.8"/>
+<line x1="78.0000" y1="98.6250" x2="498.0000" y2="98.6250" stroke="#B5C1CD" stroke-width="0.85"/>
+<line x1="78.0000" y1="113.2500" x2="498.0000" y2="113.2500" stroke="#B5C1CD" stroke-width="0.85"/>
+<line x1="78.0000" y1="127.8750" x2="498.0000" y2="127.8750" stroke="#B5C1CD" stroke-width="0.85"/>
+<line x1="78.0000" y1="142.5000" x2="498.0000" y2="142.5000" stroke="#B5C1CD" stroke-width="0.85"/>
+<line x1="78.0000" y1="157.1250" x2="498.0000" y2="157.1250" stroke="#B5C1CD" stroke-width="0.85"/>
+<line x1="78.0000" y1="171.7500" x2="498.0000" y2="171.7500" stroke="#B5C1CD" stroke-width="0.85"/>
+<line x1="78.0000" y1="186.3750" x2="498.0000" y2="186.3750" stroke="#B5C1CD" stroke-width="0.85"/>
+<line x1="78.0000" y1="84.0000" x2="498.0000" y2="84.0000" stroke="#2D333B" stroke-width="4.3"/>
+<line x1="78.0000" y1="201.0000" x2="498.0000" y2="201.0000" stroke="#2D333B" stroke-width="4.3"/>
+<line x1="43.0000" y1="86.0000" x2="43.0000" y2="199.0000" stroke="#2D333B" stroke-width="1.7" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text xml:space="preserve" x="22.0000" y="142.5000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5" transform="rotate(-90 22 142.5)"><tspan font-family="Liberation Serif"><tspan font-style="italic">H</tspan> = 1 m</tspan></text>
+<text xml:space="preserve" x="288.0000" y="233.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">固定壁面</tspan></text>
+<text xml:space="preserve" x="288.0000" y="268.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Liberation Serif"><tspan font-style="italic">N</tspan><tspan baseline-shift="sub" font-size="70%">y</tspan> = 64,   <tspan font-style="italic">ν</tspan> = 0.1 m<tspan baseline-shift="super" font-size="70%">2</tspan>/s</tspan></text>
+</g>
+</svg>

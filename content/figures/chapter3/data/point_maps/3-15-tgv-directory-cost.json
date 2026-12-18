@@ -1,0 +1,488 @@
+{
+  "figure_id": "3-15-tgv-directory-cost",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-15-tgv-directory-cost.pdf",
+  "width_bp": 391.8,
+  "height_bp": 281.64,
+  "coordinate_system": "PDF bottom-left; bp=1/72 inch",
+  "series": [
+    {
+      "label": "T1 完整目录",
+      "x_label": "平均单元颗粒数",
+      "y_label": "目录构造时间 / ms",
+      "source_file": "taylor_green_s1_t1_cost.csv",
+      "source_sha256": "5afdc98fb11f014ca884cc167f718dd3f541098a26592c8fc897efa5a4771428",
+      "x_column": "ppc",
+      "y_column": "T1_bin_pre_ms_median",
+      "provenance": "data.zip 中现存 CSV 数值；未插值、平滑、拟合或数字化",
+      "points": [
+        {
+          "x": 4.0,
+          "y": 0.027648,
+          "source_index": 0,
+          "source_csv_data_row": 1,
+          "source_x": 4.0,
+          "source_y": 0.027648,
+          "y_low": 0.02713599985,
+          "y_high": 0.027648,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.02713599985,
+            "95%CI上界 / ms": 0.027648
+          },
+          "x_pdf": 73.76363636363635,
+          "y_pdf": 115.59208038595105,
+          "visible": true
+        },
+        {
+          "x": 8.0,
+          "y": 0.0348160006,
+          "source_index": 1,
+          "source_csv_data_row": 2,
+          "source_x": 8.0,
+          "source_y": 0.0348160006,
+          "y_low": 0.0348160006,
+          "y_high": 0.035840001,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.0348160006,
+            "95%CI上界 / ms": 0.035840001
+          },
+          "x_pdf": 106.04848009405367,
+          "y_pdf": 122.34668556245747,
+          "visible": true
+        },
+        {
+          "x": 16.0,
+          "y": 0.0501759984,
+          "source_index": 2,
+          "source_csv_data_row": 3,
+          "source_x": 16.0,
+          "source_y": 0.0501759984,
+          "y_low": 0.0501759984,
+          "y_high": 0.0511999987,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.0501759984,
+            "95%CI上界 / ms": 0.0511999987
+          },
+          "x_pdf": 138.33332382447097,
+          "y_pdf": 133.05507001366195,
+          "visible": true
+        },
+        {
+          "x": 32.0,
+          "y": 0.0829439983,
+          "source_index": 3,
+          "source_csv_data_row": 4,
+          "source_x": 32.0,
+          "source_y": 0.0829439983,
+          "y_low": 0.0829439983,
+          "y_high": 0.0839679986,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.0829439983,
+            "95%CI上界 / ms": 0.0839679986
+          },
+          "x_pdf": 170.61816755488832,
+          "y_pdf": 147.78266595752024,
+          "visible": true
+        },
+        {
+          "x": 64.0,
+          "y": 0.158720002,
+          "source_index": 4,
+          "source_csv_data_row": 5,
+          "source_x": 64.0,
+          "source_y": 0.158720002,
+          "y_low": 0.158239998,
+          "y_high": 0.1587200019999999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.158239998,
+            "95%CI上界 / ms": 0.1587200019999999
+          },
+          "x_pdf": 202.9030112853056,
+          "y_pdf": 166.7983987298741,
+          "visible": true
+        },
+        {
+          "x": 96.0,
+          "y": 0.261119992,
+          "source_index": 5,
+          "source_csv_data_row": 6,
+          "source_x": 96.0,
+          "source_y": 0.261119992,
+          "y_low": 0.260096014,
+          "y_high": 0.2611199920000001,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.260096014,
+            "95%CI上界 / ms": 0.2611199920000001
+          },
+          "x_pdf": 221.78843420924227,
+          "y_pdf": 181.38562808955587,
+          "visible": true
+        },
+        {
+          "x": 192.0,
+          "y": 0.619008005,
+          "source_index": 6,
+          "source_csv_data_row": 7,
+          "source_x": 192.0,
+          "source_y": 0.619008005,
+          "y_low": 0.6174719929999999,
+          "y_high": 0.620544016,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.6174719929999999,
+            "95%CI上界 / ms": 0.620544016
+          },
+          "x_pdf": 254.07327793965956,
+          "y_pdf": 206.67655530815827,
+          "visible": true
+        },
+        {
+          "x": 384.0,
+          "y": 1.25542402,
+          "source_index": 7,
+          "source_csv_data_row": 8,
+          "source_x": 384.0,
+          "source_y": 1.25542402,
+          "y_low": 1.2487679699999998,
+          "y_high": 1.25849605,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 1.2487679699999998,
+            "95%CI上界 / ms": 1.25849605
+          },
+          "x_pdf": 286.3581216700769,
+          "y_pdf": 227.3956936674935,
+          "visible": true
+        },
+        {
+          "x": 768.0,
+          "y": 2.57536006,
+          "source_index": 8,
+          "source_csv_data_row": 9,
+          "source_x": 768.0,
+          "source_y": 2.57536006,
+          "y_low": 2.571776035,
+          "y_high": 2.57945609,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 2.571776035,
+            "95%CI上界 / ms": 2.57945609
+          },
+          "x_pdf": 318.64296540049423,
+          "y_pdf": 248.4490266735919,
+          "visible": true
+        },
+        {
+          "x": 960.0,
+          "y": 3.262464045,
+          "source_index": 9,
+          "source_csv_data_row": 10,
+          "source_x": 960.0,
+          "source_y": 3.262464045,
+          "y_low": 3.25222397,
+          "y_high": 3.26809609,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 3.25222397,
+            "95%CI上界 / ms": 3.26809609
+          },
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 255.3785514931094,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "log",
+      "y_scale": "log",
+      "x_limits": [
+        3.0412311438133273,
+        1262.6465462224335
+      ],
+      "y_limits": [
+        0.0021680912034503785,
+        4.630613108891915
+      ]
+    },
+    {
+      "label": "S1 分裂式目录",
+      "x_label": "平均单元颗粒数",
+      "y_label": "目录构造时间 / ms",
+      "source_file": "taylor_green_s1_t1_cost.csv",
+      "source_sha256": "5afdc98fb11f014ca884cc167f718dd3f541098a26592c8fc897efa5a4771428",
+      "x_column": "ppc",
+      "y_column": "S1_bin_pre_ms_median",
+      "provenance": "data.zip 中现存 CSV 数值；未插值、平滑、拟合或数字化",
+      "points": [
+        {
+          "x": 4.0,
+          "y": 0.00358400005,
+          "source_index": 0,
+          "source_csv_data_row": 1,
+          "source_x": 4.0,
+          "source_y": 0.00358400005,
+          "y_low": 0.00307200011,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00307200011,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 73.76363636363635,
+          "y_pdf": 55.7276982166848,
+          "visible": true
+        },
+        {
+          "x": 8.0,
+          "y": 0.00358400005,
+          "source_index": 1,
+          "source_csv_data_row": 2,
+          "source_x": 8.0,
+          "source_y": 0.00358400005,
+          "y_low": 0.00307200011,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00307200011,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 106.04848009405367,
+          "y_pdf": 55.7276982166848,
+          "visible": true
+        },
+        {
+          "x": 16.0,
+          "y": 0.003088,
+          "source_index": 2,
+          "source_csv_data_row": 3,
+          "source_x": 16.0,
+          "source_y": 0.003088,
+          "y_low": 0.00307200011,
+          "y_high": 0.003615999945,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00307200011,
+            "95%CI上界 / ms": 0.003615999945
+          },
+          "x_pdf": 138.33332382447097,
+          "y_pdf": 51.363122068497226,
+          "visible": true
+        },
+        {
+          "x": 32.0,
+          "y": 0.00409599999,
+          "source_index": 3,
+          "source_csv_data_row": 4,
+          "source_x": 32.0,
+          "source_y": 0.00409599999,
+          "y_low": 0.003088,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.003088,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 170.61816755488832,
+          "y_pdf": 59.640318999851246,
+          "visible": true
+        },
+        {
+          "x": 64.0,
+          "y": 0.003615999945,
+          "source_index": 4,
+          "source_csv_data_row": 5,
+          "source_x": 64.0,
+          "source_y": 0.003615999945,
+          "y_low": 0.00307200011,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00307200011,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 202.9030112853056,
+          "y_pdf": 55.988153603952725,
+          "visible": true
+        },
+        {
+          "x": 96.0,
+          "y": 0.003088,
+          "source_index": 5,
+          "source_csv_data_row": 6,
+          "source_x": 96.0,
+          "source_y": 0.003088,
+          "y_low": 0.00307200011,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00307200011,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 221.78843420924227,
+          "y_pdf": 51.363122068497226,
+          "visible": true
+        },
+        {
+          "x": 192.0,
+          "y": 0.00409599999,
+          "source_index": 6,
+          "source_csv_data_row": 7,
+          "source_x": 192.0,
+          "source_y": 0.00409599999,
+          "y_low": 0.00363199995,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00363199995,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 254.07327793965956,
+          "y_pdf": 59.640318999851246,
+          "visible": true
+        },
+        {
+          "x": 384.0,
+          "y": 0.00409599999,
+          "source_index": 7,
+          "source_csv_data_row": 8,
+          "source_x": 384.0,
+          "source_y": 0.00409599999,
+          "y_low": 0.00409599999,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00409599999,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 286.3581216700769,
+          "y_pdf": 59.640318999851246,
+          "visible": true
+        },
+        {
+          "x": 768.0,
+          "y": 0.00409599999,
+          "source_index": 8,
+          "source_csv_data_row": 9,
+          "source_x": 768.0,
+          "source_y": 0.00409599999,
+          "y_low": 0.00409599999,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00409599999,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 318.64296540049423,
+          "y_pdf": 59.640318999851246,
+          "visible": true
+        },
+        {
+          "x": 960.0,
+          "y": 0.00409599999,
+          "source_index": 9,
+          "source_csv_data_row": 10,
+          "source_x": 960.0,
+          "source_y": 0.00409599999,
+          "y_low": 0.00409599999,
+          "y_high": 0.00409599999,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界 / ms": 0.00409599999,
+            "95%CI上界 / ms": 0.00409599999
+          },
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 59.640318999851246,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "log",
+      "y_scale": "log",
+      "x_limits": [
+        3.0412311438133273,
+        1262.6465462224335
+      ],
+      "y_limits": [
+        0.0021680912034503785,
+        4.630613108891915
+      ]
+    }
+  ],
+  "data_domain_layout": {
+    "padding_fraction_each_side": 0.05,
+    "legend_independent": true,
+    "axes": {
+      "x": {
+        "scale": "log",
+        "data_extent": [
+          4.0,
+          960.0
+        ],
+        "limits": [
+          3.0412311438133273,
+          1262.6465462224335
+        ],
+        "nonpositive_log_samples": 0
+      },
+      "y": {
+        "scale": "log",
+        "data_extent": [
+          0.00307200011,
+          3.26809609
+        ],
+        "limits": [
+          0.0021680912034503785,
+          4.630613108891915
+        ],
+        "nonpositive_log_samples": 0
+      }
+    }
+  },
+  "legend_layout": {
+    "collision_count": 0,
+    "location": "upper left",
+    "ncol": 1,
+    "bbox_bp": [
+      65.99999999999999,
+      228.48,
+      164.09,
+      260.64
+    ],
+    "attempts": 1,
+    "limits_unchanged": true
+  },
+  "display_width_fraction": 0.33,
+  "legend_bbox_bp": [
+    65.99999999999999,
+    228.48,
+    164.09,
+    260.64
+  ],
+  "legend_curve_overlap": false
+}

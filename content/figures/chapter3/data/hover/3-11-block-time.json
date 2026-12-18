@@ -1,0 +1,156 @@
+{
+  "figure_id": "3-11-block-time",
+  "input_points": 4,
+  "mapped_source_points": 4,
+  "visible_source_points": 4,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 4,
+  "hotspots": 4,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "未分块",
+      "input_points": 4,
+      "finite_source_points": 4,
+      "mapped_source_points": 4,
+      "visible_source_points": 4,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 4,
+      "hotspots": 4,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        2,
+        3
+      ],
+      "retained_required_source_indices": [
+        0,
+        2,
+        3
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.9272950897848,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069347071051399,
+      "tooltip": "未分块\nCUDA 线程块规模 = 32\n每步总时间 / ms = 25.8897915",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 32.0,
+          "y": 25.8897915,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "CUDA 线程块规模",
+      "y_label": "每步总时间 / ms",
+      "source_file": "gpu295_nozzle_s1_time_vs_block.csv",
+      "display_tooltip": "未分块\nCUDA 线程块规模 = 32\n每步总时间 / ms = 25.8897915",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 88.26635943791167,
+      "y_display_bp": 37.65952879500542,
+      "x_normalized": 0.40544804863334716,
+      "y_normalized": 0.24064950787520584,
+      "tooltip": "未分块\nCUDA 线程块规模 = 64\n每步总时间 / ms = 25.1996155",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 64.0,
+          "y": 25.1996155,
+          "source_index": 1,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "CUDA 线程块规模",
+      "y_label": "每步总时间 / ms",
+      "source_file": "gpu295_nozzle_s1_time_vs_block.csv",
+      "display_tooltip": "未分块\nCUDA 线程块规模 = 64\n每步总时间 / ms = 25.1996155",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 135.54649703313046,
+      "y_display_bp": 28.45496486125951,
+      "x_normalized": 0.6226275001160144,
+      "y_normalized": 0.18183109320731983,
+      "tooltip": "未分块\nCUDA 线程块规模 = 128\n每步总时间 / ms = 25.13868805",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 128.0,
+          "y": 25.13868805,
+          "source_index": 2,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "CUDA 线程块规模",
+      "y_label": "每步总时间 / ms",
+      "source_file": "gpu295_nozzle_s1_time_vs_block.csv",
+      "display_tooltip": "未分块\nCUDA 线程块规模 = 128\n每步总时间 / ms = 25.13868805",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 85.84862364726067,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.5485843740885304,
+      "tooltip": "未分块\nCUDA 线程块规模 = 256\n每步总时间 / ms = 25.5185919",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 256.0,
+          "y": 25.5185919,
+          "source_index": 3,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "CUDA 线程块规模",
+      "y_label": "每步总时间 / ms",
+      "source_file": "gpu295_nozzle_s1_time_vs_block.csv",
+      "display_tooltip": "未分块\nCUDA 线程块规模 = 256\n每步总时间 / ms = 25.5185919",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-11-block-time.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-11-block-time.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.48,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

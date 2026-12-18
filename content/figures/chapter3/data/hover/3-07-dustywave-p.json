@@ -1,0 +1,3261 @@
+{
+  "figure_id": "3-07-dustywave-p",
+  "input_points": 400,
+  "mapped_source_points": 400,
+  "visible_source_points": 400,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 108,
+  "hotspots": 108,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 281.1968503937008,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "线性解析解",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 54,
+      "hotspots": 54,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        45,
+        95,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        45,
+        95,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "GPU-Riemann-UGKP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 54,
+      "hotspots": 54,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        45,
+        94,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        45,
+        94,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      54
+    ],
+    [
+      1,
+      55
+    ],
+    [
+      2,
+      56
+    ],
+    [
+      3,
+      57
+    ],
+    [
+      4,
+      58
+    ],
+    [
+      5,
+      59
+    ],
+    [
+      6,
+      60
+    ],
+    [
+      7,
+      61
+    ],
+    [
+      8,
+      62
+    ],
+    [
+      9,
+      63
+    ],
+    [
+      10,
+      64
+    ],
+    [
+      11,
+      65
+    ],
+    [
+      12,
+      66
+    ],
+    [
+      13,
+      67
+    ],
+    [
+      14,
+      68
+    ],
+    [
+      15,
+      69
+    ],
+    [
+      16,
+      69
+    ],
+    [
+      16,
+      70
+    ],
+    [
+      17,
+      71
+    ],
+    [
+      18,
+      72
+    ],
+    [
+      19,
+      72
+    ],
+    [
+      19,
+      73
+    ],
+    [
+      20,
+      73
+    ],
+    [
+      20,
+      74
+    ],
+    [
+      21,
+      74
+    ],
+    [
+      21,
+      75
+    ],
+    [
+      22,
+      75
+    ],
+    [
+      23,
+      76
+    ],
+    [
+      24,
+      77
+    ],
+    [
+      24,
+      78
+    ],
+    [
+      25,
+      78
+    ],
+    [
+      25,
+      79
+    ],
+    [
+      26,
+      80
+    ],
+    [
+      27,
+      81
+    ],
+    [
+      28,
+      82
+    ],
+    [
+      29,
+      83
+    ],
+    [
+      30,
+      84
+    ],
+    [
+      31,
+      85
+    ],
+    [
+      32,
+      86
+    ],
+    [
+      33,
+      86
+    ],
+    [
+      33,
+      87
+    ],
+    [
+      34,
+      87
+    ],
+    [
+      34,
+      88
+    ],
+    [
+      35,
+      88
+    ],
+    [
+      36,
+      89
+    ],
+    [
+      36,
+      90
+    ],
+    [
+      37,
+      90
+    ],
+    [
+      37,
+      91
+    ],
+    [
+      38,
+      91
+    ],
+    [
+      38,
+      92
+    ],
+    [
+      39,
+      92
+    ],
+    [
+      39,
+      93
+    ],
+    [
+      40,
+      93
+    ],
+    [
+      40,
+      94
+    ],
+    [
+      41,
+      95
+    ],
+    [
+      42,
+      96
+    ],
+    [
+      43,
+      97
+    ],
+    [
+      44,
+      98
+    ],
+    [
+      45,
+      99
+    ],
+    [
+      46,
+      100
+    ],
+    [
+      47,
+      101
+    ],
+    [
+      48,
+      102
+    ],
+    [
+      49,
+      103
+    ],
+    [
+      50,
+      104
+    ],
+    [
+      51,
+      105
+    ],
+    [
+      52,
+      106
+    ],
+    [
+      53,
+      107
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 52.94053654681162,
+      "y_display_bp": 40.47387452952836,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.20023243328440693,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.005\n气相压力扰动（无量纲） = -0.01264082669",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.005,
+          "y": -0.012640826688456008,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.005\n气相压力扰动（无量纲） = -0.01264082669",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 57.543816274989354,
+      "y_display_bp": 51.002893870781584,
+      "x_normalized": 0.20463890756394623,
+      "y_normalized": 0.25232161889621707,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.055\n气相压力扰动（无量纲） = -0.01072756365",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.055,
+          "y": -0.010727563650788974,
+          "source_index": 5,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.055\n气相压力扰动（无量纲） = -0.01072756365",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 60.30578411189598,
+      "y_display_bp": 60.18522707765569,
+      "x_normalized": 0.21446109381190606,
+      "y_normalized": 0.2977484761618647,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.085\n气相压力扰动（无量纲） = -0.009059011419",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.085,
+          "y": -0.009059011418633633,
+          "source_index": 8,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.085\n气相压力扰动（无量纲） = -0.009059011419",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 11,
+      "source_indices": [
+        11
+      ],
+      "x_display_bp": 63.06775194880261,
+      "y_display_bp": 71.13363885101137,
+      "x_normalized": 0.22428328005986592,
+      "y_normalized": 0.3519124808552943,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.115\n气相压力扰动（无量纲） = -0.007069539191",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.115,
+          "y": -0.007069539190669549,
+          "source_index": 11,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.115\n气相压力扰动（无量纲） = -0.007069539191",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 14,
+      "source_indices": [
+        14
+      ],
+      "x_display_bp": 65.82971978570923,
+      "y_display_bp": 83.46027624552464,
+      "x_normalized": 0.23410546630782575,
+      "y_normalized": 0.41289484610716176,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.145\n气相压力扰动（无量纲） = -0.004829625012",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.145,
+          "y": -0.004829625012409577,
+          "source_index": 14,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.145\n气相压力扰动（无量纲） = -0.004829625012",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 17,
+      "source_indices": [
+        17
+      ],
+      "x_display_bp": 68.59168762261585,
+      "y_display_bp": 96.72846198614208,
+      "x_normalized": 0.24392765255578555,
+      "y_normalized": 0.47853524122611807,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.175\n气相压力扰动（无量纲） = -0.00241861896",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.175,
+          "y": -0.0024186189603110364,
+          "source_index": 17,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.175\n气相压力扰动（无量纲） = -0.00241861896",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 70.43299951388694,
+      "y_display_bp": 105.86576239447261,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.5237393121404513,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.195\n气相压力扰动（无量纲） = -0.0007582497874",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.195,
+          "y": -0.0007582497873888094,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.195\n气相压力扰动（无量纲） = -0.0007582497874",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 21,
+      "source_indices": [
+        21
+      ],
+      "x_display_bp": 72.27431140515802,
+      "y_display_bp": 115.06887004383928,
+      "x_normalized": 0.25702390088639865,
+      "y_normalized": 0.5692689447696826,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.215\n气相压力扰动（无量纲） = 0.0009140774376",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.215,
+          "y": 0.0009140774376372729,
+          "source_index": 21,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.215\n气相压力扰动（无量纲） = 0.0009140774376",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 23,
+      "source_indices": [
+        23
+      ],
+      "x_display_bp": 74.11562329642912,
+      "y_display_bp": 124.19264642893951,
+      "x_normalized": 0.26357202505170524,
+      "y_normalized": 0.6144061096091546,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.235\n气相压力扰动（无量纲） = 0.002571989115",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.235,
+          "y": 0.0025719891154283303,
+          "source_index": 23,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.235\n气相压力扰动（无量纲） = 0.002571989115",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 26,
+      "source_indices": [
+        26
+      ],
+      "x_display_bp": 76.87759113333573,
+      "y_display_bp": 137.4157127051662,
+      "x_normalized": 0.27339421129966507,
+      "y_normalized": 0.6798232896233435,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.265\n气相压力扰动（无量纲） = 0.00497479636",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.265,
+          "y": 0.004974796359955125,
+          "source_index": 26,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.265\n气相压力扰动（无量纲） = 0.00497479636",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 29,
+      "source_indices": [
+        29
+      ],
+      "x_display_bp": 79.63955897024235,
+      "y_display_bp": 149.6689290918286,
+      "x_normalized": 0.28321639754762484,
+      "y_normalized": 0.74044242631785,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.295\n气相压力扰动（无量纲） = 0.007201368963",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.295,
+          "y": 0.007201368963282384,
+          "source_index": 29,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.295\n气相压力扰动（无量纲） = 0.007201368963",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 82.40152680714898,
+      "y_display_bp": 160.51821928967888,
+      "x_normalized": 0.2930385837955847,
+      "y_normalized": 0.7941160565540492,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.325\n气相压力扰动（无量纲） = 0.009172829481",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.325,
+          "y": 0.009172829480895928,
+          "source_index": 32,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.325\n气相压力扰动（无量纲） = 0.009172829481",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 35,
+      "source_indices": [
+        35
+      ],
+      "x_display_bp": 85.16349464405562,
+      "y_display_bp": 169.57924178462648,
+      "x_normalized": 0.30286077004354456,
+      "y_normalized": 0.8389427652222408,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.355\n气相压力扰动（无量纲） = 0.01081933794",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.355,
+          "y": 0.01081933794110257,
+          "source_index": 35,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.355\n气相压力扰动（无量纲） = 0.01081933794",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 45,
+      "source_indices": [
+        45
+      ],
+      "x_display_bp": 94.37005410041104,
+      "y_display_bp": 183.32275615763817,
+      "x_normalized": 0.33560139087007734,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.455\n气相压力扰动（无量纲） = 0.01331671754",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.455,
+          "y": 0.013316717536038247,
+          "source_index": 45,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.455\n气相压力扰动（无量纲） = 0.01331671754",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 53,
+      "source_indices": [
+        53
+      ],
+      "x_display_bp": 101.73530166549538,
+      "y_display_bp": 174.0510169774605,
+      "x_normalized": 0.3617938875313036,
+      "y_normalized": 0.8610655404289671,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.535\n气相压力扰动（无量纲） = 0.01163191905",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.535,
+          "y": 0.011631919047842887,
+          "source_index": 53,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.535\n气相压力扰动（无量纲） = 0.01163191905",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 105.41792544803755,
+      "y_display_bp": 163.1663393700324,
+      "x_normalized": 0.3748901358619167,
+      "y_normalized": 0.8072168415290987,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.575\n气相压力扰动（无量纲） = 0.009654028167",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.575,
+          "y": 0.009654028166626638,
+          "source_index": 57,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.575\n气相压力扰动（无量纲） = 0.009654028167",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 60,
+      "source_indices": [
+        60
+      ],
+      "x_display_bp": 108.17989328494417,
+      "y_display_bp": 152.76635190699454,
+      "x_normalized": 0.38471232210987655,
+      "y_normalized": 0.7557660026841015,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.605\n气相压力扰动（无量纲） = 0.00776421194",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.605,
+          "y": 0.007764211939651933,
+          "source_index": 60,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.605\n气相压力扰动（无量纲） = 0.00776421194",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 63,
+      "source_indices": [
+        63
+      ],
+      "x_display_bp": 110.9418611218508,
+      "y_display_bp": 140.8527105077212,
+      "x_normalized": 0.3945345083578364,
+      "y_normalized": 0.6968268120485728,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.635\n气相压力扰动（无量纲） = 0.005599344634",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.635,
+          "y": 0.005599344633924641,
+          "source_index": 63,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.635\n气相压力扰动（无量纲） = 0.005599344634",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 66,
+      "source_indices": [
+        66
+      ],
+      "x_display_bp": 113.70382895875743,
+      "y_display_bp": 127.84746185823793,
+      "x_normalized": 0.4043566946057962,
+      "y_normalized": 0.6324872198344659,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.665\n气相压力扰动（无量纲） = 0.003236117753",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.665,
+          "y": 0.0032361177530284557,
+          "source_index": 66,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.665\n气相压力扰动（无量纲） = 0.003236117753",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 68,
+      "source_indices": [
+        68
+      ],
+      "x_display_bp": 115.54514085002852,
+      "y_display_bp": 118.7972569011634,
+      "x_normalized": 0.41090481877110274,
+      "y_normalized": 0.5877140277113456,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.685\n气相压力扰动（无量纲） = 0.001591574984",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.685,
+          "y": 0.0015915749835191395,
+          "source_index": 68,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.685\n气相压力扰动（无量纲） = 0.001591574984",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 70,
+      "source_indices": [
+        70
+      ],
+      "x_display_bp": 117.38645274129958,
+      "y_display_bp": 109.60892179185164,
+      "x_normalized": 0.4174529429364092,
+      "y_normalized": 0.5422574778219155,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.705\n气相压力扰动（无量纲） = -7.806787424e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.705,
+          "y": -7.806787424124995e-05,
+          "source_index": 70,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.705\n气相压力扰动（无量纲） = -7.806787424e-05",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 72,
+      "source_indices": [
+        72
+      ],
+      "x_display_bp": 119.22776463257068,
+      "y_display_bp": 100.4273620638238,
+      "x_normalized": 0.42400106710171587,
+      "y_normalized": 0.49683444711236807,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.725\n气相压力扰动（无量纲） = -0.001746479555",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.725,
+          "y": -0.0017464795549891887,
+          "source_index": 72,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.725\n气相压力扰动（无量纲） = -0.001746479555",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 74,
+      "source_indices": [
+        74
+      ],
+      "x_display_bp": 121.06907652384177,
+      "y_display_bp": 91.39737639878715,
+      "x_normalized": 0.4305491912670224,
+      "y_normalized": 0.45216128391138827,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.745\n气相压力扰动（无量纲） = -0.00338734821",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.745,
+          "y": -0.0033873482098587537,
+          "source_index": 74,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.745\n气相压力扰动（无量纲） = -0.00338734821",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 77,
+      "source_indices": [
+        77
+      ],
+      "x_display_bp": 123.83104436074838,
+      "y_display_bp": 78.44690968750818,
+      "x_normalized": 0.4403713775149822,
+      "y_normalized": 0.38809270901188714,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.775\n气相压力扰动（无量纲） = -0.005740620483",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.775,
+          "y": -0.005740620483008385,
+          "source_index": 77,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.775\n气相压力扰动（无量纲） = -0.005740620483",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 80,
+      "source_indices": [
+        80
+      ],
+      "x_display_bp": 126.593012197655,
+      "y_display_bp": 66.61559233202692,
+      "x_normalized": 0.450193563762942,
+      "y_normalized": 0.32956079205099187,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.805\n气相压力扰动（无量纲） = -0.007890528414",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.805,
+          "y": -0.007890528413603604,
+          "source_index": 80,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.805\n气相压力扰动（无量纲） = -0.007890528414",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 83,
+      "source_indices": [
+        83
+      ],
+      "x_display_bp": 129.35498003456163,
+      "y_display_bp": 56.32255464807703,
+      "x_normalized": 0.46001575001090184,
+      "y_normalized": 0.2786390553676964,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.835\n气相压力扰动（无量纲） = -0.009760910441",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.835,
+          "y": -0.009760910441382387,
+          "source_index": 83,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.835\n气相压力扰动（无量纲） = -0.009760910441",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 95,
+      "source_indices": [
+        95
+      ],
+      "x_display_bp": 140.40285138218815,
+      "y_display_bp": 36.75432961245987,
+      "x_normalized": 0.49930449500274127,
+      "y_normalized": 0.18183109320731822,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.955\n气相压力扰动（无量纲） = -0.01331671754",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.955,
+          "y": -0.013316717536038247,
+          "source_index": 95,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.955\n气相压力扰动（无量纲） = -0.01331671754",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 103,
+      "source_indices": [
+        103
+      ],
+      "x_display_bp": 147.7680989472725,
+      "y_display_bp": 46.02606879263936,
+      "x_normalized": 0.5254969916639675,
+      "y_normalized": 0.22770025988349768,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.035\n气相压力扰动（无量纲） = -0.01163191905",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.035,
+          "y": -0.011631919047842554,
+          "source_index": 103,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.035\n气相压力扰动（无量纲） = -0.01163191905",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 107,
+      "source_indices": [
+        107
+      ],
+      "x_display_bp": 151.45072272981466,
+      "y_display_bp": 56.91074640006564,
+      "x_normalized": 0.5385932399945805,
+      "y_normalized": 0.28154895878335706,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.075\n气相压力扰动（无量纲） = -0.009654028167",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.075,
+          "y": -0.009654028166626638,
+          "source_index": 107,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.075\n气相压力扰动（无量纲） = -0.009654028167",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 110,
+      "source_indices": [
+        110
+      ],
+      "x_display_bp": 154.21269056672125,
+      "y_display_bp": 67.31073386310288,
+      "x_normalized": 0.5484154262425404,
+      "y_normalized": 0.33299979762835114,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.105\n气相压力扰动（无量纲） = -0.00776421194",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.105,
+          "y": -0.007764211939652044,
+          "source_index": 110,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.105\n气相压力扰动（无量纲） = -0.00776421194",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 113,
+      "source_indices": [
+        113
+      ],
+      "x_display_bp": 156.97465840362787,
+      "y_display_bp": 79.22437526237681,
+      "x_normalized": 0.5582376124905002,
+      "y_normalized": 0.3919389882638829,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.135\n气相压力扰动（无量纲） = -0.005599344634",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.135,
+          "y": -0.005599344633924641,
+          "source_index": 113,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.135\n气相压力扰动（无量纲） = -0.005599344634",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 116,
+      "source_indices": [
+        116
+      ],
+      "x_display_bp": 159.73662624053452,
+      "y_display_bp": 92.22962391186068,
+      "x_normalized": 0.56805979873846,
+      "y_normalized": 0.4562785804779928,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.165\n气相压力扰动（无量纲） = -0.003236117753",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.165,
+          "y": -0.0032361177530283447,
+          "source_index": 116,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.165\n气相压力扰动（无量纲） = -0.003236117753",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 118,
+      "source_indices": [
+        118
+      ],
+      "x_display_bp": 161.57793813180558,
+      "y_display_bp": 101.27982886893405,
+      "x_normalized": 0.5746079229037665,
+      "y_normalized": 0.5010517726011072,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.185\n气相压力扰动（无量纲） = -0.001591574984",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.185,
+          "y": -0.0015915749835192505,
+          "source_index": 118,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.185\n气相压力扰动（无量纲） = -0.001591574984",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 120,
+      "source_indices": [
+        120
+      ],
+      "x_display_bp": 163.41925002307673,
+      "y_display_bp": 110.46816397824578,
+      "x_normalized": 0.5811560470690732,
+      "y_normalized": 0.5465083224905373,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.205\n气相压力扰动（无量纲） = 7.806787424e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.205,
+          "y": 7.806787424113892e-05,
+          "source_index": 120,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.205\n气相压力扰动（无量纲） = 7.806787424e-05",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 122,
+      "source_indices": [
+        122
+      ],
+      "x_display_bp": 165.26056191434782,
+      "y_display_bp": 119.64972370627486,
+      "x_normalized": 0.5877041712343798,
+      "y_normalized": 0.5919313532000906,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.225\n气相压力扰动（无量纲） = 0.001746479555",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.225,
+          "y": 0.0017464795549892997,
+          "source_index": 122,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.225\n气相压力扰动（无量纲） = 0.001746479555",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 124,
+      "source_indices": [
+        124
+      ],
+      "x_display_bp": 167.10187380561888,
+      "y_display_bp": 128.67970937131088,
+      "x_normalized": 0.5942522953996864,
+      "y_normalized": 0.6366045164010674,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.245\n气相压力扰动（无量纲） = 0.00338734821",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.245,
+          "y": 0.0033873482098587537,
+          "source_index": 124,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.245\n气相压力扰动（无量纲） = 0.00338734821",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 127,
+      "source_indices": [
+        127
+      ],
+      "x_display_bp": 169.8638416425255,
+      "y_display_bp": 141.63017608258986,
+      "x_normalized": 0.6040744816476461,
+      "y_normalized": 0.7006730913005685,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.275\n气相压力扰动（无量纲） = 0.005740620483",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.275,
+          "y": 0.005740620483008385,
+          "source_index": 127,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.275\n气相压力扰动（无量纲） = 0.005740620483",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 130,
+      "source_indices": [
+        130
+      ],
+      "x_display_bp": 172.62580947943215,
+      "y_display_bp": 153.4614934380705,
+      "x_normalized": 0.613896667895606,
+      "y_normalized": 0.7592050082614609,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.305\n气相压力扰动（无量纲） = 0.007890528414",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.305,
+          "y": 0.007890528413603493,
+          "source_index": 130,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.305\n气相压力扰动（无量纲） = 0.007890528414",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 133,
+      "source_indices": [
+        133
+      ],
+      "x_display_bp": 175.38777731633874,
+      "y_display_bp": 163.7545311220216,
+      "x_normalized": 0.6237188541435658,
+      "y_normalized": 0.8101267449447623,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.335\n气相压力扰动（无量纲） = 0.009760910441",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.335,
+          "y": 0.009760910441382498,
+          "source_index": 133,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.335\n气相压力扰动（无量纲） = 0.009760910441",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 137,
+      "source_indices": [
+        137
+      ],
+      "x_display_bp": 179.0704010988809,
+      "y_display_bp": 174.46496005769905,
+      "x_normalized": 0.6368151024741788,
+      "y_normalized": 0.8631134004661112,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.375\n气相压力扰动（无量纲） = 0.01170713802",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.375,
+          "y": 0.011707138018332897,
+          "source_index": 137,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.375\n气相压力扰动（无量纲） = 0.01170713802",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 147,
+      "source_indices": [
+        147
+      ],
+      "x_display_bp": 188.27696055523631,
+      "y_display_bp": 182.69104244623222,
+      "x_normalized": 0.6695557233007117,
+      "y_normalized": 0.9038094917645194,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.475\n气相压力扰动（无量纲） = 0.01320192674",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.475,
+          "y": 0.013201926741639669,
+          "source_index": 147,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.475\n气相压力扰动（无量纲） = 0.01320192674",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 154,
+      "source_indices": [
+        154
+      ],
+      "x_display_bp": 194.72155217468512,
+      "y_display_bp": 171.6842481561182,
+      "x_normalized": 0.6924741578792846,
+      "y_normalized": 0.8493566569670368,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.545\n气相压力扰动（无量纲） = 0.01120184563",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.545,
+          "y": 0.01120184563285398,
+          "source_index": 154,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.545\n气相压力扰动（无量纲） = 0.01120184563",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 158,
+      "source_indices": [
+        158
+      ],
+      "x_display_bp": 198.4041759572273,
+      "y_display_bp": 159.89185869244176,
+      "x_normalized": 0.7055704062098976,
+      "y_normalized": 0.7910173241505881,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.585\n气相压力扰动（无量纲） = 0.009059011419",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.585,
+          "y": 0.009059011418633522,
+          "source_index": 158,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.585\n气相压力扰动（无量纲） = 0.009059011419",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 161,
+      "source_indices": [
+        161
+      ],
+      "x_display_bp": 201.16614379413394,
+      "y_display_bp": 148.94344691908606,
+      "x_normalized": 0.7153925924578577,
+      "y_normalized": 0.7368533194571584,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.615\n气相压力扰动（无量纲） = 0.007069539191",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.615,
+          "y": 0.007069539190669438,
+          "source_index": 161,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.615\n气相压力扰动（无量纲） = 0.007069539191",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 164,
+      "source_indices": [
+        164
+      ],
+      "x_display_bp": 203.92811163104054,
+      "y_display_bp": 136.61680952457337,
+      "x_normalized": 0.7252147787058174,
+      "y_normalized": 0.6758709542052939,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.645\n气相压力扰动（无量纲） = 0.004829625012",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.645,
+          "y": 0.004829625012409577,
+          "source_index": 164,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.645\n气相压力扰动（无量纲） = 0.004829625012",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 167,
+      "source_indices": [
+        167
+      ],
+      "x_display_bp": 206.69007946794716,
+      "y_display_bp": 123.34862378395597,
+      "x_normalized": 0.7350369649537772,
+      "y_normalized": 0.6102305590863377,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.675\n气相压力扰动（无量纲） = 0.00241861896",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.675,
+          "y": 0.0024186189603110364,
+          "source_index": 167,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.675\n气相压力扰动（无量纲） = 0.00241861896",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 169,
+      "source_indices": [
+        169
+      ],
+      "x_display_bp": 208.53139135921822,
+      "y_display_bp": 114.21132337562419,
+      "x_normalized": 0.7415850891190836,
+      "y_normalized": 0.5650264881719983,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.695\n气相压力扰动（无量纲） = 0.0007582497874",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.695,
+          "y": 0.0007582497873885874,
+          "source_index": 169,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.695\n气相压力扰动（无量纲） = 0.0007582497874",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 171,
+      "source_indices": [
+        171
+      ],
+      "x_display_bp": 210.3727032504893,
+      "y_display_bp": 105.00821572625937,
+      "x_normalized": 0.7481332132843902,
+      "y_normalized": 0.5194968555427761,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.715\n气相压力扰动（无量纲） = -0.0009140774376",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.715,
+          "y": -0.0009140774376371619,
+          "source_index": 171,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.715\n气相压力扰动（无量纲） = -0.0009140774376",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 212.2140151417604,
+      "y_display_bp": 95.88443934115914,
+      "x_normalized": 0.7546813374496967,
+      "y_normalized": 0.47435969070330414,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.735\n气相压力扰动（无量纲） = -0.002571989115",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.735,
+          "y": -0.0025719891154282193,
+          "source_index": 173,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.735\n气相压力扰动（无量纲） = -0.002571989115",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 176,
+      "source_indices": [
+        176
+      ],
+      "x_display_bp": 214.97598297866705,
+      "y_display_bp": 82.66137306493245,
+      "x_normalized": 0.7645035236976567,
+      "y_normalized": 0.4089425106891152,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.765\n气相压力扰动（无量纲） = -0.00497479636",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.765,
+          "y": -0.004974796359955014,
+          "source_index": 176,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.765\n气相压力扰动（无量纲） = -0.00497479636",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 179,
+      "source_indices": [
+        179
+      ],
+      "x_display_bp": 217.73795081557364,
+      "y_display_bp": 70.4081566782694,
+      "x_normalized": 0.7743257099456164,
+      "y_normalized": 0.3483233739946056,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.795\n气相压力扰动（无量纲） = -0.007201368963",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.795,
+          "y": -0.007201368963282384,
+          "source_index": 179,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.795\n气相压力扰动（无量纲） = -0.007201368963",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 182,
+      "source_indices": [
+        182
+      ],
+      "x_display_bp": 220.49991865248032,
+      "y_display_bp": 59.558866480418565,
+      "x_normalized": 0.7841478961935764,
+      "y_normalized": 0.2946497437584037,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.825\n气相压力扰动（无量纲） = -0.009172829481",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.825,
+          "y": -0.009172829480896039,
+          "source_index": 182,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.825\n气相压力扰动（无量纲） = -0.009172829481",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 185,
+      "source_indices": [
+        185
+      ],
+      "x_display_bp": 223.26188648938694,
+      "y_display_bp": 50.49784398547156,
+      "x_normalized": 0.7939700824415362,
+      "y_normalized": 0.24982303509021506,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.855\n气相压力扰动（无量纲） = -0.01081933794",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.855,
+          "y": -0.01081933794110257,
+          "source_index": 185,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.855\n气相压力扰动（无量纲） = -0.01081933794",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 236.15106972828448,
+      "y_display_bp": 39.16353035385019,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.19374989594925088,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.995\n气相压力扰动（无量纲） = -0.01287893368",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.995,
+          "y": -0.012878933676076842,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.995\n气相压力扰动（无量纲） = -0.01287893368",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 52.94053654681162,
+      "y_display_bp": 40.837979805836675,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.20203373563794655,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.005\n气相压力扰动（无量纲） = -0.01257466391",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.005,
+          "y": -0.01257466391066997,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.005\n气相压力扰动（无量纲） = -0.01257466391",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 57.543816274989354,
+      "y_display_bp": 51.40578546291052,
+      "x_normalized": 0.20463890756394623,
+      "y_normalized": 0.2543148049892102,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.055\n气相压力扰动（无量纲） = -0.01065435288",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.055,
+          "y": -0.010654352882869977,
+          "source_index": 5,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.055\n气相压力扰动（无量纲） = -0.01065435288",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 60.30578411189598,
+      "y_display_bp": 60.593958031684586,
+      "x_normalized": 0.21446109381190606,
+      "y_normalized": 0.29977055075776615,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.085\n气相压力扰动（无量纲） = -0.008984739561",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.085,
+          "y": -0.008984739560889965,
+          "source_index": 8,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.085\n气相压力扰动（无量纲） = -0.008984739561",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 11,
+      "source_indices": [
+        11
+      ],
+      "x_display_bp": 63.06775194880261,
+      "y_display_bp": 71.47019798162644,
+      "x_normalized": 0.22428328005986592,
+      "y_normalized": 0.3535775068615882,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.115\n气相压力扰动（无量纲） = -0.007008381914",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.115,
+          "y": -0.00700838191441,
+          "source_index": 11,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.115\n气相压力扰动（无量纲） = -0.007008381914",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 14,
+      "source_indices": [
+        14
+      ],
+      "x_display_bp": 65.82971978570923,
+      "y_display_bp": 83.68672569776102,
+      "x_normalized": 0.23410546630782575,
+      "y_normalized": 0.4140151372916426,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.145\n气相压力扰动（无量纲） = -0.004788476131",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.145,
+          "y": -0.004788476131129982,
+          "source_index": 14,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.145\n气相压力扰动（无量纲） = -0.004788476131",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 17,
+      "source_indices": [
+        17
+      ],
+      "x_display_bp": 68.59168762261585,
+      "y_display_bp": 96.81130699091877,
+      "x_normalized": 0.24392765255578555,
+      "y_normalized": 0.47894509219998,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.175\n气相压力扰动（无量纲） = -0.00240356492",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.175,
+          "y": -0.002403564919630008,
+          "source_index": 17,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.175\n气相压力扰动（无量纲） = -0.00240356492",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 70.43299951388694,
+      "y_display_bp": 105.84596332192905,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.5236413621290364,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.195\n气相压力扰动（无量纲） = -0.0007618475426",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.195,
+          "y": -0.0007618475425500426,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.195\n气相压力扰动（无量纲） = -0.0007618475426",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 21,
+      "source_indices": [
+        21
+      ],
+      "x_display_bp": 72.27431140515802,
+      "y_display_bp": 114.96693568447763,
+      "x_normalized": 0.25702390088639865,
+      "y_normalized": 0.5687646549025146,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.215\n气相压力扰动（无量纲） = 0.000895554607",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.215,
+          "y": 0.0008955546069999709,
+          "source_index": 21,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.215\n气相压力扰动（无量纲） = 0.000895554607",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 23,
+      "source_indices": [
+        23
+      ],
+      "x_display_bp": 74.11562329642912,
+      "y_display_bp": 124.043527963895,
+      "x_normalized": 0.26357202505170524,
+      "y_normalized": 0.6136683904396761,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.235\n气相压力扰动（无量纲） = 0.002544892304",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.235,
+          "y": 0.002544892304400026,
+          "source_index": 23,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.235\n气相压力扰动（无量纲） = 0.002544892304",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 26,
+      "source_indices": [
+        26
+      ],
+      "x_display_bp": 76.87759113333573,
+      "y_display_bp": 137.1690526314954,
+      "x_normalized": 0.27339421129966507,
+      "y_normalized": 0.6786030124119491,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.265\n气相压力扰动（无量纲） = 0.00492997494",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.265,
+          "y": 0.0049299749395999015,
+          "source_index": 26,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.265\n气相压力扰动（无量纲） = 0.00492997494",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 29,
+      "source_indices": [
+        29
+      ],
+      "x_display_bp": 79.63955897024235,
+      "y_display_bp": 149.3283703356958,
+      "x_normalized": 0.28321639754762484,
+      "y_normalized": 0.7387576133561695,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.295\n气相压力扰动（无量纲） = 0.007139484902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.295,
+          "y": 0.007139484901800053,
+          "source_index": 29,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.295\n气相压力扰动（无量纲） = 0.007139484902",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 82.40152680714898,
+      "y_display_bp": 160.1767028188568,
+      "x_normalized": 0.2930385837955847,
+      "y_normalized": 0.7924265055843361,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.325\n气相压力扰动（无量纲） = 0.00911077139",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.325,
+          "y": 0.009110771389899908,
+          "source_index": 32,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.325\n气相压力扰动（无量纲） = 0.00911077139",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 35,
+      "source_indices": [
+        35
+      ],
+      "x_display_bp": 85.16349464405562,
+      "y_display_bp": 169.2603744627126,
+      "x_normalized": 0.30286077004354456,
+      "y_normalized": 0.8373652641674524,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.355\n气相压力扰动（无量纲） = 0.0107613955",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.355,
+          "y": 0.01076139550209998,
+          "source_index": 35,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.355\n气相压力扰动（无量纲） = 0.0107613955",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 45,
+      "source_indices": [
+        45
+      ],
+      "x_display_bp": 94.37005410041104,
+      "y_display_bp": 183.08538345672244,
+      "x_normalized": 0.33560139087007734,
+      "y_normalized": 0.9057603764028725,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.455\n气相压力扰动（无量纲） = 0.01327358375",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.455,
+          "y": 0.013273583754999985,
+          "source_index": 45,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.455\n气相压力扰动（无量纲） = 0.01327358375",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 102.6559576111309,
+      "y_display_bp": 172.14264047075488,
+      "x_normalized": 0.3650679496139568,
+      "y_normalized": 0.8516244163457839,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.545\n气相压力扰动（无量纲） = 0.01128514162",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.545,
+          "y": 0.01128514162120009,
+          "source_index": 54,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.545\n气相压力扰动（无量纲） = 0.01128514162",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 58,
+      "source_indices": [
+        58
+      ],
+      "x_display_bp": 106.3385813936731,
+      "y_display_bp": 160.32174199495742,
+      "x_normalized": 0.37816419794456996,
+      "y_normalized": 0.7931440436873661,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.585\n气相压力扰动（无量纲） = 0.00913712694",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.585,
+          "y": 0.009137126939799955,
+          "source_index": 58,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.585\n气相压力扰动（无量纲） = 0.00913712694",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 61,
+      "source_indices": [
+        61
+      ],
+      "x_display_bp": 109.10054923057972,
+      "y_display_bp": 149.3240791009667,
+      "x_normalized": 0.3879863841925298,
+      "y_normalized": 0.7387363837511071,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.615\n气相压力扰动（无量纲） = 0.007138705127",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.615,
+          "y": 0.007138705127299971,
+          "source_index": 61,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.615\n气相压力扰动（无量纲） = 0.007138705127",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 111.86251706748635,
+      "y_display_bp": 136.894747270701,
+      "x_normalized": 0.3978085704404896,
+      "y_normalized": 0.677245968380626,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.645\n气相压力扰动（无量纲） = 0.004880130002",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.645,
+          "y": 0.004880130002399952,
+          "source_index": 64,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.645\n气相压力扰动（无量纲） = 0.004880130002",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 114.62448490439297,
+      "y_display_bp": 123.48645396279083,
+      "x_normalized": 0.4076307566884495,
+      "y_normalized": 0.6109124328236296,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.675\n气相压力扰动（无量纲） = 0.002443664539",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.675,
+          "y": 0.0024436645393999257,
+          "source_index": 67,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.675\n气相压力扰动（无量纲） = 0.002443664539",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 116.46579679566406,
+      "y_display_bp": 114.24698637044489,
+      "x_normalized": 0.41417888085375604,
+      "y_normalized": 0.565202920211534,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.695\n气相压力扰动（无量纲） = 0.0007647302285",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.695,
+          "y": 0.000764730228500099,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.695\n气相压力扰动（无量纲） = 0.0007647302285",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 71,
+      "source_indices": [
+        71
+      ],
+      "x_display_bp": 118.30710868693514,
+      "y_display_bp": 104.92121846967777,
+      "x_normalized": 0.42072700501906257,
+      "y_normalized": 0.5190664625404534,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.715\n气相压力扰动（无量纲） = -0.0009298859978",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.715,
+          "y": -0.0009298859977699969,
+          "source_index": 71,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.715\n气相压力扰动（无量纲） = -0.0009298859978",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 120.14842057820623,
+      "y_display_bp": 95.65949858509921,
+      "x_normalized": 0.42727512918436916,
+      "y_normalized": 0.4732468633435748,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.735\n气相压力扰动（无量纲） = -0.002612863847",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.735,
+          "y": -0.0026128638465200416,
+          "source_index": 73,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.735\n气相压力扰动（无量纲） = -0.002612863847",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 76,
+      "source_indices": [
+        76
+      ],
+      "x_display_bp": 122.91038841511282,
+      "y_display_bp": 82.29949749449264,
+      "x_normalized": 0.4370973154323288,
+      "y_normalized": 0.4071522391409223,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.765\n气相压力扰动（无量纲） = -0.00504055397",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.765,
+          "y": -0.005040553970489969,
+          "source_index": 76,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.765\n气相压力扰动（无量纲） = -0.00504055397",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 79,
+      "source_indices": [
+        79
+      ],
+      "x_display_bp": 125.67235625201945,
+      "y_display_bp": 70.00444781935795,
+      "x_normalized": 0.44691950168028877,
+      "y_normalized": 0.34632614471774614,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.795\n气相压力扰动（无量纲） = -0.007274728239",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.795,
+          "y": -0.00727472823945996,
+          "source_index": 79,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.795\n气相压力扰动（无量纲） = -0.007274728239",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 82,
+      "source_indices": [
+        82
+      ],
+      "x_display_bp": 128.4343240889261,
+      "y_display_bp": 59.141067584313156,
+      "x_normalized": 0.45674168792824865,
+      "y_normalized": 0.2925828082212662,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.825\n气相压力扰动（无量纲） = -0.009248749104",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.825,
+          "y": -0.009248749104480036,
+          "source_index": 82,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.825\n气相压力扰动（无量纲） = -0.009248749104",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 85,
+      "source_indices": [
+        85
+      ],
+      "x_display_bp": 131.19629192583272,
+      "y_display_bp": 50.12107346200746,
+      "x_normalized": 0.4665638741762085,
+      "y_normalized": 0.24795907520053323,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.855\n气相压力扰动（无量纲） = -0.01088780216",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.855,
+          "y": -0.010887802162970028,
+          "source_index": 85,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.855\n气相压力扰动（无量纲） = -0.01088780216",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 94,
+      "source_indices": [
+        94
+      ],
+      "x_display_bp": 139.4821954365526,
+      "y_display_bp": 37.16241153912587,
+      "x_normalized": 0.4960304329200879,
+      "y_normalized": 0.18384995693374767,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.945\n气相压力扰动（无量纲） = -0.01324256362",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.945,
+          "y": -0.013242563615210035,
+          "source_index": 94,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.945\n气相压力扰动（无量纲） = -0.01324256362",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 103,
+      "source_indices": [
+        103
+      ],
+      "x_display_bp": 147.7680989472725,
+      "y_display_bp": 46.386108785112214,
+      "x_normalized": 0.5254969916639675,
+      "y_normalized": 0.22948145045668938,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.035\n气相压力扰动（无量纲） = -0.01156649499",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.035,
+          "y": -0.011566494986270048,
+          "source_index": 103,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.035\n气相压力扰动（无量纲） = -0.01156649499",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 107,
+      "source_indices": [
+        107
+      ],
+      "x_display_bp": 151.45072272981466,
+      "y_display_bp": 57.325469667570296,
+      "x_normalized": 0.5385932399945805,
+      "y_normalized": 0.2836006785645096,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.075\n气相压力扰动（无量纲） = -0.009578667426",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.075,
+          "y": -0.00957866742572,
+          "source_index": 107,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.075\n气相压力扰动（无量纲） = -0.009578667426",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 110,
+      "source_indices": [
+        110
+      ],
+      "x_display_bp": 154.21269056672125,
+      "y_display_bp": 67.67595879430748,
+      "x_normalized": 0.5484154262425404,
+      "y_normalized": 0.3348066391408402,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.105\n气相压力扰动（无量纲） = -0.007697845706",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.105,
+          "y": -0.007697845705660011,
+          "source_index": 110,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.105\n气相压力扰动（无量纲） = -0.007697845706",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 113,
+      "source_indices": [
+        113
+      ],
+      "x_display_bp": 156.97465840362787,
+      "y_display_bp": 79.49084076419676,
+      "x_normalized": 0.5582376124905002,
+      "y_normalized": 0.3932572469291568,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.135\n气相压力扰动（无量纲） = -0.005550924304",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.135,
+          "y": -0.0055509243035100075,
+          "source_index": 113,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.135\n气相压力扰动（无量纲） = -0.005550924304",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 116,
+      "source_indices": [
+        116
+      ],
+      "x_display_bp": 159.73662624053452,
+      "y_display_bp": 92.36327575572388,
+      "x_normalized": 0.56805979873846,
+      "y_normalized": 0.45693978314812883,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.165\n气相压力扰动（无量纲） = -0.003211831433",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.165,
+          "y": -0.0032118314330500386,
+          "source_index": 116,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.165\n气相压力扰动（无量纲） = -0.003211831433",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 119,
+      "source_indices": [
+        119
+      ],
+      "x_display_bp": 162.49859407744117,
+      "y_display_bp": 105.84596332192905,
+      "x_normalized": 0.5778819849864198,
+      "y_normalized": 0.5236413621290364,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.195\n气相压力扰动（无量纲） = -0.0007618475426",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.195,
+          "y": -0.0007618475425500426,
+          "source_index": 119,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.195\n气相压力扰动（无量纲） = -0.0007618475426",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 121,
+      "source_indices": [
+        121
+      ],
+      "x_display_bp": 164.33990596871223,
+      "y_display_bp": 114.96693568447763,
+      "x_normalized": 0.5844301091517263,
+      "y_normalized": 0.5687646549025146,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.215\n气相压力扰动（无量纲） = 0.000895554607",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.215,
+          "y": 0.0008955546069999709,
+          "source_index": 121,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.215\n气相压力扰动（无量纲） = 0.000895554607",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 123,
+      "source_indices": [
+        123
+      ],
+      "x_display_bp": 166.1812178599833,
+      "y_display_bp": 124.043527963895,
+      "x_normalized": 0.5909782333170329,
+      "y_normalized": 0.6136683904396761,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.235\n气相压力扰动（无量纲） = 0.002544892304",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.235,
+          "y": 0.002544892304400026,
+          "source_index": 123,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.235\n气相压力扰动（无量纲） = 0.002544892304",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 126,
+      "source_indices": [
+        126
+      ],
+      "x_display_bp": 168.94318569688994,
+      "y_display_bp": 137.1690526314954,
+      "x_normalized": 0.6008004195649929,
+      "y_normalized": 0.6786030124119491,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.265\n气相压力扰动（无量纲） = 0.00492997494",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.265,
+          "y": 0.0049299749395999015,
+          "source_index": 126,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.265\n气相压力扰动（无量纲） = 0.00492997494",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 129,
+      "source_indices": [
+        129
+      ],
+      "x_display_bp": 171.70515353379656,
+      "y_display_bp": 149.3283703356958,
+      "x_normalized": 0.6106226058129526,
+      "y_normalized": 0.7387576133561695,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.295\n气相压力扰动（无量纲） = 0.007139484902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.295,
+          "y": 0.007139484901800053,
+          "source_index": 129,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.295\n气相压力扰动（无量纲） = 0.007139484902",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 132,
+      "source_indices": [
+        132
+      ],
+      "x_display_bp": 174.46712137070324,
+      "y_display_bp": 160.1767028188568,
+      "x_normalized": 0.6204447920609126,
+      "y_normalized": 0.7924265055843361,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.325\n气相压力扰动（无量纲） = 0.00911077139",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.325,
+          "y": 0.009110771389899908,
+          "source_index": 132,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.325\n气相压力扰动（无量纲） = 0.00911077139",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 135,
+      "source_indices": [
+        135
+      ],
+      "x_display_bp": 177.22908920760983,
+      "y_display_bp": 169.2603744627126,
+      "x_normalized": 0.6302669783088723,
+      "y_normalized": 0.8373652641674524,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.355\n气相压力扰动（无量纲） = 0.0107613955",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.355,
+          "y": 0.01076139550209998,
+          "source_index": 135,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.355\n气相压力扰动（无量纲） = 0.0107613955",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 140,
+      "source_indices": [
+        140
+      ],
+      "x_display_bp": 181.8323689357875,
+      "y_display_bp": 179.62355199318296,
+      "x_normalized": 0.6466372887221385,
+      "y_normalized": 0.8886339968401915,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.405\n气相压力扰动（无量纲） = 0.01264452287",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.405,
+          "y": 0.012644522874099895,
+          "source_index": 140,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.405\n气相压力扰动（无量纲） = 0.01264452287",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 150,
+      "source_indices": [
+        150
+      ],
+      "x_display_bp": 191.03892839214296,
+      "y_display_bp": 179.82588329969073,
+      "x_normalized": 0.6793779095486715,
+      "y_normalized": 0.8896349706857299,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.505\n气相压力扰动（无量纲） = 0.01268128917",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.505,
+          "y": 0.012681289167099985,
+          "source_index": 150,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.505\n气相压力扰动（无量纲） = 0.01268128917",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 155,
+      "source_indices": [
+        155
+      ],
+      "x_display_bp": 195.64220812032067,
+      "y_display_bp": 169.5217385557539,
+      "x_normalized": 0.6957482199619378,
+      "y_normalized": 0.8386582851329804,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.555\n气相压力扰动（无量纲） = 0.01080888884",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.555,
+          "y": 0.010808888838599984,
+          "source_index": 155,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.555\n气相压力扰动（无量纲） = 0.01080888884",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 158,
+      "source_indices": [
+        158
+      ],
+      "x_display_bp": 198.4041759572273,
+      "y_display_bp": 160.32174199495742,
+      "x_normalized": 0.7055704062098976,
+      "y_normalized": 0.7931440436873661,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.585\n气相压力扰动（无量纲） = 0.00913712694",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.585,
+          "y": 0.009137126939799955,
+          "source_index": 158,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.585\n气相压力扰动（无量纲） = 0.00913712694",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 161,
+      "source_indices": [
+        161
+      ],
+      "x_display_bp": 201.16614379413394,
+      "y_display_bp": 149.3240791009667,
+      "x_normalized": 0.7153925924578577,
+      "y_normalized": 0.7387363837511071,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.615\n气相压力扰动（无量纲） = 0.007138705127",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.615,
+          "y": 0.007138705127299971,
+          "source_index": 161,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.615\n气相压力扰动（无量纲） = 0.007138705127",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 164,
+      "source_indices": [
+        164
+      ],
+      "x_display_bp": 203.92811163104054,
+      "y_display_bp": 136.894747270701,
+      "x_normalized": 0.7252147787058174,
+      "y_normalized": 0.677245968380626,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.645\n气相压力扰动（无量纲） = 0.004880130002",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.645,
+          "y": 0.004880130002399952,
+          "source_index": 164,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.645\n气相压力扰动（无量纲） = 0.004880130002",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 167,
+      "source_indices": [
+        167
+      ],
+      "x_display_bp": 206.69007946794716,
+      "y_display_bp": 123.48645396279083,
+      "x_normalized": 0.7350369649537772,
+      "y_normalized": 0.6109124328236296,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.675\n气相压力扰动（无量纲） = 0.002443664539",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.675,
+          "y": 0.0024436645393999257,
+          "source_index": 167,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.675\n气相压力扰动（无量纲） = 0.002443664539",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 169,
+      "source_indices": [
+        169
+      ],
+      "x_display_bp": 208.53139135921822,
+      "y_display_bp": 114.24698637044489,
+      "x_normalized": 0.7415850891190836,
+      "y_normalized": 0.565202920211534,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.695\n气相压力扰动（无量纲） = 0.0007647302285",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.695,
+          "y": 0.000764730228500099,
+          "source_index": 169,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.695\n气相压力扰动（无量纲） = 0.0007647302285",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 171,
+      "source_indices": [
+        171
+      ],
+      "x_display_bp": 210.3727032504893,
+      "y_display_bp": 104.92121846967777,
+      "x_normalized": 0.7481332132843902,
+      "y_normalized": 0.5190664625404534,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.715\n气相压力扰动（无量纲） = -0.0009298859978",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.715,
+          "y": -0.0009298859977699969,
+          "source_index": 171,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.715\n气相压力扰动（无量纲） = -0.0009298859978",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 212.2140151417604,
+      "y_display_bp": 95.65949858509921,
+      "x_normalized": 0.7546813374496967,
+      "y_normalized": 0.4732468633435748,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.735\n气相压力扰动（无量纲） = -0.002612863847",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.735,
+          "y": -0.0026128638465200416,
+          "source_index": 173,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.735\n气相压力扰动（无量纲） = -0.002612863847",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 176,
+      "source_indices": [
+        176
+      ],
+      "x_display_bp": 214.97598297866705,
+      "y_display_bp": 82.29949749449264,
+      "x_normalized": 0.7645035236976567,
+      "y_normalized": 0.4071522391409223,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.765\n气相压力扰动（无量纲） = -0.00504055397",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.765,
+          "y": -0.005040553970489969,
+          "source_index": 176,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.765\n气相压力扰动（无量纲） = -0.00504055397",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 179,
+      "source_indices": [
+        179
+      ],
+      "x_display_bp": 217.73795081557364,
+      "y_display_bp": 70.00444781935795,
+      "x_normalized": 0.7743257099456164,
+      "y_normalized": 0.34632614471774614,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.795\n气相压力扰动（无量纲） = -0.007274728239",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.795,
+          "y": -0.00727472823945996,
+          "source_index": 179,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.795\n气相压力扰动（无量纲） = -0.007274728239",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 182,
+      "source_indices": [
+        182
+      ],
+      "x_display_bp": 220.49991865248032,
+      "y_display_bp": 59.141067584313156,
+      "x_normalized": 0.7841478961935764,
+      "y_normalized": 0.2925828082212662,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.825\n气相压力扰动（无量纲） = -0.009248749104",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.825,
+          "y": -0.009248749104480036,
+          "source_index": 182,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.825\n气相压力扰动（无量纲） = -0.009248749104",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 185,
+      "source_indices": [
+        185
+      ],
+      "x_display_bp": 223.26188648938694,
+      "y_display_bp": 50.12107346200746,
+      "x_normalized": 0.7939700824415362,
+      "y_normalized": 0.24795907520053323,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.855\n气相压力扰动（无量纲） = -0.01088780216",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.855,
+          "y": -0.010887802162970028,
+          "source_index": 185,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.855\n气相压力扰动（无量纲） = -0.01088780216",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 236.15106972828448,
+      "y_display_bp": 39.56660193068403,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.19574397246293726,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.995\n气相压力扰动（无量纲） = -0.0128056902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.995,
+          "y": -0.012805690202539965,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "气相压力扰动（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.995\n气相压力扰动（无量纲） = -0.0128056902",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-07-dustywave-p.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-07-dustywave-p.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.62,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

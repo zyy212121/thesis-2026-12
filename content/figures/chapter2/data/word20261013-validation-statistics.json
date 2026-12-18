@@ -1,0 +1,32 @@
+{
+  "source_file": "2-3b.csv",
+  "source_sha256": "5a516976e92cdf45ced0cd557d4bdfae6888a5b5cc7c50a6d506b77945843fc0",
+  "inverse_sample_count": 20,
+  "matched_sample_count": 20,
+  "matching": "exact (series,time_s), no interpolation",
+  "fixed_reference_scale_MW_m2": 15.0,
+  "fixed_reference_scale_definition": "max over both standard-input boundaries minus min over both boundaries",
+  "observed_envelope_half_width_MW_m2": 0.4952830199999996,
+  "observed_envelope_half_width_fixed_scale_percent": 3.301886799999997,
+  "envelope_definition": "q_ref,j(t) +/- max over the 20 retained digitized inverse points of abs(q_inv,j(t_i)-q_ref,j(t_i))",
+  "is_acceptance_tolerance": false,
+  "is_confidence_interval": false,
+  "scope": "Only the 20 accepted digitized inverse samples; not the missing original full solver output.",
+  "noise_scope": "2-3a shows previously accepted recovered median +/-5 K; original random draws, distribution and seed are unavailable.",
+  "per_boundary": {
+    "top": {
+      "sample_count": 10,
+      "max_abs_error_MW_m2": 0.37735849,
+      "mean_abs_error_MW_m2": 0.19103773599999999,
+      "rmse_MW_m2": 0.22993771177587385,
+      "max_abs_fixed_scale_error_percent": 2.5157232666666665
+    },
+    "bottom": {
+      "sample_count": 10,
+      "max_abs_error_MW_m2": 0.4952830199999996,
+      "mean_abs_error_MW_m2": 0.21933962199999998,
+      "rmse_MW_m2": 0.26615437959414623,
+      "max_abs_fixed_scale_error_percent": 3.301886799999997
+    }
+  }
+}

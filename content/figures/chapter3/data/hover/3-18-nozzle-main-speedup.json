@@ -1,0 +1,401 @@
+{
+  "figure_id": "3-18-nozzle-main-speedup",
+  "input_points": 12,
+  "mapped_source_points": 12,
+  "visible_source_points": 12,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 11,
+  "hotspots": 10,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 149.6692913385827,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "L1/L0",
+      "input_points": 6,
+      "finite_source_points": 6,
+      "mapped_source_points": 6,
+      "visible_source_points": 6,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 5,
+      "hotspots": 5,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        20
+      ],
+      "retained_required_source_indices": [
+        0,
+        20
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "S1/L0",
+      "input_points": 6,
+      "finite_source_points": 6,
+      "mapped_source_points": 6,
+      "visible_source_points": 6,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 6,
+      "hotspots": 5,
+      "grouped_endpoint_extrema_hotspots": 1,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        3,
+        19,
+        23
+      ],
+      "retained_required_source_indices": [
+        3,
+        19,
+        23
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      9
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "L1/L0",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 20.25817043831086,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1882944911921415,
+      "tooltip": "L1/L0\n平均单元颗粒数 = 0.9975\n整步加速比 = 0.3272071193",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 0.327207119282155,
+          "source_index": 0,
+          "hover_values": {
+            "95%CI下界": 0.3179666286052388,
+            "95%CI上界": 0.3307127107675432
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "L1/L0\n平均单元颗粒数 = 0.9975\n整步加速比 = 0.3272071193",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1/L0",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 59.66595689824831,
+      "y_display_bp": 22.177409142484418,
+      "x_normalized": 0.398651963703574,
+      "y_normalized": 0.20613332201741702,
+      "tooltip": "L1/L0\n平均单元颗粒数 = 9.975\n整步加速比 = 0.3618143991",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.975,
+          "y": 0.3618143991033066,
+          "source_index": 4,
+          "hover_values": {
+            "95%CI下界": 0.3516033952880747,
+            "95%CI上界": 0.3644980378126351
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "L1/L0\n平均单元颗粒数 = 9.975\n整步加速比 = 0.3618143991",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1/L0",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 91.15388627964525,
+      "y_display_bp": 57.15191103534478,
+      "x_normalized": 0.6090353302564682,
+      "y_normalized": 0.5312123343926252,
+      "tooltip": "L1/L0\n平均单元颗粒数 = 99.75\n整步加速比 = 0.9924667359",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 99.75,
+          "y": 0.9924667358759796,
+          "source_index": 8,
+          "hover_values": {
+            "95%CI下界": 0.9920303815247312,
+            "95%CI上界": 0.9933906181781664
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "L1/L0\n平均单元颗粒数 = 99.75\n整步加速比 = 0.9924667359",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1/L0",
+      "anchor_source_index": 12,
+      "source_indices": [
+        12
+      ],
+      "x_display_bp": 113.16300441589254,
+      "y_display_bp": 84.99425262838407,
+      "x_normalized": 0.7560869928881708,
+      "y_normalized": 0.7899997485781018,
+      "tooltip": "L1/L0\n平均单元颗粒数 = 498.75\n整步加速比 = 1.494513565",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 498.75,
+          "y": 1.4945135653251118,
+          "source_index": 12,
+          "hover_values": {
+            "95%CI下界": 1.489586770140732,
+            "95%CI上界": 1.500352057797032
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "L1/L0\n平均单元颗粒数 = 498.75\n整步加速比 = 1.494513565",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "L1/L0",
+      "anchor_source_index": 20,
+      "source_indices": [
+        20
+      ],
+      "x_display_bp": 125.69331130699015,
+      "y_display_bp": 90.84925465651736,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.8444204886530006,
+      "tooltip": "L1/L0\n平均单元颗粒数 = 1246.875\n整步加速比 = 1.600089642",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1246.875,
+          "y": 1.600089642495914,
+          "source_index": 20,
+          "hover_values": {
+            "95%CI下界": 1.5963577716883357,
+            "95%CI上界": 1.6149614690600231
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "L1/L0\n平均单元颗粒数 = 1246.875\n整步加速比 = 1.600089642",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "S1/L0",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 20.08860034023416,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1867183806822619,
+      "tooltip": "S1/L0\n平均单元颗粒数 = 0.9975\n整步加速比 = 0.3241494695",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 0.3241494694855564,
+          "source_index": 3,
+          "hover_values": {
+            "95%CI下界": 0.3146681460250446,
+            "95%CI上界": 0.3283025542888636
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "S1/L0\n平均单元颗粒数 = 0.9975\n整步加速比 = 0.3241494695",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "S1/L0",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 59.66595689824831,
+      "y_display_bp": 21.91248470848488,
+      "x_normalized": 0.398651963703574,
+      "y_normalized": 0.20367091744558202,
+      "tooltip": "S1/L0\n平均单元颗粒数 = 9.975\n整步加速比 = 0.3570373414",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.975,
+          "y": 0.3570373414090526,
+          "source_index": 7,
+          "hover_values": {
+            "95%CI下界": 0.3477427628679735,
+            "95%CI上界": 0.3604870193824344
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "S1/L0\n平均单元颗粒数 = 9.975\n整步加速比 = 0.3570373414",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "S1/L0",
+      "anchor_source_index": 11,
+      "source_indices": [
+        11
+      ],
+      "x_display_bp": 91.15388627964525,
+      "y_display_bp": 58.88824047523327,
+      "x_normalized": 0.6090353302564682,
+      "y_normalized": 0.5473510705840953,
+      "tooltip": "S1/L0\n平均单元颗粒数 = 99.75\n整步加速比 = 1.023775837",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 99.75,
+          "y": 1.023775837061389,
+          "source_index": 11,
+          "hover_values": {
+            "95%CI下界": 1.0161999879025587,
+            "95%CI上界": 1.0295274162749597
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "S1/L0\n平均单元颗粒数 = 99.75\n整步加速比 = 1.023775837",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "S1/L0",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 113.16300441589254,
+      "y_display_bp": 89.87604387542302,
+      "x_normalized": 0.7560869928881708,
+      "y_normalized": 0.8353747443985089,
+      "tooltip": "S1/L0\n平均单元颗粒数 = 498.75\n整步加速比 = 1.582540925",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 498.75,
+          "y": 1.582540925000246,
+          "source_index": 15,
+          "hover_values": {
+            "95%CI下界": 1.5772109406550947,
+            "95%CI上界": 1.5915202019222312
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "S1/L0\n平均单元颗粒数 = 498.75\n整步加速比 = 1.582540925",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "S1/L0",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19,
+        23
+      ],
+      "x_display_bp": 122.64181566104222,
+      "y_display_bp": 97.15960575325859,
+      "x_normalized": 0.8194186968093624,
+      "y_normalized": 0.9030735813704758,
+      "tooltip": "S1/L0\n平均单元颗粒数 = 997.5\n整步加速比 = 1.713876471",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 997.5,
+          "y": 1.713876471460825,
+          "source_index": 19,
+          "hover_values": {
+            "95%CI下界": 1.6995568368272536,
+            "95%CI上界": 1.7213670441352829
+          }
+        },
+        {
+          "x": 1246.875,
+          "y": 1.712978663909413,
+          "source_index": 23,
+          "hover_values": {
+            "95%CI下界": 1.701797363403254,
+            "95%CI上界": 1.7210691731094776
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "display_tooltip": "S1/L0\n平均单元颗粒数 = 997.5\n整步加速比 = 1.713876471",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-18-nozzle-main-speedup.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-18-nozzle-main-speedup.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.33,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

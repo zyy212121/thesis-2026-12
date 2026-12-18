@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="820" viewBox="0 0 760 820" role="img">
+<title>石墨量热仪结构与测温点布置</title><desc>具有短T形外沿的石墨量热体，受热面40乘20平方毫米，五支K型热电偶结点距受热面5、10、15、20、25毫米，引线连接数据采集系统。</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#25282d" stroke-width="1.2" stroke-linejoin="round"/></marker>
+  <marker id="heat" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 Z" fill="#ce610d"/></marker>
+  <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#eef0f2"/><line x1="0" y1="0" x2="0" y2="14" stroke="#b3b9bf" stroke-width="2"/></pattern>
+</defs>
+<rect x="0" y="0" width="760" height="820" fill="white"/>
+<g font-family="Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#25282d" stroke-linejoin="round" stroke-linecap="round">
+<text x="430" y="45" font-size="34" fill="#ce610d" text-anchor="middle" >入射热流</text>
+<path d="M300 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<path d="M365 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<path d="M430 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<path d="M495 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<path d="M560 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<text x="430" y="146" font-size="28" fill="#25282d" text-anchor="middle" >受热面 40 × 20 mm²</text>
+<path d="M222 180 H638 V196 H620 V654 H240 V196 H222 Z" fill="#3f4246" stroke="#25282d" stroke-width="2.5" />
+<path d="M222 180 H638" fill="none" stroke="#ce610d" stroke-width="5" />
+<path d="M108 722 V260 H430" fill="none" stroke="#25282d" stroke-width="3.0" />
+<path d="M242 260 H430" fill="none" stroke="#b9bec4" stroke-width="2.2" />
+<text x="451" y="270" font-size="28" fill="white" text-anchor="start" font-family="DejaVu Sans, sans-serif">TC1</text>
+<text x="607" y="270" font-size="27" fill="white" text-anchor="end" font-family="DejaVu Sans, sans-serif">5 mm</text>
+<circle cx="430" cy="260" r="8" fill="#ce610d" stroke="white" stroke-width="2.3"/>
+<path d="M430 340 H699 V696 H284 V722" fill="none" stroke="#25282d" stroke-width="3.0" />
+<path d="M430 340 H618" fill="none" stroke="#b9bec4" stroke-width="2.2" />
+<text x="250" y="350" font-size="28" fill="white" text-anchor="start" font-family="DejaVu Sans, sans-serif">TC2</text>
+<text x="414" y="350" font-size="27" fill="white" text-anchor="end" font-family="DejaVu Sans, sans-serif">10 mm</text>
+<circle cx="430" cy="340" r="8" fill="#ce610d" stroke="white" stroke-width="2.3"/>
+<path d="M152 722 V420 H430" fill="none" stroke="#25282d" stroke-width="3.0" />
+<path d="M242 420 H430" fill="none" stroke="#b9bec4" stroke-width="2.2" />
+<text x="451" y="430" font-size="28" fill="white" text-anchor="start" font-family="DejaVu Sans, sans-serif">TC3</text>
+<text x="607" y="430" font-size="27" fill="white" text-anchor="end" font-family="DejaVu Sans, sans-serif">15 mm</text>
+<circle cx="430" cy="420" r="8" fill="#ce610d" stroke="white" stroke-width="2.3"/>
+<path d="M430 500 H670 V674 H240 V722" fill="none" stroke="#25282d" stroke-width="3.0" />
+<path d="M430 500 H618" fill="none" stroke="#b9bec4" stroke-width="2.2" />
+<text x="250" y="510" font-size="28" fill="white" text-anchor="start" font-family="DejaVu Sans, sans-serif">TC4</text>
+<text x="414" y="510" font-size="27" fill="white" text-anchor="end" font-family="DejaVu Sans, sans-serif">20 mm</text>
+<circle cx="430" cy="500" r="8" fill="#ce610d" stroke="white" stroke-width="2.3"/>
+<path d="M196 722 V580 H430" fill="none" stroke="#25282d" stroke-width="3.0" />
+<path d="M242 580 H430" fill="none" stroke="#b9bec4" stroke-width="2.2" />
+<text x="451" y="590" font-size="28" fill="white" text-anchor="start" font-family="DejaVu Sans, sans-serif">TC5</text>
+<text x="607" y="590" font-size="27" fill="white" text-anchor="end" font-family="DejaVu Sans, sans-serif">25 mm</text>
+<circle cx="430" cy="580" r="8" fill="#ce610d" stroke="white" stroke-width="2.3"/>
+<text x="430" y="632" font-size="30" fill="white" text-anchor="middle" >石墨量热体</text>
+<text x="121" y="190" font-size="28" fill="#25282d" text-anchor="middle" >热电偶引线</text>
+<path d="M121 205 V225 L186 260" fill="none" stroke="#25282d" stroke-width="2.0" marker-end="url(#arrow)"/>
+<rect x="58" y="722" width="260" height="68" rx="4" fill="#f4f5f6" stroke="#25282d" stroke-width="2.3"/>
+<text x="188" y="766" font-size="29" fill="#25282d" text-anchor="middle" >数据采集系统</text>
+<text x="510" y="727" font-size="29" fill="#25282d" text-anchor="middle" >K 型热电偶</text>
+<text x="510" y="769" font-size="28" fill="#25282d" text-anchor="middle" >丝径 0.2 mm</text>
+</g>
+</svg>

@@ -1,0 +1,1225 @@
+{
+  "figure_id": "3-08-windsand-u_p",
+  "input_points": 400,
+  "mapped_source_points": 400,
+  "visible_source_points": 400,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 40,
+  "hotspots": 38,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 149.6692913385827,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "文献 UGKWP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 20,
+      "hotspots": 19,
+      "grouped_endpoint_extrema_hotspots": 1,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        125,
+        196,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        125,
+        196,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "GPU-Riemann-UGKP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 20,
+      "hotspots": 19,
+      "grouped_endpoint_extrema_hotspots": 1,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        127,
+        192,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        127,
+        192,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      19
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      2,
+      21
+    ],
+    [
+      3,
+      22
+    ],
+    [
+      4,
+      22
+    ],
+    [
+      4,
+      23
+    ],
+    [
+      5,
+      24
+    ],
+    [
+      6,
+      25
+    ],
+    [
+      7,
+      26
+    ],
+    [
+      8,
+      27
+    ],
+    [
+      9,
+      28
+    ],
+    [
+      10,
+      29
+    ],
+    [
+      11,
+      29
+    ],
+    [
+      11,
+      30
+    ],
+    [
+      12,
+      30
+    ],
+    [
+      12,
+      31
+    ],
+    [
+      13,
+      31
+    ],
+    [
+      13,
+      32
+    ],
+    [
+      14,
+      32
+    ],
+    [
+      14,
+      33
+    ],
+    [
+      15,
+      33
+    ],
+    [
+      15,
+      34
+    ],
+    [
+      16,
+      34
+    ],
+    [
+      16,
+      35
+    ],
+    [
+      17,
+      35
+    ],
+    [
+      17,
+      36
+    ],
+    [
+      18,
+      37
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 19.991646693734417,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.18581722143925505,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.0025\n颗粒速度（无量纲） = 0.0004779550194",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 0.000477955019446,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.0025\n颗粒速度（无量纲） = 0.0004779550194",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 19.86817274887351,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.1846695628343544,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.0975\n颗粒速度（无量纲） = -1.789326669e-06",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": -1.7893266685714344e-06,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.0975\n颗粒速度（无量纲） = -1.789326669e-06",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 20.58252640541976,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.19130929660005758,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.1925\n颗粒速度（无量纲） = 0.002773752738",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 0.0027737527380188,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.1925\n颗粒速度（无量纲） = 0.002773752738",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 56.10954096427805,
+      "y_display_bp": 27.09850562341266,
+      "x_normalized": 0.3748901358619166,
+      "y_normalized": 0.25187364989181726,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.2875\n颗粒速度（无量纲） = 0.02809086877",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2875,
+          "y": 0.0280908687721229,
+          "source_index": 57,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.2875\n颗粒速度（无量纲） = 0.02809086877",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 59.53972682624274,
+      "y_display_bp": 37.49678782249245,
+      "x_normalized": 0.3978085704404896,
+      "y_normalized": 0.3485230122767497,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3225\n颗粒速度（无量纲） = 0.06849224333",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3225,
+          "y": 0.0684922433287704,
+          "source_index": 64,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3225\n颗粒速度（无量纲） = 0.06849224333",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 61.98985958478893,
+      "y_display_bp": 47.24519457424073,
+      "x_normalized": 0.414178880853756,
+      "y_normalized": 0.43913194929029026,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3475\n颗粒速度（无量纲） = 0.1063685988",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3475,
+          "y": 0.1063685987659009,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3475\n颗粒速度（无量纲） = 0.1063685988",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 74,
+      "source_indices": [
+        74
+      ],
+      "x_display_bp": 64.43999234333513,
+      "y_display_bp": 57.69671164394941,
+      "x_normalized": 0.43054919126702235,
+      "y_normalized": 0.5362761161250752,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3725\n颗粒速度（无量纲） = 0.1469768115",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3725,
+          "y": 0.146976811520106,
+          "source_index": 74,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3725\n颗粒速度（无量纲） = 0.1469768115",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 79,
+      "source_indices": [
+        79
+      ],
+      "x_display_bp": 66.89012510188135,
+      "y_display_bp": 68.28981149642516,
+      "x_normalized": 0.4469195016802888,
+      "y_normalized": 0.6347362585620929,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3975\n颗粒速度（无量纲） = 0.1881351285",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3975,
+          "y": 0.1881351285057437,
+          "source_index": 79,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.3975\n颗粒速度（无量纲） = 0.1881351285",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 84,
+      "source_indices": [
+        84
+      ],
+      "x_display_bp": 69.34025786042753,
+      "y_display_bp": 78.41372947950556,
+      "x_normalized": 0.4632898120935551,
+      "y_normalized": 0.7288354760259798,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.4225\n颗粒速度（无量纲） = 0.2274704913",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4225,
+          "y": 0.2274704912689708,
+          "source_index": 84,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.4225\n颗粒速度（无量纲） = 0.2274704913",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 92,
+      "source_indices": [
+        92
+      ],
+      "x_display_bp": 73.26047027410145,
+      "y_display_bp": 87.51193195114219,
+      "x_normalized": 0.48948230875478127,
+      "y_normalized": 0.8134009312518933,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.4625\n颗粒速度（无量纲） = 0.2628205499",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4625,
+          "y": 0.2628205499432139,
+          "source_index": 92,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.4625\n颗粒速度（无量纲） = 0.2628205499",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 125,
+      "source_indices": [
+        125
+      ],
+      "x_display_bp": 89.43134648050639,
+      "y_display_bp": 97.57501537422678,
+      "x_normalized": 0.5975263574823395,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.6275\n颗粒速度（无量纲） = 0.3019195468",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6275,
+          "y": 0.3019195467570155,
+          "source_index": 125,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.6275\n颗粒速度（无量纲） = 0.3019195468",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 140,
+      "source_indices": [
+        140
+      ],
+      "x_display_bp": 96.78174475614499,
+      "y_display_bp": 88.4717307116257,
+      "x_normalized": 0.6466372887221387,
+      "y_normalized": 0.8223220142195001,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7025\n颗粒速度（无量纲） = 0.2665497418",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7025,
+          "y": 0.2665497417922995,
+          "source_index": 140,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7025\n颗粒速度（无量纲） = 0.2665497418",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 146,
+      "source_indices": [
+        146
+      ],
+      "x_display_bp": 99.72190406640043,
+      "y_display_bp": 78.8803055523806,
+      "x_normalized": 0.6662816612180583,
+      "y_normalized": 0.7331721807897175,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7325\n颗粒速度（无量纲） = 0.229283321",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7325,
+          "y": 0.2292833209574229,
+          "source_index": 146,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7325\n颗粒速度（无量纲） = 0.229283321",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 151,
+      "source_indices": [
+        151
+      ],
+      "x_display_bp": 102.17203682494663,
+      "y_display_bp": 67.83704639712552,
+      "x_normalized": 0.6826519716313247,
+      "y_normalized": 0.6305279232505803,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7575\n颗粒速度（无量纲） = 0.1863759598",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7575,
+          "y": 0.1863759598264592,
+          "source_index": 151,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7575\n颗粒速度（无量纲） = 0.1863759598",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 155,
+      "source_indices": [
+        155
+      ],
+      "x_display_bp": 104.1321430317836,
+      "y_display_bp": 56.8511984909229,
+      "x_normalized": 0.6957482199619378,
+      "y_normalized": 0.5284172885260975,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7775\n颗粒速度（无量纲） = 0.1436916637",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7775,
+          "y": 0.1436916637491579,
+          "source_index": 155,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7775\n颗粒速度（无量纲） = 0.1436916637",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 158,
+      "source_indices": [
+        158
+      ],
+      "x_display_bp": 105.60222268691132,
+      "y_display_bp": 47.49952079993601,
+      "x_normalized": 0.7055704062098976,
+      "y_normalized": 0.44149584623794097,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7925\n颗粒速度（无量纲） = 0.1073567552",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7925,
+          "y": 0.1073567551658881,
+          "source_index": 158,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.7925\n颗粒速度（无量纲） = 0.1073567552",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 161,
+      "source_indices": [
+        161
+      ],
+      "x_display_bp": 107.07230234203904,
+      "y_display_bp": 38.19125816198021,
+      "x_normalized": 0.7153925924578575,
+      "y_normalized": 0.35497793571715014,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.8075\n颗粒速度（无量纲） = 0.07119053097",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8075,
+          "y": 0.0711905309658005,
+          "source_index": 161,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.8075\n颗粒速度（无量纲） = 0.07119053097",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 165,
+      "source_indices": [
+        165
+      ],
+      "x_display_bp": 109.03240854887599,
+      "y_display_bp": 26.867649578581375,
+      "x_normalized": 0.7284888407884706,
+      "y_normalized": 0.24972790224730482,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.8275\n颗粒速度（无量纲） = 0.02719390316",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8275,
+          "y": 0.0271939031620993,
+          "source_index": 165,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.8275\n颗粒速度（无量纲） = 0.02719390316",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "文献 UGKWP",
+      "anchor_source_index": 196,
+      "source_indices": [
+        196,
+        199
+      ],
+      "x_display_bp": 124.22323165186245,
+      "y_display_bp": 19.562788342115738,
+      "x_normalized": 0.8299847653507223,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.9825\n颗粒速度（无量纲） = -0.001188326638",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9825,
+          "y": -0.0011883266378287,
+          "source_index": 196,
+          "hover_values": {}
+        },
+        {
+          "x": 0.9975,
+          "y": 0.000870255340736,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "文献 UGKWP\n轴向位置（无量纲） = 0.9825\n颗粒速度（无量纲） = -0.001188326638",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 19.8688607308011,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1846759574496727,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.0025\n颗粒速度（无量纲） = 8.837509622e-07",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0025,
+          "y": 8.8375096219469e-07,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.0025\n颗粒速度（无量纲） = 8.837509622e-07",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 37.48853199932692,
+      "y_display_bp": 20.266478234520086,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.18837171002416328,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.0975\n颗粒速度（无量纲） = 0.001545782552",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0975,
+          "y": 0.0015457825515979,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.0975\n颗粒速度（无量纲） = 0.001545782552",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 46.79903648180249,
+      "y_display_bp": 20.708677964184513,
+      "x_normalized": 0.31268295629150433,
+      "y_normalized": 0.1924818429384862,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.1925\n颗粒速度（无量纲） = 0.003263900657",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1925,
+          "y": 0.0032639006565866,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.1925\n颗粒速度（无量纲） = 0.003263900657",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 56.10954096427805,
+      "y_display_bp": 29.778010418225225,
+      "x_normalized": 0.3748901358619166,
+      "y_normalized": 0.276778958765712,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.2875\n颗粒速度（无量纲） = 0.03850178807",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2875,
+          "y": 0.038501788072922,
+          "source_index": 57,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.2875\n颗粒速度（无量纲） = 0.03850178807",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 63,
+      "source_indices": [
+        63
+      ],
+      "x_display_bp": 59.0497002745335,
+      "y_display_bp": 38.92656146133029,
+      "x_normalized": 0.3945345083578364,
+      "y_normalized": 0.3618123910320878,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3175\n颗粒速度（无量纲） = 0.07404747055",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3175,
+          "y": 0.074047470548803,
+          "source_index": 63,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3175\n颗粒速度（无量纲） = 0.07404747055",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 68,
+      "source_indices": [
+        68
+      ],
+      "x_display_bp": 61.4998330330797,
+      "y_display_bp": 48.97088930321676,
+      "x_normalized": 0.41090481877110274,
+      "y_normalized": 0.4551718385752081,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3425\n颗粒速度（无量纲） = 0.1130735946",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3425,
+          "y": 0.11307359462781,
+          "source_index": 68,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3425\n颗粒速度（无量纲） = 0.1130735946",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 63.949965791625885,
+      "y_display_bp": 59.087469279512916,
+      "x_normalized": 0.427275129184369,
+      "y_normalized": 0.5492028511507012,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3675\n颗粒速度（无量纲） = 0.1523804464",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3675,
+          "y": 0.15238044637788,
+          "source_index": 73,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3675\n颗粒速度（无量纲） = 0.1523804464",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 78,
+      "source_indices": [
+        78
+      ],
+      "x_display_bp": 66.40009855017209,
+      "y_display_bp": 68.27857193973553,
+      "x_normalized": 0.44364543959763547,
+      "y_normalized": 0.6346317897693882,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3925\n颗粒速度（无量纲） = 0.1880914585",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3925,
+          "y": 0.18809145845227,
+          "source_index": 78,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.3925\n颗粒速度（无量纲） = 0.1880914585",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 85,
+      "source_indices": [
+        85
+      ],
+      "x_display_bp": 69.83028441213676,
+      "y_display_bp": 79.10029719415266,
+      "x_normalized": 0.46656387417620837,
+      "y_normalized": 0.7352169465981666,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.4275\n颗粒速度（无量纲） = 0.2301380741",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4275,
+          "y": 0.23013807413188,
+          "source_index": 85,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.4275\n颗粒速度（无量纲） = 0.2301380741",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 99,
+      "source_indices": [
+        99
+      ],
+      "x_display_bp": 76.69065613606614,
+      "y_display_bp": 88.37027723342746,
+      "x_normalized": 0.5124007433333543,
+      "y_normalized": 0.8213790301965754,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.4975\n颗粒速度（无量纲） = 0.2661555555",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4975,
+          "y": 0.26615555553208,
+          "source_index": 99,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.4975\n颗粒速度（无量纲） = 0.2661555555",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 127,
+      "source_indices": [
+        127
+      ],
+      "x_display_bp": 90.41139958392488,
+      "y_display_bp": 94.35928085495284,
+      "x_normalized": 0.6040744816476461,
+      "y_normalized": 0.8770452806655908,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.6375\n颗粒速度（无量纲） = 0.2894251662",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6375,
+          "y": 0.2894251662141,
+          "source_index": 127,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.6375\n颗粒速度（无量纲） = 0.2894251662",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 141,
+      "source_indices": [
+        141
+      ],
+      "x_display_bp": 97.27177130785424,
+      "y_display_bp": 85.10231830334324,
+      "x_normalized": 0.649911350804792,
+      "y_normalized": 0.7910041912716675,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7075\n颗粒速度（无量纲） = 0.2534582628",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7075,
+          "y": 0.25345826282139,
+          "source_index": 141,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7075\n颗粒速度（无量纲） = 0.2534582628",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 149,
+      "source_indices": [
+        149
+      ],
+      "x_display_bp": 101.19198372152815,
+      "y_display_bp": 74.196341131272,
+      "x_normalized": 0.6761038474660181,
+      "y_normalized": 0.6896359345072385,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7475\n颗粒速度（无量纲） = 0.2110842956",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7475,
+          "y": 0.21108429564111,
+          "source_index": 149,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7475\n颗粒速度（无量纲） = 0.2110842956",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 154,
+      "source_indices": [
+        154
+      ],
+      "x_display_bp": 103.64211648007435,
+      "y_display_bp": 63.825224108063885,
+      "x_normalized": 0.6924741578792846,
+      "y_normalized": 0.5932390654550321,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7725\n颗粒速度（无量纲） = 0.1707884684",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7725,
+          "y": 0.17078846836855,
+          "source_index": 154,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7725\n颗粒速度（无量纲） = 0.1707884684",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 158,
+      "source_indices": [
+        158
+      ],
+      "x_display_bp": 105.60222268691132,
+      "y_display_bp": 53.25936139908711,
+      "x_normalized": 0.7055704062098976,
+      "y_normalized": 0.49503208527135223,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7925\n颗粒速度（无量纲） = 0.1297359783",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7925,
+          "y": 0.12973597828925,
+          "source_index": 158,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.7925\n颗粒速度（无量纲） = 0.1297359783",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 162,
+      "source_indices": [
+        162
+      ],
+      "x_display_bp": 107.56232889374827,
+      "y_display_bp": 41.57565083343236,
+      "x_normalized": 0.7186666545405108,
+      "y_normalized": 0.38643499636367074,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.8125\n颗粒速度（无量纲） = 0.08434021409",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8125,
+          "y": 0.084340214091174,
+          "source_index": 162,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.8125\n颗粒速度（无量纲） = 0.08434021409",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 165,
+      "source_indices": [
+        165
+      ],
+      "x_display_bp": 109.03240854887599,
+      "y_display_bp": 31.242837568669337,
+      "x_normalized": 0.7284888407884706,
+      "y_normalized": 0.29039415090841897,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.8275\n颗粒速度（无量纲） = 0.04419321183",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8275,
+          "y": 0.044193211832423,
+          "source_index": 165,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.8275\n颗粒速度（无量纲） = 0.04419321183",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 171,
+      "source_indices": [
+        171
+      ],
+      "x_display_bp": 111.97256785913144,
+      "y_display_bp": 21.83618125675685,
+      "x_normalized": 0.7481332132843903,
+      "y_normalized": 0.20296169645926024,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.8575\n颗粒速度（无量纲） = 0.007644689903",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8575,
+          "y": 0.0076446899028238,
+          "source_index": 171,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.8575\n颗粒速度（无量纲） = 0.007644689903",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 192,
+      "source_indices": [
+        192,
+        199
+      ],
+      "x_display_bp": 122.26312544502548,
+      "y_display_bp": 19.85749158096856,
+      "x_normalized": 0.8168885170201091,
+      "y_normalized": 0.18457028412198873,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.9625\n颗粒速度（无量纲） = -4.328982232e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9625,
+          "y": -4.3289822324333e-05,
+          "source_index": 192,
+          "hover_values": {}
+        },
+        {
+          "x": 0.9975,
+          "y": 0.0007985937304696,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-windsand.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 0.9625\n颗粒速度（无量纲） = -4.328982232e-05",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-08-windsand-u_p.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-08-windsand-u_p.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.33,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

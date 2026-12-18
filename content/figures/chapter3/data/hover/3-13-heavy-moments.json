@@ -1,0 +1,503 @@
+{
+  "figure_id": "3-13-heavy-moments",
+  "input_points": 14,
+  "mapped_source_points": 14,
+  "visible_source_points": 14,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 14,
+  "hotspots": 14,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "未分块",
+      "input_points": 7,
+      "finite_source_points": 7,
+      "mapped_source_points": 7,
+      "visible_source_points": 7,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 7,
+      "hotspots": 7,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        6
+      ],
+      "retained_required_source_indices": [
+        0,
+        6
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "自适应分块",
+      "input_points": 7,
+      "finite_source_points": 7,
+      "mapped_source_points": 7,
+      "visible_source_points": 7,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 7,
+      "hotspots": 7,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        1,
+        6
+      ],
+      "retained_required_source_indices": [
+        0,
+        1,
+        6
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      9
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269286,
+      "y_display_bp": 29.070728131662825,
+      "x_normalized": 0.18826859715067973,
+      "y_normalized": 0.18576590420287953,
+      "tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 11\n阶段时间 / ms = 1.623551965",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 11.0,
+          "y": 1.623551965,
+          "source_index": 0,
+          "hover_values": {
+            "标准差 / ms": 0.0182138290845272,
+            "重复测试均值 / ms": 1.614335978
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 11\n阶段时间 / ms = 1.623551965",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 64.62629064030227,
+      "y_display_bp": 29.093042876120673,
+      "x_normalized": 0.2968583228920134,
+      "y_normalized": 0.185908498453099,
+      "tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 22\n阶段时间 / ms = 1.626111985",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 22.0,
+          "y": 1.626111985,
+          "source_index": 1,
+          "hover_values": {
+            "标准差 / ms": 0.0048220686549194,
+            "重复测试均值 / ms": 1.626009597
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 22\n阶段时间 / ms = 1.626111985",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 88.26635943791167,
+      "y_display_bp": 31.159372200470184,
+      "x_normalized": 0.40544804863334716,
+      "y_normalized": 0.19911262370170715,
+      "tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 44\n阶段时间 / ms = 1.863168",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 44.0,
+          "y": 1.863168,
+          "source_index": 2,
+          "hover_values": {
+            "标准差 / ms": 0.0023850653191118,
+            "重复测试均值 / ms": 1.863270414
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 44\n阶段时间 / ms = 1.863168",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 37.90283468216298,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.24220426556551905,
+      "tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 88\n阶段时间 / ms = 2.63679993",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 88.0,
+          "y": 2.63679993,
+          "source_index": 3,
+          "hover_values": {
+            "标准差 / ms": 0.0411113341485749,
+            "重复测试均值 / ms": 2.619398403
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 88\n阶段时间 / ms = 2.63679993",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 135.54649703313046,
+      "y_display_bp": 52.027957092044794,
+      "x_normalized": 0.6226275001160145,
+      "y_normalized": 0.3324657177233038,
+      "tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 176\n阶段时间 / ms = 4.257279875",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 176.0,
+          "y": 4.257279875,
+          "source_index": 4,
+          "hover_values": {
+            "标准差 / ms": 0.021711482393461,
+            "重复测试均值 / ms": 4.2645504480000005
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 176\n阶段时间 / ms = 4.257279875",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 159.18656583073985,
+      "y_display_bp": 80.08183626611157,
+      "x_normalized": 0.731217225857348,
+      "y_normalized": 0.5117338188718509,
+      "tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 352\n阶段时间 / ms = 7.47571206",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 352.0,
+          "y": 7.47571206,
+          "source_index": 5,
+          "hover_values": {
+            "标准差 / ms": 0.3075707661202373,
+            "重复测试均值 / ms": 7.563980817
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 352\n阶段时间 / ms = 7.47571206",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "未分块",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 182.82663462834927,
+      "y_display_bp": 139.78670174944557,
+      "x_normalized": 0.8398069515986818,
+      "y_normalized": 0.893256024700014,
+      "tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 704\n阶段时间 / ms = 14.32524825",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 704.0,
+          "y": 14.32524825,
+          "source_index": 6,
+          "hover_values": {
+            "标准差 / ms": 0.2455758242486391,
+            "重复测试均值 / ms": 14.23493128
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "未分块\n稠密粒子单元初始颗粒数 / 10³ = 704\n阶段时间 / ms = 14.32524825",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "自适应分块",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269286,
+      "y_display_bp": 28.660279768919995,
+      "x_normalized": 0.18826859715067973,
+      "y_normalized": 0.18314308337471916,
+      "tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 11\n阶段时间 / ms = 1.576463995",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 11.0,
+          "y": 1.576463995,
+          "source_index": 0,
+          "hover_values": {
+            "标准差 / ms": 0.0235543934147421,
+            "重复测试均值 / ms": 1.572323203
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 11\n阶段时间 / ms = 1.576463995",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "自适应分块",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 64.62629064030227,
+      "y_display_bp": 28.606585683221216,
+      "x_normalized": 0.2968583228920134,
+      "y_normalized": 0.18279997086873012,
+      "tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 22\n阶段时间 / ms = 1.570304035",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 22.0,
+          "y": 1.570304035,
+          "source_index": 1,
+          "hover_values": {
+            "标准差 / ms": 0.0157747243069525,
+            "重复测试均值 / ms": 1.568784023
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 22\n阶段时间 / ms = 1.570304035",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "自适应分块",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 88.26635943791167,
+      "y_display_bp": 28.94604564542045,
+      "x_normalized": 0.40544804863334716,
+      "y_normalized": 0.1849691661683117,
+      "tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 44\n阶段时间 / ms = 1.609247985",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 44.0,
+          "y": 1.609247985,
+          "source_index": 2,
+          "hover_values": {
+            "标准差 / ms": 0.0125187870460821,
+            "重复测试均值 / ms": 1.604934396
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 44\n阶段时间 / ms = 1.609247985",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "自适应分块",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 28.736149350929058,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.18362790031633738,
+      "tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 88\n阶段时间 / ms = 1.585168",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 88.0,
+          "y": 1.585168,
+          "source_index": 3,
+          "hover_values": {
+            "标准差 / ms": 0.0075549804791416,
+            "重复测试均值 / ms": 1.588649605
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 88\n阶段时间 / ms = 1.585168",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "自适应分块",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 135.54649703313046,
+      "y_display_bp": 29.026099165744853,
+      "x_normalized": 0.6226275001160145,
+      "y_normalized": 0.18548071904446717,
+      "tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 176\n阶段时间 / ms = 1.618431985",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 176.0,
+          "y": 1.618431985,
+          "source_index": 4,
+          "hover_values": {
+            "标准差 / ms": 0.0079802813725045,
+            "重复测试均值 / ms": 1.620281599
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 176\n阶段时间 / ms = 1.618431985",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "自适应分块",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 159.18656583073985,
+      "y_display_bp": 29.409910120564675,
+      "x_normalized": 0.731217225857348,
+      "y_normalized": 0.18793332321530726,
+      "tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 352\n阶段时间 / ms = 1.662464025",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 352.0,
+          "y": 1.662464025,
+          "source_index": 5,
+          "hover_values": {
+            "标准差 / ms": 0.008670822001208,
+            "重复测试均值 / ms": 1.663692797
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 352\n阶段时间 / ms = 1.662464025",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "自适应分块",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 182.82663462834927,
+      "y_display_bp": 30.472083397028694,
+      "x_normalized": 0.8398069515986818,
+      "y_normalized": 0.19472075482791845,
+      "tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 704\n阶段时间 / ms = 1.784319995",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 704.0,
+          "y": 1.784319995,
+          "source_index": 6,
+          "hover_values": {
+            "标准差 / ms": 0.0063396184516631,
+            "重复测试均值 / ms": 1.785868789
+          }
+        }
+      ],
+      "x_label": "稠密粒子单元初始颗粒数 / 10³",
+      "y_label": "阶段时间 / ms",
+      "source_file": "heavy_laval_s2_stage_cost.csv",
+      "display_tooltip": "自适应分块\n稠密粒子单元初始颗粒数 / 10³ = 704\n阶段时间 / ms = 1.784319995",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-13-heavy-moments.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-13-heavy-moments.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.48,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

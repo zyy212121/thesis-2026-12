@@ -1,0 +1,467 @@
+{
+  "figure_id": "3-18-case-comparison",
+  "input_points": 16,
+  "mapped_source_points": 16,
+  "visible_source_points": 16,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 13,
+  "hotspots": 13,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 149.6692913385827,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "Taylor–Green 涡",
+      "input_points": 10,
+      "finite_source_points": 10,
+      "mapped_source_points": 10,
+      "visible_source_points": 10,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 8,
+      "hotspots": 8,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        9
+      ],
+      "retained_required_source_indices": [
+        0,
+        9
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "两相流拉瓦尔喷管",
+      "input_points": 6,
+      "finite_source_points": 6,
+      "mapped_source_points": 6,
+      "visible_source_points": 6,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 5,
+      "hotspots": 5,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        5
+      ],
+      "retained_required_source_indices": [
+        0,
+        5
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      1,
+      9
+    ],
+    [
+      4,
+      10
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "Taylor–Green 涡",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 47.169880397932076,
+      "y_display_bp": 24.265584708957377,
+      "x_normalized": 0.31516071183382643,
+      "y_normalized": 0.22554237758866003,
+      "tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 4\nL1/L0 整步加速比 = 0.3961531239",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.0,
+          "y": 0.3961531239220878,
+          "source_index": 0,
+          "hover_values": {
+            "95%CI下界": 0.3918384515011109,
+            "95%CI上界": 0.3964900194790447
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "taylor_green_l1_vs_l0_speedup.csv",
+      "display_tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 4\nL1/L0 整步加速比 = 0.3961531239",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Taylor–Green 涡",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 56.648691643081754,
+      "y_display_bp": 26.726262000834133,
+      "x_normalized": 0.37849241575501796,
+      "y_normalized": 0.2484137410255955,
+      "tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 8\nL1/L0 整步加速比 = 0.437063195",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 8.0,
+          "y": 0.437063194984086,
+          "source_index": 1,
+          "hover_values": {
+            "95%CI下界": 0.4341068568987564,
+            "95%CI上界": 0.4375009925216172
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "taylor_green_l1_vs_l0_speedup.csv",
+      "display_tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 8\nL1/L0 整步加速比 = 0.437063195",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Taylor–Green 涡",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 66.12750288823142,
+      "y_display_bp": 31.98624231783772,
+      "x_normalized": 0.4418241196762094,
+      "y_normalized": 0.297303907118672,
+      "tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 16\nL1/L0 整步加速比 = 0.5245131703",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 16.0,
+          "y": 0.5245131703480667,
+          "source_index": 2,
+          "hover_values": {
+            "95%CI下界": 0.5242424181062252,
+            "95%CI上界": 0.524580668112866
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "taylor_green_l1_vs_l0_speedup.csv",
+      "display_tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 16\nL1/L0 整步加速比 = 0.5245131703",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Taylor–Green 涡",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 75.60631413338109,
+      "y_display_bp": 41.11338713974665,
+      "x_normalized": 0.505155823597401,
+      "y_normalized": 0.3821383740569227,
+      "tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 32\nL1/L0 整步加速比 = 0.6762568161",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 32.0,
+          "y": 0.6762568160874306,
+          "source_index": 3,
+          "hover_values": {
+            "95%CI下界": 0.6733877150897659,
+            "95%CI上界": 0.6771160190743242
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "taylor_green_l1_vs_l0_speedup.csv",
+      "display_tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 32\nL1/L0 整步加速比 = 0.6762568161",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Taylor–Green 涡",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 85.08512537853076,
+      "y_display_bp": 53.04623336785147,
+      "x_normalized": 0.5684875275185924,
+      "y_normalized": 0.4930511149600153,
+      "tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 64\nL1/L0 整步加速比 = 0.8746467426",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 64.0,
+          "y": 0.8746467426232001,
+          "source_index": 4,
+          "hover_values": {
+            "95%CI下界": 0.8741093432960849,
+            "95%CI上界": 0.8761911495179412
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "taylor_green_l1_vs_l0_speedup.csv",
+      "display_tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 64\nL1/L0 整步加速比 = 0.8746467426",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Taylor–Green 涡",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 100.108685753507,
+      "y_display_bp": 71.54574754278003,
+      "x_normalized": 0.668865903340456,
+      "y_normalized": 0.6649993478706487,
+      "tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 192\nL1/L0 整步加速比 = 1.182211023",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 192.0,
+          "y": 1.18221102259083,
+          "source_index": 6,
+          "hover_values": {
+            "95%CI下界": 1.169645777767824,
+            "95%CI上界": 1.195136240605413
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "taylor_green_l1_vs_l0_speedup.csv",
+      "display_tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 192\nL1/L0 整步加速比 = 1.182211023",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Taylor–Green 涡",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 109.58749699865666,
+      "y_display_bp": 81.46189627659189,
+      "x_normalized": 0.7321976072616474,
+      "y_normalized": 0.7571674035252531,
+      "tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 384\nL1/L0 整步加速比 = 1.347072279",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 384.0,
+          "y": 1.3470722787583065,
+          "source_index": 7,
+          "hover_values": {
+            "95%CI下界": 1.301631498184674,
+            "95%CI上界": 1.3875582080332023
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "taylor_green_l1_vs_l0_speedup.csv",
+      "display_tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 384\nL1/L0 整步加速比 = 1.347072279",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "Taylor–Green 涡",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 122.1178038897543,
+      "y_display_bp": 86.71283755356659,
+      "x_normalized": 0.8159175659721588,
+      "y_normalized": 0.805973554062814,
+      "tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 960\nL1/L0 整步加速比 = 1.434371975",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 960.0,
+          "y": 1.4343719752656756,
+          "source_index": 9,
+          "hover_values": {
+            "95%CI下界": 1.4256206995284515,
+            "95%CI上界": 1.4477006445880598
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "taylor_green_l1_vs_l0_speedup.csv",
+      "display_tooltip": "Taylor–Green 涡\n平均单元颗粒数 = 960\nL1/L0 整步加速比 = 1.434371975",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "两相流拉瓦尔喷管",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 28.178027516851355,
+      "y_display_bp": 20.118589517333156,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.18699712238109012,
+      "tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 0.9975\nL1/L0 整步加速比 = 0.3272071193",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9975,
+          "y": 0.327207119282155,
+          "source_index": 0,
+          "hover_values": {
+            "95%CI下界": 0.3179666286052388,
+            "95%CI上界": 0.3307127107675432
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "nozzle_l1_vs_l0_speedup.csv",
+      "display_tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 0.9975\nL1/L0 整步加速比 = 0.3272071193",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "两相流拉瓦尔喷管",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 59.66595689824831,
+      "y_display_bp": 22.200163696475464,
+      "x_normalized": 0.398651963703574,
+      "y_normalized": 0.2063448197525701,
+      "tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 9.975\nL1/L0 整步加速比 = 0.3618143991",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.975,
+          "y": 0.3618143991033066,
+          "source_index": 1,
+          "hover_values": {
+            "95%CI下界": 0.3516033952880747,
+            "95%CI上界": 0.3644980378126351
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "nozzle_l1_vs_l0_speedup.csv",
+      "display_tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 9.975\nL1/L0 整步加速比 = 0.3618143991",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "两相流拉瓦尔喷管",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 91.15388627964525,
+      "y_display_bp": 60.132923133968596,
+      "x_normalized": 0.6090353302564682,
+      "y_normalized": 0.5589200762174487,
+      "tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 99.75\nL1/L0 整步加速比 = 0.9924667359",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 99.75,
+          "y": 0.9924667358759796,
+          "source_index": 2,
+          "hover_values": {
+            "95%CI下界": 0.9920303815247312,
+            "95%CI上界": 0.9933906181781664
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "nozzle_l1_vs_l0_speedup.csv",
+      "display_tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 99.75\nL1/L0 整步加速比 = 0.9924667359",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "两相流拉瓦尔喷管",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 113.16300441589254,
+      "y_display_bp": 90.33026087048876,
+      "x_normalized": 0.7560869928881708,
+      "y_normalized": 0.839596574708268,
+      "tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 498.75\nL1/L0 整步加速比 = 1.494513565",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 498.75,
+          "y": 1.4945135653251118,
+          "source_index": 3,
+          "hover_values": {
+            "95%CI下界": 1.489586770140732,
+            "95%CI上界": 1.500352057797032
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "nozzle_l1_vs_l0_speedup.csv",
+      "display_tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 498.75\nL1/L0 整步加速比 = 1.494513565",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "两相流拉瓦尔喷管",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 125.69331130699015,
+      "y_display_bp": 96.68049808386141,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.8986203986356327,
+      "tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 1246.875\nL1/L0 整步加速比 = 1.600089642",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1246.875,
+          "y": 1.600089642495914,
+          "source_index": 5,
+          "hover_values": {
+            "95%CI下界": 1.5963577716883357,
+            "95%CI上界": 1.6149614690600231
+          }
+        }
+      ],
+      "x_label": "平均单元颗粒数",
+      "y_label": "L1/L0 整步加速比",
+      "source_file": "nozzle_l1_vs_l0_speedup.csv",
+      "display_tooltip": "两相流拉瓦尔喷管\n平均单元颗粒数 = 1246.875\nL1/L0 整步加速比 = 1.600089642",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-18-case-comparison.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-18-case-comparison.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.33,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

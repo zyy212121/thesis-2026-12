@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80.000000mm" height="43.076923mm" viewBox="0 0 520.000000 280.000000">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#2D333B" stroke-width="1.6" stroke-linejoin="round"/></marker>
+  <marker id="blue-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#3F6FAE"/></marker>
+  <marker id="red-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#C84950"/></marker>
+</defs>
+<rect x="0" y="0" width="520" height="280" fill="white"/>
+<g fill="#2D333B" stroke-linecap="round" stroke-linejoin="round">
+<text xml:space="preserve" x="260.0000" y="27.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">均匀初始场</tspan></text>
+<text xml:space="preserve" x="260.0000" y="61.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Liberation Serif"><tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">g,0</tspan> = 1 m/s,   <tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">p,0</tspan> = 0</tspan></text>
+<rect x="22" y="91" width="476" height="106" fill="#F5F7F9" stroke="#2D333B" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="70.0000" y1="122.0000" x2="125.0000" y2="122.0000" stroke="#3F6FAE" stroke-width="2.3" marker-end="url(#blue-arrow)"/>
+<line x1="174.0000" y1="122.0000" x2="229.0000" y2="122.0000" stroke="#3F6FAE" stroke-width="2.3" marker-end="url(#blue-arrow)"/>
+<line x1="278.0000" y1="122.0000" x2="333.0000" y2="122.0000" stroke="#3F6FAE" stroke-width="2.3" marker-end="url(#blue-arrow)"/>
+<line x1="382.0000" y1="122.0000" x2="437.0000" y2="122.0000" stroke="#3F6FAE" stroke-width="2.3" marker-end="url(#blue-arrow)"/>
+<line x1="70.0000" y1="169.0000" x2="125.0000" y2="169.0000" stroke="#3F6FAE" stroke-width="2.3" marker-end="url(#blue-arrow)"/>
+<line x1="174.0000" y1="169.0000" x2="229.0000" y2="169.0000" stroke="#3F6FAE" stroke-width="2.3" marker-end="url(#blue-arrow)"/>
+<line x1="278.0000" y1="169.0000" x2="333.0000" y2="169.0000" stroke="#3F6FAE" stroke-width="2.3" marker-end="url(#blue-arrow)"/>
+<line x1="382.0000" y1="169.0000" x2="437.0000" y2="169.0000" stroke="#3F6FAE" stroke-width="2.3" marker-end="url(#blue-arrow)"/>
+<ellipse cx="57" cy="150" rx="9" ry="5.5" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="131" cy="106" rx="9" ry="5.5" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="204" cy="184" rx="9" ry="5.5" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="279" cy="148" rx="9" ry="5.5" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="351" cy="105" rx="9" ry="5.5" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="422" cy="185" rx="9" ry="5.5" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<ellipse cx="465" cy="145" rx="9" ry="5.5" fill="white" stroke="#C84950" stroke-width="1.8"/>
+<line x1="22.0000" y1="229.0000" x2="498.0000" y2="229.0000" stroke="#2D333B" stroke-width="1.7" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text xml:space="preserve" x="260.0000" y="264.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Liberation Serif"><tspan font-style="italic">L</tspan> = 1 m,   <tspan font-style="italic">N</tspan><tspan baseline-shift="sub" font-size="70%">x</tspan> = 100</tspan></text>
+</g>
+</svg>

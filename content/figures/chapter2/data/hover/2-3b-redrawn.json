@@ -1,0 +1,1956 @@
+{
+  "figure_id": "2-3b-redrawn",
+  "input_points": 1022,
+  "interactive_original_points": 63,
+  "hotspots": 63,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "上表面热流输入",
+      "input_points": 501,
+      "interactive_original_points": 24,
+      "hotspots": 24,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        200,
+        500
+      ],
+      "retained_required_source_indices": [
+        0,
+        200,
+        500
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "上表面热流反演",
+      "input_points": 10,
+      "interactive_original_points": 10,
+      "hotspots": 10,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "retained_required_source_indices": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "下表面热流输入",
+      "input_points": 501,
+      "interactive_original_points": 19,
+      "hotspots": 19,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        200,
+        500
+      ],
+      "retained_required_source_indices": [
+        0,
+        200,
+        500
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "下表面热流反演",
+      "input_points": 10,
+      "interactive_original_points": 10,
+      "hotspots": 10,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        2,
+        3,
+        9
+      ],
+      "retained_required_source_indices": [
+        0,
+        2,
+        3,
+        9
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      34
+    ],
+    [
+      1,
+      24
+    ],
+    [
+      1,
+      35
+    ],
+    [
+      1,
+      53
+    ],
+    [
+      2,
+      24
+    ],
+    [
+      2,
+      36
+    ],
+    [
+      2,
+      53
+    ],
+    [
+      3,
+      25
+    ],
+    [
+      3,
+      37
+    ],
+    [
+      3,
+      54
+    ],
+    [
+      4,
+      54
+    ],
+    [
+      6,
+      26
+    ],
+    [
+      7,
+      26
+    ],
+    [
+      10,
+      27
+    ],
+    [
+      14,
+      28
+    ],
+    [
+      17,
+      29
+    ],
+    [
+      18,
+      29
+    ],
+    [
+      18,
+      30
+    ],
+    [
+      19,
+      30
+    ],
+    [
+      20,
+      31
+    ],
+    [
+      21,
+      31
+    ],
+    [
+      21,
+      51
+    ],
+    [
+      22,
+      32
+    ],
+    [
+      22,
+      51
+    ],
+    [
+      22,
+      61
+    ],
+    [
+      23,
+      33
+    ],
+    [
+      23,
+      52
+    ],
+    [
+      23,
+      62
+    ],
+    [
+      24,
+      35
+    ],
+    [
+      24,
+      36
+    ],
+    [
+      24,
+      53
+    ],
+    [
+      25,
+      37
+    ],
+    [
+      25,
+      38
+    ],
+    [
+      25,
+      54
+    ],
+    [
+      32,
+      61
+    ],
+    [
+      33,
+      52
+    ],
+    [
+      33,
+      62
+    ],
+    [
+      35,
+      53
+    ],
+    [
+      36,
+      53
+    ],
+    [
+      37,
+      54
+    ],
+    [
+      38,
+      54
+    ],
+    [
+      38,
+      55
+    ],
+    [
+      42,
+      56
+    ],
+    [
+      43,
+      57
+    ],
+    [
+      44,
+      57
+    ],
+    [
+      45,
+      58
+    ],
+    [
+      46,
+      58
+    ],
+    [
+      46,
+      59
+    ],
+    [
+      47,
+      59
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      49,
+      60
+    ],
+    [
+      51,
+      61
+    ],
+    [
+      52,
+      62
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 0\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 0\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 50.06400826097489,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.22996705183535193,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 0.32\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.32,
+          "y": 0.0,
+          "source_index": 32
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 0.32\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 59.14179467925689,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.271665506520024,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 0.64\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.64,
+          "y": 0.0,
+          "source_index": 64
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 0.64\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 96,
+      "source_indices": [
+        96
+      ],
+      "x_display_bp": 68.2195810975389,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.3133639612046962,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 0.96\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.96,
+          "y": 0.0,
+          "source_index": 96
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 0.96\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 113,
+      "source_indices": [
+        113
+      ],
+      "x_display_bp": 73.04215513225122,
+      "y_display_bp": 76.67568431002053,
+      "x_normalized": 0.33551626525592826,
+      "y_normalized": 0.48996804489089263,
+      "tooltip": "上表面热流输入\n时间 / s = 1.13\n热流 / (MW/m²) = 1.3",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.13,
+          "y": 1.3,
+          "source_index": 113
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 1.13\n热流 / (MW/m²) = 1.3",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 126,
+      "source_indices": [
+        126
+      ],
+      "x_display_bp": 76.7300058646783,
+      "y_display_bp": 85.90075044764694,
+      "x_normalized": 0.35245626247157635,
+      "y_normalized": 0.5489174714283391,
+      "tooltip": "上表面热流输入\n时间 / s = 1.26\n热流 / (MW/m²) = 2.6",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.26,
+          "y": 2.6,
+          "source_index": 126
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 1.26\n热流 / (MW/m²) = 2.6",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 139,
+      "source_indices": [
+        139
+      ],
+      "x_display_bp": 80.41785659710537,
+      "y_display_bp": 95.12581658527333,
+      "x_normalized": 0.3693962596872244,
+      "y_normalized": 0.6078668979657855,
+      "tooltip": "上表面热流输入\n时间 / s = 1.39\n热流 / (MW/m²) = 3.9",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.39,
+          "y": 3.9,
+          "source_index": 139
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 1.39\n热流 / (MW/m²) = 3.9",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 152,
+      "source_indices": [
+        152
+      ],
+      "x_display_bp": 84.10570732953242,
+      "y_display_bp": 104.35088272289974,
+      "x_normalized": 0.38633625690287243,
+      "y_normalized": 0.6668163245032319,
+      "tooltip": "上表面热流输入\n时间 / s = 1.52\n热流 / (MW/m²) = 5.2",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.52,
+          "y": 5.2,
+          "source_index": 152
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 1.52\n热流 / (MW/m²) = 5.2",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 165,
+      "source_indices": [
+        165
+      ],
+      "x_display_bp": 87.79355806195949,
+      "y_display_bp": 113.57594886052615,
+      "x_normalized": 0.40327625411852047,
+      "y_normalized": 0.7257657510406784,
+      "tooltip": "上表面热流输入\n时间 / s = 1.65\n热流 / (MW/m²) = 6.5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.65,
+          "y": 6.5,
+          "source_index": 165
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 1.65\n热流 / (MW/m²) = 6.5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 178,
+      "source_indices": [
+        178
+      ],
+      "x_display_bp": 91.48140879438657,
+      "y_display_bp": 122.80101499815254,
+      "x_normalized": 0.42021625133416857,
+      "y_normalized": 0.7847151775781247,
+      "tooltip": "上表面热流输入\n时间 / s = 1.78\n热流 / (MW/m²) = 7.8",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.78,
+          "y": 7.8,
+          "source_index": 178
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 1.78\n热流 / (MW/m²) = 7.8",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 200,
+      "source_indices": [
+        200
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 138.4126653849049,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.8844757455645724,
+      "tooltip": "上表面热流输入\n时间 / s = 2\n热流 / (MW/m²) = 10",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0,
+          "y": 10.0,
+          "source_index": 200
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 2\n热流 / (MW/m²) = 10",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 213,
+      "source_indices": [
+        213
+      ],
+      "x_display_bp": 101.41023768938251,
+      "y_display_bp": 129.1875992472785,
+      "x_normalized": 0.46582393614552875,
+      "y_normalized": 0.825526319027126,
+      "tooltip": "上表面热流输入\n时间 / s = 2.13\n热流 / (MW/m²) = 8.7",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.13,
+          "y": 8.7,
+          "source_index": 213
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 2.13\n热流 / (MW/m²) = 8.7",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 226,
+      "source_indices": [
+        226
+      ],
+      "x_display_bp": 105.09808842180959,
+      "y_display_bp": 119.9625331096521,
+      "x_normalized": 0.4827639333611768,
+      "y_normalized": 0.7665768924896795,
+      "tooltip": "上表面热流输入\n时间 / s = 2.26\n热流 / (MW/m²) = 7.4",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.26,
+          "y": 7.4,
+          "source_index": 226
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 2.26\n热流 / (MW/m²) = 7.4",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 239,
+      "source_indices": [
+        239
+      ],
+      "x_display_bp": 108.78593915423667,
+      "y_display_bp": 110.73746697202571,
+      "x_normalized": 0.49970393057682494,
+      "y_normalized": 0.7076274659522332,
+      "tooltip": "上表面热流输入\n时间 / s = 2.39\n热流 / (MW/m²) = 6.1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.39,
+          "y": 6.1,
+          "source_index": 239
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 2.39\n热流 / (MW/m²) = 6.1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 252,
+      "source_indices": [
+        252
+      ],
+      "x_display_bp": 112.47378988666371,
+      "y_display_bp": 101.51240083439932,
+      "x_normalized": 0.5166439277924729,
+      "y_normalized": 0.648678039414787,
+      "tooltip": "上表面热流输入\n时间 / s = 2.52\n热流 / (MW/m²) = 4.8",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.52,
+          "y": 4.8,
+          "source_index": 252
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 2.52\n热流 / (MW/m²) = 4.8",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 265,
+      "source_indices": [
+        265
+      ],
+      "x_display_bp": 116.16164061909078,
+      "y_display_bp": 92.2873346967729,
+      "x_normalized": 0.5335839250081209,
+      "y_normalized": 0.5897286128773405,
+      "tooltip": "上表面热流输入\n时间 / s = 2.65\n热流 / (MW/m²) = 3.5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.65,
+          "y": 3.5,
+          "source_index": 265
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 2.65\n热流 / (MW/m²) = 3.5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 278,
+      "source_indices": [
+        278
+      ],
+      "x_display_bp": 119.84949135151786,
+      "y_display_bp": 83.0622685591465,
+      "x_normalized": 0.550523922223769,
+      "y_normalized": 0.5307791863398941,
+      "tooltip": "上表面热流输入\n时间 / s = 2.78\n热流 / (MW/m²) = 2.2",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.78,
+          "y": 2.2,
+          "source_index": 278
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 2.78\n热流 / (MW/m²) = 2.2",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 291,
+      "source_indices": [
+        291
+      ],
+      "x_display_bp": 123.53734208394492,
+      "y_display_bp": 73.83720242152012,
+      "x_normalized": 0.5674639194394171,
+      "y_normalized": 0.47182975980244773,
+      "tooltip": "上表面热流输入\n时间 / s = 2.91\n热流 / (MW/m²) = 0.9",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.91,
+          "y": 0.9,
+          "source_index": 291
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 2.91\n热流 / (MW/m²) = 0.9",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 323,
+      "source_indices": [
+        323
+      ],
+      "x_display_bp": 132.61512850222692,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.6091623741240891,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 3.23\n热流 / (MW/m²) = -0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.23,
+          "y": -0.0,
+          "source_index": 323
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 3.23\n热流 / (MW/m²) = -0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 355,
+      "source_indices": [
+        355
+      ],
+      "x_display_bp": 141.69291492050894,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.6508608288087614,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 3.55\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.55,
+          "y": 0.0,
+          "source_index": 355
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 3.55\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 387,
+      "source_indices": [
+        387
+      ],
+      "x_display_bp": 150.77070133879096,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.6925592834934335,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 3.87\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.87,
+          "y": 0.0,
+          "source_index": 387
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 3.87\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 419,
+      "source_indices": [
+        419
+      ],
+      "x_display_bp": 159.84848775707297,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.7342577381781056,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 4.19\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.19,
+          "y": 0.0,
+          "source_index": 419
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 4.19\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 451,
+      "source_indices": [
+        451
+      ],
+      "x_display_bp": 168.92627417535496,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.7759561928627777,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 4.51\n热流 / (MW/m²) = -0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.51,
+          "y": -0.0,
+          "source_index": 451
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 4.51\n热流 / (MW/m²) = -0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "上表面热流输入",
+      "anchor_source_index": 500,
+      "source_indices": [
+        500
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "上表面热流输入\n时间 / s = 5\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.0,
+          "y": 0.0,
+          "source_index": 500
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流输入\n时间 / s = 5\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 68.78952475704625,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.43957441342038134,
+      "tooltip": "上表面热流反演\n时间 / s = 0.5\n热流 / (MW/m²) = 0.18867925",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5,
+          "y": 0.18867925,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 0.5\n热流 / (MW/m²) = 0.18867925",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 66.2790749374343,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.42353229783992463,
+      "tooltip": "上表面热流反演\n时间 / s = 1\n热流 / (MW/m²) = -0.16509434",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": -0.16509434,
+          "source_index": 1
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 1\n热流 / (MW/m²) = -0.16509434",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 100.92328193715238,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.6449134895853356,
+      "tooltip": "上表面热流反演\n时间 / s = 1.5\n热流 / (MW/m²) = 4.71698113",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 4.71698113,
+          "source_index": 2
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 1.5\n热流 / (MW/m²) = 4.71698113",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 138.3289837455398,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.8839410085145943,
+      "tooltip": "上表面热流反演\n时间 / s = 2\n热流 / (MW/m²) = 9.98820755",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0,
+          "y": 9.98820755,
+          "source_index": 3
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 2\n热流 / (MW/m²) = 9.98820755",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 102.42955180053472,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.6545387587522266,
+      "tooltip": "上表面热流反演\n时间 / s = 2.5\n热流 / (MW/m²) = 4.92924528",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5,
+          "y": 4.92924528,
+          "source_index": 4
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 2.5\n热流 / (MW/m²) = 4.92924528",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 126.09046951408673,
+      "y_display_bp": 66.44643828712658,
+      "x_normalized": 0.5791916098194811,
+      "y_normalized": 0.42460177239333796,
+      "tooltip": "上表面热流反演\n时间 / s = 3\n热流 / (MW/m²) = -0.14150943",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.0,
+          "y": -0.14150943,
+          "source_index": 5
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 3\n热流 / (MW/m²) = -0.14150943",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 64.77280507405194,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.4139070286730334,
+      "tooltip": "上表面热流反演\n时间 / s = 3.5\n热流 / (MW/m²) = -0.37735849",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.5,
+          "y": -0.37735849,
+          "source_index": 6
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 3.5\n热流 / (MW/m²) = -0.37735849",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 65.10753170247447,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.41604597732640297,
+      "tooltip": "上表面热流反演\n时间 / s = 4\n热流 / (MW/m²) = -0.33018868",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.0,
+          "y": -0.33018868,
+          "source_index": 7
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 4\n热流 / (MW/m²) = -0.33018868",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 69.79370464231378,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.44599125938048967,
+      "tooltip": "上表面热流反演\n时间 / s = 4.5\n热流 / (MW/m²) = 0.33018868",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.5,
+          "y": 0.33018868,
+          "source_index": 8
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 4.5\n热流 / (MW/m²) = 0.33018868",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "上表面热流反演",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 67.53429981175925,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.43155335540342443,
+      "tooltip": "上表面热流反演\n时间 / s = 5\n热流 / (MW/m²) = 0.01179245",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.0,
+          "y": 0.01179245,
+          "source_index": 9
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "上表面热流反演\n时间 / s = 5\n热流 / (MW/m²) = 0.01179245",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "下表面热流输入\n时间 / s = 0\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 0\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 50.06400826097489,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.22996705183535193,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "下表面热流输入\n时间 / s = 0.32\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.32,
+          "y": 0.0,
+          "source_index": 32
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 0.32\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 59.14179467925689,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.271665506520024,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "下表面热流输入\n时间 / s = 0.64\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.64,
+          "y": 0.0,
+          "source_index": 64
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 0.64\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 96,
+      "source_indices": [
+        96
+      ],
+      "x_display_bp": 68.2195810975389,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.3133639612046962,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "下表面热流输入\n时间 / s = 0.96\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.96,
+          "y": 0.0,
+          "source_index": 96
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 0.96\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 128,
+      "source_indices": [
+        128
+      ],
+      "x_display_bp": 77.29736751582092,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.3550624158893683,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "下表面热流输入\n时间 / s = 1.28\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.28,
+          "y": 0.0,
+          "source_index": 128
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 1.28\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 160,
+      "source_indices": [
+        160
+      ],
+      "x_display_bp": 86.37515393410293,
+      "y_display_bp": 60.35441345114305,
+      "x_normalized": 0.39676087057404047,
+      "y_normalized": 0.3856729056323337,
+      "tooltip": "下表面热流输入\n时间 / s = 1.6\n热流 / (MW/m²) = -1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6,
+          "y": -1.0,
+          "source_index": 160
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 1.6\n热流 / (MW/m²) = -1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 90.06300466653,
+      "y_display_bp": 51.129347313516654,
+      "x_normalized": 0.41370086778968856,
+      "y_normalized": 0.3267234790948873,
+      "tooltip": "下表面热流输入\n时间 / s = 1.73\n热流 / (MW/m²) = -2.3",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.73,
+          "y": -2.3,
+          "source_index": 173
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 1.73\n热流 / (MW/m²) = -2.3",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 186,
+      "source_indices": [
+        186
+      ],
+      "x_display_bp": 93.75085539895709,
+      "y_display_bp": 41.90428117589025,
+      "x_normalized": 0.43064086500533666,
+      "y_normalized": 0.2677740525574409,
+      "tooltip": "下表面热流输入\n时间 / s = 1.86\n热流 / (MW/m²) = -3.6",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.86,
+          "y": -3.6,
+          "source_index": 186
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 1.86\n热流 / (MW/m²) = -3.6",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 200,
+      "source_indices": [
+        200
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 31.969594566138742,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.20429005474788325,
+      "tooltip": "下表面热流输入\n时间 / s = 2\n热流 / (MW/m²) = -5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0,
+          "y": -5.0,
+          "source_index": 200
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 2\n热流 / (MW/m²) = -5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 232,
+      "source_indices": [
+        232
+      ],
+      "x_display_bp": 106.80017337523746,
+      "y_display_bp": 31.969594566138742,
+      "x_normalized": 0.49058239361455286,
+      "y_normalized": 0.20429005474788325,
+      "tooltip": "下表面热流输入\n时间 / s = 2.32\n热流 / (MW/m²) = -5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.32,
+          "y": -5.0,
+          "source_index": 232
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 2.32\n热流 / (MW/m²) = -5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 264,
+      "source_indices": [
+        264
+      ],
+      "x_display_bp": 115.87795979351948,
+      "y_display_bp": 31.969594566138742,
+      "x_normalized": 0.532280848299225,
+      "y_normalized": 0.20429005474788325,
+      "tooltip": "下表面热流输入\n时间 / s = 2.64\n热流 / (MW/m²) = -5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.64,
+          "y": -5.0,
+          "source_index": 264
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 2.64\n热流 / (MW/m²) = -5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 296,
+      "source_indices": [
+        296
+      ],
+      "x_display_bp": 124.95574621180148,
+      "y_display_bp": 31.969594566138742,
+      "x_normalized": 0.5739793029838971,
+      "y_normalized": 0.20429005474788325,
+      "tooltip": "下表面热流输入\n时间 / s = 2.96\n热流 / (MW/m²) = -5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.96,
+          "y": -5.0,
+          "source_index": 296
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 2.96\n热流 / (MW/m²) = -5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 328,
+      "source_indices": [
+        328
+      ],
+      "x_display_bp": 134.0335326300835,
+      "y_display_bp": 31.969594566138742,
+      "x_normalized": 0.6156777576685692,
+      "y_normalized": 0.20429005474788325,
+      "tooltip": "下表面热流输入\n时间 / s = 3.28\n热流 / (MW/m²) = -5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.28,
+          "y": -5.0,
+          "source_index": 328
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 3.28\n热流 / (MW/m²) = -5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 360,
+      "source_indices": [
+        360
+      ],
+      "x_display_bp": 143.1113190483655,
+      "y_display_bp": 31.969594566138742,
+      "x_normalized": 0.6573762123532413,
+      "y_normalized": 0.20429005474788325,
+      "tooltip": "下表面热流输入\n时间 / s = 3.6\n热流 / (MW/m²) = -5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.6,
+          "y": -5.0,
+          "source_index": 360
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 3.6\n热流 / (MW/m²) = -5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 392,
+      "source_indices": [
+        392
+      ],
+      "x_display_bp": 152.1891054666475,
+      "y_display_bp": 31.969594566138742,
+      "x_normalized": 0.6990746670379134,
+      "y_normalized": 0.20429005474788325,
+      "tooltip": "下表面热流输入\n时间 / s = 3.92\n热流 / (MW/m²) = -5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.92,
+          "y": -5.0,
+          "source_index": 392
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 3.92\n热流 / (MW/m²) = -5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 413,
+      "source_indices": [
+        413
+      ],
+      "x_display_bp": 158.14640280364506,
+      "y_display_bp": 41.19466070376514,
+      "x_normalized": 0.7264392779247295,
+      "y_normalized": 0.2632394812853296,
+      "tooltip": "下表面热流输入\n时间 / s = 4.13\n热流 / (MW/m²) = -3.7",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.13,
+          "y": -3.7,
+          "source_index": 413
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 4.13\n热流 / (MW/m²) = -3.7",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 426,
+      "source_indices": [
+        426
+      ],
+      "x_display_bp": 161.83425353607214,
+      "y_display_bp": 50.41972684139154,
+      "x_normalized": 0.7433792751403776,
+      "y_normalized": 0.322188907822776,
+      "tooltip": "下表面热流输入\n时间 / s = 4.26\n热流 / (MW/m²) = -2.4",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.26,
+          "y": -2.4,
+          "source_index": 426
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 4.26\n热流 / (MW/m²) = -2.4",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 439,
+      "source_indices": [
+        439
+      ],
+      "x_display_bp": 165.52210426849922,
+      "y_display_bp": 59.64479297901794,
+      "x_normalized": 0.7603192723560257,
+      "y_normalized": 0.38113833436022243,
+      "tooltip": "下表面热流输入\n时间 / s = 4.39\n热流 / (MW/m²) = -1.1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.39,
+          "y": -1.1,
+          "source_index": 439
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 4.39\n热流 / (MW/m²) = -1.1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "下表面热流输入",
+      "anchor_source_index": 500,
+      "source_indices": [
+        500
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 67.45061817239413,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.4310186183534463,
+      "tooltip": "下表面热流输入\n时间 / s = 5\n热流 / (MW/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.0,
+          "y": 0.0,
+          "source_index": 500
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流输入\n时间 / s = 5\n热流 / (MW/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 55.17026312125852,
+      "y_display_bp": 67.78534480081665,
+      "x_normalized": 0.25342243259548003,
+      "y_normalized": 0.43315756700681574,
+      "tooltip": "下表面热流反演\n时间 / s = 0.5\n热流 / (MW/m²) = 0.04716981",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5,
+          "y": 0.04716981,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 0.5\n热流 / (MW/m²) = 0.04716981",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 69.35430439982416,
+      "y_display_bp": 69.0405696751416,
+      "x_normalized": 0.3185762680402802,
+      "y_normalized": 0.44117862457031554,
+      "tooltip": "下表面热流反演\n时间 / s = 1\n热流 / (MW/m²) = 0.2240566",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 0.2240566,
+          "source_index": 1
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 1\n热流 / (MW/m²) = 0.2240566",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 69.45897801389127,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.4438523107271202,
+      "tooltip": "下表面热流反演\n时间 / s = 1.5\n热流 / (MW/m²) = 0.28301887",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 0.28301887,
+          "source_index": 2
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 1.5\n热流 / (MW/m²) = 0.28301887",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 97.72238695695545,
+      "y_display_bp": 32.136957915831026,
+      "x_normalized": 0.44888393892988065,
+      "y_normalized": 0.20535952930129653,
+      "tooltip": "下表面热流反演\n时间 / s = 2\n热流 / (MW/m²) = -4.97641509",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0,
+          "y": -4.97641509,
+          "source_index": 3
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 2\n热流 / (MW/m²) = -4.97641509",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 111.90642823552109,
+      "y_display_bp": 32.80641117267606,
+      "x_normalized": 0.5140377743746809,
+      "y_normalized": 0.20963742660803544,
+      "tooltip": "下表面热流反演\n时间 / s = 2.5\n热流 / (MW/m²) = -4.88207547",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5,
+          "y": -4.88207547,
+          "source_index": 4
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 2.5\n热流 / (MW/m²) = -4.88207547",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 126.09046951408673,
+      "y_display_bp": 33.47586442952109,
+      "x_normalized": 0.5791916098194811,
+      "y_normalized": 0.2139153239147744,
+      "tooltip": "下表面热流反演\n时间 / s = 3\n热流 / (MW/m²) = -4.78773585",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.0,
+          "y": -4.78773585,
+          "source_index": 5
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 3\n热流 / (MW/m²) = -4.78773585",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 140.2745107926524,
+      "y_display_bp": 34.480044314788636,
+      "x_normalized": 0.6443454452642814,
+      "y_normalized": 0.2203321698748828,
+      "tooltip": "下表面热流反演\n时间 / s = 3.5\n热流 / (MW/m²) = -4.64622642",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.5,
+          "y": -4.64622642,
+          "source_index": 6
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 3.5\n热流 / (MW/m²) = -4.64622642",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 154.458552071218,
+      "y_display_bp": 35.484224271018235,
+      "x_normalized": 0.7094992807090815,
+      "y_normalized": 0.2267490162884483,
+      "tooltip": "下表面热流反演\n时间 / s = 4\n热流 / (MW/m²) = -4.50471698",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.0,
+          "y": -4.50471698,
+          "source_index": 7
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 4\n热流 / (MW/m²) = -4.50471698",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 64.77280507405194,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.4139070286730334,
+      "tooltip": "下表面热流反演\n时间 / s = 4.5\n热流 / (MW/m²) = -0.37735849",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.5,
+          "y": -0.37735849,
+          "source_index": 8
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 4.5\n热流 / (MW/m²) = -0.37735849",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "下表面热流反演",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 67.0322099046065,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.42834493265009876,
+      "tooltip": "下表面热流反演\n时间 / s = 5\n热流 / (MW/m²) = -0.05896226",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.0,
+          "y": -0.05896226,
+          "source_index": 9
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "热流 / (MW/m²)",
+      "source_file": "2-3b.csv",
+      "display_tooltip": "下表面热流反演\n时间 / s = 5\n热流 / (MW/m²) = -0.05896226",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter2/point_maps/2-3b-redrawn.json",
+  "pdf_filename": "content/figures/chapter2/redrawn/2-3b-redrawn.pdf",
+  "tooltip_schema": "legend / x / y only",
+  "tooltip_line_count": 3,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64,
+  "display_width_fraction": 0.48
+}

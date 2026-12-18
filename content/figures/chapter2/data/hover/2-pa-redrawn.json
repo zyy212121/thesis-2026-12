@@ -1,0 +1,3731 @@
+{
+  "figure_id": "2-pa-redrawn",
+  "kind": "grid",
+  "input_points": 501501,
+  "mapped_source_nodes": 257,
+  "interactive_original_points": 127,
+  "hotspots": 127,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "H",
+      "input_points": 501501,
+      "mapped_source_nodes": 257,
+      "interactive_original_points": 127,
+      "hotspots": 127,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        256
+      ],
+      "retained_required_source_indices": [
+        0,
+        256
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 33.894201203410056,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.1556916794282797,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 0\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 0\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 0.0,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 60.99999999999998,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 0,
+          "source_csv_data_row": 1,
+          "special_node": "global_min"
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 44.19181517164872,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.20299336396120468,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 3.3\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 3.3\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 3.3000000000000003,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 79.5328,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 33,
+          "source_csv_data_row": 34
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 54.80147804801581,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.25172843287391516,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 6.7\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 6.7\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 6.7,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 98.62719999999997,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 67,
+          "source_csv_data_row": 68
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 65.09909201625447,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.29903011740684016,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 10\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 10\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 10.0,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 117.15999999999998,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 100,
+          "source_csv_data_row": 101
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 75.39670598449312,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.3463318019397651,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 13.3\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 13.3\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 13.3,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 135.69279999999998,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 133,
+          "source_csv_data_row": 134
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 86.00636886086023,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.3950668708524757,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 16.7\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 16.7\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 16.7,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 154.78719999999998,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 167,
+          "source_csv_data_row": 168
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 96.3039828290989,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.4423685553854007,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 20\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 20\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 20.0,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 173.32,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 200,
+          "source_csv_data_row": 201
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 106.60159679733755,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.48967023991832564,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 23.3\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 23.3\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 23.3,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 191.8528,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 233,
+          "source_csv_data_row": 234
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 117.21125967370466,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.5384053088310362,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 26.7\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 26.7\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 26.700000000000003,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 210.9472,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 267,
+          "source_csv_data_row": 268
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 127.5088736419433,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.585706993363961,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 30\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 30\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 30.0,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 229.47999999999996,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 300,
+          "source_csv_data_row": 301
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 10,
+      "source_indices": [
+        10
+      ],
+      "x_display_bp": 137.80648761018196,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.6330086778968862,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 33.3\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 33.3\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 33.300000000000004,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 248.0128,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 333,
+          "source_csv_data_row": 334
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 11,
+      "source_indices": [
+        11
+      ],
+      "x_display_bp": 148.41615048654901,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.6817437468095965,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 36.7\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 36.7\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 36.7,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 267.1071999999999,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 367,
+          "source_csv_data_row": 368
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 12,
+      "source_indices": [
+        12
+      ],
+      "x_display_bp": 158.7137644547877,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.7290454313425216,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 40\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 40\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 40.0,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 285.64,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 400,
+          "source_csv_data_row": 401
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 13,
+      "source_indices": [
+        13
+      ],
+      "x_display_bp": 169.01137842302637,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.7763471158754466,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 43.3\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 43.3\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 43.3,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 304.1728,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 433,
+          "source_csv_data_row": 434
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 14,
+      "source_indices": [
+        14
+      ],
+      "x_display_bp": 179.62104129939345,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.8250821847881571,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 46.7\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 46.7\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 46.7,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 323.26719999999995,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 467,
+          "source_csv_data_row": 468
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 22.781348349832996,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.1455759125124272,
+      "tooltip": "H\n位置 / mm = 50\n时间 / s = 0",
+      "display_tooltip": "H\n位置 / mm = 50\n时间 / s = 0",
+      "samples": [
+        {
+          "x": 50.0,
+          "t": 0.0,
+          "H": 0.0,
+          "x_pdf": 341.8,
+          "y_pdf": 41.0,
+          "source_row": 0,
+          "source_col": 500,
+          "source_csv_data_row": 501
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 33.894201203410056,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.1556916794282797,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 0\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 0\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 0.0,
+          "t": 1.33,
+          "H": 0.0,
+          "x_pdf": 60.99999999999998,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 0,
+          "source_csv_data_row": 66634
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 33,
+      "source_indices": [
+        33
+      ],
+      "x_display_bp": 44.19181517164872,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.20299336396120468,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 3.3\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 3.3\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 3.3000000000000003,
+          "t": 1.33,
+          "H": 0.7658824242322285,
+          "x_pdf": 79.5328,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 33,
+          "source_csv_data_row": 66667
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 34,
+      "source_indices": [
+        34
+      ],
+      "x_display_bp": 54.80147804801581,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.25172843287391516,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 6.7\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 6.7\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 6.7,
+          "t": 1.33,
+          "H": 1.527310733966743,
+          "x_pdf": 98.62719999999997,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 67,
+          "source_csv_data_row": 66701
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 35,
+      "source_indices": [
+        35
+      ],
+      "x_display_bp": 65.09909201625447,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.29903011740684016,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 10\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 10\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 10.0,
+          "t": 1.33,
+          "H": 2.1069373753817384,
+          "x_pdf": 117.15999999999998,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 100,
+          "source_csv_data_row": 66734
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 36,
+      "source_indices": [
+        36
+      ],
+      "x_display_bp": 75.39670598449312,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.3463318019397651,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 13.3\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 13.3\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 13.3,
+          "t": 1.33,
+          "H": 2.461406304358751,
+          "x_pdf": 135.69279999999998,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 133,
+          "source_csv_data_row": 66767
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 39,
+      "source_indices": [
+        39
+      ],
+      "x_display_bp": 106.60159679733755,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.48967023991832564,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 23.3\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 23.3\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 23.3,
+          "t": 1.33,
+          "H": 2.2390482671021417,
+          "x_pdf": 191.8528,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 233,
+          "source_csv_data_row": 66867
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 40,
+      "source_indices": [
+        40
+      ],
+      "x_display_bp": 117.21125967370466,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.5384053088310362,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 26.7\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 26.7\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 26.700000000000003,
+          "t": 1.33,
+          "H": 1.890679624299836,
+          "x_pdf": 210.9472,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 267,
+          "source_csv_data_row": 66901
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 41,
+      "source_indices": [
+        41
+      ],
+      "x_display_bp": 127.5088736419433,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.585706993363961,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 30\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 30\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 30.0,
+          "t": 1.33,
+          "H": 1.519213455809288,
+          "x_pdf": 229.47999999999996,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 300,
+          "source_csv_data_row": 66934
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 42,
+      "source_indices": [
+        42
+      ],
+      "x_display_bp": 137.80648761018196,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.6330086778968862,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 33.3\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 33.3\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 33.300000000000004,
+          "t": 1.33,
+          "H": 1.1595031746178903,
+          "x_pdf": 248.0128,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 333,
+          "source_csv_data_row": 66967
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 43,
+      "source_indices": [
+        43
+      ],
+      "x_display_bp": 148.41615048654901,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.6817437468095965,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 36.7\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 36.7\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 36.7,
+          "t": 1.33,
+          "H": 0.8303953282128594,
+          "x_pdf": 267.1071999999999,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 367,
+          "source_csv_data_row": 67001
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 44,
+      "source_indices": [
+        44
+      ],
+      "x_display_bp": 158.7137644547877,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.7290454313425216,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 40\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 40\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 40.0,
+          "t": 1.33,
+          "H": 0.5630462084949882,
+          "x_pdf": 285.64,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 400,
+          "source_csv_data_row": 67034
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 45,
+      "source_indices": [
+        45
+      ],
+      "x_display_bp": 169.01137842302637,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.7763471158754466,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 43.3\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 43.3\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 43.3,
+          "t": 1.33,
+          "H": 0.345072015063381,
+          "x_pdf": 304.1728,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 433,
+          "source_csv_data_row": 67067
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 46,
+      "source_indices": [
+        46
+      ],
+      "x_display_bp": 179.62104129939345,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.8250821847881571,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 46.7\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 46.7\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 46.7,
+          "t": 1.33,
+          "H": 0.1598133768839035,
+          "x_pdf": 323.26719999999995,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 467,
+          "source_csv_data_row": 67101
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 47,
+      "source_indices": [
+        47
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 39.382350262266236,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.25165857122567825,
+      "tooltip": "H\n位置 / mm = 50\n时间 / s = 1.33",
+      "display_tooltip": "H\n位置 / mm = 50\n时间 / s = 1.33",
+      "samples": [
+        {
+          "x": 50.0,
+          "t": 1.33,
+          "H": 0.0,
+          "x_pdf": 341.8,
+          "y_pdf": 70.87712000000002,
+          "source_row": 133,
+          "source_col": 500,
+          "source_csv_data_row": 67134
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 33.894201203410056,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.1556916794282797,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 0\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 0\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 0.0,
+          "t": 2.67,
+          "H": 0.0,
+          "x_pdf": 60.99999999999998,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 0,
+          "source_csv_data_row": 133768
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 44.19181517164872,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.20299336396120468,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 3.3\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 3.3\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 3.3000000000000003,
+          "t": 2.67,
+          "H": 0.5347798428506835,
+          "x_pdf": 79.5328,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 33,
+          "source_csv_data_row": 133801
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 66,
+      "source_indices": [
+        66
+      ],
+      "x_display_bp": 54.80147804801581,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.25172843287391516,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 6.7\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 6.7\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 6.7,
+          "t": 2.67,
+          "H": 1.096291426418543,
+          "x_pdf": 98.62719999999997,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 67,
+          "source_csv_data_row": 133835
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 65.09909201625447,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.29903011740684016,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 10\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 10\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 10.0,
+          "t": 2.67,
+          "H": 1.5957988823254508,
+          "x_pdf": 117.15999999999998,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 100,
+          "source_csv_data_row": 133868
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 68,
+      "source_indices": [
+        68
+      ],
+      "x_display_bp": 75.39670598449312,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.3463318019397651,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 13.3\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 13.3\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 13.3,
+          "t": 2.67,
+          "H": 2.009275352983735,
+          "x_pdf": 135.69279999999998,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 133,
+          "source_csv_data_row": 133901
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 86.00636886086023,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.3950668708524757,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 16.7\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 16.7\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 16.7,
+          "t": 2.67,
+          "H": 2.31854945130638,
+          "x_pdf": 154.78719999999998,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 167,
+          "source_csv_data_row": 133935
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 70,
+      "source_indices": [
+        70
+      ],
+      "x_display_bp": 96.3039828290989,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.4423685553854007,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 20\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 20\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 20.0,
+          "t": 2.67,
+          "H": 2.493864968295008,
+          "x_pdf": 173.32,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 200,
+          "source_csv_data_row": 133968
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 71,
+      "source_indices": [
+        71
+      ],
+      "x_display_bp": 106.60159679733755,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.48967023991832564,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 23.3\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 23.3\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 23.3,
+          "t": 2.67,
+          "H": 2.5462393839459105,
+          "x_pdf": 191.8528,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 233,
+          "source_csv_data_row": 134001
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 72,
+      "source_indices": [
+        72
+      ],
+      "x_display_bp": 117.21125967370466,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.5384053088310362,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 26.7\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 26.7\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 26.700000000000003,
+          "t": 2.67,
+          "H": 2.480440364210048,
+          "x_pdf": 210.9472,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 267,
+          "source_csv_data_row": 134035
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 127.5088736419433,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.585706993363961,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 30\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 30\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 30.0,
+          "t": 2.67,
+          "H": 2.3142456912289457,
+          "x_pdf": 229.47999999999996,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 300,
+          "source_csv_data_row": 134068
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 74,
+      "source_indices": [
+        74
+      ],
+      "x_display_bp": 137.80648761018196,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.6330086778968862,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 33.3\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 33.3\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 33.300000000000004,
+          "t": 2.67,
+          "H": 2.063442758534058,
+          "x_pdf": 248.0128,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 333,
+          "source_csv_data_row": 134101
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 75,
+      "source_indices": [
+        75
+      ],
+      "x_display_bp": 148.41615048654901,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.6817437468095965,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 36.7\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 36.7\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 36.7,
+          "t": 2.67,
+          "H": 1.733621040002321,
+          "x_pdf": 267.1071999999999,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 367,
+          "source_csv_data_row": 134135
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 76,
+      "source_indices": [
+        76
+      ],
+      "x_display_bp": 158.7137644547877,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.7290454313425216,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 40\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 40\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 40.0,
+          "t": 2.67,
+          "H": 1.3590440634217804,
+          "x_pdf": 285.64,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 400,
+          "source_csv_data_row": 134168
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 77,
+      "source_indices": [
+        77
+      ],
+      "x_display_bp": 169.01137842302637,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.7763471158754466,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 43.3\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 43.3\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 43.3,
+          "t": 2.67,
+          "H": 0.94263393972306,
+          "x_pdf": 304.1728,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 433,
+          "source_csv_data_row": 134201
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 78,
+      "source_indices": [
+        78
+      ],
+      "x_display_bp": 179.62104129939345,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.8250821847881571,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 46.7\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 46.7\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 46.7,
+          "t": 2.67,
+          "H": 0.4787256032267381,
+          "x_pdf": 323.26719999999995,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 467,
+          "source_csv_data_row": 134235
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 79,
+      "source_indices": [
+        79
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 56.10817173795083,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.35853884391421675,
+      "tooltip": "H\n位置 / mm = 50\n时间 / s = 2.67",
+      "display_tooltip": "H\n位置 / mm = 50\n时间 / s = 2.67",
+      "samples": [
+        {
+          "x": 50.0,
+          "t": 2.67,
+          "H": 0.0,
+          "x_pdf": 341.8,
+          "y_pdf": 100.97888,
+          "source_row": 267,
+          "source_col": 500,
+          "source_csv_data_row": 134268
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 96,
+      "source_indices": [
+        96
+      ],
+      "x_display_bp": 33.894201203410056,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.1556916794282797,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 0\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 0\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 0.0,
+          "t": 4.0,
+          "H": 0.0,
+          "x_pdf": 60.99999999999998,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 0,
+          "source_csv_data_row": 200401
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 97,
+      "source_indices": [
+        97
+      ],
+      "x_display_bp": 44.19181517164872,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.20299336396120468,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 3.3\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 3.3\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 3.3000000000000003,
+          "t": 4.0,
+          "H": 0.4301304840167228,
+          "x_pdf": 79.5328,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 33,
+          "source_csv_data_row": 200434
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 98,
+      "source_indices": [
+        98
+      ],
+      "x_display_bp": 54.80147804801581,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.25172843287391516,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 6.7\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 6.7\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 6.7,
+          "t": 4.0,
+          "H": 0.8862814335054842,
+          "x_pdf": 98.62719999999997,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 67,
+          "source_csv_data_row": 200468
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 99,
+      "source_indices": [
+        99
+      ],
+      "x_display_bp": 65.09909201625447,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.29903011740684016,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 10\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 10\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 10.0,
+          "t": 4.0,
+          "H": 1.3081510959245413,
+          "x_pdf": 117.15999999999998,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 100,
+          "source_csv_data_row": 200501
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 100,
+      "source_indices": [
+        100
+      ],
+      "x_display_bp": 75.39670598449312,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.3463318019397651,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 13.3\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 13.3\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 13.3,
+          "t": 4.0,
+          "H": 1.6814992954639958,
+          "x_pdf": 135.69279999999998,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 133,
+          "source_csv_data_row": 200534
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 101,
+      "source_indices": [
+        101
+      ],
+      "x_display_bp": 86.00636886086023,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.3950668708524757,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 16.7\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 16.7\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 16.7,
+          "t": 4.0,
+          "H": 1.9928822575869,
+          "x_pdf": 154.78719999999998,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 167,
+          "source_csv_data_row": 200568
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 102,
+      "source_indices": [
+        102
+      ],
+      "x_display_bp": 96.3039828290989,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.4423685553854007,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 20\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 20\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 20.0,
+          "t": 4.0,
+          "H": 2.208717020564113,
+          "x_pdf": 173.32,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 200,
+          "source_csv_data_row": 200601
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 103,
+      "source_indices": [
+        103
+      ],
+      "x_display_bp": 106.60159679733755,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.48967023991832564,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 23.3\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 23.3\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 23.3,
+          "t": 4.0,
+          "H": 2.330330267548594,
+          "x_pdf": 191.8528,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 233,
+          "source_csv_data_row": 200634
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 104,
+      "source_indices": [
+        104
+      ],
+      "x_display_bp": 117.21125967370466,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.5384053088310362,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 26.7\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 26.7\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 26.700000000000003,
+          "t": 4.0,
+          "H": 2.352838824821452,
+          "x_pdf": 210.9472,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 267,
+          "source_csv_data_row": 200668
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 105,
+      "source_indices": [
+        105
+      ],
+      "x_display_bp": 127.5088736419433,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.585706993363961,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 30\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 30\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 30.0,
+          "t": 4.0,
+          "H": 2.274930590323625,
+          "x_pdf": 229.47999999999996,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 300,
+          "source_csv_data_row": 200701
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 106,
+      "source_indices": [
+        106
+      ],
+      "x_display_bp": 137.80648761018196,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.6330086778968862,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 33.3\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 33.3\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 33.300000000000004,
+          "t": 4.0,
+          "H": 2.101915649740655,
+          "x_pdf": 248.0128,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 333,
+          "source_csv_data_row": 200734
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 107,
+      "source_indices": [
+        107
+      ],
+      "x_display_bp": 148.41615048654901,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.6817437468095965,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 36.7\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 36.7\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 36.7,
+          "t": 4.0,
+          "H": 1.829895247885377,
+          "x_pdf": 267.1071999999999,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 367,
+          "source_csv_data_row": 200768
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 108,
+      "source_indices": [
+        108
+      ],
+      "x_display_bp": 158.7137644547877,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.7290454313425216,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 40\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 40\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 40.0,
+          "t": 4.0,
+          "H": 1.4819171116365075,
+          "x_pdf": 285.64,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 400,
+          "source_csv_data_row": 200801
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 109,
+      "source_indices": [
+        109
+      ],
+      "x_display_bp": 169.01137842302637,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.7763471158754466,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 43.3\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 43.3\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 43.3,
+          "t": 4.0,
+          "H": 1.058908548369294,
+          "x_pdf": 304.1728,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 433,
+          "source_csv_data_row": 200834
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 110,
+      "source_indices": [
+        110
+      ],
+      "x_display_bp": 179.62104129939345,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.8250821847881571,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 46.7\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 46.7\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 46.7,
+          "t": 4.0,
+          "H": 0.5526472810450718,
+          "x_pdf": 323.26719999999995,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 467,
+          "source_csv_data_row": 200868
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 111,
+      "source_indices": [
+        111
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 72.70917365038407,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.4646215026274678,
+      "tooltip": "H\n位置 / mm = 50\n时间 / s = 4",
+      "display_tooltip": "H\n位置 / mm = 50\n时间 / s = 4",
+      "samples": [
+        {
+          "x": 50.0,
+          "t": 4.0,
+          "H": 0.0,
+          "x_pdf": 341.8,
+          "y_pdf": 130.85600000000002,
+          "source_row": 400,
+          "source_col": 500,
+          "source_csv_data_row": 200901
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 128,
+      "source_indices": [
+        128
+      ],
+      "x_display_bp": 33.894201203410056,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.1556916794282797,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 0\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 0\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 0.0,
+          "t": 5.33,
+          "H": 0.0,
+          "x_pdf": 60.99999999999998,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 0,
+          "source_csv_data_row": 267034
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 129,
+      "source_indices": [
+        129
+      ],
+      "x_display_bp": 44.19181517164872,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.20299336396120468,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 3.3\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 3.3\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 3.3000000000000003,
+          "t": 5.33,
+          "H": 0.3599799858459073,
+          "x_pdf": 79.5328,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 33,
+          "source_csv_data_row": 267067
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 130,
+      "source_indices": [
+        130
+      ],
+      "x_display_bp": 54.80147804801581,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.25172843287391516,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 6.7\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 6.7\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 6.7,
+          "t": 5.33,
+          "H": 0.7415894250842,
+          "x_pdf": 98.62719999999997,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 67,
+          "source_csv_data_row": 267101
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 131,
+      "source_indices": [
+        131
+      ],
+      "x_display_bp": 65.09909201625447,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.29903011740684016,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 10\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 10\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 10.0,
+          "t": 5.33,
+          "H": 1.0985753470607238,
+          "x_pdf": 117.15999999999998,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 100,
+          "source_csv_data_row": 267134
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 132,
+      "source_indices": [
+        132
+      ],
+      "x_display_bp": 75.39670598449312,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.3463318019397651,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 13.3\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 13.3\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 13.3,
+          "t": 5.33,
+          "H": 1.4213354707380497,
+          "x_pdf": 135.69279999999998,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 133,
+          "source_csv_data_row": 267167
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 133,
+      "source_indices": [
+        133
+      ],
+      "x_display_bp": 86.00636886086023,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.3950668708524757,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 16.7\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 16.7\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 16.7,
+          "t": 5.33,
+          "H": 1.699678451309229,
+          "x_pdf": 154.78719999999998,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 167,
+          "source_csv_data_row": 267201
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 134,
+      "source_indices": [
+        134
+      ],
+      "x_display_bp": 96.3039828290989,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.4423685553854007,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 20\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 20\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 20.0,
+          "t": 5.33,
+          "H": 1.9032104939063168,
+          "x_pdf": 173.32,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 200,
+          "source_csv_data_row": 267234
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 135,
+      "source_indices": [
+        135
+      ],
+      "x_display_bp": 106.60159679733755,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.48967023991832564,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 23.3\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 23.3\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 23.3,
+          "t": 5.33,
+          "H": 2.0310459313119207,
+          "x_pdf": 191.8528,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 233,
+          "source_csv_data_row": 267267
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 136,
+      "source_indices": [
+        136
+      ],
+      "x_display_bp": 117.21125967370466,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.5384053088310362,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 26.7\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 26.7\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 26.700000000000003,
+          "t": 5.33,
+          "H": 2.076709685760283,
+          "x_pdf": 210.9472,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 267,
+          "source_csv_data_row": 267301
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 137,
+      "source_indices": [
+        137
+      ],
+      "x_display_bp": 127.5088736419433,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.585706993363961,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 30\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 30\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 30.0,
+          "t": 5.33,
+          "H": 2.033956999532992,
+          "x_pdf": 229.47999999999996,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 300,
+          "source_csv_data_row": 267334
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 138,
+      "source_indices": [
+        138
+      ],
+      "x_display_bp": 137.80648761018196,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.6330086778968862,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 33.3\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 33.3\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 33.300000000000004,
+          "t": 5.33,
+          "H": 1.904520708090856,
+          "x_pdf": 248.0128,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 333,
+          "source_csv_data_row": 267367
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 139,
+      "source_indices": [
+        139
+      ],
+      "x_display_bp": 148.41615048654901,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.6817437468095965,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 36.7\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 36.7\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 36.7,
+          "t": 5.33,
+          "H": 1.6817269433769222,
+          "x_pdf": 267.1071999999999,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 367,
+          "source_csv_data_row": 267401
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 140,
+      "source_indices": [
+        140
+      ],
+      "x_display_bp": 158.7137644547877,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.7290454313425216,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 40\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 40\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 40.0,
+          "t": 5.33,
+          "H": 1.38137732289551,
+          "x_pdf": 285.64,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 400,
+          "source_csv_data_row": 267434
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 141,
+      "source_indices": [
+        141
+      ],
+      "x_display_bp": 169.01137842302637,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.7763471158754466,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 43.3\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 43.3\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 43.3,
+          "t": 5.33,
+          "H": 1.0016489178597778,
+          "x_pdf": 304.1728,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 433,
+          "source_csv_data_row": 267467
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 142,
+      "source_indices": [
+        142
+      ],
+      "x_display_bp": 179.62104129939345,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.8250821847881571,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 46.7\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 46.7\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 46.7,
+          "t": 5.33,
+          "H": 0.531070469290349,
+          "x_pdf": 323.26719999999995,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 467,
+          "source_csv_data_row": 267501
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 143,
+      "source_indices": [
+        143
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 89.31017556281729,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.5707041613407188,
+      "tooltip": "H\n位置 / mm = 50\n时间 / s = 5.33",
+      "display_tooltip": "H\n位置 / mm = 50\n时间 / s = 5.33",
+      "samples": [
+        {
+          "x": 50.0,
+          "t": 5.33,
+          "H": 0.0,
+          "x_pdf": 341.8,
+          "y_pdf": 160.73312,
+          "source_row": 533,
+          "source_col": 500,
+          "source_csv_data_row": 267534
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 160,
+      "source_indices": [
+        160
+      ],
+      "x_display_bp": 33.894201203410056,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.1556916794282797,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 0\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 0\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 0.0,
+          "t": 6.67,
+          "H": 0.0,
+          "x_pdf": 60.99999999999998,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 0,
+          "source_csv_data_row": 334168
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 161,
+      "source_indices": [
+        161
+      ],
+      "x_display_bp": 44.19181517164872,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.20299336396120468,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 3.3\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 3.3\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 3.3000000000000003,
+          "t": 6.67,
+          "H": 0.303622463538897,
+          "x_pdf": 79.5328,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 33,
+          "source_csv_data_row": 334201
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 162,
+      "source_indices": [
+        162
+      ],
+      "x_display_bp": 54.80147804801581,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.25172843287391516,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 6.7\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 6.7\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 6.7,
+          "t": 6.67,
+          "H": 0.6244762322767428,
+          "x_pdf": 98.62719999999997,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 67,
+          "source_csv_data_row": 334235
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 163,
+      "source_indices": [
+        163
+      ],
+      "x_display_bp": 65.09909201625447,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.29903011740684016,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 10\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 10\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 10.0,
+          "t": 6.67,
+          "H": 0.9254676720829136,
+          "x_pdf": 117.15999999999998,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 100,
+          "source_csv_data_row": 334268
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 164,
+      "source_indices": [
+        164
+      ],
+      "x_display_bp": 75.39670598449312,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.3463318019397651,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 13.3\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 13.3\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 13.3,
+          "t": 6.67,
+          "H": 1.1996903397443066,
+          "x_pdf": 135.69279999999998,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 133,
+          "source_csv_data_row": 334301
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 165,
+      "source_indices": [
+        165
+      ],
+      "x_display_bp": 86.00636886086023,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.3950668708524757,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 16.7\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 16.7\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 16.7,
+          "t": 6.67,
+          "H": 1.4392749477984643,
+          "x_pdf": 154.78719999999998,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 167,
+          "source_csv_data_row": 334335
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 166,
+      "source_indices": [
+        166
+      ],
+      "x_display_bp": 96.3039828290989,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.4423685553854007,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 20\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 20\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 20.0,
+          "t": 6.67,
+          "H": 1.6182234236047814,
+          "x_pdf": 173.32,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 200,
+          "source_csv_data_row": 334368
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 167,
+      "source_indices": [
+        167
+      ],
+      "x_display_bp": 106.60159679733755,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.48967023991832564,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 23.3\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 23.3\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 23.3,
+          "t": 6.67,
+          "H": 1.7353197479227074,
+          "x_pdf": 191.8528,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 233,
+          "source_csv_data_row": 334401
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 168,
+      "source_indices": [
+        168
+      ],
+      "x_display_bp": 117.21125967370466,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.5384053088310362,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 26.7\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 26.7\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 26.700000000000003,
+          "t": 6.67,
+          "H": 1.784495201515747,
+          "x_pdf": 210.9472,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 267,
+          "source_csv_data_row": 334435
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 169,
+      "source_indices": [
+        169
+      ],
+      "x_display_bp": 127.5088736419433,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.585706993363961,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 30\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 30\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 30.0,
+          "t": 6.67,
+          "H": 1.758634572935917,
+          "x_pdf": 229.47999999999996,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 300,
+          "source_csv_data_row": 334468
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 170,
+      "source_indices": [
+        170
+      ],
+      "x_display_bp": 137.80648761018196,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.6330086778968862,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 33.3\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 33.3\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 33.300000000000004,
+          "t": 6.67,
+          "H": 1.6580936194853415,
+          "x_pdf": 248.0128,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 333,
+          "source_csv_data_row": 334501
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 171,
+      "source_indices": [
+        171
+      ],
+      "x_display_bp": 148.41615048654901,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.6817437468095965,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 36.7\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 36.7\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 36.7,
+          "t": 6.67,
+          "H": 1.4757119471122635,
+          "x_pdf": 267.1071999999999,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 367,
+          "source_csv_data_row": 334535
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 172,
+      "source_indices": [
+        172
+      ],
+      "x_display_bp": 158.7137644547877,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.7290454313425216,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 40\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 40\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 40.0,
+          "t": 6.67,
+          "H": 1.2225421910189591,
+          "x_pdf": 285.64,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 400,
+          "source_csv_data_row": 334568
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 169.01137842302637,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.7763471158754466,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 43.3\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 43.3\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 43.3,
+          "t": 6.67,
+          "H": 0.894986532637012,
+          "x_pdf": 304.1728,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 433,
+          "source_csv_data_row": 334601
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 174,
+      "source_indices": [
+        174
+      ],
+      "x_display_bp": 179.62104129939345,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.8250821847881571,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 46.7\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 46.7\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 46.7,
+          "t": 6.67,
+          "H": 0.4798210666283411,
+          "x_pdf": 323.26719999999995,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 467,
+          "source_csv_data_row": 334635
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 175,
+      "source_indices": [
+        175
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 106.03599703850189,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.6775844340292573,
+      "tooltip": "H\n位置 / mm = 50\n时间 / s = 6.67",
+      "display_tooltip": "H\n位置 / mm = 50\n时间 / s = 6.67",
+      "samples": [
+        {
+          "x": 50.0,
+          "t": 6.67,
+          "H": 0.0,
+          "x_pdf": 341.8,
+          "y_pdf": 190.83488,
+          "source_row": 667,
+          "source_col": 500,
+          "source_csv_data_row": 334668
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 192,
+      "source_indices": [
+        192
+      ],
+      "x_display_bp": 33.894201203410056,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.1556916794282797,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 0\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 0\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 0.0,
+          "t": 8.0,
+          "H": 0.0,
+          "x_pdf": 60.99999999999998,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 0,
+          "source_csv_data_row": 400801
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 193,
+      "source_indices": [
+        193
+      ],
+      "x_display_bp": 44.19181517164872,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.20299336396120468,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 3.3\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 3.3\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 3.3000000000000003,
+          "t": 8.0,
+          "H": 0.2563594164422891,
+          "x_pdf": 79.5328,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 33,
+          "source_csv_data_row": 400834
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 194,
+      "source_indices": [
+        194
+      ],
+      "x_display_bp": 54.80147804801581,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.25172843287391516,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 6.7\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 6.7\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 6.7,
+          "t": 8.0,
+          "H": 0.5263147921971225,
+          "x_pdf": 98.62719999999997,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 67,
+          "source_csv_data_row": 400868
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 195,
+      "source_indices": [
+        195
+      ],
+      "x_display_bp": 65.09909201625447,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.29903011740684016,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 10\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 10\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 10.0,
+          "t": 8.0,
+          "H": 0.7795762358119457,
+          "x_pdf": 117.15999999999998,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 100,
+          "source_csv_data_row": 400901
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 196,
+      "source_indices": [
+        196
+      ],
+      "x_display_bp": 75.39670598449312,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.3463318019397651,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 13.3\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 13.3\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 13.3,
+          "t": 8.0,
+          "H": 1.011012766223479,
+          "x_pdf": 135.69279999999998,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 133,
+          "source_csv_data_row": 400934
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 197,
+      "source_indices": [
+        197
+      ],
+      "x_display_bp": 86.00636886086023,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.3950668708524757,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 16.7\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 16.7\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 16.7,
+          "t": 8.0,
+          "H": 1.2144792860976792,
+          "x_pdf": 154.78719999999998,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 167,
+          "source_csv_data_row": 400968
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 198,
+      "source_indices": [
+        198
+      ],
+      "x_display_bp": 96.3039828290989,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.4423685553854007,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 20\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 20\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 20.0,
+          "t": 8.0,
+          "H": 1.3681300637764655,
+          "x_pdf": 173.32,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 200,
+          "source_csv_data_row": 401001
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 106.60159679733755,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.48967023991832564,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 23.3\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 23.3\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 23.3,
+          "t": 8.0,
+          "H": 1.4708817599378583,
+          "x_pdf": 191.8528,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 233,
+          "source_csv_data_row": 401034
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 200,
+      "source_indices": [
+        200
+      ],
+      "x_display_bp": 117.21125967370466,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.5384053088310362,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 26.7\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 26.7\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 26.700000000000003,
+          "t": 8.0,
+          "H": 1.5174933713454593,
+          "x_pdf": 210.9472,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 267,
+          "source_csv_data_row": 401068
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 201,
+      "source_indices": [
+        201
+      ],
+      "x_display_bp": 127.5088736419433,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.585706993363961,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 30\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 30\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 30.0,
+          "t": 8.0,
+          "H": 1.5011712926355631,
+          "x_pdf": 229.47999999999996,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 300,
+          "source_csv_data_row": 401101
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 202,
+      "source_indices": [
+        202
+      ],
+      "x_display_bp": 137.80648761018196,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.6330086778968862,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 33.3\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 33.3\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 33.300000000000004,
+          "t": 8.0,
+          "H": 1.421670710609696,
+          "x_pdf": 248.0128,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 333,
+          "source_csv_data_row": 401134
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 203,
+      "source_indices": [
+        203
+      ],
+      "x_display_bp": 148.41615048654901,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.6817437468095965,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 36.7\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 36.7\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 36.7,
+          "t": 8.0,
+          "H": 1.2721277559507254,
+          "x_pdf": 267.1071999999999,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 367,
+          "source_csv_data_row": 401168
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 204,
+      "source_indices": [
+        204
+      ],
+      "x_display_bp": 158.7137644547877,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.7290454313425216,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 40\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 40\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 40.0,
+          "t": 8.0,
+          "H": 1.060349549135601,
+          "x_pdf": 285.64,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 400,
+          "source_csv_data_row": 401201
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 205,
+      "source_indices": [
+        205
+      ],
+      "x_display_bp": 169.01137842302637,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.7763471158754466,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 43.3\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 43.3\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 43.3,
+          "t": 8.0,
+          "H": 0.781805856626659,
+          "x_pdf": 304.1728,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 433,
+          "source_csv_data_row": 401234
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 206,
+      "source_indices": [
+        206
+      ],
+      "x_display_bp": 179.62104129939345,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.8250821847881571,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 46.7\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 46.7\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 46.7,
+          "t": 8.0,
+          "H": 0.4227565896091914,
+          "x_pdf": 323.26719999999995,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 467,
+          "source_csv_data_row": 401268
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 207,
+      "source_indices": [
+        207
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 122.63699895093515,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.7836670927425083,
+      "tooltip": "H\n位置 / mm = 50\n时间 / s = 8",
+      "display_tooltip": "H\n位置 / mm = 50\n时间 / s = 8",
+      "samples": [
+        {
+          "x": 50.0,
+          "t": 8.0,
+          "H": 0.0,
+          "x_pdf": 341.8,
+          "y_pdf": 220.71200000000005,
+          "source_row": 800,
+          "source_col": 500,
+          "source_csv_data_row": 401301
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 224,
+      "source_indices": [
+        224
+      ],
+      "x_display_bp": 33.894201203410056,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.1556916794282797,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 0\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 0\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 0.0,
+          "t": 9.33,
+          "H": 0.0,
+          "x_pdf": 60.99999999999998,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 0,
+          "source_csv_data_row": 467434
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 225,
+      "source_indices": [
+        225
+      ],
+      "x_display_bp": 44.19181517164872,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.20299336396120468,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 3.3\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 3.3\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 3.3000000000000003,
+          "t": 9.33,
+          "H": 0.2160077958854565,
+          "x_pdf": 79.5328,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 33,
+          "source_csv_data_row": 467467
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 226,
+      "source_indices": [
+        226
+      ],
+      "x_display_bp": 54.80147804801581,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.25172843287391516,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 6.7\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 6.7\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 6.7,
+          "t": 9.33,
+          "H": 0.4427170252387869,
+          "x_pdf": 98.62719999999997,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 67,
+          "source_csv_data_row": 467501
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 227,
+      "source_indices": [
+        227
+      ],
+      "x_display_bp": 65.09909201625447,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.29903011740684016,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 10\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 10\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 10.0,
+          "t": 9.33,
+          "H": 0.6552589659783314,
+          "x_pdf": 117.15999999999998,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 100,
+          "source_csv_data_row": 467534
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 228,
+      "source_indices": [
+        228
+      ],
+      "x_display_bp": 75.39670598449312,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.3463318019397651,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 13.3\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 13.3\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 13.3,
+          "t": 9.33,
+          "H": 0.8497805482469163,
+          "x_pdf": 135.69279999999998,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 133,
+          "source_csv_data_row": 467567
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 229,
+      "source_indices": [
+        229
+      ],
+      "x_display_bp": 86.00636886086023,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.3950668708524757,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 16.7\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 16.7\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 16.7,
+          "t": 9.33,
+          "H": 1.0214688828689262,
+          "x_pdf": 154.78719999999998,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 167,
+          "source_csv_data_row": 467601
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 230,
+      "source_indices": [
+        230
+      ],
+      "x_display_bp": 96.3039828290989,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.4423685553854007,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 20\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 20\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 20.0,
+          "t": 9.33,
+          "H": 1.1521012798112138,
+          "x_pdf": 173.32,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 200,
+          "source_csv_data_row": 467634
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 231,
+      "source_indices": [
+        231
+      ],
+      "x_display_bp": 106.60159679733755,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.48967023991832564,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 23.3\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 23.3\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 23.3,
+          "t": 9.33,
+          "H": 1.240807015934616,
+          "x_pdf": 191.8528,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 233,
+          "source_csv_data_row": 467667
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 232,
+      "source_indices": [
+        232
+      ],
+      "x_display_bp": 117.21125967370466,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.5384053088310362,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 26.7\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 26.7\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 26.700000000000003,
+          "t": 9.33,
+          "H": 1.2831766791157344,
+          "x_pdf": 210.9472,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 267,
+          "source_csv_data_row": 467701
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 233,
+      "source_indices": [
+        233
+      ],
+      "x_display_bp": 127.5088736419433,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.585706993363961,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 30\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 30\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 30.0,
+          "t": 9.33,
+          "H": 1.273051227237265,
+          "x_pdf": 229.47999999999996,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 300,
+          "source_csv_data_row": 467734
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 234,
+      "source_indices": [
+        234
+      ],
+      "x_display_bp": 137.80648761018196,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.6330086778968862,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 33.3\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 33.3\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 33.300000000000004,
+          "t": 9.33,
+          "H": 1.209885613718828,
+          "x_pdf": 248.0128,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 333,
+          "source_csv_data_row": 467767
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 235,
+      "source_indices": [
+        235
+      ],
+      "x_display_bp": 148.41615048654901,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.6817437468095965,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 36.7\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 36.7\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 36.7,
+          "t": 9.33,
+          "H": 1.0873614662198747,
+          "x_pdf": 267.1071999999999,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 367,
+          "source_csv_data_row": 467801
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 236,
+      "source_indices": [
+        236
+      ],
+      "x_display_bp": 158.7137644547877,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.7290454313425216,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 40\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 40\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 40.0,
+          "t": 9.33,
+          "H": 0.9109413596440762,
+          "x_pdf": 285.64,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 400,
+          "source_csv_data_row": 467834
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 237,
+      "source_indices": [
+        237
+      ],
+      "x_display_bp": 169.01137842302637,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.7763471158754466,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 43.3\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 43.3\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 43.3,
+          "t": 9.33,
+          "H": 0.6756795908978407,
+          "x_pdf": 304.1728,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 433,
+          "source_csv_data_row": 467867
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 238,
+      "source_indices": [
+        238
+      ],
+      "x_display_bp": 179.62104129939345,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.8250821847881571,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 46.7\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 46.7\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 46.7,
+          "t": 9.33,
+          "H": 0.3680407289632905,
+          "x_pdf": 323.26719999999995,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 467,
+          "source_csv_data_row": 467901
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 239,
+      "source_indices": [
+        239
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 139.23800086336837,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.8897497514557592,
+      "tooltip": "H\n位置 / mm = 50\n时间 / s = 9.33",
+      "display_tooltip": "H\n位置 / mm = 50\n时间 / s = 9.33",
+      "samples": [
+        {
+          "x": 50.0,
+          "t": 9.33,
+          "H": 0.0,
+          "x_pdf": 341.8,
+          "y_pdf": 250.58912,
+          "source_row": 933,
+          "source_col": 500,
+          "source_csv_data_row": 467934
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "H",
+      "anchor_source_index": 256,
+      "source_indices": [
+        256
+      ],
+      "x_display_bp": 90.68710248278688,
+      "y_display_bp": 42.50283934355067,
+      "x_normalized": 0.4165676365492597,
+      "y_normalized": 0.2715989206078682,
+      "tooltip": "H\n位置 / mm = 18.2\n时间 / s = 1.58",
+      "display_tooltip": "H\n位置 / mm = 18.2\n时间 / s = 1.58",
+      "samples": [
+        {
+          "x": 18.2,
+          "t": 1.58,
+          "H": 2.580362602676785,
+          "x_pdf": 163.21119999999996,
+          "y_pdf": 76.49312,
+          "source_row": 158,
+          "source_col": 182,
+          "source_csv_data_row": 79341,
+          "special_node": "global_max"
+        }
+      ],
+      "hotspot_size_bp": 8.0,
+      "source_file": "2-pa.csv",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "grid_shape": [
+    1001,
+    501
+  ],
+  "point_map": "plot_data/chapter2/point_maps/2-pa-redrawn.json",
+  "pdf_filename": "content/figures/chapter2/redrawn/2-pa-redrawn.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64,
+  "display_width_fraction": 0.48
+}

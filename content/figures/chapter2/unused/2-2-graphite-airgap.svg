@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="820" viewBox="0 0 760 820" role="img">
+<title>石墨量热仪气隙与外沿搭接剖面</title><desc>简化的石墨量热体剖面，两侧显示局部工装，气隙位于石墨侧壁与工装之间。顶部宽厚均约1毫米的短外沿与工装物理搭接，使上方燃气与内部气隙隔开。未标注气隙宽度和工装材质，图不按比例。</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#25282d" stroke-width="1.2" stroke-linejoin="round"/></marker>
+  <marker id="heat" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 Z" fill="#ce610d"/></marker>
+  <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#eef0f2"/><line x1="0" y1="0" x2="0" y2="14" stroke="#b3b9bf" stroke-width="2"/></pattern>
+</defs>
+<rect x="0" y="0" width="760" height="820" fill="white"/>
+<g font-family="Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#25282d" stroke-linejoin="round" stroke-linecap="round">
+<text x="380" y="45" font-size="34" fill="#ce610d" text-anchor="middle" >入射热流</text>
+<path d="M260 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<path d="M320 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<path d="M380 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<path d="M440 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<path d="M500 70 V110" fill="none" stroke="#ce610d" stroke-width="3.6" marker-end="url(#heat)"/>
+<text x="389" y="157" font-size="28" fill="#25282d" text-anchor="middle" >外沿宽、厚均约 1 mm</text>
+<path d="M217 162 L210 189" fill="none" stroke="#25282d" stroke-width="2.0" marker-end="url(#arrow)"/>
+<path d="M66 185 H205 V201 H213 V625 L195 615 L177 625 L159 615 L141 625 L123 615 L105 625 L87 615 L66 625 Z" fill="url(#hatch)" stroke="#25282d" stroke-width="2.2" />
+<path d="M547 201 H555 V185 H694 V625 L675 615 L657 625 L639 615 L621 625 L603 615 L585 625 L567 615 L547 625 Z" fill="url(#hatch)" stroke="#25282d" stroke-width="2.2" />
+<rect x="213" y="201" width="12" height="424" fill="#dcecf4"/>
+<rect x="535" y="201" width="12" height="424" fill="#dcecf4"/>
+<path d="M205 185 H555 V201 H535 V625 H225 V201 H205 Z" fill="#3f4246" stroke="#25282d" stroke-width="2.5" />
+<path d="M205 185 H555" fill="none" stroke="#ce610d" stroke-width="5" />
+<path d="M205 201 H213" fill="none" stroke="#25282d" stroke-width="4.0" />
+<path d="M547 201 H555" fill="none" stroke="#25282d" stroke-width="4.0" />
+<text x="380" y="427" font-size="31" fill="white" text-anchor="middle" >石墨量热仪</text>
+<text x="135" y="439" font-size="31" fill="#25282d" text-anchor="middle" >工装</text>
+<text x="625" y="439" font-size="31" fill="#25282d" text-anchor="middle" >工装</text>
+<rect x="79" y="266" width="117" height="42" fill="white"/>
+<text x="137" y="296" font-size="28" fill="#25282d" text-anchor="middle" >物理搭接</text>
+<path d="M138 263 L151 227 L209 201" fill="none" stroke="#25282d" stroke-width="2.0" marker-end="url(#arrow)"/>
+<text x="380" y="698" font-size="32" fill="#25282d" text-anchor="middle" >隔热气隙</text>
+<path d="M291 681 L219 650 V549" fill="none" stroke="#25282d" stroke-width="2.0" marker-end="url(#arrow)"/>
+<path d="M469 681 L541 650 V549" fill="none" stroke="#25282d" stroke-width="2.0" marker-end="url(#arrow)"/>
+</g>
+</svg>

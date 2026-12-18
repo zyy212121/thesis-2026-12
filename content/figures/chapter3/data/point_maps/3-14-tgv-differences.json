@@ -1,0 +1,1124 @@
+{
+  "figure_id": "3-14-tgv-differences",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-14-tgv-differences.pdf",
+  "width_bp": 391.8,
+  "height_bp": 281.64,
+  "coordinate_system": "PDF bottom-left; bp=1/72 inch",
+  "series": [
+    {
+      "label": "L1 场量差异",
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "source_sha256": "06f09dad3af7fc6205ab83f218daa726a03459d58deeeac22ca1f3cc474bb2fa",
+      "x_column": "time_s",
+      "y_column": "max_field_relative_l2_vs_L0",
+      "provenance": "data.zip 中现存 CSV 数值；未插值、平滑、拟合或数字化",
+      "points": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 21,
+          "source_csv_data_row": 22,
+          "source_x": 0.0,
+          "source_y": 0.0,
+          "x_pdf": null,
+          "y_pdf": null,
+          "visible": false,
+          "invalid_display_reason": "nonpositive log-axis value"
+        },
+        {
+          "x": 0.0025,
+          "y": 5.749319101754922e-10,
+          "source_index": 22,
+          "source_csv_data_row": 23,
+          "source_x": 0.0025,
+          "source_y": 5.749319101754922e-10,
+          "x_pdf": 86.5272727272727,
+          "y_pdf": 51.21090909090906,
+          "visible": true
+        },
+        {
+          "x": 0.005,
+          "y": 1.441604617010747e-09,
+          "source_index": 23,
+          "source_csv_data_row": 24,
+          "source_x": 0.005,
+          "source_y": 1.441604617010747e-09,
+          "x_pdf": 99.29090909090907,
+          "y_pdf": 69.5413462980816,
+          "visible": true
+        },
+        {
+          "x": 0.0075,
+          "y": 2.148841311830712e-09,
+          "source_index": 24,
+          "source_csv_data_row": 25,
+          "source_x": 0.0075,
+          "source_y": 2.148841311830712e-09,
+          "x_pdf": 112.05454545454545,
+          "y_pdf": 77.50100168692202,
+          "visible": true
+        },
+        {
+          "x": 0.01,
+          "y": 2.6871775556303122e-09,
+          "source_index": 25,
+          "source_csv_data_row": 26,
+          "source_x": 0.01,
+          "source_y": 2.6871775556303122e-09,
+          "x_pdf": 124.8181818181818,
+          "y_pdf": 81.9589338622275,
+          "visible": true
+        },
+        {
+          "x": 0.0125,
+          "y": 3.359285194334811e-09,
+          "source_index": 26,
+          "source_csv_data_row": 27,
+          "source_x": 0.0125,
+          "source_y": 3.359285194334811e-09,
+          "x_pdf": 137.58181818181816,
+          "y_pdf": 86.41036884722486,
+          "visible": true
+        },
+        {
+          "x": 0.015,
+          "y": 3.7343874050549594e-09,
+          "source_index": 27,
+          "source_csv_data_row": 28,
+          "source_x": 0.015,
+          "source_y": 3.7343874050549594e-09,
+          "x_pdf": 150.34545454545452,
+          "y_pdf": 88.52117323688792,
+          "visible": true
+        },
+        {
+          "x": 0.0175,
+          "y": 4.049131720704e-09,
+          "source_index": 28,
+          "source_csv_data_row": 29,
+          "source_x": 0.0175,
+          "source_y": 4.049131720704e-09,
+          "x_pdf": 163.1090909090909,
+          "y_pdf": 90.13472541868356,
+          "visible": true
+        },
+        {
+          "x": 0.02,
+          "y": 4.350316982711081e-09,
+          "source_index": 29,
+          "source_csv_data_row": 30,
+          "source_x": 0.02,
+          "source_y": 4.350316982711081e-09,
+          "x_pdf": 175.87272727272725,
+          "y_pdf": 91.56537544291069,
+          "visible": true
+        },
+        {
+          "x": 0.0225,
+          "y": 4.723665198320592e-09,
+          "source_index": 30,
+          "source_csv_data_row": 31,
+          "source_x": 0.0225,
+          "source_y": 4.723665198320592e-09,
+          "x_pdf": 188.6363636363636,
+          "y_pdf": 93.2071958285068,
+          "visible": true
+        },
+        {
+          "x": 0.025,
+          "y": 4.9480843804300345e-09,
+          "source_index": 31,
+          "source_csv_data_row": 32,
+          "source_x": 0.025,
+          "source_y": 4.9480843804300345e-09,
+          "x_pdf": 201.39999999999998,
+          "y_pdf": 94.13273994708179,
+          "visible": true
+        },
+        {
+          "x": 0.0275,
+          "y": 5.1039088680368995e-09,
+          "source_index": 32,
+          "source_csv_data_row": 33,
+          "source_x": 0.0275,
+          "source_y": 5.1039088680368995e-09,
+          "x_pdf": 214.16363636363633,
+          "y_pdf": 94.75101616822126,
+          "visible": true
+        },
+        {
+          "x": 0.03,
+          "y": 5.349918610692792e-09,
+          "source_index": 33,
+          "source_csv_data_row": 34,
+          "source_x": 0.03,
+          "source_y": 5.349918610692792e-09,
+          "x_pdf": 226.92727272727268,
+          "y_pdf": 95.68970446059876,
+          "visible": true
+        },
+        {
+          "x": 0.0325,
+          "y": 5.5696850928893074e-09,
+          "source_index": 34,
+          "source_csv_data_row": 35,
+          "source_x": 0.0325,
+          "source_y": 5.5696850928893074e-09,
+          "x_pdf": 239.69090909090903,
+          "y_pdf": 96.4924491841572,
+          "visible": true
+        },
+        {
+          "x": 0.035,
+          "y": 5.765704018365792e-09,
+          "source_index": 35,
+          "source_csv_data_row": 36,
+          "source_x": 0.035,
+          "source_y": 5.765704018365792e-09,
+          "x_pdf": 252.45454545454544,
+          "y_pdf": 97.18216327673535,
+          "visible": true
+        },
+        {
+          "x": 0.0375,
+          "y": 5.9377269153391436e-09,
+          "source_index": 36,
+          "source_csv_data_row": 37,
+          "source_x": 0.0375,
+          "source_y": 5.9377269153391436e-09,
+          "x_pdf": 265.2181818181818,
+          "y_pdf": 97.76839399608176,
+          "visible": true
+        },
+        {
+          "x": 0.04,
+          "y": 6.060784990320622e-09,
+          "source_index": 37,
+          "source_csv_data_row": 38,
+          "source_x": 0.04,
+          "source_y": 6.060784990320622e-09,
+          "x_pdf": 277.98181818181814,
+          "y_pdf": 98.1774306164581,
+          "visible": true
+        },
+        {
+          "x": 0.0425,
+          "y": 6.205168975335238e-09,
+          "source_index": 38,
+          "source_csv_data_row": 39,
+          "source_x": 0.0425,
+          "source_y": 6.205168975335238e-09,
+          "x_pdf": 290.74545454545455,
+          "y_pdf": 98.64689428312582,
+          "visible": true
+        },
+        {
+          "x": 0.045,
+          "y": 6.357531682632598e-09,
+          "source_index": 39,
+          "source_csv_data_row": 40,
+          "source_x": 0.045,
+          "source_y": 6.357531682632598e-09,
+          "x_pdf": 303.5090909090909,
+          "y_pdf": 99.1305999745987,
+          "visible": true
+        },
+        {
+          "x": 0.0475,
+          "y": 6.5490167057863145e-09,
+          "source_index": 40,
+          "source_csv_data_row": 41,
+          "source_x": 0.0475,
+          "source_y": 6.5490167057863145e-09,
+          "x_pdf": 316.2727272727272,
+          "y_pdf": 99.72232617389551,
+          "visible": true
+        },
+        {
+          "x": 0.05,
+          "y": 6.648166616693633e-09,
+          "source_index": 41,
+          "source_csv_data_row": 42,
+          "source_x": 0.05,
+          "source_y": 6.648166616693633e-09,
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 100.02195492431781,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -0.0025000000000000005,
+        0.052500000000000005
+      ],
+      "y_limits": [
+        3.44529813189866e-10,
+        2.690283950333896e-05
+      ]
+    },
+    {
+      "label": "T1 场量差异",
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "source_sha256": "06f09dad3af7fc6205ab83f218daa726a03459d58deeeac22ca1f3cc474bb2fa",
+      "x_column": "time_s",
+      "y_column": "max_field_relative_l2_vs_L0",
+      "provenance": "data.zip 中现存 CSV 数值；未插值、平滑、拟合或数字化",
+      "points": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 42,
+          "source_csv_data_row": 43,
+          "source_x": 0.0,
+          "source_y": 0.0,
+          "x_pdf": null,
+          "y_pdf": null,
+          "visible": false,
+          "invalid_display_reason": "nonpositive log-axis value"
+        },
+        {
+          "x": 0.0025,
+          "y": 5.749319101754922e-10,
+          "source_index": 43,
+          "source_csv_data_row": 44,
+          "source_x": 0.0025,
+          "source_y": 5.749319101754922e-10,
+          "x_pdf": 86.5272727272727,
+          "y_pdf": 51.21090909090906,
+          "visible": true
+        },
+        {
+          "x": 0.005,
+          "y": 1.4416046169854023e-09,
+          "source_index": 44,
+          "source_csv_data_row": 45,
+          "source_x": 0.005,
+          "source_y": 1.4416046169854023e-09,
+          "x_pdf": 99.29090909090907,
+          "y_pdf": 69.54134629773102,
+          "visible": true
+        },
+        {
+          "x": 0.0075,
+          "y": 2.156536898439883e-09,
+          "source_index": 45,
+          "source_csv_data_row": 46,
+          "source_x": 0.0075,
+          "source_y": 2.156536898439883e-09,
+          "x_pdf": 112.05454545454545,
+          "y_pdf": 77.57228618847759,
+          "visible": true
+        },
+        {
+          "x": 0.01,
+          "y": 2.783680716868857e-09,
+          "source_index": 46,
+          "source_csv_data_row": 47,
+          "source_x": 0.01,
+          "source_y": 2.783680716868857e-09,
+          "x_pdf": 124.8181818181818,
+          "y_pdf": 82.66248449640318,
+          "visible": true
+        },
+        {
+          "x": 0.0125,
+          "y": 3.411920190556385e-09,
+          "source_index": 47,
+          "source_csv_data_row": 48,
+          "source_x": 0.0125,
+          "source_y": 3.411920190556385e-09,
+          "x_pdf": 137.58181818181816,
+          "y_pdf": 86.72038304919826,
+          "visible": true
+        },
+        {
+          "x": 0.015,
+          "y": 3.7876132851323745e-09,
+          "source_index": 48,
+          "source_csv_data_row": 49,
+          "source_x": 0.015,
+          "source_y": 3.7876132851323745e-09,
+          "x_pdf": 150.34545454545452,
+          "y_pdf": 88.8033758063443,
+          "visible": true
+        },
+        {
+          "x": 0.0175,
+          "y": 4.1480972356783e-09,
+          "source_index": 49,
+          "source_csv_data_row": 50,
+          "source_x": 0.0175,
+          "source_y": 4.1480972356783e-09,
+          "x_pdf": 163.1090909090909,
+          "y_pdf": 90.61623192330853,
+          "visible": true
+        },
+        {
+          "x": 0.02,
+          "y": 4.361464388618717e-09,
+          "source_index": 50,
+          "source_csv_data_row": 51,
+          "source_x": 0.02,
+          "source_y": 4.361464388618717e-09,
+          "x_pdf": 175.87272727272725,
+          "y_pdf": 91.61640611842432,
+          "visible": true
+        },
+        {
+          "x": 0.0225,
+          "y": 4.6718101241271895e-09,
+          "source_index": 51,
+          "source_csv_data_row": 52,
+          "source_x": 0.0225,
+          "source_y": 4.6718101241271895e-09,
+          "x_pdf": 188.6363636363636,
+          "y_pdf": 92.98708513280116,
+          "visible": true
+        },
+        {
+          "x": 0.025,
+          "y": 4.9484528981588774e-09,
+          "source_index": 52,
+          "source_csv_data_row": 53,
+          "source_x": 0.025,
+          "source_y": 4.9484528981588774e-09,
+          "x_pdf": 201.39999999999998,
+          "y_pdf": 94.1342249911938,
+          "visible": true
+        },
+        {
+          "x": 0.0275,
+          "y": 5.074323957054788e-09,
+          "source_index": 53,
+          "source_csv_data_row": 54,
+          "source_x": 0.0275,
+          "source_y": 5.074323957054788e-09,
+          "x_pdf": 214.16363636363633,
+          "y_pdf": 94.63509484180491,
+          "visible": true
+        },
+        {
+          "x": 0.03,
+          "y": 5.331631917758826e-09,
+          "source_index": 54,
+          "source_csv_data_row": 55,
+          "source_x": 0.03,
+          "source_y": 5.331631917758826e-09,
+          "x_pdf": 226.92727272727268,
+          "y_pdf": 95.62142885981153,
+          "visible": true
+        },
+        {
+          "x": 0.0325,
+          "y": 5.580675350301797e-09,
+          "source_index": 55,
+          "source_csv_data_row": 56,
+          "source_x": 0.0325,
+          "source_y": 5.580675350301797e-09,
+          "x_pdf": 239.69090909090903,
+          "y_pdf": 96.53175739995658,
+          "visible": true
+        },
+        {
+          "x": 0.035,
+          "y": 5.815327952240427e-09,
+          "source_index": 56,
+          "source_csv_data_row": 57,
+          "source_x": 0.035,
+          "source_y": 5.815327952240427e-09,
+          "x_pdf": 252.45454545454544,
+          "y_pdf": 97.35305098274291,
+          "visible": true
+        },
+        {
+          "x": 0.0375,
+          "y": 5.9721919355740235e-09,
+          "source_index": 57,
+          "source_csv_data_row": 58,
+          "source_x": 0.0375,
+          "source_y": 5.9721919355740235e-09,
+          "x_pdf": 265.2181818181818,
+          "y_pdf": 97.88380180097674,
+          "visible": true
+        },
+        {
+          "x": 0.04,
+          "y": 6.036434585278447e-09,
+          "source_index": 58,
+          "source_csv_data_row": 59,
+          "source_x": 0.04,
+          "source_y": 6.036434585278447e-09,
+          "x_pdf": 277.98181818181814,
+          "y_pdf": 98.09715466798018,
+          "visible": true
+        },
+        {
+          "x": 0.0425,
+          "y": 6.1885493106923635e-09,
+          "source_index": 59,
+          "source_csv_data_row": 60,
+          "source_x": 0.0425,
+          "source_y": 6.1885493106923635e-09,
+          "x_pdf": 290.74545454545455,
+          "y_pdf": 98.59341505514529,
+          "visible": true
+        },
+        {
+          "x": 0.045,
+          "y": 6.378035039409826e-09,
+          "source_index": 60,
+          "source_csv_data_row": 61,
+          "source_x": 0.045,
+          "source_y": 6.378035039409826e-09,
+          "x_pdf": 303.5090909090909,
+          "y_pdf": 99.19480533698794,
+          "visible": true
+        },
+        {
+          "x": 0.0475,
+          "y": 6.533835500314058e-09,
+          "source_index": 61,
+          "source_csv_data_row": 62,
+          "source_x": 0.0475,
+          "source_y": 6.533835500314058e-09,
+          "x_pdf": 316.2727272727272,
+          "y_pdf": 99.67604884849933,
+          "visible": true
+        },
+        {
+          "x": 0.05,
+          "y": 6.670736034082313e-09,
+          "source_index": 62,
+          "source_csv_data_row": 63,
+          "source_x": 0.05,
+          "source_y": 6.670736034082313e-09,
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 100.08953466987089,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -0.0025000000000000005,
+        0.052500000000000005
+      ],
+      "y_limits": [
+        3.44529813189866e-10,
+        2.690283950333896e-05
+      ]
+    },
+    {
+      "label": "S1 场量差异",
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "source_sha256": "06f09dad3af7fc6205ab83f218daa726a03459d58deeeac22ca1f3cc474bb2fa",
+      "x_column": "time_s",
+      "y_column": "max_field_relative_l2_vs_L0",
+      "provenance": "data.zip 中现存 CSV 数值；未插值、平滑、拟合或数字化",
+      "points": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 63,
+          "source_csv_data_row": 64,
+          "source_x": 0.0,
+          "source_y": 0.0,
+          "x_pdf": null,
+          "y_pdf": null,
+          "visible": false,
+          "invalid_display_reason": "nonpositive log-axis value"
+        },
+        {
+          "x": 0.0025,
+          "y": 5.749319101754922e-10,
+          "source_index": 64,
+          "source_csv_data_row": 65,
+          "source_x": 0.0025,
+          "source_y": 5.749319101754922e-10,
+          "x_pdf": 86.5272727272727,
+          "y_pdf": 51.21090909090906,
+          "visible": true
+        },
+        {
+          "x": 0.005,
+          "y": 1.441604616989935e-09,
+          "source_index": 65,
+          "source_csv_data_row": 66,
+          "source_x": 0.005,
+          "source_y": 1.441604616989935e-09,
+          "x_pdf": 99.29090909090907,
+          "y_pdf": 69.54134629779372,
+          "visible": true
+        },
+        {
+          "x": 0.0075,
+          "y": 2.1525162142958622e-09,
+          "source_index": 66,
+          "source_csv_data_row": 67,
+          "source_x": 0.0075,
+          "source_y": 2.1525162142958622e-09,
+          "x_pdf": 112.05454545454545,
+          "y_pdf": 77.53507423502415,
+          "visible": true
+        },
+        {
+          "x": 0.01,
+          "y": 2.737657432465804e-09,
+          "source_index": 67,
+          "source_csv_data_row": 68,
+          "source_x": 0.01,
+          "source_y": 2.737657432465804e-09,
+          "x_pdf": 124.8181818181818,
+          "y_pdf": 82.3300488744847,
+          "visible": true
+        },
+        {
+          "x": 0.0125,
+          "y": 3.4085637784681603e-09,
+          "source_index": 68,
+          "source_csv_data_row": 69,
+          "source_x": 0.0125,
+          "source_y": 3.4085637784681603e-09,
+          "x_pdf": 137.58181818181816,
+          "y_pdf": 86.70075738552372,
+          "visible": true
+        },
+        {
+          "x": 0.015,
+          "y": 3.7982222630804254e-09,
+          "source_index": 69,
+          "source_csv_data_row": 70,
+          "source_x": 0.015,
+          "source_y": 3.7982222630804254e-09,
+          "x_pdf": 150.34545454545452,
+          "y_pdf": 88.85915017196172,
+          "visible": true
+        },
+        {
+          "x": 0.0175,
+          "y": 4.079842445544607e-09,
+          "source_index": 70,
+          "source_csv_data_row": 71,
+          "source_x": 0.0175,
+          "source_y": 4.079842445544607e-09,
+          "x_pdf": 163.1090909090909,
+          "y_pdf": 90.2853932796562,
+          "visible": true
+        },
+        {
+          "x": 0.02,
+          "y": 4.322430363130448e-09,
+          "source_index": 71,
+          "source_csv_data_row": 72,
+          "source_x": 0.02,
+          "source_y": 4.322430363130448e-09,
+          "x_pdf": 175.87272727272725,
+          "y_pdf": 91.43714093570678,
+          "visible": true
+        },
+        {
+          "x": 0.0225,
+          "y": 4.658213277792592e-09,
+          "source_index": 72,
+          "source_csv_data_row": 73,
+          "source_x": 0.0225,
+          "source_y": 4.658213277792592e-09,
+          "x_pdf": 188.6363636363636,
+          "y_pdf": 92.92896588341654,
+          "visible": true
+        },
+        {
+          "x": 0.025,
+          "y": 4.853511201627391e-09,
+          "source_index": 73,
+          "source_csv_data_row": 74,
+          "source_x": 0.025,
+          "source_y": 4.853511201627391e-09,
+          "x_pdf": 201.39999999999998,
+          "y_pdf": 93.7479276709128,
+          "visible": true
+        },
+        {
+          "x": 0.0275,
+          "y": 5.025491428723505e-09,
+          "source_index": 74,
+          "source_csv_data_row": 75,
+          "source_x": 0.0275,
+          "source_y": 5.025491428723505e-09,
+          "x_pdf": 214.16363636363633,
+          "y_pdf": 94.4422698185228,
+          "visible": true
+        },
+        {
+          "x": 0.03,
+          "y": 5.3090880785048405e-09,
+          "source_index": 75,
+          "source_csv_data_row": 76,
+          "source_x": 0.03,
+          "source_y": 5.3090880785048405e-09,
+          "x_pdf": 226.92727272727268,
+          "y_pdf": 95.53693566209306,
+          "visible": true
+        },
+        {
+          "x": 0.0325,
+          "y": 5.531356158151483e-09,
+          "source_index": 76,
+          "source_csv_data_row": 77,
+          "source_x": 0.0325,
+          "source_y": 5.531356158151483e-09,
+          "x_pdf": 239.69090909090903,
+          "y_pdf": 96.35475075322977,
+          "visible": true
+        },
+        {
+          "x": 0.035,
+          "y": 5.765382587489266e-09,
+          "source_index": 77,
+          "source_csv_data_row": 78,
+          "source_x": 0.035,
+          "source_y": 5.765382587489266e-09,
+          "x_pdf": 252.45454545454544,
+          "y_pdf": 97.18105159212975,
+          "visible": true
+        },
+        {
+          "x": 0.0375,
+          "y": 5.904521826798961e-09,
+          "source_index": 78,
+          "source_csv_data_row": 79,
+          "source_x": 0.0375,
+          "source_y": 5.904521826798961e-09,
+          "x_pdf": 265.2181818181818,
+          "y_pdf": 97.6565697871209,
+          "visible": true
+        },
+        {
+          "x": 0.04,
+          "y": 6.1095920755657395e-09,
+          "source_index": 79,
+          "source_csv_data_row": 80,
+          "source_x": 0.04,
+          "source_y": 6.1095920755657395e-09,
+          "x_pdf": 277.98181818181814,
+          "y_pdf": 98.33736631064566,
+          "visible": true
+        },
+        {
+          "x": 0.0425,
+          "y": 6.187372849292645e-09,
+          "source_index": 80,
+          "source_csv_data_row": 81,
+          "source_x": 0.0425,
+          "source_y": 6.187372849292645e-09,
+          "x_pdf": 290.74545454545455,
+          "y_pdf": 98.58962396293855,
+          "visible": true
+        },
+        {
+          "x": 0.045,
+          "y": 6.385087233611637e-09,
+          "source_index": 81,
+          "source_csv_data_row": 82,
+          "source_x": 0.045,
+          "source_y": 6.385087233611637e-09,
+          "x_pdf": 303.5090909090909,
+          "y_pdf": 99.21684127847817,
+          "visible": true
+        },
+        {
+          "x": 0.0475,
+          "y": 6.577757451605691e-09,
+          "source_index": 82,
+          "source_csv_data_row": 83,
+          "source_x": 0.0475,
+          "source_y": 6.577757451605691e-09,
+          "x_pdf": 316.2727272727272,
+          "y_pdf": 99.80964440865884,
+          "visible": true
+        },
+        {
+          "x": 0.05,
+          "y": 6.708778763672701e-09,
+          "source_index": 83,
+          "source_csv_data_row": 84,
+          "source_x": 0.05,
+          "source_y": 6.708778763672701e-09,
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 100.20293040201561,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -0.0025000000000000005,
+        0.052500000000000005
+      ],
+      "y_limits": [
+        3.44529813189866e-10,
+        2.690283950333896e-05
+      ]
+    },
+    {
+      "label": "最大总动量漂移",
+      "x_label": "时间 / s",
+      "y_label": "相对差异",
+      "source_file": "taylor_green_consistency.csv",
+      "source_sha256": "06f09dad3af7fc6205ab83f218daa726a03459d58deeeac22ca1f3cc474bb2fa",
+      "x_column": "time_s",
+      "y_column": "total_momentum_relative_drift",
+      "provenance": "每个匹配时刻选取四层级中总动量相对漂移最大值，保留所选原始行索引；零仍为零",
+      "points": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 0,
+          "source_csv_data_row": 1,
+          "source_x": 0.0,
+          "source_y": 0.0,
+          "x_pdf": null,
+          "y_pdf": null,
+          "visible": false,
+          "invalid_display_reason": "nonpositive log-axis value"
+        },
+        {
+          "x": 0.0025,
+          "y": 1.6825598346590188e-08,
+          "source_index": 1,
+          "source_csv_data_row": 2,
+          "source_x": 0.0025,
+          "source_y": 1.6825598346590188e-08,
+          "x_pdf": 86.5272727272727,
+          "y_pdf": 118.53783492087138,
+          "visible": true
+        },
+        {
+          "x": 0.005,
+          "y": 1.160407300583753e-07,
+          "source_index": 2,
+          "source_csv_data_row": 3,
+          "source_x": 0.005,
+          "source_y": 1.160407300583753e-07,
+          "x_pdf": 99.29090909090907,
+          "y_pdf": 157.0435741308395,
+          "visible": true
+        },
+        {
+          "x": 0.0075,
+          "y": 1.9101719906843825e-07,
+          "source_index": 3,
+          "source_csv_data_row": 4,
+          "source_x": 0.0075,
+          "source_y": 1.9101719906843825e-07,
+          "x_pdf": 112.05454545454545,
+          "y_pdf": 166.9823210811316,
+          "visible": true
+        },
+        {
+          "x": 0.01,
+          "y": 9.339544820221368e-07,
+          "source_index": 67,
+          "source_csv_data_row": 68,
+          "source_x": 0.01,
+          "source_y": 9.339544820221368e-07,
+          "x_pdf": 124.8181818181818,
+          "y_pdf": 198.62904373648368,
+          "visible": true
+        },
+        {
+          "x": 0.0125,
+          "y": 2.127975383891592e-06,
+          "source_index": 68,
+          "source_csv_data_row": 69,
+          "source_x": 0.0125,
+          "source_y": 2.127975383891592e-06,
+          "x_pdf": 137.58181818181816,
+          "y_pdf": 215.04994886434994,
+          "visible": true
+        },
+        {
+          "x": 0.015,
+          "y": 3.526617475735675e-06,
+          "source_index": 6,
+          "source_csv_data_row": 7,
+          "source_x": 0.015,
+          "source_y": 3.526617475735675e-06,
+          "x_pdf": 150.34545454545452,
+          "y_pdf": 225.12321316801211,
+          "visible": true
+        },
+        {
+          "x": 0.0175,
+          "y": 5.119111848768747e-06,
+          "source_index": 7,
+          "source_csv_data_row": 8,
+          "source_x": 0.0175,
+          "source_y": 5.119111848768747e-06,
+          "x_pdf": 163.1090909090909,
+          "y_pdf": 232.55384542423457,
+          "visible": true
+        },
+        {
+          "x": 0.02,
+          "y": 6.4218702611325165e-06,
+          "source_index": 71,
+          "source_csv_data_row": 72,
+          "source_x": 0.02,
+          "source_y": 6.4218702611325165e-06,
+          "x_pdf": 175.87272727272725,
+          "y_pdf": 237.07490500027018,
+          "visible": true
+        },
+        {
+          "x": 0.0225,
+          "y": 7.729300301429023e-06,
+          "source_index": 51,
+          "source_csv_data_row": 52,
+          "source_x": 0.0225,
+          "source_y": 7.729300301429023e-06,
+          "x_pdf": 188.6363636363636,
+          "y_pdf": 240.77004270693425,
+          "visible": true
+        },
+        {
+          "x": 0.025,
+          "y": 9.105552065261934e-06,
+          "source_index": 10,
+          "source_csv_data_row": 11,
+          "source_x": 0.025,
+          "source_y": 9.105552065261934e-06,
+          "x_pdf": 201.39999999999998,
+          "y_pdf": 244.03759915354863,
+          "visible": true
+        },
+        {
+          "x": 0.0275,
+          "y": 1.04236413984329e-05,
+          "source_index": 11,
+          "source_csv_data_row": 12,
+          "source_x": 0.0275,
+          "source_y": 1.04236413984329e-05,
+          "x_pdf": 214.16363636363633,
+          "y_pdf": 246.73338587317215,
+          "visible": true
+        },
+        {
+          "x": 0.03,
+          "y": 1.1555711477157685e-05,
+          "source_index": 12,
+          "source_csv_data_row": 13,
+          "source_x": 0.03,
+          "source_y": 1.1555711477157685e-05,
+          "x_pdf": 226.92727272727268,
+          "y_pdf": 248.78931021452638,
+          "visible": true
+        },
+        {
+          "x": 0.0325,
+          "y": 1.2759984338297462e-05,
+          "source_index": 13,
+          "source_csv_data_row": 14,
+          "source_x": 0.0325,
+          "source_y": 1.2759984338297462e-05,
+          "x_pdf": 239.69090909090903,
+          "y_pdf": 250.76608821603267,
+          "visible": true
+        },
+        {
+          "x": 0.035,
+          "y": 1.3800503343261756e-05,
+          "source_index": 14,
+          "source_csv_data_row": 15,
+          "source_x": 0.035,
+          "source_y": 1.3800503343261756e-05,
+          "x_pdf": 252.45454545454544,
+          "y_pdf": 252.32923775093522,
+          "visible": true
+        },
+        {
+          "x": 0.0375,
+          "y": 1.4425801887192978e-05,
+          "source_index": 15,
+          "source_csv_data_row": 16,
+          "source_x": 0.0375,
+          "source_y": 1.4425801887192978e-05,
+          "x_pdf": 265.2181818181818,
+          "y_pdf": 253.21286413777608,
+          "visible": true
+        },
+        {
+          "x": 0.04,
+          "y": 1.5002264245293047e-05,
+          "source_index": 16,
+          "source_csv_data_row": 17,
+          "source_x": 0.04,
+          "source_y": 1.5002264245293047e-05,
+          "x_pdf": 277.98181818181814,
+          "y_pdf": 253.9941842836233,
+          "visible": true
+        },
+        {
+          "x": 0.0425,
+          "y": 1.5321256028901704e-05,
+          "source_index": 17,
+          "source_csv_data_row": 18,
+          "source_x": 0.0425,
+          "source_y": 1.5321256028901704e-05,
+          "x_pdf": 290.74545454545455,
+          "y_pdf": 254.41373081343158,
+          "visible": true
+        },
+        {
+          "x": 0.045,
+          "y": 1.5558616406664503e-05,
+          "source_index": 18,
+          "source_csv_data_row": 19,
+          "source_x": 0.045,
+          "source_y": 1.5558616406664503e-05,
+          "x_pdf": 303.5090909090909,
+          "y_pdf": 254.7202837729593,
+          "visible": true
+        },
+        {
+          "x": 0.0475,
+          "y": 1.5808401699455378e-05,
+          "source_index": 19,
+          "source_csv_data_row": 20,
+          "source_x": 0.0475,
+          "source_y": 1.5808401699455378e-05,
+          "x_pdf": 316.2727272727272,
+          "y_pdf": 255.03787393621792,
+          "visible": true
+        },
+        {
+          "x": 0.05,
+          "y": 1.612161388908315e-05,
+          "source_index": 20,
+          "source_csv_data_row": 21,
+          "source_x": 0.05,
+          "source_y": 1.612161388908315e-05,
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 255.42909090909092,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "linear",
+      "y_scale": "log",
+      "x_limits": [
+        -0.0025000000000000005,
+        0.052500000000000005
+      ],
+      "y_limits": [
+        3.44529813189866e-10,
+        2.690283950333896e-05
+      ]
+    }
+  ],
+  "data_domain_layout": {
+    "padding_fraction_each_side": 0.05,
+    "legend_independent": true,
+    "axes": {
+      "x": {
+        "scale": "linear",
+        "data_extent": [
+          0.0,
+          0.05
+        ],
+        "limits": [
+          -0.0025000000000000005,
+          0.052500000000000005
+        ],
+        "nonpositive_log_samples": 0
+      },
+      "y": {
+        "scale": "log",
+        "data_extent": [
+          5.749319101754922e-10,
+          1.612161388908315e-05
+        ],
+        "limits": [
+          3.44529813189866e-10,
+          2.690283950333896e-05
+        ],
+        "nonpositive_log_samples": 4
+      }
+    }
+  },
+  "legend_layout": {
+    "collision_count": 0,
+    "location": "lower right",
+    "ncol": 2,
+    "bbox_bp": [
+      143.22999999999993,
+      46.0,
+      336.79999999999995,
+      78.16
+    ],
+    "attempts": 1,
+    "limits_unchanged": true
+  },
+  "display_width_fraction": 0.48,
+  "legend_bbox_bp": [
+    143.22999999999993,
+    46.0,
+    336.79999999999995,
+    78.16
+  ],
+  "legend_curve_overlap": false
+}

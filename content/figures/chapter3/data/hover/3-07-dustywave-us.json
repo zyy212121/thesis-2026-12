@@ -1,0 +1,2602 @@
+{
+  "figure_id": "3-07-dustywave-us",
+  "input_points": 400,
+  "mapped_source_points": 400,
+  "visible_source_points": 400,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 87,
+  "hotspots": 87,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "线性解析解",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 44,
+      "hotspots": 44,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        32,
+        82,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        32,
+        82,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "GPU-Riemann-UGKP",
+      "input_points": 200,
+      "finite_source_points": 200,
+      "mapped_source_points": 200,
+      "visible_source_points": 200,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 43,
+      "hotspots": 43,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        32,
+        182,
+        199
+      ],
+      "retained_required_source_indices": [
+        0,
+        32,
+        182,
+        199
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      44
+    ],
+    [
+      1,
+      45
+    ],
+    [
+      2,
+      46
+    ],
+    [
+      3,
+      47
+    ],
+    [
+      4,
+      48
+    ],
+    [
+      5,
+      49
+    ],
+    [
+      6,
+      50
+    ],
+    [
+      7,
+      51
+    ],
+    [
+      8,
+      52
+    ],
+    [
+      9,
+      53
+    ],
+    [
+      10,
+      54
+    ],
+    [
+      11,
+      55
+    ],
+    [
+      12,
+      56
+    ],
+    [
+      13,
+      57
+    ],
+    [
+      14,
+      58
+    ],
+    [
+      15,
+      59
+    ],
+    [
+      16,
+      60
+    ],
+    [
+      17,
+      61
+    ],
+    [
+      18,
+      62
+    ],
+    [
+      19,
+      63
+    ],
+    [
+      20,
+      64
+    ],
+    [
+      21,
+      64
+    ],
+    [
+      21,
+      65
+    ],
+    [
+      22,
+      66
+    ],
+    [
+      23,
+      67
+    ],
+    [
+      24,
+      68
+    ],
+    [
+      25,
+      69
+    ],
+    [
+      26,
+      70
+    ],
+    [
+      27,
+      71
+    ],
+    [
+      28,
+      72
+    ],
+    [
+      29,
+      73
+    ],
+    [
+      30,
+      74
+    ],
+    [
+      31,
+      75
+    ],
+    [
+      32,
+      76
+    ],
+    [
+      33,
+      77
+    ],
+    [
+      34,
+      78
+    ],
+    [
+      35,
+      79
+    ],
+    [
+      36,
+      80
+    ],
+    [
+      37,
+      81
+    ],
+    [
+      38,
+      82
+    ],
+    [
+      39,
+      83
+    ],
+    [
+      41,
+      84
+    ],
+    [
+      42,
+      85
+    ],
+    [
+      43,
+      86
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 60.571737496101484,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.38706163581941005,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.005\n颗粒速度（无量纲） = -0.003851048316",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.005,
+          "y": -0.003851048315966,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.005\n颗粒速度（无量纲） = -0.003851048316",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 43.12451952287866,
+      "y_display_bp": 70.58077523572939,
+      "x_normalized": 0.19809078339863964,
+      "y_normalized": 0.45102074745506243,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.035\n颗粒速度（无量纲） = -0.002286719712",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.035,
+          "y": -0.0022867197120857,
+          "source_index": 3,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.035\n颗粒速度（无量纲） = -0.002286719712",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 45.262817203064444,
+      "y_display_bp": 81.10812734176343,
+      "x_normalized": 0.20791296964659953,
+      "y_normalized": 0.5182919583439809,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.065\n颗粒速度（无量纲） = -0.0006413829224",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.065,
+          "y": -0.0006413829223774,
+          "source_index": 6,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.065\n颗粒速度（无量纲） = -0.0006413829224",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 47.40111488325021,
+      "y_display_bp": 91.78085711751133,
+      "x_normalized": 0.21773515589455933,
+      "y_normalized": 0.5864921523028447,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.095\n颗粒速度（无量纲） = 0.001026675177",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.095,
+          "y": 0.0010266751771126,
+          "source_index": 9,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.095\n颗粒速度（无量纲） = 0.001026675177",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 12,
+      "source_indices": [
+        12
+      ],
+      "x_display_bp": 49.539412563435995,
+      "y_display_bp": 102.22087778985899,
+      "x_normalized": 0.2275573421425192,
+      "y_normalized": 0.6532053034599734,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.125\n颗粒速度（无量纲） = 0.002658362797",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.125,
+          "y": 0.0026583627966122,
+          "source_index": 12,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.125\n颗粒速度（无量纲） = 0.002658362797",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 51.67771024362177,
+      "y_display_bp": 112.05834642169259,
+      "x_normalized": 0.23737952839047902,
+      "y_normalized": 0.7160680651762725,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.155\n颗粒速度（无量纲） = 0.004195876589",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.155,
+          "y": 0.0041958765887347,
+          "source_index": 15,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.155\n颗粒速度（无量纲） = 0.004195876589",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 54.528773817202804,
+      "y_display_bp": 123.6399579694328,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.7900761371980107,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.195\n颗粒速度（无量纲） = 0.006005985282",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.195,
+          "y": 0.006005985281944,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.195\n颗粒速度（无量纲） = 0.006005985282",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 23,
+      "source_indices": [
+        23
+      ],
+      "x_display_bp": 57.37983739078384,
+      "y_display_bp": 132.8069923795,
+      "x_normalized": 0.26357202505170524,
+      "y_normalized": 0.8486547331083856,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.235\n颗粒速度（无量纲） = 0.007438715831",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.235,
+          "y": 0.00743871583142,
+          "source_index": 23,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.235\n颗粒速度（无量纲） = 0.007438715831",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 63.79473043134115,
+      "y_display_bp": 141.9272950897844,
+      "x_normalized": 0.2930385837955847,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.325\n颗粒速度（无量纲） = 0.008864142608",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.325,
+          "y": 0.0088641426083876,
+          "source_index": 32,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.325\n颗粒速度（无量纲） = 0.008864142608",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 42,
+      "source_indices": [
+        42
+      ],
+      "x_display_bp": 70.92238936529375,
+      "y_display_bp": 131.41515958432527,
+      "x_normalized": 0.3257792046221175,
+      "y_normalized": 0.8397607323622106,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.425\n颗粒速度（无量纲） = 0.007221184046",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.425,
+          "y": 0.007221184045653,
+          "source_index": 42,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.425\n颗粒速度（无量纲） = 0.007221184046",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 46,
+      "source_indices": [
+        46
+      ],
+      "x_display_bp": 73.77345293887477,
+      "y_display_bp": 121.78253035660286,
+      "x_normalized": 0.3388754529527305,
+      "y_normalized": 0.7782069222809981,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.465\n颗粒速度（无量纲） = 0.005715684933",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.465,
+          "y": 0.0057156849334017,
+          "source_index": 46,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.465\n颗粒速度（无量纲） = 0.005715684933",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 50,
+      "source_indices": [
+        50
+      ],
+      "x_display_bp": 76.62451651245581,
+      "y_display_bp": 109.85203299926236,
+      "x_normalized": 0.35197170128334376,
+      "y_normalized": 0.7019694225135764,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.505\n颗粒速度（无量纲） = 0.003851048316",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.505,
+          "y": 0.003851048315966,
+          "source_index": 50,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.505\n颗粒速度（无量纲） = 0.003851048316",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 53,
+      "source_indices": [
+        53
+      ],
+      "x_display_bp": 78.7628141926416,
+      "y_display_bp": 99.84299525963449,
+      "x_normalized": 0.3617938875313036,
+      "y_normalized": 0.6380103108779243,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.535\n颗粒速度（无量纲） = 0.002286719712",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.535,
+          "y": 0.0022867197120857,
+          "source_index": 53,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.535\n颗粒速度（无量纲） = 0.002286719712",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 56,
+      "source_indices": [
+        56
+      ],
+      "x_display_bp": 80.90111187282737,
+      "y_display_bp": 89.31564315360107,
+      "x_normalized": 0.3716160737792634,
+      "y_normalized": 0.5707390999890098,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.565\n颗粒速度（无量纲） = 0.0006413829224",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.565,
+          "y": 0.0006413829223775,
+          "source_index": 56,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.565\n颗粒速度（无量纲） = 0.0006413829224",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 59,
+      "source_indices": [
+        59
+      ],
+      "x_display_bp": 83.03940955301314,
+      "y_display_bp": 78.64291337785254,
+      "x_normalized": 0.38143826002722325,
+      "y_normalized": 0.502538906030142,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.595\n颗粒速度（无量纲） = -0.001026675177",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.595,
+          "y": -0.0010266751771126,
+          "source_index": 59,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.595\n颗粒速度（无量纲） = -0.001026675177",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 85.1777072331989,
+      "y_display_bp": 68.20289270550488,
+      "x_normalized": 0.391260446275183,
+      "y_normalized": 0.4358257548730132,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.625\n颗粒速度（无量纲） = -0.002658362797",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.625,
+          "y": -0.0026583627966122,
+          "source_index": 62,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.625\n颗粒速度（无量纲） = -0.002658362797",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 87.3160049133847,
+      "y_display_bp": 58.36542407367128,
+      "x_normalized": 0.4010826325231429,
+      "y_normalized": 0.3729629931567141,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.655\n颗粒速度（无量纲） = -0.004195876589",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.655,
+          "y": -0.0041958765887347,
+          "source_index": 65,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.655\n颗粒速度（无量纲） = -0.004195876589",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 90.16706848696573,
+      "y_display_bp": 46.78381252593106,
+      "x_normalized": 0.41417888085375604,
+      "y_normalized": 0.2989549211349759,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.695\n颗粒速度（无量纲） = -0.006005985282",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.695,
+          "y": -0.006005985281944,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.695\n颗粒速度（无量纲） = -0.006005985282",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 93.01813206054676,
+      "y_display_bp": 37.61677811586385,
+      "x_normalized": 0.42727512918436916,
+      "y_normalized": 0.24037632522460098,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.735\n颗粒速度（无量纲） = -0.007438715831",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.735,
+          "y": -0.00743871583142,
+          "source_index": 73,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.735\n颗粒速度（无量纲） = -0.007438715831",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 82,
+      "source_indices": [
+        82
+      ],
+      "x_display_bp": 99.43302510110409,
+      "y_display_bp": 28.49647540557948,
+      "x_normalized": 0.45674168792824865,
+      "y_normalized": 0.18209635122784923,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.825\n颗粒速度（无量纲） = -0.008864142608",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.825,
+          "y": -0.0088641426083876,
+          "source_index": 82,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.825\n颗粒速度（无量纲） = -0.008864142608",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 92,
+      "source_indices": [
+        92
+      ],
+      "x_display_bp": 106.56068403505668,
+      "y_display_bp": 39.008610911038616,
+      "x_normalized": 0.48948230875478144,
+      "y_normalized": 0.24927032597077603,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.925\n颗粒速度（无量纲） = -0.007221184046",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.925,
+          "y": -0.007221184045653,
+          "source_index": 92,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.925\n颗粒速度（无量纲） = -0.007221184046",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 96,
+      "source_indices": [
+        96
+      ],
+      "x_display_bp": 109.4117476086377,
+      "y_display_bp": 48.64124013876101,
+      "x_normalized": 0.5025785570853945,
+      "y_normalized": 0.31082413605198855,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 1.965\n颗粒速度（无量纲） = -0.005715684933",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.965,
+          "y": -0.0057156849334017,
+          "source_index": 96,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 1.965\n颗粒速度（无量纲） = -0.005715684933",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 100,
+      "source_indices": [
+        100
+      ],
+      "x_display_bp": 112.26281118221873,
+      "y_display_bp": 60.571737496101484,
+      "x_normalized": 0.5156748054160075,
+      "y_normalized": 0.38706163581941005,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.005\n颗粒速度（无量纲） = -0.003851048316",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.005,
+          "y": -0.003851048315966,
+          "source_index": 100,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.005\n颗粒速度（无量纲） = -0.003851048316",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 103,
+      "source_indices": [
+        103
+      ],
+      "x_display_bp": 114.40110886240453,
+      "y_display_bp": 70.58077523573003,
+      "x_normalized": 0.5254969916639675,
+      "y_normalized": 0.45102074745506654,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.035\n颗粒速度（无量纲） = -0.002286719712",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.035,
+          "y": -0.0022867197120856,
+          "source_index": 103,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.035\n颗粒速度（无量纲） = -0.002286719712",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 106,
+      "source_indices": [
+        106
+      ],
+      "x_display_bp": 116.53940654259029,
+      "y_display_bp": 81.1081273417628,
+      "x_normalized": 0.5353191779119273,
+      "y_normalized": 0.5182919583439768,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.065\n颗粒速度（无量纲） = -0.0006413829224",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.065,
+          "y": -0.0006413829223775,
+          "source_index": 106,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.065\n颗粒速度（无量纲） = -0.0006413829224",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 109,
+      "source_indices": [
+        109
+      ],
+      "x_display_bp": 118.67770422277609,
+      "y_display_bp": 91.78085711751133,
+      "x_normalized": 0.5451413641598872,
+      "y_normalized": 0.5864921523028447,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.095\n颗粒速度（无量纲） = 0.001026675177",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.095,
+          "y": 0.0010266751771126,
+          "source_index": 109,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.095\n颗粒速度（无量纲） = 0.001026675177",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 120.81600190296183,
+      "y_display_bp": 102.22087778985899,
+      "x_normalized": 0.5549635504078468,
+      "y_normalized": 0.6532053034599734,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.125\n颗粒速度（无量纲） = 0.002658362797",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.125,
+          "y": 0.0026583627966122,
+          "source_index": 112,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.125\n颗粒速度（无量纲） = 0.002658362797",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 115,
+      "source_indices": [
+        115
+      ],
+      "x_display_bp": 122.9542995831476,
+      "y_display_bp": 112.05834642169197,
+      "x_normalized": 0.5647857366558067,
+      "y_normalized": 0.7160680651762685,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.155\n颗粒速度（无量纲） = 0.004195876589",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.155,
+          "y": 0.0041958765887346,
+          "source_index": 115,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.155\n颗粒速度（无量纲） = 0.004195876589",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 119,
+      "source_indices": [
+        119
+      ],
+      "x_display_bp": 125.80536315672865,
+      "y_display_bp": 123.6399579694328,
+      "x_normalized": 0.5778819849864198,
+      "y_normalized": 0.7900761371980107,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.195\n颗粒速度（无量纲） = 0.006005985282",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.195,
+          "y": 0.006005985281944,
+          "source_index": 119,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.195\n颗粒速度（无量纲） = 0.006005985282",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 123,
+      "source_indices": [
+        123
+      ],
+      "x_display_bp": 128.65642673030968,
+      "y_display_bp": 132.8069923795,
+      "x_normalized": 0.5909782333170329,
+      "y_normalized": 0.8486547331083856,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.235\n颗粒速度（无量纲） = 0.007438715831",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.235,
+          "y": 0.00743871583142,
+          "source_index": 123,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.235\n颗粒速度（无量纲） = 0.007438715831",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 132,
+      "source_indices": [
+        132
+      ],
+      "x_display_bp": 135.07131977086704,
+      "y_display_bp": 141.9272950897844,
+      "x_normalized": 0.6204447920609126,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.325\n颗粒速度（无量纲） = 0.008864142608",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.325,
+          "y": 0.0088641426083876,
+          "source_index": 132,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.325\n颗粒速度（无量纲） = 0.008864142608",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 142,
+      "source_indices": [
+        142
+      ],
+      "x_display_bp": 142.19897870481958,
+      "y_display_bp": 131.41515958432527,
+      "x_normalized": 0.6531854128874452,
+      "y_normalized": 0.8397607323622106,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.425\n颗粒速度（无量纲） = 0.007221184046",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.425,
+          "y": 0.007221184045653,
+          "source_index": 142,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.425\n颗粒速度（无量纲） = 0.007221184046",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 146,
+      "source_indices": [
+        146
+      ],
+      "x_display_bp": 145.0500422784006,
+      "y_display_bp": 121.78253035660286,
+      "x_normalized": 0.6662816612180583,
+      "y_normalized": 0.7782069222809981,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.465\n颗粒速度（无量纲） = 0.005715684933",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.465,
+          "y": 0.0057156849334017,
+          "source_index": 146,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.465\n颗粒速度（无量纲） = 0.005715684933",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 150,
+      "source_indices": [
+        150
+      ],
+      "x_display_bp": 147.90110585198167,
+      "y_display_bp": 109.85203299926236,
+      "x_normalized": 0.6793779095486715,
+      "y_normalized": 0.7019694225135764,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.505\n颗粒速度（无量纲） = 0.003851048316",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.505,
+          "y": 0.003851048315966,
+          "source_index": 150,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.505\n颗粒速度（无量纲） = 0.003851048316",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 153,
+      "source_indices": [
+        153
+      ],
+      "x_display_bp": 150.03940353216743,
+      "y_display_bp": 99.84299525963449,
+      "x_normalized": 0.6892000957966313,
+      "y_normalized": 0.6380103108779243,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.535\n颗粒速度（无量纲） = 0.002286719712",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.535,
+          "y": 0.0022867197120857,
+          "source_index": 153,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.535\n颗粒速度（无量纲） = 0.002286719712",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 156,
+      "source_indices": [
+        156
+      ],
+      "x_display_bp": 152.1777012123532,
+      "y_display_bp": 89.31564315360107,
+      "x_normalized": 0.6990222820445912,
+      "y_normalized": 0.5707390999890098,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.565\n颗粒速度（无量纲） = 0.0006413829224",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.565,
+          "y": 0.0006413829223775,
+          "source_index": 156,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.565\n颗粒速度（无量纲） = 0.0006413829224",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 159,
+      "source_indices": [
+        159
+      ],
+      "x_display_bp": 154.31599889253903,
+      "y_display_bp": 78.64291337785254,
+      "x_normalized": 0.7088444682925511,
+      "y_normalized": 0.502538906030142,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.595\n颗粒速度（无量纲） = -0.001026675177",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.595,
+          "y": -0.0010266751771126,
+          "source_index": 159,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.595\n颗粒速度（无量纲） = -0.001026675177",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 162,
+      "source_indices": [
+        162
+      ],
+      "x_display_bp": 156.45429657272476,
+      "y_display_bp": 68.20289270550488,
+      "x_normalized": 0.7186666545405108,
+      "y_normalized": 0.4358257548730132,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.625\n颗粒速度（无量纲） = -0.002658362797",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.625,
+          "y": -0.0026583627966122,
+          "source_index": 162,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.625\n颗粒速度（无量纲） = -0.002658362797",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 165,
+      "source_indices": [
+        165
+      ],
+      "x_display_bp": 158.59259425291052,
+      "y_display_bp": 58.36542407367128,
+      "x_normalized": 0.7284888407884705,
+      "y_normalized": 0.3729629931567141,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.655\n颗粒速度（无量纲） = -0.004195876589",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.655,
+          "y": -0.0041958765887347,
+          "source_index": 165,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.655\n颗粒速度（无量纲） = -0.004195876589",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 169,
+      "source_indices": [
+        169
+      ],
+      "x_display_bp": 161.44365782649155,
+      "y_display_bp": 46.78381252593106,
+      "x_normalized": 0.7415850891190836,
+      "y_normalized": 0.2989549211349759,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.695\n颗粒速度（无量纲） = -0.006005985282",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.695,
+          "y": -0.006005985281944,
+          "source_index": 169,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.695\n颗粒速度（无量纲） = -0.006005985282",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 164.29472140007258,
+      "y_display_bp": 37.61677811586385,
+      "x_normalized": 0.7546813374496967,
+      "y_normalized": 0.24037632522460098,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.735\n颗粒速度（无量纲） = -0.007438715831",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.735,
+          "y": -0.00743871583142,
+          "source_index": 173,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.735\n颗粒速度（无量纲） = -0.007438715831",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 182,
+      "source_indices": [
+        182
+      ],
+      "x_display_bp": 170.70961444062993,
+      "y_display_bp": 28.49647540557948,
+      "x_normalized": 0.7841478961935764,
+      "y_normalized": 0.18209635122784923,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.825\n颗粒速度（无量纲） = -0.008864142608",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.825,
+          "y": -0.0088641426083876,
+          "source_index": 182,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.825\n颗粒速度（无量纲） = -0.008864142608",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 192,
+      "source_indices": [
+        192
+      ],
+      "x_display_bp": 177.83727337458254,
+      "y_display_bp": 39.008610911038616,
+      "x_normalized": 0.8168885170201091,
+      "y_normalized": 0.24927032597077603,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.925\n颗粒速度（无量纲） = -0.007221184046",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.925,
+          "y": -0.007221184045653,
+          "source_index": 192,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.925\n颗粒速度（无量纲） = -0.007221184046",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "线性解析解",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 57.412632282457565,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.3668745241025414,
+      "tooltip": "线性解析解\n轴向位置（无量纲） = 2.995\n颗粒速度（无量纲） = -0.00434478995",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.995,
+          "y": -0.0043447899499699,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "线性解析解\n轴向位置（无量纲） = 2.995\n颗粒速度（无量纲） = -0.00434478995",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 60.68333791590275,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.3877747776712381,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.005\n颗粒速度（无量纲） = -0.003833606107",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.005,
+          "y": -0.0038336061068904,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.005\n颗粒速度（无量纲） = -0.003833606107",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 43.12451952287866,
+      "y_display_bp": 70.68086030278486,
+      "x_normalized": 0.19809078339863964,
+      "y_normalized": 0.4516603046376194,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.035\n颗粒速度（无量纲） = -0.002271077256",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.035,
+          "y": -0.0022710772560086,
+          "source_index": 3,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.035\n颗粒速度（无量纲） = -0.002271077256",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 45.262817203064444,
+      "y_display_bp": 81.15274485153498,
+      "x_normalized": 0.20791296964659953,
+      "y_normalized": 0.5185770702960604,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.065\n颗粒速度（无量纲） = -0.00063440958",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.065,
+          "y": -0.0006344095800257,
+          "source_index": 6,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.065\n颗粒速度（无量纲） = -0.00063440958",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 47.40111488325021,
+      "y_display_bp": 91.73959877848657,
+      "x_normalized": 0.21773515589455933,
+      "y_normalized": 0.5862285059084327,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.095\n颗粒速度（无量纲） = 0.001020226845",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.095,
+          "y": 0.0010202268449588,
+          "source_index": 9,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.095\n颗粒速度（无量纲） = 0.001020226845",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 12,
+      "source_indices": [
+        12
+      ],
+      "x_display_bp": 49.539412563435995,
+      "y_display_bp": 102.09469693701995,
+      "x_normalized": 0.2275573421425192,
+      "y_normalized": 0.6523989906591872,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.125\n颗粒速度（无量纲） = 0.002638641788",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.125,
+          "y": 0.0026386417882103,
+          "source_index": 12,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.125\n颗粒速度（无量纲） = 0.002638641788",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 51.67771024362177,
+      "y_display_bp": 111.85469929858395,
+      "x_normalized": 0.23737952839047902,
+      "y_normalized": 0.7147667323788534,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.155\n颗粒速度（无量纲） = 0.004164048252",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.155,
+          "y": 0.0041640482523787,
+          "source_index": 15,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.155\n颗粒速度（无量纲） = 0.004164048252",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 54.528773817202804,
+      "y_display_bp": 123.37697840714263,
+      "x_normalized": 0.2504757767210921,
+      "y_normalized": 0.7883956620494538,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.195\n颗粒速度（无量纲） = 0.005964883783",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.195,
+          "y": 0.0059648837832557,
+          "source_index": 19,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.195\n颗粒速度（无量纲） = 0.005964883783",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 23,
+      "source_indices": [
+        23
+      ],
+      "x_display_bp": 57.37983739078384,
+      "y_display_bp": 132.53776603989877,
+      "x_normalized": 0.26357202505170524,
+      "y_normalized": 0.8469343402037173,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.235\n颗粒速度（无量纲） = 0.007396638014",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.235,
+          "y": 0.0073966380138603,
+          "source_index": 23,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.235\n颗粒速度（无量纲） = 0.007396638014",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 63.79473043134115,
+      "y_display_bp": 141.82122957972078,
+      "x_normalized": 0.2930385837955847,
+      "y_normalized": 0.9062569340788662,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.325\n颗粒速度（无量纲） = 0.008847565459",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.325,
+          "y": 0.0088475654592556,
+          "source_index": 32,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.325\n颗粒速度（无量纲） = 0.008847565459",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 42,
+      "source_indices": [
+        42
+      ],
+      "x_display_bp": 70.92238936529375,
+      "y_display_bp": 131.5899569497319,
+      "x_normalized": 0.3257792046221175,
+      "y_normalized": 0.840877711286508,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.425\n颗粒速度（无量纲） = 0.007248503407",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.425,
+          "y": 0.0072485034069844,
+          "source_index": 42,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.425\n颗粒速度（无量纲） = 0.007248503407",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 46,
+      "source_indices": [
+        46
+      ],
+      "x_display_bp": 73.77345293887477,
+      "y_display_bp": 122.03073955451626,
+      "x_normalized": 0.3388754529527305,
+      "y_normalized": 0.7797930127935241,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.465\n颗粒速度（无量纲） = 0.005754477948",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.465,
+          "y": 0.0057544779480893,
+          "source_index": 46,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.465\n颗粒速度（无量纲） = 0.005754477948",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 50,
+      "source_indices": [
+        50
+      ],
+      "x_display_bp": 76.62451651245581,
+      "y_display_bp": 110.15058705982679,
+      "x_normalized": 0.35197170128334376,
+      "y_normalized": 0.7038772235415729,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.505\n颗粒速度（无量纲） = 0.00389770981",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.505,
+          "y": 0.003897709810197,
+          "source_index": 50,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.505\n颗粒速度（无量纲） = 0.00389770981",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 53,
+      "source_indices": [
+        53
+      ],
+      "x_display_bp": 78.7628141926416,
+      "y_display_bp": 100.09071259929502,
+      "x_normalized": 0.3617938875313036,
+      "y_normalized": 0.6395932583493585,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.535\n颗粒速度（无量纲） = 0.002325435853",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.535,
+          "y": 0.002325435853456,
+          "source_index": 53,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.535\n颗粒速度（无量纲） = 0.002325435853",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 56,
+      "source_indices": [
+        56
+      ],
+      "x_display_bp": 80.90111187282737,
+      "y_display_bp": 89.47784240680699,
+      "x_normalized": 0.3716160737792634,
+      "y_normalized": 0.571775575263945,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.565\n颗粒速度（无量纲） = 0.0006667333045",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.565,
+          "y": 0.000666733304494,
+          "source_index": 56,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.565\n颗粒速度（无量纲） = 0.0006667333045",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 59,
+      "source_indices": [
+        59
+      ],
+      "x_display_bp": 83.03940955301314,
+      "y_display_bp": 78.73461600275448,
+      "x_normalized": 0.38143826002722325,
+      "y_normalized": 0.5031248982679536,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.595\n颗粒速度（无量纲） = -0.001012342826",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.595,
+          "y": -0.0010123428263995,
+          "source_index": 59,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.595\n颗粒速度（无量纲） = -0.001012342826",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 85.1777072331989,
+      "y_display_bp": 68.21697084947576,
+      "x_normalized": 0.391260446275183,
+      "y_normalized": 0.43591571612656016,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.625\n颗粒速度（无量纲） = -0.002656162501",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.625,
+          "y": -0.0026561625008519,
+          "source_index": 62,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.625\n颗粒速度（无量纲） = -0.002656162501",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 87.3160049133847,
+      "y_display_bp": 58.30633115064645,
+      "x_normalized": 0.4010826325231429,
+      "y_normalized": 0.3725853813463741,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.655\n颗粒速度（无量纲） = -0.004205112317",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.655,
+          "y": -0.0042051123167017,
+          "source_index": 65,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.655\n颗粒速度（无量纲） = -0.004205112317",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 90.16706848696573,
+      "y_display_bp": 46.65025160700523,
+      "x_normalized": 0.41417888085375604,
+      "y_normalized": 0.29810144870875893,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.695\n颗粒速度（无量纲） = -0.006026859733",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.695,
+          "y": -0.0060268597327425,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.695\n颗粒速度（无量纲） = -0.006026859733",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 93.01813206054676,
+      "y_display_bp": 37.45249467485888,
+      "x_normalized": 0.42727512918436916,
+      "y_normalized": 0.23932653170633653,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.735\n颗粒速度（无量纲） = -0.007464391955",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.735,
+          "y": -0.0074643919545992,
+          "source_index": 73,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.735\n颗粒速度（无量纲） = -0.007464391955",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 86,
+      "source_indices": [
+        86
+      ],
+      "x_display_bp": 102.28408867468511,
+      "y_display_bp": 30.19659503961668,
+      "x_normalized": 0.4698379362588617,
+      "y_normalized": 0.19296034677827384,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.865\n颗粒速度（无量纲） = -0.008598428177",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.865,
+          "y": -0.0085984281768181,
+          "source_index": 86,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.865\n颗粒速度（无量纲） = -0.008598428177",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 107.27344992845194,
+      "y_display_bp": 41.36232294205351,
+      "x_normalized": 0.49275637083743473,
+      "y_normalized": 0.26431086577749835,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.935\n颗粒速度（无量纲） = -0.006853318607",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.935,
+          "y": -0.0068533186073166,
+          "source_index": 93,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.935\n颗粒速度（无量纲） = -0.006853318607",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 97,
+      "source_indices": [
+        97
+      ],
+      "x_display_bp": 110.12451350203298,
+      "y_display_bp": 51.603526651234375,
+      "x_normalized": 0.5058526191680478,
+      "y_normalized": 0.32975354951577623,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.975\n颗粒速度（无量纲） = -0.005252704411",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.975,
+          "y": -0.0052527044107083,
+          "source_index": 97,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 1.975\n颗粒速度（无量纲） = -0.005252704411",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 100,
+      "source_indices": [
+        100
+      ],
+      "x_display_bp": 112.26281118221873,
+      "y_display_bp": 60.68333791590275,
+      "x_normalized": 0.5156748054160075,
+      "y_normalized": 0.3877747776712381,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.005\n颗粒速度（无量纲） = -0.003833606107",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.005,
+          "y": -0.0038336061068904,
+          "source_index": 100,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.005\n颗粒速度（无量纲） = -0.003833606107",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 103,
+      "source_indices": [
+        103
+      ],
+      "x_display_bp": 114.40110886240453,
+      "y_display_bp": 70.6808603027855,
+      "x_normalized": 0.5254969916639675,
+      "y_normalized": 0.4516603046376235,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.035\n颗粒速度（无量纲） = -0.002271077256",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.035,
+          "y": -0.0022710772560085,
+          "source_index": 103,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.035\n颗粒速度（无量纲） = -0.002271077256",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 106,
+      "source_indices": [
+        106
+      ],
+      "x_display_bp": 116.53940654259029,
+      "y_display_bp": 81.15274485153498,
+      "x_normalized": 0.5353191779119273,
+      "y_normalized": 0.5185770702960604,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.065\n颗粒速度（无量纲） = -0.00063440958",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.065,
+          "y": -0.0006344095800257,
+          "source_index": 106,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.065\n颗粒速度（无量纲） = -0.00063440958",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 109,
+      "source_indices": [
+        109
+      ],
+      "x_display_bp": 118.67770422277609,
+      "y_display_bp": 91.73959877848591,
+      "x_normalized": 0.5451413641598872,
+      "y_normalized": 0.5862285059084286,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.095\n颗粒速度（无量纲） = 0.001020226845",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.095,
+          "y": 0.0010202268449587,
+          "source_index": 109,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.095\n颗粒速度（无量纲） = 0.001020226845",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 120.81600190296183,
+      "y_display_bp": 102.09469693701867,
+      "x_normalized": 0.5549635504078468,
+      "y_normalized": 0.6523989906591791,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.125\n颗粒速度（无量纲） = 0.002638641788",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.125,
+          "y": 0.0026386417882101,
+          "source_index": 112,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.125\n颗粒速度（无量纲） = 0.002638641788",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 115,
+      "source_indices": [
+        115
+      ],
+      "x_display_bp": 122.9542995831476,
+      "y_display_bp": 111.85469929858395,
+      "x_normalized": 0.5647857366558067,
+      "y_normalized": 0.7147667323788534,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.155\n颗粒速度（无量纲） = 0.004164048252",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.155,
+          "y": 0.0041640482523787,
+          "source_index": 115,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.155\n颗粒速度（无量纲） = 0.004164048252",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 119,
+      "source_indices": [
+        119
+      ],
+      "x_display_bp": 125.80536315672865,
+      "y_display_bp": 123.37697840714263,
+      "x_normalized": 0.5778819849864198,
+      "y_normalized": 0.7883956620494538,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.195\n颗粒速度（无量纲） = 0.005964883783",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.195,
+          "y": 0.0059648837832557,
+          "source_index": 119,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.195\n颗粒速度（无量纲） = 0.005964883783",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 123,
+      "source_indices": [
+        123
+      ],
+      "x_display_bp": 128.65642673030968,
+      "y_display_bp": 132.53776603989814,
+      "x_normalized": 0.5909782333170329,
+      "y_normalized": 0.8469343402037133,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.235\n颗粒速度（无量纲） = 0.007396638014",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.235,
+          "y": 0.0073966380138602,
+          "source_index": 123,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.235\n颗粒速度（无量纲） = 0.007396638014",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 131,
+      "source_indices": [
+        131
+      ],
+      "x_display_bp": 134.35855387747173,
+      "y_display_bp": 141.64819249400188,
+      "x_normalized": 0.6171707299782592,
+      "y_normalized": 0.9051512035810395,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.315\n颗粒速度（无量纲） = 0.008820521215",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.315,
+          "y": 0.0088205212148673,
+          "source_index": 131,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.315\n颗粒速度（无量纲） = 0.008820521215",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 142,
+      "source_indices": [
+        142
+      ],
+      "x_display_bp": 142.19897870481958,
+      "y_display_bp": 131.5899569497319,
+      "x_normalized": 0.6531854128874452,
+      "y_normalized": 0.840877711286508,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.425\n颗粒速度（无量纲） = 0.007248503407",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.425,
+          "y": 0.0072485034069844,
+          "source_index": 142,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.425\n颗粒速度（无量纲） = 0.007248503407",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 146,
+      "source_indices": [
+        146
+      ],
+      "x_display_bp": 145.0500422784006,
+      "y_display_bp": 122.03073955451691,
+      "x_normalized": 0.6662816612180583,
+      "y_normalized": 0.7797930127935283,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.465\n颗粒速度（无量纲） = 0.005754477948",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.465,
+          "y": 0.0057544779480894,
+          "source_index": 146,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.465\n颗粒速度（无量纲） = 0.005754477948",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 150,
+      "source_indices": [
+        150
+      ],
+      "x_display_bp": 147.90110585198167,
+      "y_display_bp": 110.15058705982806,
+      "x_normalized": 0.6793779095486715,
+      "y_normalized": 0.703877223541581,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.505\n颗粒速度（无量纲） = 0.00389770981",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.505,
+          "y": 0.0038977098101972,
+          "source_index": 150,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.505\n颗粒速度（无量纲） = 0.00389770981",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 153,
+      "source_indices": [
+        153
+      ],
+      "x_display_bp": 150.03940353216743,
+      "y_display_bp": 100.09071259929502,
+      "x_normalized": 0.6892000957966313,
+      "y_normalized": 0.6395932583493585,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.535\n颗粒速度（无量纲） = 0.002325435853",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.535,
+          "y": 0.002325435853456,
+          "source_index": 153,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.535\n颗粒速度（无量纲） = 0.002325435853",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 156,
+      "source_indices": [
+        156
+      ],
+      "x_display_bp": 152.1777012123532,
+      "y_display_bp": 89.47784240680764,
+      "x_normalized": 0.6990222820445912,
+      "y_normalized": 0.5717755752639491,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.565\n颗粒速度（无量纲） = 0.0006667333045",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.565,
+          "y": 0.0006667333044941,
+          "source_index": 156,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.565\n颗粒速度（无量纲） = 0.0006667333045",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 159,
+      "source_indices": [
+        159
+      ],
+      "x_display_bp": 154.31599889253903,
+      "y_display_bp": 78.73461600275513,
+      "x_normalized": 0.7088444682925511,
+      "y_normalized": 0.5031248982679578,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.595\n颗粒速度（无量纲） = -0.001012342826",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.595,
+          "y": -0.0010123428263994,
+          "source_index": 159,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.595\n颗粒速度（无量纲） = -0.001012342826",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 162,
+      "source_indices": [
+        162
+      ],
+      "x_display_bp": 156.45429657272476,
+      "y_display_bp": 68.21697084947704,
+      "x_normalized": 0.7186666545405108,
+      "y_normalized": 0.43591571612656843,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.625\n颗粒速度（无量纲） = -0.002656162501",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.625,
+          "y": -0.0026561625008517,
+          "source_index": 162,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.625\n颗粒速度（无量纲） = -0.002656162501",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 165,
+      "source_indices": [
+        165
+      ],
+      "x_display_bp": 158.59259425291052,
+      "y_display_bp": 58.30633115064709,
+      "x_normalized": 0.7284888407884705,
+      "y_normalized": 0.3725853813463782,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.655\n颗粒速度（无量纲） = -0.004205112317",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.655,
+          "y": -0.0042051123167016,
+          "source_index": 165,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.655\n颗粒速度（无量纲） = -0.004205112317",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 169,
+      "source_indices": [
+        169
+      ],
+      "x_display_bp": 161.44365782649155,
+      "y_display_bp": 46.650251607005885,
+      "x_normalized": 0.7415850891190836,
+      "y_normalized": 0.2981014487087631,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.695\n颗粒速度（无量纲） = -0.006026859733",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.695,
+          "y": -0.0060268597327424,
+          "source_index": 169,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.695\n颗粒速度（无量纲） = -0.006026859733",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 182,
+      "source_indices": [
+        182
+      ],
+      "x_display_bp": 170.70961444062993,
+      "y_display_bp": 28.45496486125925,
+      "x_normalized": 0.7841478961935764,
+      "y_normalized": 0.18183109320731816,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.825\n颗粒速度（无量纲） = -0.008870630358",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.825,
+          "y": -0.0088706303581126,
+          "source_index": 182,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.825\n颗粒速度（无量纲） = -0.008870630358",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 192,
+      "source_indices": [
+        192
+      ],
+      "x_display_bp": 177.83727337458254,
+      "y_display_bp": 39.18784162989982,
+      "x_normalized": 0.8168885170201091,
+      "y_normalized": 0.25041563462625205,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.925\n颗粒速度（无量纲） = -0.007193171788",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.925,
+          "y": -0.0071931717883809,
+          "source_index": 192,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.925\n颗粒速度（无量纲） = -0.007193171788",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "GPU-Riemann-UGKP",
+      "anchor_source_index": 199,
+      "source_indices": [
+        199
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 57.5444926119485,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.36771712953111657,
+      "tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.995\n颗粒速度（无量纲） = -0.004324181287",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.995,
+          "y": -0.0043241812870289,
+          "source_index": 199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "轴向位置（无量纲）",
+      "y_label": "颗粒速度（无量纲）",
+      "source_file": "ch3-physical-dustywave.csv",
+      "display_tooltip": "GPU-Riemann-UGKP\n轴向位置（无量纲） = 2.995\n颗粒速度（无量纲） = -0.004324181287",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter3/point_maps/3-07-dustywave-us.json",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-07-dustywave-us.pdf",
+  "tooltip_schema": "visible legend; displayed horizontal coordinate; displayed vertical coordinate",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.48,
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64
+}

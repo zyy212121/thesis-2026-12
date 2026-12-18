@@ -1,0 +1,138 @@
+{
+  "figure_id": "3-11-block-time",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-11-block-time.pdf",
+  "width_bp": 391.8,
+  "height_bp": 281.64,
+  "coordinate_system": "PDF bottom-left; bp=1/72 inch",
+  "series": [
+    {
+      "label": "未分块",
+      "x_label": "CUDA 线程块规模",
+      "y_label": "每步总时间 / ms",
+      "source_file": "gpu295_nozzle_s1_time_vs_block.csv",
+      "source_sha256": "3da43338e0834f7db52cd8843debc2db682dc4c083681f2da063d34e1e89fcac",
+      "x_column": "block_threads",
+      "y_column": "total_time_ms",
+      "provenance": "data.zip 中现存 CSV 数值；未插值、平滑、拟合或数字化",
+      "points": [
+        {
+          "x": 32.0,
+          "y": 25.8897915,
+          "source_index": 0,
+          "source_csv_data_row": 1,
+          "source_x": 32.0,
+          "source_y": 25.8897915,
+          "x_pdf": 73.76363636363634,
+          "y_pdf": 255.4290909090916,
+          "visible": true
+        },
+        {
+          "x": 64.0,
+          "y": 25.1996155,
+          "source_index": 1,
+          "source_csv_data_row": 2,
+          "source_x": 64.0,
+          "source_y": 25.1996155,
+          "x_pdf": 158.85454545454542,
+          "y_pdf": 67.77652739797297,
+          "visible": true
+        },
+        {
+          "x": 128.0,
+          "y": 25.13868805,
+          "source_index": 2,
+          "source_csv_data_row": 3,
+          "source_x": 128.0,
+          "source_y": 25.13868805,
+          "x_pdf": 243.94545454545445,
+          "y_pdf": 51.21090909090955,
+          "visible": true
+        },
+        {
+          "x": 256.0,
+          "y": 25.5185919,
+          "source_index": 3,
+          "source_csv_data_row": 4,
+          "source_x": 256.0,
+          "source_y": 25.5185919,
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 154.5033031182937,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        28.840014803546573,
+        284.04978484936845
+      ],
+      "y_limits": [
+        25.1011328775,
+        25.9273466725
+      ]
+    }
+  ],
+  "data_domain_layout": {
+    "padding_fraction_each_side": 0.05,
+    "legend_independent": true,
+    "axes": {
+      "x": {
+        "scale": "log",
+        "data_extent": [
+          32.0,
+          256.0
+        ],
+        "limits": [
+          28.840014803546573,
+          284.04978484936845
+        ],
+        "nonpositive_log_samples": 0
+      },
+      "y": {
+        "scale": "linear",
+        "data_extent": [
+          25.13868805,
+          25.8897915
+        ],
+        "limits": [
+          25.1011328775,
+          25.9273466725
+        ],
+        "nonpositive_log_samples": 0
+      }
+    }
+  },
+  "legend_layout": {
+    "collision_count": 0,
+    "location": "upper right",
+    "ncol": 1,
+    "bbox_bp": [
+      271.83,
+      241.56,
+      336.79999999999995,
+      260.64
+    ],
+    "attempts": 1,
+    "limits_unchanged": true
+  },
+  "display_width_fraction": 0.48,
+  "legend_bbox_bp": [
+    271.83,
+    241.56,
+    336.79999999999995,
+    260.64
+  ],
+  "legend_curve_overlap": false
+}

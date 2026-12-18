@@ -1,0 +1,344 @@
+{
+  "figure_id": "3-18-nozzle-main-speedup",
+  "pdf_filename": "content/figures/chapter3/redrawn/3-18-nozzle-main-speedup.pdf",
+  "width_bp": 391.8,
+  "height_bp": 281.64,
+  "coordinate_system": "PDF bottom-left; bp=1/72 inch",
+  "series": [
+    {
+      "label": "L1/L0",
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "source_sha256": "f1ebd77456882731542b8b6963b70c9b20dc745aa926ab852efe70874e2dd0e9",
+      "x_column": "particle_count",
+      "y_column": "median",
+      "provenance": "data.zip 中现存 CSV 数值；未插值、平滑、拟合或数字化",
+      "points": [
+        {
+          "x": 0.9975,
+          "y": 0.327207119282155,
+          "source_index": 0,
+          "source_csv_data_row": 1,
+          "source_x": 7581.0,
+          "source_y": 0.327207119282155,
+          "y_low": 0.3179666286052388,
+          "y_high": 0.3307127107675432,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 0.3179666286052388,
+            "95%CI上界": 0.3307127107675432
+          },
+          "x_pdf": 73.76363636363635,
+          "y_pdf": 53.03126049935473,
+          "visible": true
+        },
+        {
+          "x": 9.975,
+          "y": 0.3618143991033066,
+          "source_index": 4,
+          "source_csv_data_row": 5,
+          "source_x": 75810.0,
+          "source_y": 0.3618143991033066,
+          "y_low": 0.3516033952880747,
+          "y_high": 0.3644980378126351,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 0.3516033952880747,
+            "95%CI上界": 0.3644980378126351
+          },
+          "x_pdf": 156.1918393790603,
+          "y_pdf": 58.05538881298533,
+          "visible": true
+        },
+        {
+          "x": 99.75,
+          "y": 0.9924667358759796,
+          "source_index": 8,
+          "source_csv_data_row": 9,
+          "source_x": 758100.0,
+          "source_y": 0.9924667358759796,
+          "y_low": 0.9920303815247312,
+          "y_high": 0.9933906181781664,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 0.9920303815247312,
+            "95%CI上界": 0.9933906181781664
+          },
+          "x_pdf": 238.62004239448422,
+          "y_pdf": 149.61064185833894,
+          "visible": true
+        },
+        {
+          "x": 498.75,
+          "y": 1.4945135653251118,
+          "source_index": 12,
+          "source_csv_data_row": 13,
+          "source_x": 3790500.0,
+          "source_y": 1.4945135653251118,
+          "y_low": 1.489586770140732,
+          "y_high": 1.500352057797032,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 1.489586770140732,
+            "95%CI上界": 1.500352057797032
+          },
+          "x_pdf": 296.2348838135853,
+          "y_pdf": 222.4955291895366,
+          "visible": true
+        },
+        {
+          "x": 997.5,
+          "y": 1.5994618901169084,
+          "source_index": 16,
+          "source_csv_data_row": 17,
+          "source_x": 7581000.0,
+          "source_y": 1.5994618901169084,
+          "y_low": 1.5980051272411997,
+          "y_high": 1.6068570842198977,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 1.5980051272411997,
+            "95%CI上界": 1.6068570842198977
+          },
+          "x_pdf": 321.0482454099082,
+          "y_pdf": 237.73145217393431,
+          "visible": true
+        },
+        {
+          "x": 1246.875,
+          "y": 1.600089642495914,
+          "source_index": 20,
+          "source_csv_data_row": 21,
+          "source_x": 9476250.0,
+          "source_y": 1.600089642495914,
+          "y_low": 1.5963577716883357,
+          "y_high": 1.6149614690600231,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 1.5963577716883357,
+            "95%CI上界": 1.6149614690600231
+          },
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 237.82258642423108,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        0.6983407800931869,
+        1781.0184482338723
+      ],
+      "y_limits": [
+        0.24433320111953272,
+        1.7917019890407948
+      ]
+    },
+    {
+      "label": "S1/L0",
+      "x_label": "平均单元颗粒数",
+      "y_label": "整步加速比",
+      "source_file": "nozzle_state_speedups.csv",
+      "source_sha256": "f1ebd77456882731542b8b6963b70c9b20dc745aa926ab852efe70874e2dd0e9",
+      "x_column": "particle_count",
+      "y_column": "median",
+      "provenance": "data.zip 中现存 CSV 数值；未插值、平滑、拟合或数字化",
+      "points": [
+        {
+          "x": 0.9975,
+          "y": 0.3241494694855564,
+          "source_index": 3,
+          "source_csv_data_row": 4,
+          "source_x": 7581.0,
+          "source_y": 0.3241494694855564,
+          "y_low": 0.3146681460250446,
+          "y_high": 0.3283025542888636,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 0.3146681460250446,
+            "95%CI上界": 0.3283025542888636
+          },
+          "x_pdf": 73.76363636363635,
+          "y_pdf": 52.58736473535224,
+          "visible": true
+        },
+        {
+          "x": 9.975,
+          "y": 0.3570373414090526,
+          "source_index": 7,
+          "source_csv_data_row": 8,
+          "source_x": 75810.0,
+          "source_y": 0.3570373414090526,
+          "y_low": 0.3477427628679735,
+          "y_high": 0.3604870193824344,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 0.3477427628679735,
+            "95%CI上界": 0.3604870193824344
+          },
+          "x_pdf": 156.1918393790603,
+          "y_pdf": 57.361877189373715,
+          "visible": true
+        },
+        {
+          "x": 99.75,
+          "y": 1.023775837061389,
+          "source_index": 11,
+          "source_csv_data_row": 12,
+          "source_x": 758100.0,
+          "source_y": 1.023775837061389,
+          "y_low": 1.0161999879025587,
+          "y_high": 1.0295274162749597,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 1.0161999879025587,
+            "95%CI上界": 1.0295274162749597
+          },
+          "x_pdf": 238.62004239448422,
+          "y_pdf": 154.1559555193046,
+          "visible": true
+        },
+        {
+          "x": 498.75,
+          "y": 1.582540925000246,
+          "source_index": 15,
+          "source_csv_data_row": 16,
+          "source_x": 3790500.0,
+          "source_y": 1.582540925000246,
+          "y_low": 1.5772109406550947,
+          "y_high": 1.5915202019222312,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 1.5772109406550947,
+            "95%CI上界": 1.5915202019222312
+          },
+          "x_pdf": 296.2348838135853,
+          "y_pdf": 235.27494301239602,
+          "visible": true
+        },
+        {
+          "x": 997.5,
+          "y": 1.713876471460825,
+          "source_index": 19,
+          "source_csv_data_row": 20,
+          "source_x": 7581000.0,
+          "source_y": 1.713876471460825,
+          "y_low": 1.6995568368272536,
+          "y_high": 1.7213670441352829,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 1.6995568368272536,
+            "95%CI上界": 1.7213670441352829
+          },
+          "x_pdf": 321.0482454099082,
+          "y_pdf": 254.3416434571808,
+          "visible": true
+        },
+        {
+          "x": 1246.875,
+          "y": 1.712978663909413,
+          "source_index": 23,
+          "source_csv_data_row": 24,
+          "source_x": 9476250.0,
+          "source_y": 1.712978663909413,
+          "y_low": 1.701797363403254,
+          "y_high": 1.7210691731094776,
+          "interval_kind": "95% confidence interval",
+          "hover_values": {
+            "95%CI下界": 1.701797363403254,
+            "95%CI上界": 1.7210691731094776
+          },
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 254.21130381874198,
+          "visible": true
+        }
+      ],
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "axes_bbox_normalized": [
+        0.15569167942827972,
+        0.1455759125124272,
+        0.8723838693210821,
+        0.9431898878000283
+      ],
+      "x_scale": "log",
+      "y_scale": "linear",
+      "x_limits": [
+        0.6983407800931869,
+        1781.0184482338723
+      ],
+      "y_limits": [
+        0.24433320111953272,
+        1.7917019890407948
+      ]
+    }
+  ],
+  "data_domain_layout": {
+    "padding_fraction_each_side": 0.05,
+    "legend_independent": true,
+    "axes": {
+      "x": {
+        "scale": "log",
+        "data_extent": [
+          0.9975,
+          1246.875
+        ],
+        "limits": [
+          0.6983407800931869,
+          1781.0184482338723
+        ],
+        "nonpositive_log_samples": 0
+      },
+      "y": {
+        "scale": "linear",
+        "data_extent": [
+          0.3146681460250446,
+          1.7213670441352829
+        ],
+        "limits": [
+          0.24433320111953272,
+          1.7917019890407948
+        ],
+        "nonpositive_log_samples": 0
+      }
+    }
+  },
+  "legend_layout": {
+    "collision_count": 0,
+    "location": "upper left",
+    "ncol": 1,
+    "bbox_bp": [
+      65.99999999999999,
+      228.48,
+      126.02,
+      260.64
+    ],
+    "attempts": 1,
+    "limits_unchanged": true
+  },
+  "display_width_fraction": 0.33,
+  "legend_bbox_bp": [
+    65.99999999999999,
+    228.48,
+    126.02,
+    260.64
+  ],
+  "legend_curve_overlap": false
+}

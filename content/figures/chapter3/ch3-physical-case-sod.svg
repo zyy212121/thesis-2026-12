@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80.000000mm" height="43.076923mm" viewBox="0 0 520.000000 280.000000">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#2D333B" stroke-width="1.6" stroke-linejoin="round"/></marker>
+  <marker id="blue-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#3F6FAE"/></marker>
+  <marker id="red-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#C84950"/></marker>
+</defs>
+<rect x="0" y="0" width="520" height="280" fill="white"/>
+<g fill="#2D333B" stroke-linecap="round" stroke-linejoin="round">
+<text xml:space="preserve" x="139.0000" y="27.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">左侧 </tspan><tspan font-family="Liberation Serif">(<tspan font-style="italic">ρ</tspan>, <tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">x</tspan>, <tspan font-style="italic">p</tspan>)</tspan></text>
+<text xml:space="preserve" x="381.0000" y="27.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">右侧 </tspan><tspan font-family="Liberation Serif">(<tspan font-style="italic">ρ</tspan>, <tspan font-style="italic">U</tspan><tspan baseline-shift="sub" font-size="70%">x</tspan>, <tspan font-style="italic">p</tspan>)</tspan></text>
+<text xml:space="preserve" x="139.0000" y="59.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Liberation Serif">= (1, 0, 10<tspan baseline-shift="super" font-size="70%">5</tspan>)</tspan></text>
+<text xml:space="preserve" x="381.0000" y="59.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Liberation Serif">= (0.125, 0, 10<tspan baseline-shift="super" font-size="70%">4</tspan>)</tspan></text>
+<text xml:space="preserve" x="260.0000" y="95.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Noto Serif CJK SC">初始间断 </tspan><tspan font-family="Liberation Serif"><tspan font-style="italic">x</tspan> = 0.5 m</tspan></text>
+<rect x="22" y="118" width="238" height="76" fill="#F5DDDA" stroke="none" stroke-width="1.8"/>
+<rect x="260" y="118" width="238" height="76" fill="#DFEAF5" stroke="none" stroke-width="1.8"/>
+<line x1="69.6000" y1="184.0000" x2="69.6000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<line x1="117.2000" y1="184.0000" x2="117.2000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<line x1="164.8000" y1="184.0000" x2="164.8000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<line x1="212.4000" y1="184.0000" x2="212.4000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<line x1="260.0000" y1="184.0000" x2="260.0000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<line x1="307.6000" y1="184.0000" x2="307.6000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<line x1="355.2000" y1="184.0000" x2="355.2000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<line x1="402.8000" y1="184.0000" x2="402.8000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<line x1="450.4000" y1="184.0000" x2="450.4000" y2="194.0000" stroke="#B5C1CD" stroke-width="0.9"/>
+<rect x="22" y="118" width="476" height="76" fill="none" stroke="#2D333B" stroke-width="1.8"/>
+<line x1="260.0000" y1="105.0000" x2="260.0000" y2="204.0000" stroke="#2D333B" stroke-width="1.7" stroke-dasharray="5 4"/>
+<line x1="22.0000" y1="229.0000" x2="498.0000" y2="229.0000" stroke="#2D333B" stroke-width="1.7" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text xml:space="preserve" x="260.0000" y="264.0000" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="22.5"><tspan font-family="Liberation Serif"><tspan font-style="italic">L</tspan> = 1 m,   <tspan font-style="italic">N</tspan><tspan baseline-shift="sub" font-size="70%">x</tspan> = 200</tspan></text>
+</g>
+</svg>
