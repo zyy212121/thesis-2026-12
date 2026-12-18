@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135mm" height="115.46mm" viewBox="0 0 760 650">
+<title>代数子网格算法示意图</title><desc>不改变物理网格，按壁面距离分组，分区统计局部温度，共用父单元平均自由程，分别进行自由飞行与碰撞抽样。</desc>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7Z" fill="#586675"/></marker><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M-2 2 L2 -2 M0 10 L10 0 M8 12 L12 8" stroke="#c4cbd2" stroke-width="1"/></pattern></defs>
+<rect width="760" height="650" fill="white"/>
+<g font-family="Noto Sans CJK SC, sans-serif" font-size="17" fill="#253343">
+<text x="23" y="32" font-size="20" text-anchor="start" fill="#253343" font-weight="bold">(a) 壁面单元的虚拟分区</text>
+<text x="385" y="32" font-size="20" text-anchor="start" fill="#253343" font-weight="bold">(b) 分区统计与碰撞抽样</text>
+<path d="M355 55L355 593" fill="none" stroke="#d6dce2" stroke-width="1"/>
+<text x="177" y="76" font-size="19" text-anchor="middle" fill="#253343" font-weight="normal">物理单元 Ω<tspan baseline-shift="sub" font-size="72%">c</tspan></text>
+<text x="177" y="101" font-size="17" text-anchor="middle" fill="#586675" font-weight="normal">物理网格保持不变</text>
+<rect x="63" y="125" width="240" height="252" fill="#eff5fa"/>
+<rect x="63" y="310" width="240" height="67" fill="#fcf1e6"/>
+<rect x="63" y="377" width="240" height="36" fill="#edf0f3"/><rect x="63" y="377" width="240" height="36" fill="url(#hatch)"/>
+<path d="M63 125L303 125" fill="none" stroke="#586675" stroke-width="2"/>
+<path d="M63 125L63 377" fill="none" stroke="#586675" stroke-width="2"/>
+<path d="M303 125L303 377" fill="none" stroke="#586675" stroke-width="2"/>
+<path d="M63 377L303 377" fill="none" stroke="#253343" stroke-width="3"/>
+<path d="M63 310L303 310" fill="none" stroke="#586675" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="79" y="155" font-size="18" text-anchor="start" fill="#356c9b" font-weight="normal">外层区 Ω<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(1)</tspan></text>
+<text x="79" y="337" font-size="18" text-anchor="start" fill="#b26a29" font-weight="normal">近壁区 Ω<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan></text>
+<path d="M86 187L99 181" fill="none" stroke="#356c9b" stroke-width="1.4"/>
+<circle cx="86" cy="187" r="4.4" fill="#356c9b"/>
+<path d="M130 226L120 215" fill="none" stroke="#356c9b" stroke-width="1.4"/>
+<circle cx="130" cy="226" r="4.4" fill="#356c9b"/>
+<path d="M186 184L202 187" fill="none" stroke="#356c9b" stroke-width="1.4"/>
+<circle cx="186" cy="184" r="4.4" fill="#356c9b"/>
+<path d="M208 260L195 266" fill="none" stroke="#356c9b" stroke-width="1.4"/>
+<circle cx="208" cy="260" r="4.4" fill="#356c9b"/>
+<path d="M101 277L113 269" fill="none" stroke="#356c9b" stroke-width="1.4"/>
+<circle cx="101" cy="277" r="4.4" fill="#356c9b"/>
+<path d="M262 222L252 236" fill="none" stroke="#356c9b" stroke-width="1.4"/>
+<circle cx="262" cy="222" r="4.4" fill="#356c9b"/>
+<path d="M151 282L160 290" fill="none" stroke="#356c9b" stroke-width="1.4"/>
+<circle cx="151" cy="282" r="4.4" fill="#356c9b"/>
+<path d="M273 168L264 160" fill="none" stroke="#356c9b" stroke-width="1.4"/>
+<circle cx="273" cy="168" r="4.4" fill="#356c9b"/>
+<path d="M87 357L98 352" fill="none" stroke="#b26a29" stroke-width="1.4"/>
+<circle cx="87" cy="357" r="4.4" fill="#b26a29"/>
+<path d="M130 350L121 355" fill="none" stroke="#b26a29" stroke-width="1.4"/>
+<circle cx="130" cy="350" r="4.4" fill="#b26a29"/>
+<path d="M179 359L191 352" fill="none" stroke="#b26a29" stroke-width="1.4"/>
+<circle cx="179" cy="359" r="4.4" fill="#b26a29"/>
+<path d="M222 348L214 357" fill="none" stroke="#b26a29" stroke-width="1.4"/>
+<circle cx="222" cy="348" r="4.4" fill="#b26a29"/>
+<path d="M268 359L278 354" fill="none" stroke="#b26a29" stroke-width="1.4"/>
+<circle cx="268" cy="359" r="4.4" fill="#b26a29"/>
+<path d="M40 125L40 377" fill="none" stroke="#586675" stroke-width="1.2"/>
+<path d="M34 125L47 125" fill="none" stroke="#586675" stroke-width="1.5"/>
+<path d="M34 377L47 377" fill="none" stroke="#586675" stroke-width="1.5"/>
+<text x="24" y="254" font-size="17" text-anchor="middle" fill="#253343" font-weight="normal">H<tspan baseline-shift="sub" font-size="72%">c</tspan></text>
+<path d="M313 310L313 377" fill="none" stroke="#586675" stroke-width="1.2"/>
+<path d="M307 310L319 310" fill="none" stroke="#586675" stroke-width="1.5"/>
+<path d="M307 377L319 377" fill="none" stroke="#586675" stroke-width="1.5"/>
+<text x="322" y="349" font-size="16" text-anchor="start" fill="#253343" font-weight="normal">h<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan></text>
+<path d="M242 377L242 274" fill="none" stroke="#586675" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="250" y="293" font-size="17" text-anchor="start" fill="#253343" font-weight="normal">d<tspan baseline-shift="sub" font-size="72%">w</tspan></text>
+<text x="250" y="270" font-size="16" text-anchor="start" fill="#253343" font-weight="normal">x</text>
+<path d="M164 377L164 432" fill="none" stroke="#586675" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="173" y="429" font-size="16" text-anchor="start" fill="#253343" font-weight="normal">n<tspan baseline-shift="sub" font-size="72%">f</tspan>（外法向）</text>
+<text x="77" y="400" font-size="17" text-anchor="start" fill="#586675" font-weight="normal">固壁</text>
+<text x="24" y="468" font-size="19" text-anchor="start" fill="#253343" font-weight="normal">H<tspan baseline-shift="sub" font-size="72%">c</tspan> = V<tspan baseline-shift="sub" font-size="72%">c</tspan> / A<tspan baseline-shift="sub" font-size="72%">w,c</tspan></text>
+<text x="24" y="500" font-size="19" text-anchor="start" fill="#253343" font-weight="normal">h<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan> = min(h<tspan baseline-shift="sub" font-size="72%">0</tspan><tspan baseline-shift="super" font-size="72%">*</tspan>, H<tspan baseline-shift="sub" font-size="72%">c</tspan>)</text>
+<text x="24" y="532" font-size="19" text-anchor="start" fill="#253343" font-weight="normal">h<tspan baseline-shift="sub" font-size="72%">0</tspan><tspan baseline-shift="super" font-size="72%">*</tspan> = O(λ<tspan baseline-shift="sub" font-size="72%">p</tspan>)</text>
+<path d="M25 565L60 565" fill="none" stroke="#586675" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="70" y="571" font-size="16" text-anchor="start" fill="#253343" font-weight="normal">虚拟分界，非新增物理面</text>
+<rect x="385" y="65" width="350" height="59" rx="5" fill="#f5f7f9" stroke="#c6cfd8" stroke-width="1.3"/>
+<text x="560" y="89" font-size="18" text-anchor="middle" fill="#253343" font-weight="bold">按壁面距离 d<tspan baseline-shift="sub" font-size="72%">w</tspan> 分组</text>
+<text x="560" y="113" font-size="16" text-anchor="middle" fill="#253343" font-weight="normal">d<tspan baseline-shift="sub" font-size="72%">w</tspan> ≤ h<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan>：近壁；其余：外层</text>
+<path d="M560 124 V137 H467 V151" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M560 137 H653 V151" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="385" y="155" width="164" height="105" rx="5" fill="#fcf1e6" stroke="#b26a29" stroke-width="1.3"/>
+<text x="467" y="181" font-size="18" text-anchor="middle" fill="#b26a29" font-weight="bold">近壁区</text>
+<text x="467" y="208" font-size="16" text-anchor="middle" fill="#253343" font-weight="normal">质量 · 动量</text>
+<text x="467" y="232" font-size="16" text-anchor="middle" fill="#253343" font-weight="normal">二阶速度矩 → θ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan></text>
+<path d="M397 260 V397 H407" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="571" y="155" width="164" height="105" rx="5" fill="#eff5fa" stroke="#356c9b" stroke-width="1.3"/>
+<text x="653" y="181" font-size="18" text-anchor="middle" fill="#356c9b" font-weight="bold">外层区</text>
+<text x="653" y="208" font-size="16" text-anchor="middle" fill="#253343" font-weight="normal">质量 · 动量</text>
+<text x="653" y="232" font-size="16" text-anchor="middle" fill="#253343" font-weight="normal">二阶速度矩 → θ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(1)</tspan></text>
+<path d="M723 260 V397 H713" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="412" y="282" width="296" height="66" rx="5" fill="#f5f7f9" stroke="#8795a3" stroke-width="1.3"/>
+<text x="560" y="305" font-size="17" text-anchor="middle" fill="#253343" font-weight="bold">共用父单元 ε<tspan baseline-shift="sub" font-size="72%">s,c</tspan>、g<tspan baseline-shift="sub" font-size="72%">0</tspan></text>
+<text x="560" y="333" font-size="18" text-anchor="middle" fill="#253343" font-weight="normal">λ<tspan baseline-shift="sub" font-size="72%">c</tspan> = √π d<tspan baseline-shift="sub" font-size="72%">p</tspan> / (12 ε<tspan baseline-shift="sub" font-size="72%">s,c</tspan> g<tspan baseline-shift="sub" font-size="72%">0</tspan>)</text>
+<path d="M560 348 V366 H477 V378" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M560 366 H643 V378" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="407" y="381" width="140" height="44" rx="5" fill="#fcf1e6" stroke="#b26a29" stroke-width="1.3"/>
+<text x="477" y="409" font-size="18" text-anchor="middle" fill="#253343" font-weight="normal">τ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan> = λ<tspan baseline-shift="sub" font-size="72%">c</tspan>/√θ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan></text>
+<path d="M477 425 V453" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="396" y="457" width="162" height="73" rx="5" fill="#fcf1e6" stroke="#b26a29" stroke-width="1.3"/>
+<text x="477" y="483" font-size="16" text-anchor="middle" fill="#253343" font-weight="normal">本区 θ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan>、τ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(0)</tspan></text>
+<text x="477" y="509" font-size="15.5" text-anchor="middle" fill="#253343" font-weight="normal">自由飞行 / 碰撞抽样</text>
+<rect x="573" y="381" width="140" height="44" rx="5" fill="#eff5fa" stroke="#356c9b" stroke-width="1.3"/>
+<text x="643" y="409" font-size="18" text-anchor="middle" fill="#253343" font-weight="normal">τ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(1)</tspan> = λ<tspan baseline-shift="sub" font-size="72%">c</tspan>/√θ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(1)</tspan></text>
+<path d="M643 425 V453" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="562" y="457" width="162" height="73" rx="5" fill="#eff5fa" stroke="#356c9b" stroke-width="1.3"/>
+<text x="643" y="483" font-size="16" text-anchor="middle" fill="#253343" font-weight="normal">本区 θ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(1)</tspan>、τ<tspan baseline-shift="sub" font-size="72%">c</tspan><tspan baseline-shift="super" font-size="72%">(1)</tspan></text>
+<text x="643" y="509" font-size="15.5" text-anchor="middle" fill="#253343" font-weight="normal">自由飞行 / 碰撞抽样</text>
+<path d="M477 530 V547 H560 V559" fill="none" stroke="#586675" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M643 530 V547 H560" fill="none" stroke="#586675" stroke-width="1.5"/>
+<rect x="385" y="563" width="350" height="37" rx="5" fill="#f5f7f9" stroke="#aab6c2" stroke-width="1.3"/>
+<text x="560" y="588" font-size="17" text-anchor="middle" fill="#253343" font-weight="bold">分区碰撞统计 · 同一物理输运网格</text>
+<path d="M23 615L735 615" fill="none" stroke="#d6dce2" stroke-width="1"/>
+<text x="380" y="640" font-size="17" text-anchor="middle" fill="#253343" font-weight="normal">d<tspan baseline-shift="sub" font-size="72%">w</tspan>(x) = min<tspan baseline-shift="sub" font-size="72%">f</tspan> max[−(x − x<tspan baseline-shift="sub" font-size="72%">f</tspan>) · n<tspan baseline-shift="sub" font-size="72%">f</tspan>, 0]；  A<tspan baseline-shift="sub" font-size="72%">w,c</tspan> = Σ<tspan baseline-shift="sub" font-size="72%">f</tspan> |S<tspan baseline-shift="sub" font-size="72%">f</tspan>|</text>
+</g></svg>

@@ -1,0 +1,126 @@
+{
+  "outside_figure_environments_byte_identical": true,
+  "all_caption_lines_byte_identical": true,
+  "figure_environment_count_before": 14,
+  "figure_environment_count_after": 14,
+  "changed_original_files": [
+    "main.tex",
+    "content/thesis/graduate/chapter5.tex"
+  ],
+  "all_original_assets_sha256_unchanged": true,
+  "all_csv_bytes_equal_supplied_sources": true,
+  "source_file_checks": {
+    "JFM_AST_spreading_combined.csv": true,
+    "low_we_ast_validation.csv": true,
+    "3-13a.csv": true,
+    "3-4b.csv": true,
+    "3-4a.csv": true,
+    "3-12a.csv": true,
+    "bentSRM_wall_model_wall_heat_flux.csv": true,
+    "3-11a.csv": true,
+    "single_drop_temperature_comparison.csv": true,
+    "bentSRM_wall_model_temperature_comparison.csv": true,
+    "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv": true,
+    "3-14a.csv": true,
+    "high_we_convergence.csv": true,
+    "single_drop_spreading_comparison.csv": true,
+    "ch5_inlet_particle_size_distribution.csv": true
+  },
+  "plotted_source_x_y_exact": true,
+  "plot_point_count": 102504,
+  "plot_series_count": 35,
+  "all_plots_10_8": true,
+  "pdf_checks": [
+    {
+      "path": "content/figures/chapter5/redrawn/JFM_AST_spreading_combined-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/single_drop_spreading_comparison-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/single_drop_temperature_comparison-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/3-4a-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/3-4b-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/3-11a-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/3-13a-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/3-12a-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/3-14a-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    },
+    {
+      "path": "content/figures/chapter5/redrawn/ch5_inlet_particle_size_distribution-redrawn.pdf",
+      "pages": 1,
+      "width_bp": 360.0,
+      "height_bp": 288.0,
+      "aspect": 1.25
+    }
+  ],
+  "tooltip_count": 886,
+  "tooltip_exact_three_lines": true,
+  "tooltip_no_tex_markup": true,
+  "blocked_original_assets_preserved": {
+    "bentSRM_wall_model_coupled_wall_radiating_area_fraction.pdf": true,
+    "bentSRM_wall_model_wall_heat_flux.pdf": true,
+    "bentSRM_wall_model_temperature_comparison.pdf": true
+  },
+  "local_chapter_compilation": "Full thesis class compilation blocked by unavailable xeCJK.sty; no installation or thesis-class edits performed. Overleaf full chapter verification pending.",
+  "figure_only_native_probe": {
+    "compiled_pages": 6,
+    "AcroForm_fields": 886,
+    "expected_fields": 886,
+    "all_TU_labels_match": true,
+    "maximum_annotation_alignment_error_bp": 0.004588845214396441,
+    "javascript_tokens_present": false,
+    "all_tooltips_exactly_three_lines": true,
+    "verification_scope": "Actual XeLaTeX figure-only probe compiled with 160mm textwidth. Native AcroForm fields, tooltips and placements validated. Full thesis class cannot compile locally because xeCJK.sty is absent. Reader hover behavior and Overleaf full-chapter pagination remain unverified."
+  },
+  "main_legend_font_size_pt": 10,
+  "inset_legend": "JFM inset shares its three-series main legend; inset axes use prior 10pt axis label/8pt tick sizing."
+}
