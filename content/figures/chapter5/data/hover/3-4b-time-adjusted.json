@@ -1,0 +1,3294 @@
+{
+  "figure_id": "3-4b-time-adjusted",
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64,
+  "input_points": 41426,
+  "interactive_original_points": 106,
+  "hotspots": 106,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "考虑颗粒碰撞",
+      "input_points": 10336,
+      "interactive_original_points": 33,
+      "hotspots": 33,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        599,
+        1900,
+        10335
+      ],
+      "retained_required_source_indices": [
+        599,
+        1900,
+        10335
+      ],
+      "same_series_overlap_pairs": 0,
+      "excluded_hidden_or_edge_points": 599
+    },
+    {
+      "label": "考虑颗粒碰撞",
+      "input_points": 10336,
+      "interactive_original_points": 27,
+      "hotspots": 27,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        599,
+        1942,
+        10335
+      ],
+      "retained_required_source_indices": [
+        599,
+        1942,
+        10335
+      ],
+      "same_series_overlap_pairs": 0,
+      "excluded_hidden_or_edge_points": 599
+    },
+    {
+      "label": "不考虑颗粒碰撞",
+      "input_points": 10377,
+      "interactive_original_points": 19,
+      "hotspots": 19,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        10935,
+        12264,
+        20712
+      ],
+      "retained_required_source_indices": [
+        10935,
+        12264,
+        20712
+      ],
+      "same_series_overlap_pairs": 0,
+      "excluded_hidden_or_edge_points": 599
+    },
+    {
+      "label": "不考虑颗粒碰撞",
+      "input_points": 10377,
+      "interactive_original_points": 27,
+      "hotspots": 27,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        10935,
+        12574,
+        20712
+      ],
+      "retained_required_source_indices": [
+        10935,
+        12574,
+        20712
+      ],
+      "same_series_overlap_pairs": 0,
+      "excluded_hidden_or_edge_points": 599
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      33
+    ],
+    [
+      0,
+      60
+    ],
+    [
+      0,
+      79
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      61
+    ],
+    [
+      1,
+      80
+    ],
+    [
+      2,
+      35
+    ],
+    [
+      2,
+      62
+    ],
+    [
+      2,
+      81
+    ],
+    [
+      3,
+      45
+    ],
+    [
+      3,
+      64
+    ],
+    [
+      3,
+      91
+    ],
+    [
+      4,
+      63
+    ],
+    [
+      5,
+      44
+    ],
+    [
+      5,
+      90
+    ],
+    [
+      6,
+      43
+    ],
+    [
+      6,
+      46
+    ],
+    [
+      6,
+      89
+    ],
+    [
+      7,
+      42
+    ],
+    [
+      7,
+      46
+    ],
+    [
+      7,
+      88
+    ],
+    [
+      8,
+      47
+    ],
+    [
+      9,
+      46
+    ],
+    [
+      9,
+      47
+    ],
+    [
+      10,
+      47
+    ],
+    [
+      10,
+      48
+    ],
+    [
+      11,
+      48
+    ],
+    [
+      11,
+      49
+    ],
+    [
+      13,
+      49
+    ],
+    [
+      13,
+      50
+    ],
+    [
+      14,
+      49
+    ],
+    [
+      14,
+      50
+    ],
+    [
+      15,
+      50
+    ],
+    [
+      15,
+      51
+    ],
+    [
+      16,
+      50
+    ],
+    [
+      16,
+      51
+    ],
+    [
+      17,
+      51
+    ],
+    [
+      17,
+      52
+    ],
+    [
+      18,
+      51
+    ],
+    [
+      18,
+      52
+    ],
+    [
+      19,
+      52
+    ],
+    [
+      19,
+      53
+    ],
+    [
+      20,
+      52
+    ],
+    [
+      20,
+      53
+    ],
+    [
+      21,
+      53
+    ],
+    [
+      21,
+      54
+    ],
+    [
+      22,
+      53
+    ],
+    [
+      22,
+      54
+    ],
+    [
+      23,
+      54
+    ],
+    [
+      23,
+      55
+    ],
+    [
+      24,
+      54
+    ],
+    [
+      24,
+      55
+    ],
+    [
+      25,
+      55
+    ],
+    [
+      25,
+      56
+    ],
+    [
+      26,
+      56
+    ],
+    [
+      27,
+      57
+    ],
+    [
+      29,
+      58
+    ],
+    [
+      32,
+      59
+    ],
+    [
+      33,
+      60
+    ],
+    [
+      33,
+      79
+    ],
+    [
+      34,
+      61
+    ],
+    [
+      34,
+      80
+    ],
+    [
+      35,
+      62
+    ],
+    [
+      35,
+      81
+    ],
+    [
+      36,
+      82
+    ],
+    [
+      37,
+      83
+    ],
+    [
+      38,
+      84
+    ],
+    [
+      39,
+      85
+    ],
+    [
+      40,
+      86
+    ],
+    [
+      41,
+      87
+    ],
+    [
+      42,
+      88
+    ],
+    [
+      43,
+      89
+    ],
+    [
+      44,
+      90
+    ],
+    [
+      45,
+      63
+    ],
+    [
+      45,
+      64
+    ],
+    [
+      45,
+      91
+    ],
+    [
+      60,
+      79
+    ],
+    [
+      61,
+      80
+    ],
+    [
+      62,
+      81
+    ],
+    [
+      63,
+      91
+    ],
+    [
+      64,
+      91
+    ],
+    [
+      65,
+      91
+    ],
+    [
+      65,
+      92
+    ],
+    [
+      66,
+      92
+    ],
+    [
+      66,
+      93
+    ],
+    [
+      67,
+      93
+    ],
+    [
+      67,
+      94
+    ],
+    [
+      68,
+      94
+    ],
+    [
+      68,
+      95
+    ],
+    [
+      69,
+      95
+    ],
+    [
+      69,
+      96
+    ],
+    [
+      70,
+      96
+    ],
+    [
+      70,
+      97
+    ],
+    [
+      71,
+      97
+    ],
+    [
+      71,
+      98
+    ],
+    [
+      72,
+      98
+    ],
+    [
+      72,
+      99
+    ],
+    [
+      73,
+      99
+    ],
+    [
+      73,
+      100
+    ],
+    [
+      74,
+      100
+    ],
+    [
+      74,
+      101
+    ],
+    [
+      75,
+      101
+    ],
+    [
+      75,
+      102
+    ],
+    [
+      76,
+      102
+    ],
+    [
+      76,
+      103
+    ],
+    [
+      77,
+      103
+    ],
+    [
+      77,
+      104
+    ],
+    [
+      78,
+      105
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 599,
+      "source_indices": [
+        599
+      ],
+      "x_display_bp": 33.895693415132904,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.15569853384410728,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.500013399\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5000133991087246,
+          "y": 0.0,
+          "source_index": 599
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.500013399\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1162,
+      "source_indices": [
+        1162
+      ],
+      "x_display_bp": 42.898711119007174,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.19705354138143483,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.580854751\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5808547510543371,
+          "y": 0.0,
+          "source_index": 1162
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.580854751\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1725,
+      "source_indices": [
+        1725
+      ],
+      "x_display_bp": 51.90192114133186,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.23840943232599632,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.66169783\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.661697829896869,
+          "y": 0.0,
+          "source_index": 1725
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.66169783\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1899,
+      "source_indices": [
+        1899
+      ],
+      "x_display_bp": 54.684434511588876,
+      "y_display_bp": 127.34808088744106,
+      "x_normalized": 0.251190797995218,
+      "y_normalized": 0.8137715466710523,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.686683024\n法向速度 / (m/s) = 9.62347",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6866830237570922,
+          "y": 9.62347,
+          "source_index": 1899
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.686683024\n法向速度 / (m/s) = 9.62347",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1900,
+      "source_indices": [
+        1900
+      ],
+      "x_display_bp": 54.70042584645836,
+      "y_display_bp": 141.9272950897844,
+      "x_normalized": 0.2512642535626523,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.686826616\n法向速度 / (m/s) = 11.0422",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6868266157362246,
+          "y": 11.0422,
+          "source_index": 1900
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.686826616\n法向速度 / (m/s) = 11.0422",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1926,
+      "source_indices": [
+        1926
+      ],
+      "x_display_bp": 55.116199889635496,
+      "y_display_bp": 117.25650199425685,
+      "x_normalized": 0.2531740952685079,
+      "y_normalized": 0.7492849858447609,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.690560001\n法向速度 / (m/s) = 8.64144",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6905600012364963,
+          "y": 8.64144,
+          "source_index": 1926
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.690560001\n法向速度 / (m/s) = 8.64144",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 2125,
+      "source_indices": [
+        2125
+      ],
+      "x_display_bp": 58.29842747870176,
+      "y_display_bp": 105.6931595815449,
+      "x_normalized": 0.26779153247233517,
+      "y_normalized": 0.6753936560790873,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.719134374\n法向速度 / (m/s) = 7.51619",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.719134373625883,
+          "y": 7.51619,
+          "source_index": 2125
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.719134374\n法向速度 / (m/s) = 7.51619",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 2222,
+      "source_indices": [
+        2222
+      ],
+      "x_display_bp": 59.84953549707084,
+      "y_display_bp": 95.65563372643304,
+      "x_normalized": 0.2749164861157406,
+      "y_normalized": 0.6112525015132425,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.733062333\n法向速度 / (m/s) = 6.53942",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7330623334881274,
+          "y": 6.53942,
+          "source_index": 2222
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.733062333\n法向速度 / (m/s) = 6.53942",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 2775,
+      "source_indices": [
+        2775
+      ],
+      "x_display_bp": 68.69142909815257,
+      "y_display_bp": 84.47621175143618,
+      "x_normalized": 0.3155313764274224,
+      "y_normalized": 0.5398144755289913,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.812456894\n法向速度 / (m/s) = 5.45153",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.812456893843497,
+          "y": 5.45153,
+          "source_index": 2775
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.812456894\n法向速度 / (m/s) = 5.45153",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 2785,
+      "source_indices": [
+        2785
+      ],
+      "x_display_bp": 68.85127764193602,
+      "y_display_bp": 95.1557972679089,
+      "x_normalized": 0.3162656344229555,
+      "y_normalized": 0.6080584786029539,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.813892232\n法向速度 / (m/s) = 6.49078",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8138922317280857,
+          "y": 6.49078,
+          "source_index": 2785
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.813892232\n法向速度 / (m/s) = 6.49078",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 3349,
+      "source_indices": [
+        3349
+      ],
+      "x_display_bp": 77.86591705556255,
+      "y_display_bp": 94.72008456557694,
+      "x_normalized": 0.3576740258266942,
+      "y_normalized": 0.6052742152107612,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.894837939\n法向速度 / (m/s) = 6.44838",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8948379392086083,
+          "y": 6.44838,
+          "source_index": 3349
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.894837939\n法向速度 / (m/s) = 6.44838",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 3912,
+      "source_indices": [
+        3912
+      ],
+      "x_display_bp": 86.86601057143547,
+      "y_display_bp": 95.07214865005552,
+      "x_normalized": 0.3990156012215098,
+      "y_normalized": 0.6075239525649244,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.975653034\n法向速度 / (m/s) = 6.48264",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9756530338126108,
+          "y": 6.48264,
+          "source_index": 3912
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.975653034\n法向速度 / (m/s) = 6.48264",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 4043,
+      "source_indices": [
+        4043
+      ],
+      "x_display_bp": 88.96050732436575,
+      "y_display_bp": 104.61271539467752,
+      "x_normalized": 0.40863658963376914,
+      "y_normalized": 0.6684894708655233,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.994460278\n法向速度 / (m/s) = 7.41105",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9944602776415012,
+          "y": 7.41105,
+          "source_index": 4043
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.994460278\n法向速度 / (m/s) = 7.41105",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 4476,
+      "source_indices": [
+        4476
+      ],
+      "x_display_bp": 95.8842770224721,
+      "y_display_bp": 91.04920504843058,
+      "x_normalized": 0.4404406532788613,
+      "y_normalized": 0.5818167961315399,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.05663131\n法向速度 / (m/s) = 6.09116",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0566313097737736,
+          "y": 6.09116,
+          "source_index": 4476
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.05663131\n法向速度 / (m/s) = 6.09116",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 4625,
+      "source_indices": [
+        4625
+      ],
+      "x_display_bp": 98.26696706983122,
+      "y_display_bp": 101.73279829966528,
+      "x_normalized": 0.45138544624813964,
+      "y_normalized": 0.6500864091753833,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.078026345\n法向速度 / (m/s) = 7.1308",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0780263454197634,
+          "y": 7.1308,
+          "source_index": 4625
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.078026345\n法向速度 / (m/s) = 7.1308",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 5060,
+      "source_indices": [
+        5060
+      ],
+      "x_display_bp": 105.22340136339615,
+      "y_display_bp": 90.51617632508255,
+      "x_normalized": 0.48333955342705837,
+      "y_normalized": 0.5784106701373649,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.140490685\n法向速度 / (m/s) = 6.03929",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1404906847679586,
+          "y": 6.03929,
+          "source_index": 5060
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.140490685\n法向速度 / (m/s) = 6.03929",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 5194,
+      "source_indices": [
+        5194
+      ],
+      "x_display_bp": 107.36643071789055,
+      "y_display_bp": 100.46049665637011,
+      "x_normalized": 0.49318347443475474,
+      "y_normalized": 0.6419562287370024,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.15973372\n法向速度 / (m/s) = 7.00699",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1597337203783304,
+          "y": 7.00699,
+          "source_index": 5194
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.15973372\n法向速度 / (m/s) = 7.00699",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 5624,
+      "source_indices": [
+        5624
+      ],
+      "x_display_bp": 114.24339894531653,
+      "y_display_bp": 90.9770658227143,
+      "x_normalized": 0.524772557366001,
+      "y_normalized": 0.5813558166736816,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.221484505\n法向速度 / (m/s) = 6.08414",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.2214845051793977,
+          "y": 6.08414,
+          "source_index": 5624
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.221484505\n法向速度 / (m/s) = 6.08414",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 5770,
+      "source_indices": [
+        5770
+      ],
+      "x_display_bp": 116.57851679587682,
+      "y_display_bp": 100.12148340047555,
+      "x_normalized": 0.5354988293213381,
+      "y_normalized": 0.6397898879514263,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.242452373\n法向速度 / (m/s) = 6.974",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.2424523728656283,
+          "y": 6.974,
+          "source_index": 5770
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.242452373\n法向速度 / (m/s) = 6.974",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 6193,
+      "source_indices": [
+        6193
+      ],
+      "x_display_bp": 123.34380375639437,
+      "y_display_bp": 88.38149237094555,
+      "x_normalized": 0.5665749087479052,
+      "y_normalized": 0.5647697495133049,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.303200331\n法向速度 / (m/s) = 5.83156",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.303200331181084,
+          "y": 5.83156,
+          "source_index": 6193
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.303200331\n法向速度 / (m/s) = 5.83156",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 6333,
+      "source_indices": [
+        6333
+      ],
+      "x_display_bp": 125.58290141001211,
+      "y_display_bp": 97.6212734835568,
+      "x_normalized": 0.5768601157071591,
+      "y_normalized": 0.623813206741039,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.323305999\n法向速度 / (m/s) = 6.7307",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.323305998792824,
+          "y": 6.7307,
+          "source_index": 6333
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.323305999\n法向速度 / (m/s) = 6.7307",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 6784,
+      "source_indices": [
+        6784
+      ],
+      "x_display_bp": 132.7962743275155,
+      "y_display_bp": 87.84969679675507,
+      "x_normalized": 0.6099944603441286,
+      "y_normalized": 0.5613715035098625,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.388077483\n法向速度 / (m/s) = 5.77981",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.388077482968391,
+          "y": 5.77981,
+          "source_index": 6784
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.388077483\n法向速度 / (m/s) = 5.77981",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 6898,
+      "source_indices": [
+        6898
+      ],
+      "x_display_bp": 134.61953076840803,
+      "y_display_bp": 97.70769668701465,
+      "x_normalized": 0.6183695170568511,
+      "y_normalized": 0.6243654627582169,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.404449162\n法向速度 / (m/s) = 6.73911",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.404449161940195,
+          "y": 6.73911,
+          "source_index": 6898
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.404449162\n法向速度 / (m/s) = 6.73911",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 7362,
+      "source_indices": [
+        7362
+      ],
+      "x_display_bp": 142.04138210078878,
+      "y_display_bp": 86.81734542703187,
+      "x_normalized": 0.652461499088548,
+      "y_normalized": 0.5547746379348707,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.471092649\n法向速度 / (m/s) = 5.67935",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.471092649200118,
+          "y": 5.67935,
+          "source_index": 7362
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.471092649\n法向速度 / (m/s) = 5.67935",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 7465,
+      "source_indices": [
+        7465
+      ],
+      "x_display_bp": 143.68899737228165,
+      "y_display_bp": 97.41718729798345,
+      "x_normalized": 0.6600297550014383,
+      "y_normalized": 0.6225090682747905,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.485887183\n法向速度 / (m/s) = 6.71084",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4858871825904503,
+          "y": 6.71084,
+          "source_index": 7465
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.485887183\n法向速度 / (m/s) = 6.71084",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 8016,
+      "source_indices": [
+        8016
+      ],
+      "x_display_bp": 152.50258423378918,
+      "y_display_bp": 87.4171697297468,
+      "x_normalized": 0.7005146194188088,
+      "y_normalized": 0.558607596760396,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.565027566\n法向速度 / (m/s) = 5.73772",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5650275664939217,
+          "y": 5.73772,
+          "source_index": 8016
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.565027566\n法向速度 / (m/s) = 5.73772",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 8031,
+      "source_indices": [
+        8031
+      ],
+      "x_display_bp": 152.74251845387866,
+      "y_display_bp": 96.99740277226975,
+      "x_normalized": 0.7016167478169338,
+      "y_normalized": 0.6198265880962275,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.567182023\n法向速度 / (m/s) = 6.66999",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.567182022629413,
+          "y": 6.66999,
+          "source_index": 8031
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.567182023\n法向速度 / (m/s) = 6.66999",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 8594,
+      "source_indices": [
+        8594
+      ],
+      "x_display_bp": 161.74767394607224,
+      "y_display_bp": 94.96825583353251,
+      "x_normalized": 0.7429815752007802,
+      "y_normalized": 0.6068600633457011,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.648042571\n法向速度 / (m/s) = 6.47253",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.6480425705494857,
+          "y": 6.47253,
+          "source_index": 8594
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.648042571\n法向速度 / (m/s) = 6.47253",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 8822,
+      "source_indices": [
+        8822
+      ],
+      "x_display_bp": 165.39456831966268,
+      "y_display_bp": 85.23367362145706,
+      "x_normalized": 0.7597334409938208,
+      "y_normalized": 0.5446547598365031,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.680789354\n法向速度 / (m/s) = 5.52524",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.6807893540459826,
+          "y": 5.52524,
+          "source_index": 8822
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.680789354\n法向速度 / (m/s) = 5.52524",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 9158,
+      "source_indices": [
+        9158
+      ],
+      "x_display_bp": 170.76882512534632,
+      "y_display_bp": 97.03110884924261,
+      "x_normalized": 0.784419878143771,
+      "y_normalized": 0.6200419745095858,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.72904675\n法向速度 / (m/s) = 6.67327",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.729046749528768,
+          "y": 6.67327,
+          "source_index": 9158
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.72904675\n法向速度 / (m/s) = 6.67327",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 9393,
+      "source_indices": [
+        9393
+      ],
+      "x_display_bp": 174.52766461923625,
+      "y_display_bp": 85.66630345089513,
+      "x_normalized": 0.8016859594416594,
+      "y_normalized": 0.5474193232518642,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.762798729\n法向速度 / (m/s) = 5.56734",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.7627987287458984,
+          "y": 5.56734,
+          "source_index": 9393
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.762798729\n法向速度 / (m/s) = 5.56734",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 9729,
+      "source_indices": [
+        9729
+      ],
+      "x_display_bp": 179.9022261465305,
+      "y_display_bp": 96.08970222988823,
+      "x_normalized": 0.8263737963183366,
+      "y_normalized": 0.6140262582511248,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.81105886\n法向速度 / (m/s) = 6.58166",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.811058860434229,
+          "y": 6.58166,
+          "source_index": 9729
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.81105886\n法向速度 / (m/s) = 6.58166",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 10335,
+      "source_indices": [
+        10335
+      ],
+      "x_display_bp": 189.59552580214196,
+      "y_display_bp": 95.4520613530086,
+      "x_normalized": 0.8708995868370959,
+      "y_normalized": 0.6099516463764657,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.898098504\n法向速度 / (m/s) = 6.51961",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.8980985036681144,
+          "y": 6.51961,
+          "source_index": 10335
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.898098504\n法向速度 / (m/s) = 6.51961",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 599,
+      "source_indices": [
+        599
+      ],
+      "x_display_bp": 33.895693415132904,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.15569853384410728,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.500013399\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5000133991087246,
+          "y": 0.0,
+          "source_index": 599
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.500013399\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1162,
+      "source_indices": [
+        1162
+      ],
+      "x_display_bp": 42.898711119007174,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.19705354138143483,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.580854751\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5808547510543371,
+          "y": 0.0,
+          "source_index": 1162
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.580854751\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1725,
+      "source_indices": [
+        1725
+      ],
+      "x_display_bp": 51.90192114133186,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.23840943232599632,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.66169783\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.661697829896869,
+          "y": 0.0,
+          "source_index": 1725
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.66169783\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1853,
+      "source_indices": [
+        1853
+      ],
+      "x_display_bp": 53.94883095572414,
+      "y_display_bp": 37.86128936423143,
+      "x_normalized": 0.24781183200871545,
+      "y_normalized": 0.24193878533688506,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.680077773\n法向速度 / (m/s) = 0.9153466419",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6800777733945926,
+          "y": 0.9153466419305888,
+          "source_index": 1853
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.680077773\n法向速度 / (m/s) = 0.9153466419",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1863,
+      "source_indices": [
+        1863
+      ],
+      "x_display_bp": 54.10874512970403,
+      "y_display_bp": 47.53102057710874,
+      "x_normalized": 0.2485463914739732,
+      "y_normalized": 0.30372968214632845,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.681513701\n法向速度 / (m/s) = 1.856325873",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6815137005964504,
+          "y": 1.8563258725835283,
+          "source_index": 1863
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.681513701\n法向速度 / (m/s) = 1.856325873",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1870,
+      "source_indices": [
+        1870
+      ],
+      "x_display_bp": 54.22068493702311,
+      "y_display_bp": 57.17635358457352,
+      "x_normalized": 0.2490605825738547,
+      "y_normalized": 0.36536467110685733,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.682518849\n法向速度 / (m/s) = 2.794930869",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6825188486099116,
+          "y": 2.794930869242473,
+          "source_index": 1870
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.682518849\n法向速度 / (m/s) = 2.794930869",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1876,
+      "source_indices": [
+        1876
+      ],
+      "x_display_bp": 54.316633264566136,
+      "y_display_bp": 67.07702653911632,
+      "x_normalized": 0.2495013174406792,
+      "y_normalized": 0.4286313170363219,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.683380403\n法向速度 / (m/s) = 3.758383463",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.683380403343072,
+          "y": 3.758383463178629,
+          "source_index": 1876
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.683380403\n法向速度 / (m/s) = 3.758383463",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1881,
+      "source_indices": [
+        1881
+      ],
+      "x_display_bp": 54.39659014784868,
+      "y_display_bp": 76.09128265618664,
+      "x_normalized": 0.24986859623758614,
+      "y_normalized": 0.4862336388880424,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.684098365\n法向速度 / (m/s) = 4.635577213",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6840983651148385,
+          "y": 4.635577213368239,
+          "source_index": 1881
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.684098365\n法向速度 / (m/s) = 4.635577213",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1886,
+      "source_indices": [
+        1886
+      ],
+      "x_display_bp": 54.47654698044756,
+      "y_display_bp": 85.35443915898094,
+      "x_normalized": 0.25023587480167964,
+      "y_normalized": 0.5454264680363482,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.684816326\n法向速度 / (m/s) = 5.536991915",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.684816326431498,
+          "y": 5.53699191534148,
+          "source_index": 1886
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.684816326\n法向速度 / (m/s) = 5.536991915",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1891,
+      "source_indices": [
+        1891
+      ],
+      "x_display_bp": 54.55650376275534,
+      "y_display_bp": 94.39941336354185,
+      "x_normalized": 0.250603153134763,
+      "y_normalized": 0.6032250826424926,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.685534287\n法向速度 / (m/s) = 6.417174899",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6855342872965755,
+          "y": 6.41717489880942,
+          "source_index": 1891
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.685534287\n法向速度 / (m/s) = 6.417174899",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1897,
+      "source_indices": [
+        1897
+      ],
+      "x_display_bp": 54.65245183608902,
+      "y_display_bp": 104.34819088015793,
+      "x_normalized": 0.2510438868338869,
+      "y_normalized": 0.6667991232622228,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.68639584\n法向速度 / (m/s) = 7.385308636",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6863958397470982,
+          "y": 7.385308635666108,
+          "source_index": 1897
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.68639584\n法向速度 / (m/s) = 7.385308636",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1904,
+      "source_indices": [
+        1904
+      ],
+      "x_display_bp": 54.764391166845506,
+      "y_display_bp": 113.99357863364705,
+      "x_normalized": 0.25155807574469685,
+      "y_normalized": 0.7284344620572886,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.687400983\n法向速度 / (m/s) = 8.32391896",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6874009834813315,
+          "y": 8.323918959760814,
+          "source_index": 1904
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.687400983\n法向速度 / (m/s) = 8.32391896",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 1942,
+      "source_indices": [
+        1942
+      ],
+      "x_display_bp": 55.37206020710414,
+      "y_display_bp": 130.47135868832473,
+      "x_normalized": 0.25434937956822284,
+      "y_normalized": 0.8337297163505385,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.692857464\n法向速度 / (m/s) = 9.927401875",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6928574635601012,
+          "y": 9.92740187540488,
+          "source_index": 1942
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.692857464\n法向速度 / (m/s) = 9.927401875",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 2460,
+      "source_indices": [
+        2460
+      ],
+      "x_display_bp": 63.655244700858916,
+      "y_display_bp": 97.94596668620866,
+      "x_normalized": 0.29239786158163633,
+      "y_normalized": 0.6258880404399395,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.767235173\n法向速度 / (m/s) = 6.762296489",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7672351727810784,
+          "y": 6.762296489426997,
+          "source_index": 2460
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.767235173\n法向速度 / (m/s) = 6.762296489",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 3023,
+      "source_indices": [
+        3023
+      ],
+      "x_display_bp": 72.65547060199992,
+      "y_display_bp": 91.22213060934237,
+      "x_normalized": 0.3337400450829713,
+      "y_normalized": 0.58292181397069,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.848051456\n法向速度 / (m/s) = 6.107987703",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.848051456120281,
+          "y": 6.107987702620144,
+          "source_index": 3023
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.848051456\n法向速度 / (m/s) = 6.107987703",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 3587,
+      "source_indices": [
+        3587
+      ],
+      "x_display_bp": 81.67024427436496,
+      "y_display_bp": 95.26352541048946,
+      "x_normalized": 0.37514905319894204,
+      "y_normalized": 0.6087468760770021,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 1.928998369\n法向速度 / (m/s) = 6.501263223",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.928998369158572,
+          "y": 6.501263222593629,
+          "source_index": 3587
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 1.928998369\n法向速度 / (m/s) = 6.501263223",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 4150,
+      "source_indices": [
+        4150
+      ],
+      "x_display_bp": 90.67135461924177,
+      "y_display_bp": 95.89002680041341,
+      "x_normalized": 0.41649529935777285,
+      "y_normalized": 0.6127503051158786,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.009822594\n法向速度 / (m/s) = 6.562229219",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0098225942379413,
+          "y": 6.562229218743405,
+          "source_index": 4150
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.009822594\n法向速度 / (m/s) = 6.562229219",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 4713,
+      "source_indices": [
+        4713
+      ],
+      "x_display_bp": 99.67421902169728,
+      "y_display_bp": 94.5624504221726,
+      "x_normalized": 0.457849602711066,
+      "y_normalized": 0.6042669116079712,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.09066257\n法向速度 / (m/s) = 6.433040333",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.090662569634673,
+          "y": 6.433040333186125,
+          "source_index": 4713
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.09066257\n法向速度 / (m/s) = 6.433040333",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 5276,
+      "source_indices": [
+        5276
+      ],
+      "x_display_bp": 108.67779847833495,
+      "y_display_bp": 94.79616649284596,
+      "x_normalized": 0.4992071906376062,
+      "y_normalized": 0.6057603890674536,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.171508966\n法向速度 / (m/s) = 6.455783671",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1715089657615083,
+          "y": 6.455783671499456,
+          "source_index": 5276
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.171508966\n法向速度 / (m/s) = 6.455783671",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 5839,
+      "source_indices": [
+        5839
+      ],
+      "x_display_bp": 117.68206131466619,
+      "y_display_bp": 95.60178929180081,
+      "x_normalized": 0.5405679176418766,
+      "y_normalized": 0.6109084282571327,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.252361498\n法向速度 / (m/s) = 6.5341803",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.25236149820176,
+          "y": 6.534180299582301,
+          "source_index": 5839
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.252361498\n法向速度 / (m/s) = 6.5341803",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 6402,
+      "source_indices": [
+        6402
+      ],
+      "x_display_bp": 126.6864830212402,
+      "y_display_bp": 94.85414711933491,
+      "x_normalized": 0.5819293744103553,
+      "y_normalized": 0.6061308931517403,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.333215457\n法向速度 / (m/s) = 6.461425872",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.3332154571953776,
+          "y": 6.461425872311998,
+          "source_index": 6402
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.333215457\n法向速度 / (m/s) = 6.461425872",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 6965,
+      "source_indices": [
+        6965
+      ],
+      "x_display_bp": 135.6911551221325,
+      "y_display_bp": 93.79423257307516,
+      "x_normalized": 0.6232919813552815,
+      "y_normalized": 0.5993578951321525,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.414071665\n法向速度 / (m/s) = 6.358283649",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4140716645701352,
+          "y": 6.358283649189067,
+          "source_index": 6965
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.414071665\n法向速度 / (m/s) = 6.358283649",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 7528,
+      "source_indices": [
+        7528
+      ],
+      "x_display_bp": 144.69672703578098,
+      "y_display_bp": 94.65231746330599,
+      "x_normalized": 0.6646587215546941,
+      "y_normalized": 0.6048411742159999,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.494935952\n法向速度 / (m/s) = 6.441785459",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4949359516890524,
+          "y": 6.441785459329253,
+          "source_index": 7528
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.494935952\n法向速度 / (m/s) = 6.441785459",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 8091,
+      "source_indices": [
+        8091
+      ],
+      "x_display_bp": 153.70223012067785,
+      "y_display_bp": 94.1390056097738,
+      "x_normalized": 0.7060251455919446,
+      "y_normalized": 0.6015610416999655,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.575799621\n法向速度 / (m/s) = 6.391834144",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5757996207697165,
+          "y": 6.391834143993981,
+          "source_index": 8091
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.575799621\n法向速度 / (m/s) = 6.391834144",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 8654,
+      "source_indices": [
+        8654
+      ],
+      "x_display_bp": 162.7074102520222,
+      "y_display_bp": 94.9568423579056,
+      "x_normalized": 0.7473900861547605,
+      "y_normalized": 0.6067871296850674,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.65666039\n法向速度 / (m/s) = 6.471419334",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.6566603899336347,
+          "y": 6.47141933381104,
+          "source_index": 8654
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.65666039\n法向速度 / (m/s) = 6.471419334",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 9217,
+      "source_indices": [
+        9217
+      ],
+      "x_display_bp": 171.71256052809866,
+      "y_display_bp": 95.22901809547606,
+      "x_normalized": 0.7887548895785781,
+      "y_normalized": 0.6085263696436563,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.737520891\n法向速度 / (m/s) = 6.497905253",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.737520891016305,
+          "y": 6.497905252654404,
+          "source_index": 9217
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.737520891\n法向速度 / (m/s) = 6.497905253",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "考虑颗粒碰撞",
+      "anchor_source_index": 10335,
+      "source_indices": [
+        10335
+      ],
+      "x_display_bp": 189.59552580214196,
+      "y_display_bp": 95.98229431713297,
+      "x_normalized": 0.8708995868370959,
+      "y_normalized": 0.6133399070891877,
+      "tooltip": "考虑颗粒碰撞\n时间 / s = 2.898098504\n法向速度 / (m/s) = 6.57120794",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.8980985036681144,
+          "y": 6.5712079395563885,
+          "source_index": 10335
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "考虑颗粒碰撞\n时间 / s = 2.898098504\n法向速度 / (m/s) = 6.57120794",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 10935,
+      "source_indices": [
+        10935
+      ],
+      "x_display_bp": 33.89569355483649,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.1556985344858302,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.5000134\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5000134003631735,
+          "y": 0.0,
+          "source_index": 10935
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.5000134\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 11498,
+      "source_indices": [
+        11498
+      ],
+      "x_display_bp": 42.89871335003626,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.19705355162957913,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.580854771\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5808547710875542,
+          "y": 0.0,
+          "source_index": 11498
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.580854771\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12061,
+      "source_indices": [
+        12061
+      ],
+      "x_display_bp": 51.90193105252936,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.23840947785269198,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.661697919\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6616979188930958,
+          "y": 0.0,
+          "source_index": 12061
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.661697919\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12264,
+      "source_indices": [
+        12264
+      ],
+      "x_display_bp": 55.14819659102256,
+      "y_display_bp": 137.34306309661773,
+      "x_normalized": 0.25332107085719996,
+      "y_normalized": 0.877640841556622,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.690847311\n法向速度 / (m/s) = 10.5961",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6908473111900042,
+          "y": 10.5961,
+          "source_index": 12264
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.690847311\n法向速度 / (m/s) = 10.5961",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12389,
+      "source_indices": [
+        12389
+      ],
+      "x_display_bp": 57.14709986179293,
+      "y_display_bp": 127.64002895048941,
+      "x_normalized": 0.26250295437093824,
+      "y_normalized": 0.8156371344770004,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.708796187\n法向速度 / (m/s) = 9.65188",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7087961865707606,
+          "y": 9.65188,
+          "source_index": 12389
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.708796187\n法向速度 / (m/s) = 9.65188",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12952,
+      "source_indices": [
+        12952
+      ],
+      "x_display_bp": 66.148088181813,
+      "y_display_bp": 131.8421902296773,
+      "x_normalized": 0.3038486400133915,
+      "y_normalized": 0.8424895162301922,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.789619316\n法向速度 / (m/s) = 10.0608",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7896193159448104,
+          "y": 10.0608,
+          "source_index": 12952
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.789619316\n法向速度 / (m/s) = 10.0608",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 13516,
+      "source_indices": [
+        13516
+      ],
+      "x_display_bp": 75.15302077258536,
+      "y_display_bp": 129.07233169697577,
+      "x_normalized": 0.3452124435083312,
+      "y_normalized": 0.8247897437129385,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.870477862\n法向速度 / (m/s) = 9.79126",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8704778623524088,
+          "y": 9.79126,
+          "source_index": 13516
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.870477862\n法向速度 / (m/s) = 9.79126",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 14081,
+      "source_indices": [
+        14081
+      ],
+      "x_display_bp": 84.16389055010809,
+      "y_display_bp": 125.27803450164527,
+      "x_normalized": 0.38660351923696923,
+      "y_normalized": 0.8005436688945606,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.951389721\n法向速度 / (m/s) = 9.42203",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9513897209070492,
+          "y": 9.42203,
+          "source_index": 14081
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.951389721\n法向速度 / (m/s) = 9.42203",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 14646,
+      "source_indices": [
+        14646
+      ],
+      "x_display_bp": 93.1726753275966,
+      "y_display_bp": 125.7588599106573,
+      "x_normalized": 0.4279850175999988,
+      "y_normalized": 0.8036162086143881,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.032282857\n法向速度 / (m/s) = 9.46882",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0322828574923326,
+          "y": 9.46882,
+          "source_index": 14646
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.032282857\n法向速度 / (m/s) = 9.46882",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 15211,
+      "source_indices": [
+        15211
+      ],
+      "x_display_bp": 102.18558708908878,
+      "y_display_bp": 123.99607318994937,
+      "x_normalized": 0.4693854731016448,
+      "y_normalized": 0.7923517618621077,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.113213052\n法向速度 / (m/s) = 9.29728",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.113213051759528,
+          "y": 9.29728,
+          "source_index": 15211
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.113213052\n法向速度 / (m/s) = 9.29728",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 15776,
+      "source_indices": [
+        15776
+      ],
+      "x_display_bp": 111.19434267749874,
+      "y_display_bp": 127.28919801516838,
+      "x_normalized": 0.5107668373857905,
+      "y_normalized": 0.8133952771135698,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.194105926\n法向速度 / (m/s) = 9.61774",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1941059262455185,
+          "y": 9.61774,
+          "source_index": 15776
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.194105926\n法向速度 / (m/s) = 9.61774",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 16341,
+      "source_indices": [
+        16341
+      ],
+      "x_display_bp": 120.20380814102774,
+      "y_display_bp": 129.3909979917709,
+      "x_normalized": 0.5521514624533608,
+      "y_normalized": 0.8268260646514265,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.275005175\n法向速度 / (m/s) = 9.82227",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.2750051749569327,
+          "y": 9.82227,
+          "source_index": 16341
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.275005175\n法向速度 / (m/s) = 9.82227",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 16906,
+      "source_indices": [
+        16906
+      ],
+      "x_display_bp": 129.21503329638512,
+      "y_display_bp": 126.39598697538797,
+      "x_normalized": 0.5935441705960975,
+      "y_normalized": 0.8076875371595754,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.355920225\n法向速度 / (m/s) = 9.53082",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.3559202245776745,
+          "y": 9.53082,
+          "source_index": 16906
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.355920225\n法向速度 / (m/s) = 9.53082",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 17471,
+      "source_indices": [
+        17471
+      ],
+      "x_display_bp": 138.22649380586174,
+      "y_display_bp": 129.51729301798926,
+      "x_normalized": 0.6349379598287196,
+      "y_normalized": 0.8276331070356256,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.436837388\n法向速度 / (m/s) = 9.83456",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.43683738752817,
+          "y": 9.83456,
+          "source_index": 17471
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.436837388\n法向速度 / (m/s) = 9.83456",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 18036,
+      "source_indices": [
+        18036
+      ],
+      "x_display_bp": 147.2388489654069,
+      "y_display_bp": 124.77131296032485,
+      "x_normalized": 0.6763358586012252,
+      "y_normalized": 0.7973056493693482,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.517762584\n法向速度 / (m/s) = 9.37272",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.517762583865185,
+          "y": 9.37272,
+          "source_index": 18036
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.517762584\n法向速度 / (m/s) = 9.37272",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 18601,
+      "source_indices": [
+        18601
+      ],
+      "x_display_bp": 156.25030338199167,
+      "y_display_bp": 129.02259468095485,
+      "x_normalized": 0.7177296198463882,
+      "y_normalized": 0.8244719174200561,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.598679692\n法向速度 / (m/s) = 9.78642",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.598679692105401,
+          "y": 9.78642,
+          "source_index": 18601
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.598679692\n法向速度 / (m/s) = 9.78642",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 19166,
+      "source_indices": [
+        19166
+      ],
+      "x_display_bp": 165.26138329459786,
+      "y_display_bp": 129.46354826720633,
+      "x_normalized": 0.759121660822263,
+      "y_normalized": 0.8272896707728623,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.679593438\n法向速度 / (m/s) = 9.82933",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.6795934375389523,
+          "y": 9.82933,
+          "source_index": 19166
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.679593438\n法向速度 / (m/s) = 9.82933",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 19731,
+      "source_indices": [
+        19731
+      ],
+      "x_display_bp": 174.27218185086795,
+      "y_display_bp": 128.42431181468683,
+      "x_normalized": 0.8005124093988798,
+      "y_normalized": 0.8206488085829466,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.760504657\n法向速度 / (m/s) = 9.7282",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.760504656572208,
+          "y": 9.7282,
+          "source_index": 19731
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.760504657\n法向速度 / (m/s) = 9.7282",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 20712,
+      "source_indices": [
+        20712
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 123.32297927479041,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.7880506002538858,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.901\n法向速度 / (m/s) = 9.23178",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.901,
+          "y": 9.23178,
+          "source_index": 20712
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.901\n法向速度 / (m/s) = 9.23178",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 10935,
+      "source_indices": [
+        10935
+      ],
+      "x_display_bp": 33.89569355483649,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.1556985344858302,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.5000134\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5000134003631735,
+          "y": 0.0,
+          "source_index": 10935
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.5000134\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 11498,
+      "source_indices": [
+        11498
+      ],
+      "x_display_bp": 42.89871335003626,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.19705355162957913,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.580854771\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5808547710875542,
+          "y": 0.0,
+          "source_index": 11498
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.580854771\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12061,
+      "source_indices": [
+        12061
+      ],
+      "x_display_bp": 51.90193105252936,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.23840947785269198,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.661697919\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6616979188930958,
+          "y": 0.0,
+          "source_index": 12061
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.661697919\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12193,
+      "source_indices": [
+        12193
+      ],
+      "x_display_bp": 54.012808715230506,
+      "y_display_bp": 37.51976449199123,
+      "x_normalized": 0.24810571132936463,
+      "y_normalized": 0.23975639498146864,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.680652253\n法向速度 / (m/s) = 0.882112232",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6806522528350496,
+          "y": 0.8821122319501487,
+          "source_index": 12193
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.680652253\n法向速度 / (m/s) = 0.882112232",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12202,
+      "source_indices": [
+        12202
+      ],
+      "x_display_bp": 54.15673160276827,
+      "y_display_bp": 46.52576635075107,
+      "x_normalized": 0.2487668154496372,
+      "y_normalized": 0.2973059710006243,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.681944588\n法向速度 / (m/s) = 1.758502745",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6819445884926216,
+          "y": 1.7585027451661956,
+          "source_index": 12202
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.681944588\n法向速度 / (m/s) = 1.758502745",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12209,
+      "source_indices": [
+        12209
+      ],
+      "x_display_bp": 54.26867152843994,
+      "y_display_bp": 56.52496378220038,
+      "x_normalized": 0.24928100709316664,
+      "y_normalized": 0.3612022017294706,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.682949738\n法向速度 / (m/s) = 2.731542936",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6829497375688136,
+          "y": 2.73154293615536,
+          "source_index": 12209
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.682949738\n法向速度 / (m/s) = 2.731542936",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12215,
+      "source_indices": [
+        12215
+      ],
+      "x_display_bp": 54.364619966938356,
+      "y_display_bp": 66.8896124842519,
+      "x_normalized": 0.2497217424696604,
+      "y_normalized": 0.4274337157514646,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.683811293\n法向速度 / (m/s) = 3.740145859",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6838112932982825,
+          "y": 3.7401458587119176,
+          "source_index": 12215
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.683811293\n法向速度 / (m/s) = 3.740145859",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12220,
+      "source_indices": [
+        12220
+      ],
+      "x_display_bp": 54.444576950247786,
+      "y_display_bp": 76.34433317702161,
+      "x_normalized": 0.2500890217260369,
+      "y_normalized": 0.4878506661120946,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.684529256\n法向速度 / (m/s) = 4.660202022",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6845292559682266,
+          "y": 4.660202022390286,
+          "source_index": 12220
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.684529256\n法向速度 / (m/s) = 4.660202022",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12225,
+      "source_indices": [
+        12225
+      ],
+      "x_display_bp": 54.524533889670074,
+      "y_display_bp": 86.03637657037243,
+      "x_normalized": 0.25045630078081954,
+      "y_normalized": 0.5497841407875489,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.685247218\n法向速度 / (m/s) = 5.603352492",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.685247218244092,
+          "y": 5.603352492134977,
+          "source_index": 12225
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.685247218\n法向速度 / (m/s) = 5.603352492",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12230,
+      "source_indices": [
+        12230
+      ],
+      "x_display_bp": 54.60449078612976,
+      "y_display_bp": 95.4467885473811,
+      "x_normalized": 0.2508235796382552,
+      "y_normalized": 0.6099179524317994,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.68596518\n法向速度 / (m/s) = 6.519096894",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6859651801341808,
+          "y": 6.519096893640214,
+          "source_index": 12230
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.68596518\n法向速度 / (m/s) = 6.519096894",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12236,
+      "source_indices": [
+        12236
+      ],
+      "x_display_bp": 54.700439006297486,
+      "y_display_bp": 105.70205599195046,
+      "x_normalized": 0.25126431401185545,
+      "y_normalized": 0.6754505053508243,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.686826734\n法向速度 / (m/s) = 7.517055726",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6868267339031795,
+          "y": 7.517055725968457,
+          "source_index": 12236
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.686826734\n法向速度 / (m/s) = 7.517055726",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12243,
+      "source_indices": [
+        12243
+      ],
+      "x_display_bp": 54.81237852231952,
+      "y_display_bp": 115.50379213023668,
+      "x_normalized": 0.25177850377367544,
+      "y_normalized": 0.7380849315764129,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.687831879\n法向速度 / (m/s) = 8.470880597",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6878318793009792,
+          "y": 8.47088059735526,
+          "source_index": 12243
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.687831879\n法向速度 / (m/s) = 8.470880597",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 12574,
+      "source_indices": [
+        12574
+      ],
+      "x_display_bp": 60.10542196349883,
+      "y_display_bp": 132.04269026907428,
+      "x_normalized": 0.2760918905296712,
+      "y_normalized": 0.8437707387349265,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.735360031\n法向速度 / (m/s) = 10.08031103",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.735360030612695,
+          "y": 10.08031102555637,
+          "source_index": 12574
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.735360031\n法向速度 / (m/s) = 10.08031103",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 13138,
+      "source_indices": [
+        13138
+      ],
+      "x_display_bp": 69.11890668816098,
+      "y_display_bp": 125.3381513181589,
+      "x_normalized": 0.3174949779150913,
+      "y_normalized": 0.8009278235234669,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.81629537\n法向速度 / (m/s) = 9.427880077",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.816295369723408,
+          "y": 9.42788007737102,
+          "source_index": 13138
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.81629537\n法向速度 / (m/s) = 9.427880077",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 13702,
+      "source_indices": [
+        13702
+      ],
+      "x_display_bp": 78.11990626066063,
+      "y_display_bp": 124.64317792354956,
+      "x_normalized": 0.3588407152453667,
+      "y_normalized": 0.7964868490675867,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.8971186\n法向速度 / (m/s) = 9.360250945",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8971186001375415,
+          "y": 9.360250945207254,
+          "source_index": 13702
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.8971186\n法向速度 / (m/s) = 9.360250945",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 14267,
+      "source_indices": [
+        14267
+      ],
+      "x_display_bp": 87.12922357700968,
+      "y_display_bp": 126.86793527584136,
+      "x_normalized": 0.40022465980469574,
+      "y_normalized": 0.8107033509490913,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 1.978016519\n法向速度 / (m/s) = 9.576746152",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9780165185818488,
+          "y": 9.576746152329571,
+          "source_index": 14267
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 1.978016519\n法向速度 / (m/s) = 9.576746152",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 14832,
+      "source_indices": [
+        14832
+      ],
+      "x_display_bp": 96.13951947240929,
+      "y_display_bp": 125.15347487729868,
+      "x_normalized": 0.44161309942838467,
+      "y_normalized": 0.7997477159642068,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.058923224\n法向速度 / (m/s) = 9.409908875",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.058923224041359,
+          "y": 9.40990887513026,
+          "source_index": 14832
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.058923224\n法向速度 / (m/s) = 9.409908875",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 15397,
+      "source_indices": [
+        15397
+      ],
+      "x_display_bp": 105.15164185074815,
+      "y_display_bp": 125.03686241214118,
+      "x_normalized": 0.48300992892957945,
+      "y_normalized": 0.7990025464612897,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.13984633\n法向速度 / (m/s) = 9.398561103",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.139846330151736,
+          "y": 9.398561102856888,
+          "source_index": 15397
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.13984633\n法向速度 / (m/s) = 9.398561103",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 15962,
+      "source_indices": [
+        15962
+      ],
+      "x_display_bp": 114.16011179192424,
+      "y_display_bp": 127.80432511074056,
+      "x_normalized": 0.5243899811043974,
+      "y_normalized": 0.8166870092729768,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.22073664\n法向速度 / (m/s) = 9.66786796",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.2207366397079085,
+          "y": 9.667867959858334,
+          "source_index": 15962
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.22073664\n法向速度 / (m/s) = 9.66786796",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 16527,
+      "source_indices": [
+        16527
+      ],
+      "x_display_bp": 123.17020849824692,
+      "y_display_bp": 123.82856214136801,
+      "x_normalized": 0.5657775057608998,
+      "y_normalized": 0.7912813434927171,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.301641557\n法向速度 / (m/s) = 9.280979193",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.301641556576659,
+          "y": 9.28097919347809,
+          "source_index": 16527
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.301641557\n法向速度 / (m/s) = 9.280979193",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 17092,
+      "source_indices": [
+        17092
+      ],
+      "x_display_bp": 132.18155355373267,
+      "y_display_bp": 127.49968253023734,
+      "x_normalized": 0.607170764660158,
+      "y_normalized": 0.8147403017749887,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.382557683\n法向速度 / (m/s) = 9.638222633",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.382557682824016,
+          "y": 9.638222633146016,
+          "source_index": 17092
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.382557683\n法向速度 / (m/s) = 9.638222633",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 17657,
+      "source_indices": [
+        17657
+      ],
+      "x_display_bp": 141.19334784847746,
+      "y_display_bp": 128.40156466280752,
+      "x_normalized": 0.6485660871222741,
+      "y_normalized": 0.8205034511905289,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.463477843\n法向速度 / (m/s) = 9.725986433",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.463477842953149,
+          "y": 9.725986433045165,
+          "source_index": 17657
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.463477843\n法向速度 / (m/s) = 9.725986433",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 18222,
+      "source_indices": [
+        18222
+      ],
+      "x_display_bp": 150.2055658154413,
+      "y_display_bp": 127.91532847143931,
+      "x_normalized": 0.6899633557060563,
+      "y_normalized": 0.8173963358359844,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.544401807\n法向速度 / (m/s) = 9.6786699",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5444018073883603,
+          "y": 9.678669899917548,
+          "source_index": 18222
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.544401807\n法向速度 / (m/s) = 9.6786699",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 18787,
+      "source_indices": [
+        18787
+      ],
+      "x_display_bp": 159.2167980501105,
+      "y_display_bp": 126.46815560327944,
+      "x_normalized": 0.7313560963673333,
+      "y_normalized": 0.8081487045013297,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.625316921\n法向速度 / (m/s) = 9.537842861",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.6253169205768034,
+          "y": 9.537842861179447,
+          "source_index": 18787
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.625316921\n法向速度 / (m/s) = 9.537842861",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 19352,
+      "source_indices": [
+        19352
+      ],
+      "x_display_bp": 168.22778395158517,
+      "y_display_bp": 127.77113532673137,
+      "x_normalized": 0.7727477055067749,
+      "y_normalized": 0.8164749220418334,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.706229822\n法向速度 / (m/s) = 9.664638201",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.706229821850405,
+          "y": 9.66463820127095,
+          "source_index": 19352
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.706229822\n法向速度 / (m/s) = 9.664638201",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 19917,
+      "source_indices": [
+        19917
+      ],
+      "x_display_bp": 177.2386942050652,
+      "y_display_bp": 129.0236597948814,
+      "x_normalized": 0.8141389671601302,
+      "y_normalized": 0.8244787236428226,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.787142044\n法向速度 / (m/s) = 9.786523648",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.7871420438533043,
+          "y": 9.78652364818433,
+          "source_index": 19917
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.787142044\n法向速度 / (m/s) = 9.786523648",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "不考虑颗粒碰撞",
+      "anchor_source_index": 20712,
+      "source_indices": [
+        20712
+      ],
+      "x_display_bp": 189.91865526763215,
+      "y_display_bp": 123.46048467086084,
+      "x_normalized": 0.8723838693210821,
+      "y_normalized": 0.7889292784252102,
+      "tooltip": "不考虑颗粒碰撞\n时间 / s = 2.901\n法向速度 / (m/s) = 9.245160902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.901,
+          "y": 9.24516090159452,
+          "source_index": 20712
+        }
+      ],
+      "x_label": "时间 / s",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b-time-adjusted.csv",
+      "display_tooltip": "不考虑颗粒碰撞\n时间 / s = 2.901\n法向速度 / (m/s) = 9.245160902",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "point_map": "plot_data/chapter5/point_maps/3-4b-time-adjusted.json",
+  "pdf_filename": "content/figures/chapter5/redrawn/3-4b-time-adjusted.pdf",
+  "tooltip_schema": "visible legend + time + velocity only",
+  "tooltip_line_count": 3,
+  "display_width_fraction": 0.48
+}

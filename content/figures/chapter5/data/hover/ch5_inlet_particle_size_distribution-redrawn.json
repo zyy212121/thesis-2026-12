@@ -1,0 +1,1013 @@
+{
+  "figure_id": "ch5_inlet_particle_size_distribution-redrawn",
+  "input_points": 1001,
+  "mapped_source_points": 1001,
+  "visible_source_points": 1001,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 36,
+  "hotspots": 36,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 281.1968503937008,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "截断对数正态分布",
+      "input_points": 1001,
+      "finite_source_points": 1001,
+      "mapped_source_points": 1001,
+      "visible_source_points": 1001,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 36,
+      "hotspots": 36,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        189,
+        1000
+      ],
+      "retained_required_source_indices": [
+        0,
+        189,
+        1000
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 52.94053654681163,
+      "y_display_bp": 37.03135172260772,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.183201577546494,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 10\n概率密度 pD(D) / μm⁻¹ = 1.282533808e-05",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.0,
+          "y": 1.28253380774e-05,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 10\n概率密度 pD(D) / μm⁻¹ = 1.282533808e-05",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 57.8872209427114,
+      "y_display_bp": 46.179947108596316,
+      "x_normalized": 0.20586013272077588,
+      "y_normalized": 0.22846152699696096,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 20.53\n概率密度 pD(D) / μm⁻¹ = 0.0004363793594",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 20.53,
+          "y": 0.000436379359437,
+          "source_index": 27,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 20.53\n概率密度 pD(D) / μm⁻¹ = 0.0004363793594",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 38,
+      "source_indices": [
+        38
+      ],
+      "x_display_bp": 59.9025368077076,
+      "y_display_bp": 55.563364053007135,
+      "x_normalized": 0.2130270546197039,
+      "y_normalized": 0.2748831861324301,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 24.82\n概率密度 pD(D) / μm⁻¹ = 0.000870804953",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 24.82,
+          "y": 0.000870804953008,
+          "source_index": 38,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 24.82\n概率密度 pD(D) / μm⁻¹ = 0.000870804953",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 47,
+      "source_indices": [
+        47
+      ],
+      "x_display_bp": 61.55143160634085,
+      "y_display_bp": 65.45049280509389,
+      "x_normalized": 0.2188908998097359,
+      "y_normalized": 0.32379680933354504,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 28.33\n概率密度 pD(D) / μm⁻¹ = 0.001328550975",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 28.33,
+          "y": 0.00132855097477,
+          "source_index": 47,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 28.33\n概率密度 pD(D) / μm⁻¹ = 0.001328550975",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 55,
+      "source_indices": [
+        55
+      ],
+      "x_display_bp": 63.01711587179265,
+      "y_display_bp": 75.46332830268318,
+      "x_normalized": 0.22410320664531994,
+      "y_normalized": 0.37333232919824416,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 31.45\n概率密度 pD(D) / μm⁻¹ = 0.001792116862",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 31.45,
+          "y": 0.00179211686235,
+          "source_index": 55,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 31.45\n概率密度 pD(D) / μm⁻¹ = 0.001792116862",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 64.29958960406296,
+      "y_display_bp": 84.83310640821401,
+      "x_normalized": 0.22866397512645598,
+      "y_normalized": 0.41968651424263953,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 34.18\n概率密度 pD(D) / μm⁻¹ = 0.002225911016",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 34.18,
+          "y": 0.00222591101636,
+          "source_index": 62,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 34.18\n概率密度 pD(D) / μm⁻¹ = 0.002225911016",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 65.58206333633325,
+      "y_display_bp": 94.48906145726853,
+      "x_normalized": 0.23322474360759193,
+      "y_normalized": 0.4674564744362571,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 36.91\n概率密度 pD(D) / μm⁻¹ = 0.002672954351",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 36.91,
+          "y": 0.00267295435127,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 36.91\n概率密度 pD(D) / μm⁻¹ = 0.002672954351",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 76,
+      "source_indices": [
+        76
+      ],
+      "x_display_bp": 66.86453706860358,
+      "y_display_bp": 104.18663982429042,
+      "x_normalized": 0.237785512088728,
+      "y_normalized": 0.5154323535920411,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 39.64\n概率密度 pD(D) / μm⁻¹ = 0.003121924728",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 39.64,
+          "y": 0.00312192472776,
+          "source_index": 76,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 39.64\n概率密度 pD(D) / μm⁻¹ = 0.003121924728",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 83,
+      "source_indices": [
+        83
+      ],
+      "x_display_bp": 68.14701080087389,
+      "y_display_bp": 113.71412162832469,
+      "x_normalized": 0.24234628056986401,
+      "y_normalized": 0.5625667306901094,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 42.37\n概率密度 pD(D) / μm⁻¹ = 0.003563020116",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 42.37,
+          "y": 0.00356302011577,
+          "source_index": 83,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 42.37\n概率密度 pD(D) / μm⁻¹ = 0.003563020116",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 90,
+      "source_indices": [
+        90
+      ],
+      "x_display_bp": 69.42948453314419,
+      "y_display_bp": 122.89620076331612,
+      "x_normalized": 0.24690704905100003,
+      "y_normalized": 0.6079923310108293,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 45.1\n概率密度 pD(D) / μm⁻¹ = 0.00398812434",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 45.1,
+          "y": 0.00398812433975,
+          "source_index": 90,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 45.1\n概率密度 pD(D) / μm⁻¹ = 0.00398812434",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 98,
+      "source_indices": [
+        98
+      ],
+      "x_display_bp": 70.89516879859598,
+      "y_display_bp": 132.79050123347363,
+      "x_normalized": 0.252119355886584,
+      "y_normalized": 0.6569414341499741,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 48.22\n概率密度 pD(D) / μm⁻¹ = 0.004446202392",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 48.22,
+          "y": 0.00444620239172,
+          "source_index": 98,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 48.22\n概率密度 pD(D) / μm⁻¹ = 0.004446202392",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 106,
+      "source_indices": [
+        106
+      ],
+      "x_display_bp": 72.36085306404775,
+      "y_display_bp": 141.90040980426357,
+      "x_normalized": 0.257331662722168,
+      "y_normalized": 0.7020099921106642,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 51.34\n概率密度 pD(D) / μm⁻¹ = 0.004867965323",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 51.34,
+          "y": 0.00486796532325,
+          "source_index": 106,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 51.34\n概率密度 pD(D) / μm⁻¹ = 0.004867965323",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 115,
+      "source_indices": [
+        115
+      ],
+      "x_display_bp": 74.00974786268101,
+      "y_display_bp": 151.08669290863452,
+      "x_normalized": 0.26319550791220003,
+      "y_normalized": 0.7474563903171336,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 54.85\n概率密度 pD(D) / μm⁻¹ = 0.005293264179",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 54.85,
+          "y": 0.00529326417909,
+          "source_index": 115,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 54.85\n概率密度 pD(D) / μm⁻¹ = 0.005293264179",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 126,
+      "source_indices": [
+        126
+      ],
+      "x_display_bp": 76.02506372767722,
+      "y_display_bp": 160.68150427646285,
+      "x_normalized": 0.2703624298111281,
+      "y_normalized": 0.7949238603683024,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 59.14\n概率密度 pD(D) / μm⁻¹ = 0.005737476735",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 59.14,
+          "y": 0.00573747673496,
+          "source_index": 126,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 59.14\n概率密度 pD(D) / μm⁻¹ = 0.005737476735",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 140,
+      "source_indices": [
+        140
+      ],
+      "x_display_bp": 78.59001119221783,
+      "y_display_bp": 170.25743409791468,
+      "x_normalized": 0.2794839667734001,
+      "y_normalized": 0.8422979195953513,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 64.6\n概率密度 pD(D) / μm⁻¹ = 0.006180815129",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 64.6,
+          "y": 0.00618081512878,
+          "source_index": 140,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 64.6\n概率密度 pD(D) / μm⁻¹ = 0.006180815129",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 189,
+      "source_indices": [
+        189
+      ],
+      "x_display_bp": 87.56732731810999,
+      "y_display_bp": 183.32275615763817,
+      "x_normalized": 0.3114093461413522,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 83.71\n概率密度 pD(D) / μm⁻¹ = 0.006785702487",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 83.71,
+          "y": 0.00678570248747,
+          "source_index": 189,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 83.71\n概率密度 pD(D) / μm⁻¹ = 0.006785702487",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 239,
+      "source_indices": [
+        239
+      ],
+      "x_display_bp": 96.72785397718366,
+      "y_display_bp": 174.67314043415155,
+      "x_normalized": 0.34398626386375236,
+      "y_normalized": 0.8641433108422166,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 103.21\n概率密度 pD(D) / μm⁻¹ = 0.006385249809",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 103.21,
+          "y": 0.0063852498094,
+          "source_index": 239,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 103.21\n概率密度 pD(D) / μm⁻¹ = 0.006385249809",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 266,
+      "source_indices": [
+        266
+      ],
+      "x_display_bp": 101.67453837308341,
+      "y_display_bp": 165.4026240517709,
+      "x_normalized": 0.3615777994338484,
+      "y_normalized": 0.818280193593761,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 113.74\n概率密度 pD(D) / μm⁻¹ = 0.005956051192",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 113.74,
+          "y": 0.00595605119167,
+          "source_index": 266,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 113.74\n概率密度 pD(D) / μm⁻¹ = 0.005956051192",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 289,
+      "source_indices": [
+        289
+      ],
+      "x_display_bp": 105.88838063625728,
+      "y_display_bp": 156.39198586254486,
+      "x_normalized": 0.37656318158615243,
+      "y_normalized": 0.7737027462639328,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 122.71\n概率密度 pD(D) / μm⁻¹ = 0.005538884197",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 122.71,
+          "y": 0.00553888419728,
+          "source_index": 289,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 122.71\n概率密度 pD(D) / μm⁻¹ = 0.005538884197",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 312,
+      "source_indices": [
+        312
+      ],
+      "x_display_bp": 110.10222289943118,
+      "y_display_bp": 146.99072764219304,
+      "x_normalized": 0.39154856373845653,
+      "y_normalized": 0.7271928227323291,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 131.68\n概率密度 pD(D) / μm⁻¹ = 0.005103632603",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 131.68,
+          "y": 0.00510363260323,
+          "source_index": 312,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 131.68\n概率密度 pD(D) / μm⁻¹ = 0.005103632603",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 335,
+      "source_indices": [
+        335
+      ],
+      "x_display_bp": 114.31606516260503,
+      "y_display_bp": 137.61025279442705,
+      "x_normalized": 0.40653394589076053,
+      "y_normalized": 0.6807857187432848,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 140.65\n概率密度 pD(D) / μm⁻¹ = 0.00466934322",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 140.65,
+          "y": 0.00466934322039,
+          "source_index": 335,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 140.65\n概率密度 pD(D) / μm⁻¹ = 0.00466934322",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 358,
+      "source_indices": [
+        358
+      ],
+      "x_display_bp": 118.5299074257789,
+      "y_display_bp": 128.5249066957339,
+      "x_normalized": 0.4215193280430646,
+      "y_normalized": 0.6358386762938373,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 149.62\n概率密度 pD(D) / μm⁻¹ = 0.004248717462",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 149.62,
+          "y": 0.00424871746166,
+          "source_index": 358,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 149.62\n概率密度 pD(D) / μm⁻¹ = 0.004248717462",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 383,
+      "source_indices": [
+        383
+      ],
+      "x_display_bp": 123.11017075531575,
+      "y_display_bp": 119.18362798098086,
+      "x_normalized": 0.4378077869042647,
+      "y_normalized": 0.5896254834926825,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 159.37\n概率密度 pD(D) / μm⁻¹ = 0.003816242749",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 159.37,
+          "y": 0.00381624274862,
+          "source_index": 383,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 159.37\n概率密度 pD(D) / μm⁻¹ = 0.003816242749",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 410,
+      "source_indices": [
+        410
+      ],
+      "x_display_bp": 128.0568551512155,
+      "y_display_bp": 109.85564397990427,
+      "x_normalized": 0.4553993224743607,
+      "y_normalized": 0.5434780623257042,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 169.9\n概率密度 pD(D) / μm⁻¹ = 0.003384383543",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 169.9,
+          "y": 0.00338438354312,
+          "source_index": 410,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 169.9\n概率密度 pD(D) / μm⁻¹ = 0.003384383543",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 439,
+      "source_indices": [
+        439
+      ],
+      "x_display_bp": 133.36996061347824,
+      "y_display_bp": 100.78635420874967,
+      "x_normalized": 0.4742939347533528,
+      "y_normalized": 0.4986104537720728,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 181.21\n概率密度 pD(D) / μm⁻¹ = 0.002964501147",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 181.21,
+          "y": 0.00296450114682,
+          "source_index": 439,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 181.21\n概率密度 pD(D) / μm⁻¹ = 0.002964501147",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 472,
+      "source_indices": [
+        472
+      ],
+      "x_display_bp": 139.41590820846682,
+      "y_display_bp": 91.66318330704426,
+      "x_normalized": 0.4957947004501368,
+      "y_normalized": 0.45347628438126664,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 194.08\n概率密度 pD(D) / μm⁻¹ = 0.002542124207",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 194.08,
+          "y": 0.00254212420698,
+          "source_index": 472,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 194.08\n概率密度 pD(D) / μm⁻¹ = 0.002542124207",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 510,
+      "source_indices": [
+        510
+      ],
+      "x_display_bp": 146.37790846936278,
+      "y_display_bp": 82.64656991532556,
+      "x_normalized": 0.5205531579191609,
+      "y_normalized": 0.40886927651767707,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 208.9\n概率密度 pD(D) / μm⁻¹ = 0.002124680578",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 208.9,
+          "y": 0.00212468057766,
+          "source_index": 510,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 208.9\n概率密度 pD(D) / μm⁻¹ = 0.002124680578",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 556,
+      "source_indices": [
+        556
+      ],
+      "x_display_bp": 154.80559299571055,
+      "y_display_bp": 73.63205912453304,
+      "x_normalized": 0.550523922223769,
+      "y_normalized": 0.3642726706456086,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 226.84\n概率密度 pD(D) / μm⁻¹ = 0.001707334293",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 226.84,
+          "y": 0.0017073342928,
+          "source_index": 556,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 226.84\n概率密度 pD(D) / μm⁻¹ = 0.001707334293",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 606,
+      "source_indices": [
+        606
+      ],
+      "x_display_bp": 163.96611965478417,
+      "y_display_bp": 65.82787647881742,
+      "x_normalized": 0.5831008399461691,
+      "y_normalized": 0.3256638026014206,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 246.34\n概率密度 pD(D) / μm⁻¹ = 0.001346022769",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 246.34,
+          "y": 0.00134602276862,
+          "source_index": 606,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 246.34\n概率密度 pD(D) / μm⁻¹ = 0.001346022769",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 656,
+      "source_indices": [
+        656
+      ],
+      "x_display_bp": 173.12664631385783,
+      "y_display_bp": 59.70591735192375,
+      "x_normalized": 0.6156777576685692,
+      "y_normalized": 0.2953772341249757,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 265.84\n概率密度 pD(D) / μm⁻¹ = 0.001062593423",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 265.84,
+          "y": 0.00106259342265,
+          "source_index": 656,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 265.84\n概率密度 pD(D) / μm⁻¹ = 0.001062593423",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 706,
+      "source_indices": [
+        706
+      ],
+      "x_display_bp": 182.28717297293147,
+      "y_display_bp": 54.91468149412956,
+      "x_normalized": 0.6482546753909694,
+      "y_normalized": 0.2716740224755519,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 285.34\n概率密度 pD(D) / μm⁻¹ = 0.0008407727902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 285.34,
+          "y": 0.000840772790167,
+          "source_index": 706,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 285.34\n概率密度 pD(D) / μm⁻¹ = 0.0008407727902",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 756,
+      "source_indices": [
+        756
+      ],
+      "x_display_bp": 191.44769963200508,
+      "y_display_bp": 51.16559552391557,
+      "x_normalized": 0.6808315931133694,
+      "y_normalized": 0.2531265368410668,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 304.84\n概率密度 pD(D) / μm⁻¹ = 0.000667200742",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 304.84,
+          "y": 0.000667200741988,
+          "source_index": 756,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 304.84\n概率密度 pD(D) / μm⁻¹ = 0.000667200742",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 806,
+      "source_indices": [
+        806
+      ],
+      "x_display_bp": 200.60822629107875,
+      "y_display_bp": 48.22839679128859,
+      "x_normalized": 0.7134085108357695,
+      "y_normalized": 0.23859562137744586,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 324.34\n概率密度 pD(D) / μm⁻¹ = 0.0005312167704",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 324.34,
+          "y": 0.000531216770433,
+          "source_index": 806,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 324.34\n概率密度 pD(D) / μm⁻¹ = 0.0005312167704",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 856,
+      "source_indices": [
+        856
+      ],
+      "x_display_bp": 209.76875295015245,
+      "y_display_bp": 45.922313226862244,
+      "x_normalized": 0.7459854285581697,
+      "y_normalized": 0.2271869601402968,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 343.84\n概率密度 pD(D) / μm⁻¹ = 0.0004244516414",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 343.84,
+          "y": 0.000424451641351,
+          "source_index": 856,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 343.84\n概率密度 pD(D) / μm⁻¹ = 0.0004244516414",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 906,
+      "source_indices": [
+        906
+      ],
+      "x_display_bp": 218.92927960922603,
+      "y_display_bp": 44.10672531885007,
+      "x_normalized": 0.7785623462805698,
+      "y_normalized": 0.21820487999875268,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 363.34\n概率密度 pD(D) / μm⁻¹ = 0.0003403950701",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 363.34,
+          "y": 0.000340395070137,
+          "source_index": 906,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 363.34\n概率密度 pD(D) / μm⁻¹ = 0.0003403950701",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "截断对数正态分布",
+      "anchor_source_index": 1000,
+      "source_indices": [
+        1000
+      ],
+      "x_display_bp": 236.15106972828448,
+      "y_display_bp": 41.65932921995083,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.2060971171075119,
+      "tooltip": "截断对数正态分布\n粒径 D / μm = 400\n概率密度 pD(D) / μm⁻¹ = 0.0002270875715",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 400.0,
+          "y": 0.000227087571465,
+          "source_index": 1000,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "粒径 D / μm",
+      "y_label": "概率密度 pD(D) / μm⁻¹",
+      "source_file": "ch5_inlet_particle_size_distribution.csv",
+      "display_tooltip": "截断对数正态分布\n粒径 D / μm = 400\n概率密度 pD(D) / μm⁻¹ = 0.0002270875715",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}

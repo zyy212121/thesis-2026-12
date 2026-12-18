@@ -1,0 +1,194 @@
+{
+  "figures": 3,
+  "source_points": 1040,
+  "series": 10,
+  "hotspots": 156,
+  "same_series_overlap_pairs": 0,
+  "shared_style_source": "scripts/redraw_chapter5.py",
+  "shared_style_source_sha256": "e2b422516b8d9cb123fbe1fec48b90f806b82e72fa653c02f15048400891e30a",
+  "accepted_before_bentsrm": {
+    "figures": 10,
+    "source_points": 102504,
+    "hotspots": 761,
+    "same_series_overlap_pairs": 0,
+    "cross_series_overlap_pairs": 1421
+  },
+  "sources": {
+    "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv": "0f710bb7d2fd5ae472d24cad0d353a712e1bbb548dd44a873d1ef4a04c9526fe",
+    "bentSRM_wall_model_temperature_comparison.csv": "66fe8f06f3c429fb65e7059055d824d1dac1e83987b162097a4b6a010ca567ba",
+    "bentSRM_wall_model_wall_heat_flux.csv": "d0b92063d83719644ee48e3fc37a94ae45741f304774bf7a9a0991ab7360b55f"
+  },
+  "layout": [
+    {
+      "figure_id": "bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn",
+      "main_legend_font_sizes": [
+        10.0
+      ],
+      "axes_font_sizes": [
+        14.0,
+        14.0
+      ],
+      "tick_font_sizes": [
+        12.0
+      ],
+      "legend_curve_overlap": false,
+      "titles": [
+        ""
+      ]
+    },
+    {
+      "figure_id": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "main_legend_font_sizes": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ],
+      "axes_font_sizes": [
+        14.0,
+        14.0
+      ],
+      "tick_font_sizes": [
+        12.0
+      ],
+      "legend_curve_overlap": false,
+      "titles": [
+        ""
+      ]
+    },
+    {
+      "figure_id": "bentSRM_wall_model_temperature_comparison-redrawn",
+      "main_legend_font_sizes": [
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ],
+      "axes_font_sizes": [
+        14.0,
+        14.0
+      ],
+      "tick_font_sizes": [
+        12.0
+      ],
+      "legend_curve_overlap": false,
+      "titles": [
+        ""
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "figure": "bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn",
+      "series": "计算值",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 117
+    },
+    {
+      "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "series": "总热流",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 113
+    },
+    {
+      "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "series": "辐射",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 113
+    },
+    {
+      "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "series": "反弹/有限接触",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 113
+    },
+    {
+      "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "series": "长期沉积",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 113
+    },
+    {
+      "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "series": "气相对流",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 113
+    },
+    {
+      "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+      "series": "TC1 实测（5 mm）",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 61
+    },
+    {
+      "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+      "series": "TC2 实测（10 mm）",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 61
+    },
+    {
+      "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+      "series": "TC1 计算（5 mm）",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 118
+    },
+    {
+      "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+      "series": "TC2 计算（10 mm）",
+      "x_equal": true,
+      "y_equal": true,
+      "count": 118
+    }
+  ],
+  "figures_manifest": [
+    {
+      "figure_id": "bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn",
+      "old_asset": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.pdf",
+      "pdf": "content/figures/chapter5/redrawn/bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn.pdf",
+      "point_map": "plot_data/chapter5/point_maps/bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn.json",
+      "caption": "耦合石墨壁面的归一化有效辐射面积",
+      "ratio": "10:8",
+      "ratio_applies_to": "main Cartesian axes spine box",
+      "main_axes_box_ratio": 1.2500000000000002,
+      "series_count": 1,
+      "data_points": 117,
+      "display_width_fraction": 0.62
+    },
+    {
+      "figure_id": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "old_asset": "bentSRM_wall_model_wall_heat_flux.pdf",
+      "pdf": "content/figures/chapter5/redrawn/bentSRM_wall_model_wall_heat_flux-redrawn.pdf",
+      "point_map": "plot_data/chapter5/point_maps/bentSRM_wall_model_wall_heat_flux-redrawn.json",
+      "caption": "耦合石墨壁面的总热流及各传热分量",
+      "ratio": "10:8",
+      "ratio_applies_to": "main Cartesian axes spine box",
+      "main_axes_box_ratio": 1.2500000000000002,
+      "series_count": 5,
+      "data_points": 565,
+      "display_width_fraction": 0.48
+    },
+    {
+      "figure_id": "bentSRM_wall_model_temperature_comparison-redrawn",
+      "old_asset": "bentSRM_wall_model_temperature_comparison.pdf",
+      "pdf": "content/figures/chapter5/redrawn/bentSRM_wall_model_temperature_comparison-redrawn.pdf",
+      "point_map": "plot_data/chapter5/point_maps/bentSRM_wall_model_temperature_comparison-redrawn.json",
+      "caption": "石墨内部 TC1 和 TC2 温度历史",
+      "ratio": "10:8",
+      "ratio_applies_to": "main Cartesian axes spine box",
+      "main_axes_box_ratio": 1.2500000000000002,
+      "series_count": 4,
+      "data_points": 358,
+      "display_width_fraction": 0.48
+    }
+  ]
+}

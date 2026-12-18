@@ -1,0 +1,198 @@
+{
+  "figure_id": "3-12a-redrawn",
+  "pdf_filename": "content/figures/chapter5/redrawn/3-12a-redrawn.pdf",
+  "width_bp": 391.8,
+  "height_bp": 281.64,
+  "display_width_fraction": 0.48,
+  "coordinate_system": "PDF bottom-left; bp=1/72 inch",
+  "series": [
+    {
+      "label": "稳态偏差及波动幅值",
+      "x_label": "$h/\\lambda_p$",
+      "y_label": "动理学温度偏差 / (m²/s²)",
+      "source_file": "3-12a.csv",
+      "source_sha256": "4b54ec3ab4d601ca7c38118779a94b1e1ed63342d67874e25b7b563baff20b92",
+      "x_column": "h_over_lambda",
+      "y_column": "deviation_m2_s2",
+      "provenance": "完整原始CSV数值，无新增插值、平滑或拟合",
+      "points": [
+        {
+          "x": 0.45,
+          "y": 1.7762048384993374,
+          "source_x": 0.45,
+          "source_y": 1.7762048384993374,
+          "source_index": 0,
+          "source_csv_data_row": 1,
+          "y_low": -1.7455806171459036,
+          "y_high": 5.262654654121381,
+          "x_pdf": 73.76363636363635,
+          "y_pdf": 178.71769266266728,
+          "visible": true
+        },
+        {
+          "x": 0.54,
+          "y": 1.8115404785225333,
+          "source_x": 0.54,
+          "source_y": 1.8115404785225333,
+          "source_index": 1,
+          "source_csv_data_row": 2,
+          "y_low": -1.427559856937136,
+          "y_high": 5.097755000679799,
+          "x_pdf": 86.52727272727272,
+          "y_pdf": 179.49517305029997,
+          "visible": true
+        },
+        {
+          "x": 0.78,
+          "y": 1.0930491313842072,
+          "source_x": 0.78,
+          "source_y": 1.0930491313842072,
+          "source_index": 2,
+          "source_csv_data_row": 3,
+          "y_low": -2.911656737911384,
+          "y_high": 5.097755000679799,
+          "x_pdf": 120.56363636363636,
+          "y_pdf": 163.68640516843564,
+          "visible": true
+        },
+        {
+          "x": 1.08,
+          "y": 0.0800941173859106,
+          "source_x": 1.08,
+          "source_y": 0.0800941173859106,
+          "source_index": 3,
+          "source_csv_data_row": 4,
+          "y_low": -3.783269191816896,
+          "y_high": 3.9552359732631146,
+          "x_pdf": 163.10909090909092,
+          "y_pdf": 141.39863405629904,
+          "visible": true
+        },
+        {
+          "x": 1.25,
+          "y": 0.0094228373395175,
+          "source_x": 1.25,
+          "source_y": 0.0094228373395175,
+          "source_index": 4,
+          "source_csv_data_row": 5,
+          "y_low": -4.018840125304871,
+          "y_high": 4.025907253309508,
+          "x_pdf": 187.21818181818185,
+          "y_pdf": 139.8436732810337,
+          "visible": true
+        },
+        {
+          "x": 1.51,
+          "y": -1.1448747367515644,
+          "source_x": 1.51,
+          "source_y": -1.1448747367515644,
+          "source_index": 5,
+          "source_csv_data_row": 6,
+          "y_low": -1.957594457285082,
+          "y_high": -0.3557121095668449,
+          "x_pdf": 224.0909090909091,
+          "y_pdf": 114.4459806183664,
+          "visible": true
+        },
+        {
+          "x": 1.92,
+          "y": -0.8798574365775922,
+          "source_x": 1.92,
+          "source_y": -0.8798574365775922,
+          "source_index": 6,
+          "source_csv_data_row": 7,
+          "y_low": -1.8280304438666957,
+          "y_high": 0.1154297574091067,
+          "x_pdf": 282.23636363636365,
+          "y_pdf": 120.27708352561145,
+          "visible": true
+        },
+        {
+          "x": 2.25,
+          "y": -1.5512345970183237,
+          "source_x": 2.25,
+          "source_y": -1.5512345970183237,
+          "source_index": 7,
+          "source_csv_data_row": 8,
+          "y_low": -2.4051792309122355,
+          "y_high": -0.7679612431708032,
+          "x_pdf": 329.0363636363636,
+          "y_pdf": 105.50495616059068,
+          "visible": true
+        }
+      ],
+      "line_style": "-",
+      "line_color": "#2469A0",
+      "style_role": "main",
+      "line_width_bp": 1.6,
+      "marker": "o",
+      "marker_size_bp": 3.5,
+      "marker_edge_width_bp": 0.8,
+      "style_frame_scale": 1.0,
+      "axes_bbox_bp": [
+        60.99999999999998,
+        41.0,
+        341.8,
+        265.64
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "x_limits": [
+        0.36,
+        2.34
+      ],
+      "y_limits": [
+        -4.482914864276184,
+        5.726729393092693
+      ]
+    }
+  ],
+  "master_style": "master-style-v1",
+  "master_style_sha256": "c2f95e606155b951549aa185ca1f4ed1384f4ec869760a2e6f92d92523134d90",
+  "data_range_fit": [
+    {
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        0.45,
+        2.25
+      ],
+      "data_y_extent_including_errorbars_references": [
+        -4.018840125304871,
+        5.262654654121381
+      ],
+      "x_limits": [
+        0.36,
+        2.34
+      ],
+      "y_limits": [
+        -4.482914864276184,
+        5.726729393092693
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false
+    }
+  ],
+  "titles": [
+    ""
+  ],
+  "main_axes_bbox_bp": [
+    60.99999999999998,
+    41.0,
+    341.8,
+    265.64
+  ],
+  "main_axes_box_ratio": 1.2500000000000002,
+  "aspect_requirement": "all rectangular Cartesian axes spine boxes width:height = 10:8; labelled inset retains its local magnification data; every displayed range has 5% data-span padding",
+  "legend_bbox_bp": [
+    [
+      211.88999999999996,
+      241.56,
+      336.79999999999995,
+      260.64
+    ]
+  ]
+}

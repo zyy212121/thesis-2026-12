@@ -1,0 +1,5097 @@
+{
+  "figure_id": "3-4a-redrawn",
+  "input_points": 41426,
+  "mapped_source_points": 41426,
+  "visible_source_points": 41426,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 145,
+  "hotspots": 145,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "弛豫",
+      "input_points": 10336,
+      "finite_source_points": 10336,
+      "mapped_source_points": 10336,
+      "visible_source_points": 10336,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 42,
+      "hotspots": 42,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        2241,
+        10335
+      ],
+      "retained_required_source_indices": [
+        0,
+        2241,
+        10335
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "弛豫",
+      "input_points": 10336,
+      "finite_source_points": 10336,
+      "mapped_source_points": 10336,
+      "visible_source_points": 10336,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 22,
+      "hotspots": 22,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        2272,
+        10335
+      ],
+      "retained_required_source_indices": [
+        0,
+        2272,
+        10335
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "非弛豫",
+      "input_points": 10377,
+      "finite_source_points": 10377,
+      "mapped_source_points": 10377,
+      "visible_source_points": 10377,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 51,
+      "hotspots": 51,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        10336,
+        13225,
+        20712
+      ],
+      "retained_required_source_indices": [
+        10336,
+        13225,
+        20712
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "非弛豫",
+      "input_points": 10377,
+      "finite_source_points": 10377,
+      "mapped_source_points": 10377,
+      "visible_source_points": 10377,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 30,
+      "hotspots": 30,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        10336,
+        13217,
+        20712
+      ],
+      "retained_required_source_indices": [
+        10336,
+        13217,
+        20712
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      42
+    ],
+    [
+      0,
+      64
+    ],
+    [
+      0,
+      115
+    ],
+    [
+      1,
+      43
+    ],
+    [
+      1,
+      65
+    ],
+    [
+      1,
+      116
+    ],
+    [
+      2,
+      44
+    ],
+    [
+      2,
+      66
+    ],
+    [
+      2,
+      117
+    ],
+    [
+      3,
+      45
+    ],
+    [
+      3,
+      46
+    ],
+    [
+      3,
+      67
+    ],
+    [
+      3,
+      118
+    ],
+    [
+      3,
+      119
+    ],
+    [
+      4,
+      46
+    ],
+    [
+      4,
+      47
+    ],
+    [
+      4,
+      68
+    ],
+    [
+      4,
+      69
+    ],
+    [
+      4,
+      119
+    ],
+    [
+      4,
+      120
+    ],
+    [
+      5,
+      48
+    ],
+    [
+      5,
+      69
+    ],
+    [
+      5,
+      70
+    ],
+    [
+      5,
+      120
+    ],
+    [
+      5,
+      121
+    ],
+    [
+      6,
+      49
+    ],
+    [
+      6,
+      70
+    ],
+    [
+      6,
+      122
+    ],
+    [
+      7,
+      50
+    ],
+    [
+      7,
+      71
+    ],
+    [
+      7,
+      123
+    ],
+    [
+      8,
+      51
+    ],
+    [
+      8,
+      72
+    ],
+    [
+      8,
+      124
+    ],
+    [
+      8,
+      125
+    ],
+    [
+      9,
+      73
+    ],
+    [
+      9,
+      74
+    ],
+    [
+      9,
+      126
+    ],
+    [
+      10,
+      52
+    ],
+    [
+      10,
+      53
+    ],
+    [
+      10,
+      81
+    ],
+    [
+      10,
+      82
+    ],
+    [
+      10,
+      131
+    ],
+    [
+      10,
+      132
+    ],
+    [
+      11,
+      53
+    ],
+    [
+      11,
+      82
+    ],
+    [
+      11,
+      83
+    ],
+    [
+      11,
+      132
+    ],
+    [
+      12,
+      80
+    ],
+    [
+      12,
+      130
+    ],
+    [
+      12,
+      131
+    ],
+    [
+      13,
+      83
+    ],
+    [
+      14,
+      52
+    ],
+    [
+      14,
+      53
+    ],
+    [
+      14,
+      82
+    ],
+    [
+      14,
+      86
+    ],
+    [
+      14,
+      132
+    ],
+    [
+      14,
+      133
+    ],
+    [
+      15,
+      54
+    ],
+    [
+      15,
+      87
+    ],
+    [
+      16,
+      55
+    ],
+    [
+      16,
+      86
+    ],
+    [
+      16,
+      133
+    ],
+    [
+      17,
+      55
+    ],
+    [
+      18,
+      89
+    ],
+    [
+      18,
+      93
+    ],
+    [
+      18,
+      134
+    ],
+    [
+      18,
+      136
+    ],
+    [
+      19,
+      55
+    ],
+    [
+      19,
+      56
+    ],
+    [
+      19,
+      94
+    ],
+    [
+      19,
+      137
+    ],
+    [
+      21,
+      56
+    ],
+    [
+      21,
+      95
+    ],
+    [
+      22,
+      56
+    ],
+    [
+      22,
+      57
+    ],
+    [
+      22,
+      94
+    ],
+    [
+      22,
+      97
+    ],
+    [
+      22,
+      137
+    ],
+    [
+      22,
+      138
+    ],
+    [
+      23,
+      96
+    ],
+    [
+      23,
+      136
+    ],
+    [
+      24,
+      57
+    ],
+    [
+      24,
+      98
+    ],
+    [
+      25,
+      57
+    ],
+    [
+      25,
+      58
+    ],
+    [
+      25,
+      97
+    ],
+    [
+      25,
+      98
+    ],
+    [
+      25,
+      100
+    ],
+    [
+      25,
+      101
+    ],
+    [
+      25,
+      138
+    ],
+    [
+      25,
+      139
+    ],
+    [
+      26,
+      99
+    ],
+    [
+      27,
+      58
+    ],
+    [
+      27,
+      101
+    ],
+    [
+      27,
+      139
+    ],
+    [
+      28,
+      58
+    ],
+    [
+      28,
+      59
+    ],
+    [
+      28,
+      100
+    ],
+    [
+      28,
+      101
+    ],
+    [
+      28,
+      102
+    ],
+    [
+      28,
+      139
+    ],
+    [
+      28,
+      140
+    ],
+    [
+      29,
+      102
+    ],
+    [
+      29,
+      104
+    ],
+    [
+      29,
+      105
+    ],
+    [
+      30,
+      59
+    ],
+    [
+      30,
+      103
+    ],
+    [
+      31,
+      59
+    ],
+    [
+      31,
+      60
+    ],
+    [
+      31,
+      102
+    ],
+    [
+      31,
+      105
+    ],
+    [
+      31,
+      106
+    ],
+    [
+      31,
+      140
+    ],
+    [
+      31,
+      141
+    ],
+    [
+      32,
+      60
+    ],
+    [
+      32,
+      106
+    ],
+    [
+      32,
+      141
+    ],
+    [
+      33,
+      60
+    ],
+    [
+      33,
+      61
+    ],
+    [
+      33,
+      105
+    ],
+    [
+      33,
+      107
+    ],
+    [
+      33,
+      141
+    ],
+    [
+      33,
+      142
+    ],
+    [
+      34,
+      61
+    ],
+    [
+      34,
+      109
+    ],
+    [
+      34,
+      142
+    ],
+    [
+      36,
+      107
+    ],
+    [
+      36,
+      110
+    ],
+    [
+      36,
+      142
+    ],
+    [
+      36,
+      143
+    ],
+    [
+      37,
+      62
+    ],
+    [
+      37,
+      111
+    ],
+    [
+      37,
+      143
+    ],
+    [
+      38,
+      110
+    ],
+    [
+      38,
+      112
+    ],
+    [
+      38,
+      143
+    ],
+    [
+      39,
+      113
+    ],
+    [
+      40,
+      63
+    ],
+    [
+      40,
+      113
+    ],
+    [
+      40,
+      114
+    ],
+    [
+      40,
+      144
+    ],
+    [
+      41,
+      63
+    ],
+    [
+      41,
+      114
+    ],
+    [
+      41,
+      144
+    ],
+    [
+      42,
+      64
+    ],
+    [
+      42,
+      115
+    ],
+    [
+      43,
+      65
+    ],
+    [
+      43,
+      116
+    ],
+    [
+      44,
+      66
+    ],
+    [
+      44,
+      117
+    ],
+    [
+      45,
+      67
+    ],
+    [
+      45,
+      118
+    ],
+    [
+      46,
+      67
+    ],
+    [
+      46,
+      68
+    ],
+    [
+      46,
+      118
+    ],
+    [
+      46,
+      119
+    ],
+    [
+      47,
+      68
+    ],
+    [
+      47,
+      69
+    ],
+    [
+      47,
+      119
+    ],
+    [
+      47,
+      120
+    ],
+    [
+      48,
+      69
+    ],
+    [
+      48,
+      70
+    ],
+    [
+      48,
+      121
+    ],
+    [
+      49,
+      70
+    ],
+    [
+      49,
+      122
+    ],
+    [
+      50,
+      71
+    ],
+    [
+      50,
+      123
+    ],
+    [
+      51,
+      72
+    ],
+    [
+      51,
+      124
+    ],
+    [
+      52,
+      81
+    ],
+    [
+      52,
+      82
+    ],
+    [
+      52,
+      131
+    ],
+    [
+      52,
+      132
+    ],
+    [
+      53,
+      82
+    ],
+    [
+      53,
+      83
+    ],
+    [
+      53,
+      86
+    ],
+    [
+      53,
+      132
+    ],
+    [
+      54,
+      87
+    ],
+    [
+      55,
+      94
+    ],
+    [
+      56,
+      95
+    ],
+    [
+      56,
+      97
+    ],
+    [
+      57,
+      95
+    ],
+    [
+      57,
+      97
+    ],
+    [
+      57,
+      98
+    ],
+    [
+      57,
+      100
+    ],
+    [
+      57,
+      138
+    ],
+    [
+      58,
+      98
+    ],
+    [
+      58,
+      100
+    ],
+    [
+      58,
+      101
+    ],
+    [
+      58,
+      102
+    ],
+    [
+      58,
+      139
+    ],
+    [
+      59,
+      101
+    ],
+    [
+      59,
+      102
+    ],
+    [
+      59,
+      103
+    ],
+    [
+      59,
+      105
+    ],
+    [
+      59,
+      140
+    ],
+    [
+      60,
+      103
+    ],
+    [
+      60,
+      105
+    ],
+    [
+      60,
+      106
+    ],
+    [
+      60,
+      107
+    ],
+    [
+      60,
+      141
+    ],
+    [
+      61,
+      106
+    ],
+    [
+      61,
+      107
+    ],
+    [
+      61,
+      109
+    ],
+    [
+      61,
+      142
+    ],
+    [
+      62,
+      109
+    ],
+    [
+      62,
+      111
+    ],
+    [
+      62,
+      143
+    ],
+    [
+      63,
+      114
+    ],
+    [
+      63,
+      144
+    ],
+    [
+      64,
+      115
+    ],
+    [
+      65,
+      116
+    ],
+    [
+      66,
+      117
+    ],
+    [
+      67,
+      118
+    ],
+    [
+      67,
+      119
+    ],
+    [
+      68,
+      119
+    ],
+    [
+      68,
+      120
+    ],
+    [
+      69,
+      120
+    ],
+    [
+      69,
+      121
+    ],
+    [
+      70,
+      121
+    ],
+    [
+      70,
+      122
+    ],
+    [
+      71,
+      123
+    ],
+    [
+      72,
+      124
+    ],
+    [
+      72,
+      125
+    ],
+    [
+      73,
+      125
+    ],
+    [
+      73,
+      126
+    ],
+    [
+      74,
+      126
+    ],
+    [
+      77,
+      127
+    ],
+    [
+      77,
+      128
+    ],
+    [
+      78,
+      129
+    ],
+    [
+      79,
+      127
+    ],
+    [
+      80,
+      130
+    ],
+    [
+      81,
+      131
+    ],
+    [
+      81,
+      132
+    ],
+    [
+      82,
+      132
+    ],
+    [
+      85,
+      132
+    ],
+    [
+      85,
+      133
+    ],
+    [
+      86,
+      133
+    ],
+    [
+      88,
+      134
+    ],
+    [
+      88,
+      135
+    ],
+    [
+      89,
+      133
+    ],
+    [
+      89,
+      134
+    ],
+    [
+      90,
+      135
+    ],
+    [
+      92,
+      134
+    ],
+    [
+      92,
+      135
+    ],
+    [
+      93,
+      134
+    ],
+    [
+      93,
+      136
+    ],
+    [
+      94,
+      137
+    ],
+    [
+      97,
+      137
+    ],
+    [
+      97,
+      138
+    ],
+    [
+      100,
+      138
+    ],
+    [
+      100,
+      139
+    ],
+    [
+      101,
+      139
+    ],
+    [
+      102,
+      139
+    ],
+    [
+      102,
+      140
+    ],
+    [
+      105,
+      140
+    ],
+    [
+      105,
+      141
+    ],
+    [
+      106,
+      141
+    ],
+    [
+      107,
+      141
+    ],
+    [
+      107,
+      142
+    ],
+    [
+      109,
+      142
+    ],
+    [
+      110,
+      142
+    ],
+    [
+      110,
+      143
+    ],
+    [
+      111,
+      143
+    ],
+    [
+      112,
+      143
+    ],
+    [
+      114,
+      144
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 656,
+      "source_indices": [
+        656
+      ],
+      "x_display_bp": 49.98907041117153,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.22962282777122336,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0.0634716749\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.063471674903283,
+          "y": 0.0,
+          "source_index": 656,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.0634716749\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 1312,
+      "source_indices": [
+        1312
+      ],
+      "x_display_bp": 58.99164603269744,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2709758046206805,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0.1269414255\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1269414254822682,
+          "y": 0.0,
+          "source_index": 1312,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1269414255\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 1967,
+      "source_indices": [
+        1967
+      ],
+      "x_display_bp": 67.98067874259378,
+      "y_display_bp": 39.169519616308754,
+      "x_normalized": 0.3122665726385058,
+      "y_normalized": 0.25029855446898364,
+      "tooltip": "弛豫\n无量纲时间 = 0.1903156961\n质量通量 / [kg/(m²·s)] = 28.6849",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1903156961386869,
+          "y": 28.6849,
+          "source_index": 1967,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1903156961\n质量通量 / [kg/(m²·s)] = 28.6849",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2039,
+      "source_indices": [
+        2039
+      ],
+      "x_display_bp": 68.96876477288289,
+      "y_display_bp": 49.501583790280016,
+      "x_normalized": 0.3168053069356238,
+      "y_normalized": 0.31632184892748966,
+      "tooltip": "弛豫\n无量纲时间 = 0.1972818774\n质量通量 / [kg/(m²·s)] = 56.3458",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1972818774327463,
+          "y": 56.3458,
+          "source_index": 2039,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1972818774\n质量通量 / [kg/(m²·s)] = 56.3458",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2115,
+      "source_indices": [
+        2115
+      ],
+      "x_display_bp": 70.0117343499196,
+      "y_display_bp": 62.51261348822699,
+      "x_normalized": 0.3215961466449576,
+      "y_normalized": 0.3994640972228504,
+      "tooltip": "弛豫\n无量纲时间 = 0.2046349974\n质量通量 / [kg/(m²·s)] = 91.1788",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.204634997439615,
+          "y": 91.1788,
+          "source_index": 2115,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2046349974\n质量通量 / [kg/(m²·s)] = 91.1788",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2163,
+      "source_indices": [
+        2163
+      ],
+      "x_display_bp": 70.67044640036774,
+      "y_display_bp": 72.84478971998568,
+      "x_normalized": 0.3246219145271521,
+      "y_normalized": 0.4654881077458496,
+      "tooltip": "弛豫\n无量纲时间 = 0.2092790339\n质量通量 / [kg/(m²·s)] = 118.84",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2092790339135044,
+          "y": 118.84,
+          "source_index": 2163,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2092790339\n质量通量 / [kg/(m²·s)] = 118.84",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2174,
+      "source_indices": [
+        2174
+      ],
+      "x_display_bp": 70.82140074939271,
+      "y_display_bp": 82.02904597736001,
+      "x_normalized": 0.32531531738906516,
+      "y_normalized": 0.5241767536013983,
+      "tooltip": "弛豫\n无量纲时间 = 0.2103432888\n质量通量 / [kg/(m²·s)] = 143.428",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2103432887761372,
+          "y": 143.428,
+          "source_index": 2174,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2103432888\n质量通量 / [kg/(m²·s)] = 143.428",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2203,
+      "source_indices": [
+        2203
+      ],
+      "x_display_bp": 71.2193707825411,
+      "y_display_bp": 94.65758509422878,
+      "x_normalized": 0.32714337707547453,
+      "y_normalized": 0.6048748350935997,
+      "tooltip": "弛豫\n无量纲时间 = 0.2131490479\n质量通量 / [kg/(m²·s)] = 177.237",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2131490479059402,
+          "y": 177.237,
+          "source_index": 2203,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2131490479\n质量通量 / [kg/(m²·s)] = 177.237",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2241,
+      "source_indices": [
+        2241
+      ],
+      "x_display_bp": 71.74084817809137,
+      "y_display_bp": 110.73003354463386,
+      "x_normalized": 0.32953876297083345,
+      "y_normalized": 0.7075799653408099,
+      "tooltip": "弛豫\n无量纲时间 = 0.2168255558\n质量通量 / [kg/(m²·s)] = 220.266",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2168255557876418,
+          "y": 220.266,
+          "source_index": 2241,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2168255558\n质量通量 / [kg/(m²·s)] = 220.266",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2833,
+      "source_indices": [
+        2833
+      ],
+      "x_display_bp": 79.86376489834005,
+      "y_display_bp": 83.58366101490647,
+      "x_normalized": 0.36685106127348033,
+      "y_normalized": 0.5341109550025206,
+      "tooltip": "弛豫\n无量纲时间 = 0.2740935555\n质量通量 / [kg/(m²·s)] = 147.59",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2740935555115547,
+          "y": 147.59,
+          "source_index": 2833,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2740935555\n质量通量 / [kg/(m²·s)] = 147.59",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2839,
+      "source_indices": [
+        2839
+      ],
+      "x_display_bp": 79.94606552425016,
+      "y_display_bp": 74.39380186816088,
+      "x_normalized": 0.3672291059599164,
+      "y_normalized": 0.47538650592231624,
+      "tooltip": "弛豫\n无量纲时间 = 0.2746737895\n质量通量 / [kg/(m²·s)] = 122.987",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2746737894822108,
+          "y": 122.987,
+          "source_index": 2839,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2746737895\n质量通量 / [kg/(m²·s)] = 122.987",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2877,
+      "source_indices": [
+        2877
+      ],
+      "x_display_bp": 80.46733098824416,
+      "y_display_bp": 97.75038002716596,
+      "x_normalized": 0.36962351835601154,
+      "y_normalized": 0.6246382151035209,
+      "tooltip": "弛豫\n无量纲时间 = 0.2783488032\n质量通量 / [kg/(m²·s)] = 185.517",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2783488032089526,
+          "y": 185.517,
+          "source_index": 2877,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2783488032\n质量通量 / [kg/(m²·s)] = 185.517",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 3345,
+      "source_indices": [
+        3345
+      ],
+      "x_display_bp": 86.88669266127837,
+      "y_display_bp": 65.20573564601408,
+      "x_normalized": 0.3991106035873247,
+      "y_normalized": 0.4166735138740016,
+      "tooltip": "弛豫\n无量纲时间 = 0.3236064385\n质量通量 / [kg/(m²·s)] = 98.3888",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3236064385116283,
+          "y": 98.3888,
+          "source_index": 3345,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.3236064385\n质量通量 / [kg/(m²·s)] = 98.3888",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 3496,
+      "source_indices": [
+        3496
+      ],
+      "x_display_bp": 88.9580294978549,
+      "y_display_bp": 78.98406236705762,
+      "x_normalized": 0.40862520783519857,
+      "y_normalized": 0.504718894441872,
+      "tooltip": "弛豫\n无量纲时间 = 0.3382097296\n质量通量 / [kg/(m²·s)] = 135.276",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3382097296040381,
+          "y": 135.276,
+          "source_index": 3496,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.3382097296\n质量通量 / [kg/(m²·s)] = 135.276",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 4002,
+      "source_indices": [
+        4002
+      ],
+      "x_display_bp": 95.9002257728393,
+      "y_display_bp": 68.26386737004104,
+      "x_normalized": 0.4405139132360601,
+      "y_normalized": 0.4362153912673865,
+      "tooltip": "弛豫\n无量纲时间 = 0.3871534413\n质量通量 / [kg/(m²·s)] = 106.576",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3871534413336083,
+          "y": 106.576,
+          "source_index": 4002,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.3871534413\n质量通量 / [kg/(m²·s)] = 106.576",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 4163,
+      "source_indices": [
+        4163
+      ],
+      "x_display_bp": 98.10942507450714,
+      "y_display_bp": 78.59186011106921,
+      "x_normalized": 0.4506617832921877,
+      "y_normalized": 0.5022126687159763,
+      "tooltip": "弛豫\n无量纲时间 = 0.4027286872\n质量通量 / [kg/(m²·s)] = 134.226",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4027286871911221,
+          "y": 134.226,
+          "source_index": 4163,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.4027286872\n质量通量 / [kg/(m²·s)] = 134.226",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 4659,
+      "source_indices": [
+        4659
+      ],
+      "x_display_bp": 104.91610060865342,
+      "y_display_bp": 68.63701980216717,
+      "x_normalized": 0.4819279795030014,
+      "y_normalized": 0.43859988602945316,
+      "tooltip": "弛豫\n无量纲时间 = 0.4507169537\n质量通量 / [kg/(m²·s)] = 107.575",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4507169537257963,
+          "y": 107.575,
+          "source_index": 4659,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.4507169537\n质量通量 / [kg/(m²·s)] = 107.575",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 4815,
+      "source_indices": [
+        4815
+      ],
+      "x_display_bp": 107.05704537359122,
+      "y_display_bp": 87.7675252714076,
+      "x_normalized": 0.49176232503060197,
+      "y_normalized": 0.5608464162937197,
+      "tooltip": "弛豫\n无量纲时间 = 0.465810993\n质量通量 / [kg/(m²·s)] = 158.791",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4658109930259577,
+          "y": 158.791,
+          "source_index": 4815,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.465810993\n质量通量 / [kg/(m²·s)] = 158.791",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 4821,
+      "source_indices": [
+        4821
+      ],
+      "x_display_bp": 107.13938819300664,
+      "y_display_bp": 77.81903490379301,
+      "x_normalized": 0.49214056353124425,
+      "y_normalized": 0.49727421059513965,
+      "tooltip": "弛豫\n无量纲时间 = 0.4663915245\n质量通量 / [kg/(m²·s)] = 132.157",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4663915244682896,
+          "y": 132.157,
+          "source_index": 4821,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.4663915245\n质量通量 / [kg/(m²·s)] = 132.157",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 5248,
+      "source_indices": [
+        5248
+      ],
+      "x_display_bp": 112.99968313890497,
+      "y_display_bp": 54.85137197234518,
+      "x_normalized": 0.5190595977517698,
+      "y_normalized": 0.35050772258136603,
+      "tooltip": "弛豫\n无量纲时间 = 0.5077076405\n质量通量 / [kg/(m²·s)] = 70.6682",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5077076404524848,
+          "y": 70.6682,
+          "source_index": 5248,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5077076405\n质量通量 / [kg/(m²·s)] = 70.6682",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 5317,
+      "source_indices": [
+        5317
+      ],
+      "x_display_bp": 113.94665972870163,
+      "y_display_bp": 67.48431869551933,
+      "x_normalized": 0.5234094974517182,
+      "y_normalized": 0.4312339692769632,
+      "tooltip": "弛豫\n无量纲时间 = 0.5143839929\n质量通量 / [kg/(m²·s)] = 104.489",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5143839929193075,
+          "y": 104.489,
+          "source_index": 5317,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5143839929\n质量通量 / [kg/(m²·s)] = 104.489",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 5478,
+      "source_indices": [
+        5478
+      ],
+      "x_display_bp": 116.15637515274145,
+      "y_display_bp": 77.43318258909201,
+      "x_normalized": 0.5335597382956512,
+      "y_normalized": 0.49480856185718686,
+      "tooltip": "弛豫\n无量纲时间 = 0.5299628775\n质量通量 / [kg/(m²·s)] = 131.124",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5299628775308394,
+          "y": 131.124,
+          "source_index": 5478,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5299628775\n质量通量 / [kg/(m²·s)] = 131.124",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 5596,
+      "source_indices": [
+        5596
+      ],
+      "x_display_bp": 117.77599153933441,
+      "y_display_bp": 87.75781359649741,
+      "x_normalized": 0.5409993824325618,
+      "y_normalized": 0.5607843573709831,
+      "tooltip": "弛豫\n无量纲时间 = 0.5413814595\n质量通量 / [kg/(m²·s)] = 158.765",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5413814595469569,
+          "y": 158.765,
+          "source_index": 5596,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5413814595\n质量通量 / [kg/(m²·s)] = 158.765",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 5982,
+      "source_indices": [
+        5982
+      ],
+      "x_display_bp": 123.07404818972432,
+      "y_display_bp": 67.47834228018998,
+      "x_normalized": 0.5653357971677874,
+      "y_normalized": 0.4311957791706639,
+      "tooltip": "弛豫\n无量纲时间 = 0.5787336961\n质量通量 / [kg/(m²·s)] = 104.473",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5787336960946332,
+          "y": 104.473,
+          "source_index": 5982,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5787336961\n质量通量 / [kg/(m²·s)] = 104.473",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 6134,
+      "source_indices": [
+        6134
+      ],
+      "x_display_bp": 125.16034587879798,
+      "y_display_bp": 76.65699564819306,
+      "x_normalized": 0.5749191235028698,
+      "y_normalized": 0.48984862180155697,
+      "tooltip": "弛豫\n无量纲时间 = 0.5934424638\n质量通量 / [kg/(m²·s)] = 129.046",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5934424638435429,
+          "y": 129.046,
+          "source_index": 6134,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5934424638\n质量通量 / [kg/(m²·s)] = 129.046",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 6314,
+      "source_indices": [
+        6314
+      ],
+      "x_display_bp": 127.63093644070247,
+      "y_display_bp": 89.30010227742707,
+      "x_normalized": 0.5862676840266642,
+      "y_normalized": 0.5706397916778629,
+      "tooltip": "弛豫\n无量纲时间 = 0.6108605643\n质量通量 / [kg/(m²·s)] = 162.894",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6108605643226913,
+          "y": 162.894,
+          "source_index": 6314,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.6108605643\n质量通量 / [kg/(m²·s)] = 162.894",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 6670,
+      "source_indices": [
+        6670
+      ],
+      "x_display_bp": 132.51735517164917,
+      "y_display_bp": 67.0951046471956,
+      "x_normalized": 0.6087132561776418,
+      "y_normalized": 0.42874683860421714,
+      "tooltip": "弛豫\n无量纲时间 = 0.6453106807\n质量通量 / [kg/(m²·s)] = 103.447",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6453106807245018,
+          "y": 103.447,
+          "source_index": 6670,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.6453106807\n质量通量 / [kg/(m²·s)] = 103.447",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 6793,
+      "source_indices": [
+        6793
+      ],
+      "x_display_bp": 134.2056928074208,
+      "y_display_bp": 77.04620969651678,
+      "x_normalized": 0.6164685686683464,
+      "y_normalized": 0.49233575247430306,
+      "tooltip": "弛豫\n无量纲时间 = 0.6572137597\n质量通量 / [kg/(m²·s)] = 130.088",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6572137597032904,
+          "y": 130.088,
+          "source_index": 6793,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.6572137597\n质量通量 / [kg/(m²·s)] = 130.088",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 7261,
+      "source_indices": [
+        7261
+      ],
+      "x_display_bp": 140.62966536599953,
+      "y_display_bp": 86.23083947984921,
+      "x_normalized": 0.6459768338209614,
+      "y_normalized": 0.5510267852114955,
+      "tooltip": "弛豫\n无量纲时间 = 0.7025039026\n质量通量 / [kg/(m²·s)] = 154.677",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7025039025646649,
+          "y": 154.677,
+          "source_index": 7261,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7025039026\n质量通量 / [kg/(m²·s)] = 154.677",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 7342,
+      "source_indices": [
+        7342
+      ],
+      "x_display_bp": 141.74167253539213,
+      "y_display_bp": 67.09136938761475,
+      "x_normalized": 0.6510847949940248,
+      "y_normalized": 0.42872296978778,
+      "tooltip": "弛豫\n无量纲时间 = 0.7103437498\n质量通量 / [kg/(m²·s)] = 103.437",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7103437498095615,
+          "y": 103.437,
+          "source_index": 7342,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7103437498\n质量通量 / [kg/(m²·s)] = 103.437",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 7473,
+      "source_indices": [
+        7473
+      ],
+      "x_display_bp": 143.54000110394492,
+      "y_display_bp": 77.03276276202575,
+      "x_normalized": 0.6593453465061127,
+      "y_normalized": 0.4922498247351295,
+      "tooltip": "弛豫\n无量纲时间 = 0.7230222843\n质量通量 / [kg/(m²·s)] = 130.052",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7230222843205286,
+          "y": 130.052,
+          "source_index": 7473,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7230222843\n质量通量 / [kg/(m²·s)] = 130.052",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 8006,
+      "source_indices": [
+        8006
+      ],
+      "x_display_bp": 150.8566270864968,
+      "y_display_bp": 67.47273939081872,
+      "x_normalized": 0.692953980034183,
+      "y_normalized": 0.4311599759460082,
+      "tooltip": "弛豫\n无量纲时间 = 0.7746057917\n质量通量 / [kg/(m²·s)] = 104.458",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7746057917205561,
+          "y": 104.458,
+          "source_index": 8006,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7746057917\n质量通量 / [kg/(m²·s)] = 104.458",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 8129,
+      "source_indices": [
+        8129
+      ],
+      "x_display_bp": 152.5450203434285,
+      "y_display_bp": 78.57056913145841,
+      "x_normalized": 0.7007095480184974,
+      "y_normalized": 0.5020766164622847,
+      "tooltip": "弛豫\n无量纲时间 = 0.7865092628\n质量通量 / [kg/(m²·s)] = 134.169",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7865092628383621,
+          "y": 134.169,
+          "source_index": 8129,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7865092628\n质量通量 / [kg/(m²·s)] = 134.169",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 8662,
+      "source_indices": [
+        8662
+      ],
+      "x_display_bp": 159.86137067556757,
+      "y_display_bp": 69.39863923070087,
+      "x_normalized": 0.7343169153572439,
+      "y_normalized": 0.4434667377009785,
+      "tooltip": "弛豫\n无量纲时间 = 0.8380908269\n质量通量 / [kg/(m²·s)] = 109.614",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8380908268542201,
+          "y": 109.614,
+          "source_index": 8662,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8380908269\n质量通量 / [kg/(m²·s)] = 109.614",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 8748,
+      "source_indices": [
+        8748
+      ],
+      "x_display_bp": 161.04189806577523,
+      "y_display_bp": 58.6829265451813,
+      "x_normalized": 0.7397396214682238,
+      "y_normalized": 0.3749918771062175,
+      "tooltip": "弛豫\n无量纲时间 = 0.8464137538\n质量通量 / [kg/(m²·s)] = 80.926",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8464137537762648,
+          "y": 80.926,
+          "source_index": 8748,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8464137538\n质量通量 / [kg/(m²·s)] = 80.926",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 8796,
+      "source_indices": [
+        8796
+      ],
+      "x_display_bp": 161.7007459456488,
+      "y_display_bp": 80.09829030002277,
+      "x_normalized": 0.7427660132775389,
+      "y_normalized": 0.5118389623850597,
+      "tooltip": "弛豫\n无量纲时间 = 0.8510587479\n质量通量 / [kg/(m²·s)] = 138.259",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8510587478716302,
+          "y": 138.259,
+          "source_index": 8796,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8510587479\n质量通量 / [kg/(m²·s)] = 138.259",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 9319,
+      "source_indices": [
+        9319
+      ],
+      "x_display_bp": 168.87977817394648,
+      "y_display_bp": 70.93345739246884,
+      "x_normalized": 0.7757426153100117,
+      "y_normalized": 0.45327443437498405,
+      "tooltip": "弛豫\n无量纲时间 = 0.901672195\n质量通量 / [kg/(m²·s)] = 113.723",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9016721949654872,
+          "y": 113.723,
+          "source_index": 9319,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.901672195\n质量通量 / [kg/(m²·s)] = 113.723",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 9453,
+      "source_indices": [
+        9453
+      ],
+      "x_display_bp": 170.7192310165984,
+      "y_display_bp": 82.77759199736074,
+      "x_normalized": 0.7841920695568575,
+      "y_normalized": 0.5289600644153937,
+      "tooltip": "弛豫\n无量纲时间 = 0.9146406629\n质量通量 / [kg/(m²·s)] = 145.432",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9146406628832424,
+          "y": 145.432,
+          "source_index": 9453,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.9146406629\n质量通量 / [kg/(m²·s)] = 145.432",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 9588,
+      "source_indices": [
+        9588
+      ],
+      "x_display_bp": 172.57245847015844,
+      "y_display_bp": 61.35628917978573,
+      "x_normalized": 0.7927047969368533,
+      "y_normalized": 0.39207502771841646,
+      "tooltip": "弛豫\n无量纲时间 = 0.9277062442\n质量通量 / [kg/(m²·s)] = 88.0831",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9277062442444624,
+          "y": 88.0831,
+          "source_index": 9588,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.9277062442\n质量通量 / [kg/(m²·s)] = 88.0831",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 9977,
+      "source_indices": [
+        9977
+      ],
+      "x_display_bp": 177.9121747090239,
+      "y_display_bp": 70.9181428281874,
+      "x_normalized": 0.8172325733523593,
+      "y_normalized": 0.453176572227592,
+      "tooltip": "弛豫\n无量纲时间 = 0.9653521883\n质量通量 / [kg/(m²·s)] = 113.682",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.965352188259971,
+          "y": 113.682,
+          "source_index": 9977,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.9653521883\n质量通量 / [kg/(m²·s)] = 113.682",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 10335,
+      "source_indices": [
+        10335
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 82.00327268625222,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.5240120587679824,
+      "tooltip": "弛豫\n无量纲时间 = 1\n质量通量 / [kg/(m²·s)] = 143.359",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 143.359,
+          "source_index": 10335,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 1\n质量通量 / [kg/(m²·s)] = 143.359",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 656,
+      "source_indices": [
+        656
+      ],
+      "x_display_bp": 49.98907041117153,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.22962282777122336,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0.0634716749\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.063471674903283,
+          "y": 0.0,
+          "source_index": 656,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.0634716749\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1312,
+      "source_indices": [
+        1312
+      ],
+      "x_display_bp": 58.99164603269744,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2709758046206805,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0.1269414255\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1269414254822682,
+          "y": 0.0,
+          "source_index": 1312,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1269414255\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1968,
+      "source_indices": [
+        1968
+      ],
+      "x_display_bp": 67.99440221416319,
+      "y_display_bp": 35.84330792222607,
+      "x_normalized": 0.3123296108651159,
+      "y_normalized": 0.22904360962814665,
+      "tooltip": "弛豫\n无量纲时间 = 0.190412449\n质量通量 / [kg/(m²·s)] = 19.77999896",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.190412449040768,
+          "y": 19.779998956060005,
+          "source_index": 1968,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.190412449\n质量通量 / [kg/(m²·s)] = 19.77999896",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 2036,
+      "source_indices": [
+        2036
+      ],
+      "x_display_bp": 68.92759468709878,
+      "y_display_bp": 44.94536570960268,
+      "x_normalized": 0.31661619376669353,
+      "y_normalized": 0.28720699608757494,
+      "tooltip": "弛豫\n无量纲时间 = 0.196991621\n质量通量 / [kg/(m²·s)] = 44.14793803",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1969916210454758,
+          "y": 44.14793802530354,
+          "source_index": 2036,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.196991621\n质量通量 / [kg/(m²·s)] = 44.14793803",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 2109,
+      "source_indices": [
+        2109
+      ],
+      "x_display_bp": 69.92939505147282,
+      "y_display_bp": 53.98678149814751,
+      "x_normalized": 0.3212179243177462,
+      "y_normalized": 0.34498287193169846,
+      "tooltip": "弛豫\n无量纲时间 = 0.2040544908\n质量通量 / [kg/(m²·s)] = 68.35352694",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2040544908207346,
+          "y": 68.35352693515567,
+          "source_index": 2109,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2040544908\n质量通量 / [kg/(m²·s)] = 68.35352694",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 2149,
+      "source_indices": [
+        2149
+      ],
+      "x_display_bp": 70.47832244754275,
+      "y_display_bp": 63.239081772444685,
+      "x_normalized": 0.32373940071028384,
+      "y_normalized": 0.4041063283042738,
+      "tooltip": "弛豫\n无量纲时间 = 0.2079245261\n质量通量 / [kg/(m²·s)] = 93.1236937",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2079245260616744,
+          "y": 93.12369370415836,
+          "source_index": 2149,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2079245261\n质量通量 / [kg/(m²·s)] = 93.1236937",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 2174,
+      "source_indices": [
+        2174
+      ],
+      "x_display_bp": 70.82140074939271,
+      "y_display_bp": 72.4821065264305,
+      "x_normalized": 0.32531531738906516,
+      "y_normalized": 0.46317051284128347,
+      "tooltip": "弛豫\n无量纲时间 = 0.2103432888\n质量通量 / [kg/(m²·s)] = 117.8690281",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2103432887761372,
+          "y": 117.86902814193856,
+          "source_index": 2174,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2103432888\n质量通量 / [kg/(m²·s)] = 117.8690281",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 2201,
+      "source_indices": [
+        2201
+      ],
+      "x_display_bp": 71.19192459151083,
+      "y_display_bp": 81.76176309188006,
+      "x_normalized": 0.3270173040770354,
+      "y_normalized": 0.5224687796327291,
+      "tooltip": "弛豫\n无量纲时间 = 0.2129555474\n质量通量 / [kg/(m²·s)] = 142.7124329",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2129555474042762,
+          "y": 142.71243290300126,
+          "source_index": 2201,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2129555474\n质量通量 / [kg/(m²·s)] = 142.7124329",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 2272,
+      "source_indices": [
+        2272
+      ],
+      "x_display_bp": 72.16626403731718,
+      "y_display_bp": 91.84223283549991,
+      "x_normalized": 0.3314928939792853,
+      "y_normalized": 0.5868843514832921,
+      "tooltip": "弛豫\n无量纲时间 = 0.2198248128\n质量通量 / [kg/(m²·s)] = 169.6997668",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2198248128461268,
+          "y": 169.69976678287986,
+          "source_index": 2272,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2198248128\n质量通量 / [kg/(m²·s)] = 169.6997668",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 2928,
+      "source_indices": [
+        2928
+      ],
+      "x_display_bp": 81.16691263712077,
+      "y_display_bp": 86.13375128323939,
+      "x_normalized": 0.3728370191302929,
+      "y_normalized": 0.5504063784384361,
+      "tooltip": "弛豫\n无量纲时间 = 0.2832809776\n质量通量 / [kg/(m²·s)] = 154.4170764",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2832809775811027,
+          "y": 154.41707644044936,
+          "source_index": 2928,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2832809776\n质量通量 / [kg/(m²·s)] = 154.4170764",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 3344,
+      "source_indices": [
+        3344
+      ],
+      "x_display_bp": 86.87297484335163,
+      "y_display_bp": 77.10746252851479,
+      "x_normalized": 0.39904759133049966,
+      "y_normalized": 0.49272716639656744,
+      "tooltip": "弛豫\n无量纲时间 = 0.3235097255\n质量通量 / [kg/(m²·s)] = 130.2519855",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3235097254687278,
+          "y": 130.2519854759015,
+          "source_index": 3344,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.3235097255\n质量通量 / [kg/(m²·s)] = 130.2519855",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 4001,
+      "source_indices": [
+        4001
+      ],
+      "x_display_bp": 95.88650638411804,
+      "y_display_bp": 70.39127343171339,
+      "x_normalized": 0.4404508937638523,
+      "y_normalized": 0.44980980516934904,
+      "tooltip": "弛豫\n无量纲时间 = 0.3870567172\n质量通量 / [kg/(m²·s)] = 112.2714705",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3870567172163288,
+          "y": 112.27147046364254,
+          "source_index": 4001,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.3870567172\n质量通量 / [kg/(m²·s)] = 112.2714705",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 4657,
+      "source_indices": [
+        4657
+      ],
+      "x_display_bp": 104.88865543575413,
+      "y_display_bp": 74.1420449345425,
+      "x_normalized": 0.4818019111813069,
+      "y_normalized": 0.473777744896409,
+      "tooltip": "弛豫\n无量纲时间 = 0.4505234604\n质量通量 / [kg/(m²·s)] = 122.3129988",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4505234604021356,
+          "y": 122.31299882773976,
+          "source_index": 4657,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.4505234604\n质量通量 / [kg/(m²·s)] = 122.3129988",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 5313,
+      "source_indices": [
+        5313
+      ],
+      "x_display_bp": 113.89175949683329,
+      "y_display_bp": 71.35102704101054,
+      "x_normalized": 0.5231573153970568,
+      "y_normalized": 0.4559427611873607,
+      "tooltip": "弛豫\n无量纲时间 = 0.5139969366\n质量通量 / [kg/(m²·s)] = 114.8409133",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5139969365734458,
+          "y": 114.84091333240508,
+          "source_index": 5313,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5139969366\n质量通量 / [kg/(m²·s)] = 114.8409133",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 5969,
+      "source_indices": [
+        5969
+      ],
+      "x_display_bp": 122.89561559516616,
+      "y_display_bp": 74.98673199401462,
+      "x_normalized": 0.5645161740663376,
+      "y_normalized": 0.4791754100206068,
+      "tooltip": "弛豫\n无量纲时间 = 0.5774757147\n质量通量 / [kg/(m²·s)] = 124.5743867",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5774757147404208,
+          "y": 124.57438666756887,
+          "source_index": 5969,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5774757147\n质量通量 / [kg/(m²·s)] = 124.5743867",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 6625,
+      "source_indices": [
+        6625
+      ],
+      "x_display_bp": 131.89970824225097,
+      "y_display_bp": 74.06456329743087,
+      "x_normalized": 0.6058761193130017,
+      "y_normalized": 0.4732826267035667,
+      "tooltip": "弛豫\n无量纲时间 = 0.6409561606\n质量通量 / [kg/(m²·s)] = 122.1055658",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6409561606179399,
+          "y": 122.1055657553262,
+          "source_index": 6625,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.6409561606\n质量通量 / [kg/(m²·s)] = 122.1055658",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 7281,
+      "source_indices": [
+        7281
+      ],
+      "x_display_bp": 140.9042281356295,
+      "y_display_bp": 74.88022758199044,
+      "x_normalized": 0.6472380270987032,
+      "y_normalized": 0.47849483235114965,
+      "tooltip": "弛豫\n无量纲时间 = 0.7044396187\n质量通量 / [kg/(m²·s)] = 124.2892541",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7044396186574042,
+          "y": 124.2892541092577,
+          "source_index": 7281,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7044396187\n质量通量 / [kg/(m²·s)] = 124.2892541",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 7937,
+      "source_indices": [
+        7937
+      ],
+      "x_display_bp": 149.9094477788824,
+      "y_display_bp": 72.08623610298145,
+      "x_normalized": 0.688603149157916,
+      "y_normalized": 0.4606408470267182,
+      "tooltip": "弛豫\n无量纲时间 = 0.7679280101\n质量通量 / [kg/(m²·s)] = 116.8092078",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7679280100572602,
+          "y": 116.80920776029912,
+          "source_index": 7937,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7679280101\n质量通量 / [kg/(m²·s)] = 116.8092078",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 8593,
+      "source_indices": [
+        8593
+      ],
+      "x_display_bp": 158.91419785518812,
+      "y_display_bp": 71.81204327528326,
+      "x_normalized": 0.7299661142798354,
+      "y_normalized": 0.4588887175880399,
+      "tooltip": "弛豫\n无量纲时间 = 0.8314130909\n质量通量 / [kg/(m²·s)] = 116.0751414",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.831413090927078,
+          "y": 116.07514143434808,
+          "source_index": 8593,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8314130909\n质量通量 / [kg/(m²·s)] = 116.0751414",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 9249,
+      "source_indices": [
+        9249
+      ],
+      "x_display_bp": 167.91893586594972,
+      "y_display_bp": 71.36566479337834,
+      "x_normalized": 0.7713290239791526,
+      "y_normalized": 0.4560362984146289,
+      "tooltip": "弛豫\n无量纲时间 = 0.8948980867\n质量通量 / [kg/(m²·s)] = 114.8801014",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8948980867326755,
+          "y": 114.880101378245,
+          "source_index": 9249,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8948980867\n质量通量 / [kg/(m²·s)] = 114.8801014",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 10335,
+      "source_indices": [
+        10335
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 77.17508211800289,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.4931592647645957,
+      "tooltip": "弛豫\n无量纲时间 = 1\n质量通量 / [kg/(m²·s)] = 130.433016",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 130.4330159719744,
+          "source_index": 10335,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 1\n质量通量 / [kg/(m²·s)] = 130.433016",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 10336,
+      "source_indices": [
+        10336
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 10336,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 10994,
+      "source_indices": [
+        10994
+      ],
+      "x_display_bp": 49.99889760215602,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.22966796858629246,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.06354095834\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0635409583380354,
+          "y": 0.0,
+          "source_index": 10994,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.06354095834\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 11652,
+      "source_indices": [
+        11652
+      ],
+      "x_display_bp": 59.01130385300511,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2710661020446921,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1270800166\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1270800165926689,
+          "y": 0.0,
+          "source_index": 11652,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1270800166\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12306,
+      "source_indices": [
+        12306
+      ],
+      "x_display_bp": 67.969109773601,
+      "y_display_bp": 38.40416492819422,
+      "x_normalized": 0.3122134310346979,
+      "y_normalized": 0.24540783398102123,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1902341329\n质量通量 / [kg/(m²·s)] = 26.6359",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1902341328608765,
+          "y": 26.6359,
+          "source_index": 12306,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1902341329\n质量通量 / [kg/(m²·s)] = 26.6359",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12348,
+      "source_indices": [
+        12348
+      ],
+      "x_display_bp": 68.5443712965956,
+      "y_display_bp": 47.970799708859346,
+      "x_normalized": 0.3148558722029673,
+      "y_normalized": 0.30653993057523615,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1942898284\n质量通量 / [kg/(m²·s)] = 52.2476",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.194289828354825,
+          "y": 52.2476,
+          "source_index": 12348,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1942898284\n质量通量 / [kg/(m²·s)] = 52.2476",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12403,
+      "source_indices": [
+        12403
+      ],
+      "x_display_bp": 69.2976873758669,
+      "y_display_bp": 57.15483185065883,
+      "x_normalized": 0.3183161999687173,
+      "y_normalized": 0.3652271443017987,
+      "tooltip": "非弛豫\n无量纲时间 = 0.19960084\n质量通量 / [kg/(m²·s)] = 76.835",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1996008399662314,
+          "y": 76.835,
+          "source_index": 12403,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.19960084\n质量通量 / [kg/(m²·s)] = 76.835",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12441,
+      "source_indices": [
+        12441
+      ],
+      "x_display_bp": 69.81815743842337,
+      "y_display_bp": 67.86979748426222,
+      "x_normalized": 0.32070695871960964,
+      "y_normalized": 0.43369723113327224,
+      "tooltip": "非弛豫\n无量纲时间 = 0.203270246\n质量通量 / [kg/(m²·s)] = 105.521",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2032702459721418,
+          "y": 105.521,
+          "source_index": 12441,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.203270246\n质量通量 / [kg/(m²·s)] = 105.521",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12485,
+      "source_indices": [
+        12485
+      ],
+      "x_display_bp": 70.42080281892024,
+      "y_display_bp": 83.17689124655277,
+      "x_normalized": 0.32347518655971025,
+      "y_normalized": 0.53151164089252,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2075190025\n质量通量 / [kg/(m²·s)] = 146.501",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2075190025053559,
+          "y": 146.501,
+          "source_index": 12485,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2075190025\n质量通量 / [kg/(m²·s)] = 146.501",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12506,
+      "source_indices": [
+        12506
+      ],
+      "x_display_bp": 70.70842758706011,
+      "y_display_bp": 93.50899277311986,
+      "x_normalized": 0.32479637961359353,
+      "y_normalized": 0.5975351740391905,
+      "tooltip": "非弛豫\n无量纲时间 = 0.209546808\n质量通量 / [kg/(m²·s)] = 174.162",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2095468079981002,
+          "y": 174.162,
+          "source_index": 12506,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.209546808\n质量通量 / [kg/(m²·s)] = 174.162",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12520,
+      "source_indices": [
+        12520
+      ],
+      "x_display_bp": 70.90017695270343,
+      "y_display_bp": 103.84146782564504,
+      "x_normalized": 0.3256771727789835,
+      "y_normalized": 0.6635610940675049,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2108986749\n质量通量 / [kg/(m²·s)] = 201.824",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2108986749440396,
+          "y": 201.824,
+          "source_index": 12520,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2108986749\n质量通量 / [kg/(m²·s)] = 201.824",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12539,
+      "source_indices": [
+        12539
+      ],
+      "x_display_bp": 71.16040764765525,
+      "y_display_bp": 115.32178814736294,
+      "x_normalized": 0.32687253223568485,
+      "y_normalized": 0.7369219013869406,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2127333474\n质量通量 / [kg/(m²·s)] = 232.559",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2127333473751264,
+          "y": 232.559,
+          "source_index": 12539,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2127333474\n质量通量 / [kg/(m²·s)] = 232.559",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12569,
+      "source_indices": [
+        12569
+      ],
+      "x_display_bp": 71.57129736487522,
+      "y_display_bp": 128.3328178453099,
+      "x_normalized": 0.32875993798246356,
+      "y_normalized": 0.8200641496823013,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2156301926\n质量通量 / [kg/(m²·s)] = 267.392",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2156301925629707,
+          "y": 267.392,
+          "source_index": 12569,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2156301926\n质量通量 / [kg/(m²·s)] = 267.392",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13225,
+      "source_indices": [
+        13225
+      ],
+      "x_display_bp": 80.54957184290056,
+      "y_display_bp": 141.9272950897844,
+      "x_normalized": 0.3700012884855458,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2789286158\n质量通量 / [kg/(m²·s)] = 303.787",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2789286157816972,
+          "y": 303.787,
+          "source_index": 13225,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2789286158\n质量通量 / [kg/(m²·s)] = 303.787",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13227,
+      "source_indices": [
+        13227
+      ],
+      "x_display_bp": 80.5769196744175,
+      "y_display_bp": 121.98100892808807,
+      "x_normalized": 0.37012690967343104,
+      "y_normalized": 0.7794752273310078,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2791214228\n质量通量 / [kg/(m²·s)] = 250.387",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2791214228313935,
+          "y": 250.387,
+          "source_index": 13227,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2791214228\n质量通量 / [kg/(m²·s)] = 250.387",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13236,
+      "source_indices": [
+        13236
+      ],
+      "x_display_bp": 80.69997628241933,
+      "y_display_bp": 110.10549814271707,
+      "x_normalized": 0.37069216535978206,
+      "y_normalized": 0.7035890992325263,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2799889937\n质量通量 / [kg/(m²·s)] = 218.594",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2799889936850387,
+          "y": 218.594,
+          "source_index": 13236,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2799889937\n质量通量 / [kg/(m²·s)] = 218.594",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13239,
+      "source_indices": [
+        13239
+      ],
+      "x_display_bp": 80.74099997305173,
+      "y_display_bp": 131.93809039273862,
+      "x_normalized": 0.3708806060683437,
+      "y_normalized": 0.8431023313073931,
+      "tooltip": "非弛豫\n无量纲时间 = 0.280278218\n质量通量 / [kg/(m²·s)] = 277.044",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.280278217960594,
+          "y": 277.044,
+          "source_index": 13239,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.280278218\n质量通量 / [kg/(m²·s)] = 277.044",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13279,
+      "source_indices": [
+        13279
+      ],
+      "x_display_bp": 81.28795202680301,
+      "y_display_bp": 99.3640121660897,
+      "x_normalized": 0.3733930088036741,
+      "y_normalized": 0.6349495438043494,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2841343267\n质量通量 / [kg/(m²·s)] = 189.837",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2841343266887732,
+          "y": 189.837,
+          "source_index": 13279,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2841343267\n质量通量 / [kg/(m²·s)] = 189.837",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13308,
+      "source_indices": [
+        13308
+      ],
+      "x_display_bp": 81.68454420307621,
+      "y_display_bp": 89.00763145224714,
+      "x_normalized": 0.3752147393587485,
+      "y_normalized": 0.5687708633508377,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2869303717\n质量通量 / [kg/(m²·s)] = 162.111",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2869303716838799,
+          "y": 162.111,
+          "source_index": 13308,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2869303717\n质量通量 / [kg/(m²·s)] = 162.111",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13356,
+      "source_indices": [
+        13356
+      ],
+      "x_display_bp": 82.34089032531222,
+      "y_display_bp": 79.05391172121936,
+      "x_normalized": 0.3782296394428042,
+      "y_normalized": 0.5051652413092458,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2915577279\n质量通量 / [kg/(m²·s)] = 135.463",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2915577279453695,
+          "y": 135.463,
+          "source_index": 13356,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2915577279\n质量通量 / [kg/(m²·s)] = 135.463",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13480,
+      "source_indices": [
+        13480
+      ],
+      "x_display_bp": 84.03622269908023,
+      "y_display_bp": 69.48305609722789,
+      "x_normalized": 0.38601708198723916,
+      "y_normalized": 0.444006172952457,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3035101211\n质量通量 / [kg/(m²·s)] = 109.84",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3035101210643176,
+          "y": 109.84,
+          "source_index": 13480,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3035101211\n质量通量 / [kg/(m²·s)] = 109.84",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13942,
+      "source_indices": [
+        13942
+      ],
+      "x_display_bp": 90.34771193668233,
+      "y_display_bp": 100.2134101947732,
+      "x_normalized": 0.415008659431375,
+      "y_normalized": 0.6403773126621468,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3480072366\n质量通量 / [kg/(m²·s)] = 192.111",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3480072366158619,
+          "y": 192.111,
+          "source_index": 13942,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3480072366\n质量通量 / [kg/(m²·s)] = 192.111",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13975,
+      "source_indices": [
+        13975
+      ],
+      "x_display_bp": 90.79845044554976,
+      "y_display_bp": 89.46445369898413,
+      "x_normalized": 0.41707910903446244,
+      "y_normalized": 0.5716900196010956,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3511850228\n质量通量 / [kg/(m²·s)] = 163.334",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.351185022833592,
+          "y": 163.334,
+          "source_index": 13975,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3511850228\n质量通量 / [kg/(m²·s)] = 163.334",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14026,
+      "source_indices": [
+        14026
+      ],
+      "x_display_bp": 91.49500383623071,
+      "y_display_bp": 79.50774576029167,
+      "x_normalized": 0.4202786996238896,
+      "y_normalized": 0.5080653025063538,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3560958474\n质量通量 / [kg/(m²·s)] = 136.678",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3560958474498004,
+          "y": 136.678,
+          "source_index": 14026,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3560958474\n质量通量 / [kg/(m²·s)] = 136.678",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14333,
+      "source_indices": [
+        14333
+      ],
+      "x_display_bp": 95.68727170177027,
+      "y_display_bp": 69.52638510836564,
+      "x_normalized": 0.4395357170907416,
+      "y_normalized": 0.44428305122312733,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3856520775\n质量通量 / [kg/(m²·s)] = 109.956",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3856520774635606,
+          "y": 109.956,
+          "source_index": 14333,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3856520775\n质量通量 / [kg/(m²·s)] = 109.956",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14616,
+      "source_indices": [
+        14616
+      ],
+      "x_display_bp": 99.55254762017377,
+      "y_display_bp": 99.0521179910894,
+      "x_normalized": 0.4572907099161627,
+      "y_normalized": 0.6329564976318514,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4129029564\n质量通量 / [kg/(m²·s)] = 189.002",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4129029564090735,
+          "y": 189.002,
+          "source_index": 14616,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4129029564\n质量通量 / [kg/(m²·s)] = 189.002",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14637,
+      "source_indices": [
+        14637
+      ],
+      "x_display_bp": 99.83939602614812,
+      "y_display_bp": 89.84731780602043,
+      "x_normalized": 0.45860833678098994,
+      "y_normalized": 0.5741365732858985,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4149252884\n质量通量 / [kg/(m²·s)] = 164.359",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4149252884112218,
+          "y": 164.359,
+          "source_index": 14637,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4149252884\n质量通量 / [kg/(m²·s)] = 164.359",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14752,
+      "source_indices": [
+        14752
+      ],
+      "x_display_bp": 101.41042858986573,
+      "y_display_bp": 108.26027990978113,
+      "x_normalized": 0.4658248130393861,
+      "y_normalized": 0.6917979039125975,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4260013459\n质量通量 / [kg/(m²·s)] = 213.654",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4260013458821747,
+          "y": 213.654,
+          "source_index": 14752,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4260013459\n质量通量 / [kg/(m²·s)] = 213.654",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15026,
+      "source_indices": [
+        15026
+      ],
+      "x_display_bp": 105.15442457651338,
+      "y_display_bp": 118.60209311125838,
+      "x_normalized": 0.48302271127087665,
+      "y_normalized": 0.7578834959820044,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4523971799\n质量通量 / [kg/(m²·s)] = 241.341",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4523971798558492,
+          "y": 241.341,
+          "source_index": 15026,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4523971799\n质量通量 / [kg/(m²·s)] = 241.341",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15281,
+      "source_indices": [
+        15281
+      ],
+      "x_display_bp": 108.63826323555499,
+      "y_display_bp": 99.04614157576003,
+      "x_normalized": 0.4990255870556815,
+      "y_normalized": 0.6329183075255519,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4769588587\n质量通量 / [kg/(m²·s)] = 188.986",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4769588586512024,
+          "y": 188.986,
+          "source_index": 15281,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4769588587\n质量通量 / [kg/(m²·s)] = 188.986",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15312,
+      "source_indices": [
+        15312
+      ],
+      "x_display_bp": 109.0616810617748,
+      "y_display_bp": 89.48126236709791,
+      "x_normalized": 0.5009705401781467,
+      "y_normalized": 0.5717974292750624,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4799440292\n质量通量 / [kg/(m²·s)] = 163.379",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4799440292235672,
+          "y": 163.379,
+          "source_index": 15312,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4799440292\n质量通量 / [kg/(m²·s)] = 163.379",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15410,
+      "source_indices": [
+        15410
+      ],
+      "x_display_bp": 110.40000965268783,
+      "y_display_bp": 79.51334864966294,
+      "x_normalized": 0.5071180998947972,
+      "y_normalized": 0.5081011057310095,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4893794825\n质量通量 / [kg/(m²·s)] = 136.693",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4893794825237169,
+          "y": 136.693,
+          "source_index": 15410,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4893794825\n质量通量 / [kg/(m²·s)] = 136.693",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15741,
+      "source_indices": [
+        15741
+      ],
+      "x_display_bp": 114.92014769445146,
+      "y_display_bp": 67.98745816105874,
+      "x_normalized": 0.5278811761138359,
+      "y_normalized": 0.43444909885104094,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5212472553\n质量通量 / [kg/(m²·s)] = 105.836",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5212472552761432,
+          "y": 105.836,
+          "source_index": 15741,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5212472553\n质量通量 / [kg/(m²·s)] = 105.836",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 16019,
+      "source_indices": [
+        16019
+      ],
+      "x_display_bp": 118.71683241505824,
+      "y_display_bp": 89.0774808064089,
+      "x_normalized": 0.5453210979713684,
+      "y_normalized": 0.5692172102182117,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5480145541\n质量通量 / [kg/(m²·s)] = 162.298",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.548014554144232,
+          "y": 162.298,
+          "source_index": 16019,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5480145541\n质量通量 / [kg/(m²·s)] = 162.298",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 16070,
+      "source_indices": [
+        16070
+      ],
+      "x_display_bp": 119.41334335999423,
+      "y_display_bp": 78.34682708256597,
+      "x_normalized": 0.5485204935879364,
+      "y_normalized": 0.5006468743577023,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5529250795\n质量通量 / [kg/(m²·s)] = 133.57",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5529250795104304,
+          "y": 133.57,
+          "source_index": 16070,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5529250795\n质量通量 / [kg/(m²·s)] = 133.57",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 16408,
+      "source_indices": [
+        16408
+      ],
+      "x_display_bp": 124.03008291009691,
+      "y_display_bp": 68.74422175213735,
+      "x_normalized": 0.5697273050340822,
+      "y_normalized": 0.43928492106119804,
+      "tooltip": "非弛豫\n无量纲时间 = 0.58547391\n质量通量 / [kg/(m²·s)] = 107.862",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5854739099842906,
+          "y": 107.862,
+          "source_index": 16408,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.58547391\n质量通量 / [kg/(m²·s)] = 107.862",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 16700,
+      "source_indices": [
+        16700
+      ],
+      "x_display_bp": 128.01896099825646,
+      "y_display_bp": 89.44241566745717,
+      "x_normalized": 0.5880500595623036,
+      "y_normalized": 0.5715491935841166,
+      "tooltip": "非弛豫\n无量纲时间 = 0.6135962061\n质量通量 / [kg/(m²·s)] = 163.275",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6135962060903192,
+          "y": 163.275,
+          "source_index": 16700,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.6135962061\n质量通量 / [kg/(m²·s)] = 163.275",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 16732,
+      "source_indices": [
+        16732
+      ],
+      "x_display_bp": 128.45611438595876,
+      "y_display_bp": 79.10433772556074,
+      "x_normalized": 0.5900581064459186,
+      "y_normalized": 0.5054874703311468,
+      "tooltip": "非弛豫\n无量纲时间 = 0.6166782148\n质量通量 / [kg/(m²·s)] = 135.598",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6166782148007909,
+          "y": 135.598,
+          "source_index": 16732,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.6166782148\n质量通量 / [kg/(m²·s)] = 135.598",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17067,
+      "source_indices": [
+        17067
+      ],
+      "x_display_bp": 133.03248818000586,
+      "y_display_bp": 69.50098534321594,
+      "x_normalized": 0.6110794993800905,
+      "y_normalized": 0.44412074327135515,
+      "tooltip": "非弛豫\n无量纲时间 = 0.6489424596\n质量通量 / [kg/(m²·s)] = 109.888",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.648942459554243,
+          "y": 109.888,
+          "source_index": 17067,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.6489424596\n质量通量 / [kg/(m²·s)] = 109.888",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17393,
+      "source_indices": [
+        17393
+      ],
+      "x_display_bp": 137.4859368888739,
+      "y_display_bp": 79.47898426151919,
+      "x_normalized": 0.6315362407728221,
+      "y_normalized": 0.5078815126197882,
+      "tooltip": "非弛豫\n无量纲时间 = 0.6803400607\n质量通量 / [kg/(m²·s)] = 136.601",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6803400607132153,
+          "y": 136.601,
+          "source_index": 17393,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.6803400607\n质量通量 / [kg/(m²·s)] = 136.601",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17739,
+      "source_indices": [
+        17739
+      ],
+      "x_display_bp": 142.21307144326738,
+      "y_display_bp": 67.20193307120766,
+      "x_normalized": 0.6532501473269299,
+      "y_normalized": 0.4294294867543182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7136671955\n质量通量 / [kg/(m²·s)] = 103.733",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7136671954948727,
+          "y": 103.733,
+          "source_index": 17739,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7136671955\n质量通量 / [kg/(m²·s)] = 103.733",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17798,
+      "source_indices": [
+        17798
+      ],
+      "x_display_bp": 143.01917069564882,
+      "y_display_bp": 89.83088266386474,
+      "x_normalized": 0.6569529325212455,
+      "y_normalized": 0.5740315504935753,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7193503378\n质量通量 / [kg/(m²·s)] = 164.315",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7193503378134131,
+          "y": 164.315,
+          "source_index": 17798,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7193503378\n质量通量 / [kg/(m²·s)] = 164.315",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 18054,
+      "source_indices": [
+        18054
+      ],
+      "x_display_bp": 146.51671881750525,
+      "y_display_bp": 79.47487547598026,
+      "x_normalized": 0.6730187821839976,
+      "y_normalized": 0.5078552569217073,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7440086707\n质量通量 / [kg/(m²·s)] = 136.59",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.74400867074665,
+          "y": 136.59,
+          "source_index": 18054,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7440086707\n质量通量 / [kg/(m²·s)] = 136.59",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 18404,
+      "source_indices": [
+        18404
+      ],
+      "x_display_bp": 151.2981104731776,
+      "y_display_bp": 69.89729638474327,
+      "x_normalized": 0.6949819165977125,
+      "y_normalized": 0.4466532246953317,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7777183277\n质量通量 / [kg/(m²·s)] = 110.949",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7777183276897511,
+          "y": 110.949,
+          "source_index": 18404,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7777183277\n质量通量 / [kg/(m²·s)] = 110.949",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 18713,
+      "source_indices": [
+        18713
+      ],
+      "x_display_bp": 155.51917941690812,
+      "y_display_bp": 79.10620535535115,
+      "x_normalized": 0.7143712306838588,
+      "y_normalized": 0.5054994047393653,
+      "tooltip": "非弛豫\n无量纲时间 = 0.8074776104\n质量通量 / [kg/(m²·s)] = 135.603",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8074776103993215,
+          "y": 135.603,
+          "source_index": 18713,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.8074776104\n质量通量 / [kg/(m²·s)] = 135.603",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 18723,
+      "source_indices": [
+        18723
+      ],
+      "x_display_bp": 155.65577251845488,
+      "y_display_bp": 88.31025848850396,
+      "x_normalized": 0.7149986657206223,
+      "y_normalized": 0.5643145553220308,
+      "tooltip": "非弛豫\n无量纲时间 = 0.8084406159\n质量通量 / [kg/(m²·s)] = 160.244",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8084406159269012,
+          "y": 160.244,
+          "source_index": 18723,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.8084406159\n质量通量 / [kg/(m²·s)] = 160.244",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 19063,
+      "source_indices": [
+        19063
+      ],
+      "x_display_bp": 160.30033180115095,
+      "y_display_bp": 68.73936591468224,
+      "x_normalized": 0.7363332660136779,
+      "y_normalized": 0.4392538915998298,
+      "tooltip": "非弛豫\n无量纲时间 = 0.8411855804\n质量通量 / [kg/(m²·s)] = 107.849",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8411855804365205,
+          "y": 107.849,
+          "source_index": 19063,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.8411855804\n质量通量 / [kg/(m²·s)] = 107.849",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 19382,
+      "source_indices": [
+        19382
+      ],
+      "x_display_bp": 164.65790354297627,
+      "y_display_bp": 80.63878236137063,
+      "x_normalized": 0.756349600331235,
+      "y_normalized": 0.5152927801235087,
+      "tooltip": "非弛豫\n无量纲时间 = 0.871907232\n质量通量 / [kg/(m²·s)] = 139.706",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8719072320183607,
+          "y": 139.706,
+          "source_index": 19382,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.871907232\n质量通量 / [kg/(m²·s)] = 139.706",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 19722,
+      "source_indices": [
+        19722
+      ],
+      "x_display_bp": 169.3022815592532,
+      "y_display_bp": 70.6675069103129,
+      "x_normalized": 0.7776833679841274,
+      "y_normalized": 0.45157497464466234,
+      "tooltip": "非弛豫\n无量纲时间 = 0.9046509186\n质量通量 / [kg/(m²·s)] = 113.011",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.904650918567661,
+          "y": 113.011,
+          "source_index": 19722,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.9046509186\n质量通量 / [kg/(m²·s)] = 113.011",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 20042,
+      "source_indices": [
+        20042
+      ],
+      "x_display_bp": 173.6736917450601,
+      "y_display_bp": 80.25367709858583,
+      "x_normalized": 0.7977632686495454,
+      "y_normalized": 0.5128319051488434,
+      "tooltip": "非弛豫\n无量纲时间 = 0.9354701336\n质量通量 / [kg/(m²·s)] = 138.675",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9354701336274254,
+          "y": 138.675,
+          "source_index": 20042,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.9354701336\n质量通量 / [kg/(m²·s)] = 138.675",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 20410,
+      "source_indices": [
+        20410
+      ],
+      "x_display_bp": 178.70080905652654,
+      "y_display_bp": 64.89944436038503,
+      "x_normalized": 0.8208551341933908,
+      "y_normalized": 0.4147162709261592,
+      "tooltip": "非弛豫\n无量纲时间 = 0.9709121999\n质量通量 / [kg/(m²·s)] = 97.5688",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.970912199909785,
+          "y": 97.5688,
+          "source_index": 20410,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.9709121999\n质量通量 / [kg/(m²·s)] = 97.5688",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 20712,
+      "source_indices": [
+        20712
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 76.40187741882153,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.48821838163890274,
+      "tooltip": "非弛豫\n无量纲时间 = 1\n质量通量 / [kg/(m²·s)] = 128.363",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 128.363,
+          "source_index": 20712,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 1\n质量通量 / [kg/(m²·s)] = 128.363",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 10336,
+      "source_indices": [
+        10336
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 10336,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 10994,
+      "source_indices": [
+        10994
+      ],
+      "x_display_bp": 49.99889760215602,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.22966796858629246,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.06354095834\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0635409583380354,
+          "y": 0.0,
+          "source_index": 10994,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.06354095834\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 11652,
+      "source_indices": [
+        11652
+      ],
+      "x_display_bp": 59.01130385300511,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2710661020446921,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1270800166\n质量通量 / [kg/(m²·s)] = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1270800165926689,
+          "y": 0.0,
+          "source_index": 11652,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1270800166\n质量通量 / [kg/(m²·s)] = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12310,
+      "source_indices": [
+        12310
+      ],
+      "x_display_bp": 68.023896684846,
+      "y_display_bp": 37.0992503791162,
+      "x_normalized": 0.31246509255553534,
+      "y_normalized": 0.23706925264177542,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1906203903\n质量通量 / [kg/(m²·s)] = 23.14239568",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1906203902762986,
+          "y": 23.14239567764748,
+          "source_index": 12310,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1906203903\n质量通量 / [kg/(m²·s)] = 23.14239568",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12357,
+      "source_indices": [
+        12357
+      ],
+      "x_display_bp": 68.66764139658184,
+      "y_display_bp": 46.14696836220453,
+      "x_normalized": 0.3154221085563474,
+      "y_normalized": 0.29488540036565836,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1951589044\n质量通量 / [kg/(m²·s)] = 47.36485676",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1951589043647245,
+          "y": 47.36485676038912,
+          "source_index": 12357,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1951589044\n质量通量 / [kg/(m²·s)] = 47.36485676",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12407,
+      "source_indices": [
+        12407
+      ],
+      "x_display_bp": 69.35247384160995,
+      "y_display_bp": 55.22866727787205,
+      "x_normalized": 0.31856785944315913,
+      "y_normalized": 0.35291869086758393,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1999870942\n质量通量 / [kg/(m²·s)] = 71.67829126",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1999870942407861,
+          "y": 71.67829125968647,
+          "source_index": 12407,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1999870942\n质量通量 / [kg/(m²·s)] = 71.67829126",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12458,
+      "source_indices": [
+        12458
+      ],
+      "x_display_bp": 70.05099823523783,
+      "y_display_bp": 64.2969855574242,
+      "x_normalized": 0.3217765037570603,
+      "y_normalized": 0.4108664772859679,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2049118148\n质量通量 / [kg/(m²·s)] = 95.95590325",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2049118147764168,
+          "y": 95.95590325233935,
+          "source_index": 12458,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2049118148\n质量通量 / [kg/(m²·s)] = 95.95590325",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12482,
+      "source_indices": [
+        12482
+      ],
+      "x_display_bp": 70.37971350093353,
+      "y_display_bp": 73.51577525449603,
+      "x_normalized": 0.32328644439447907,
+      "y_normalized": 0.46977579651514484,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2072293155\n质量通量 / [kg/(m²·s)] = 120.6363558",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2072293155453441,
+          "y": 120.63635583548678,
+          "source_index": 12482,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2072293155\n质量通量 / [kg/(m²·s)] = 120.6363558",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12498,
+      "source_indices": [
+        12498
+      ],
+      "x_display_bp": 70.59885634727966,
+      "y_display_bp": 82.67947326820274,
+      "x_normalized": 0.32429306843549327,
+      "y_normalized": 0.5283330723992762,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2087743114\n质量通量 / [kg/(m²·s)] = 145.1693175",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2087743113758152,
+          "y": 145.1693175089055,
+          "source_index": 12498,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2087743114\n质量通量 / [kg/(m²·s)] = 145.1693175",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12513,
+      "source_indices": [
+        12513
+      ],
+      "x_display_bp": 70.80430231891766,
+      "y_display_bp": 91.87159964300534,
+      "x_normalized": 0.32523677642153287,
+      "y_normalized": 0.587072009374938,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2102227418\n质量通量 / [kg/(m²·s)] = 169.7783873",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2102227418167816,
+          "y": 169.77838730943188,
+          "source_index": 12513,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2102227418\n质量通量 / [kg/(m²·s)] = 169.7783873",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12530,
+      "source_indices": [
+        12530
+      ],
+      "x_display_bp": 71.03714055206501,
+      "y_display_bp": 101.3726545210811,
+      "x_normalized": 0.3263063096828796,
+      "y_normalized": 0.6477850414776523,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2118642925\n质量通量 / [kg/(m²·s)] = 195.2145174",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2118642925467503,
+          "y": 195.2145174429473,
+          "source_index": 12530,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2118642925\n质量通量 / [kg/(m²·s)] = 195.2145174",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12551,
+      "source_indices": [
+        12551
+      ],
+      "x_display_bp": 71.32476360589027,
+      "y_display_bp": 110.38187673395679,
+      "x_normalized": 0.3276274948621261,
+      "y_normalized": 0.7053551959973351,
+      "tooltip": "非弛豫\n无量纲时间 = 0.213892086\n质量通量 / [kg/(m²·s)] = 219.333918",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2138920859532733,
+          "y": 219.3339180304824,
+          "source_index": 12551,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.213892086\n质量通量 / [kg/(m²·s)] = 219.333918",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13217,
+      "source_indices": [
+        13217
+      ],
+      "x_display_bp": 80.44019527657476,
+      "y_display_bp": 127.20937051540812,
+      "x_normalized": 0.3694988715322986,
+      "y_normalized": 0.8128851685395412,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2781574916\n质量通量 / [kg/(m²·s)] = 264.3843179",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2781574916417026,
+          "y": 264.3843179217212,
+          "source_index": 13217,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2781574916\n质量通量 / [kg/(m²·s)] = 264.3843179",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13255,
+      "source_indices": [
+        13255
+      ],
+      "x_display_bp": 80.95978252581696,
+      "y_display_bp": 118.10592683863172,
+      "x_normalized": 0.3718855751149723,
+      "y_normalized": 0.754712926058471,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2818206737\n质量通量 / [kg/(m²·s)] = 240.0126686",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2818206736575882,
+          "y": 240.01266856308595,
+          "source_index": 13255,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2818206737\n质量通量 / [kg/(m²·s)] = 240.0126686",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13278,
+      "source_indices": [
+        13278
+      ],
+      "x_display_bp": 81.2742778044678,
+      "y_display_bp": 108.83194884691991,
+      "x_normalized": 0.37333019680148327,
+      "y_normalized": 0.6954509461250703,
+      "tooltip": "非弛豫\n无量纲时间 = 0.284037921\n质量通量 / [kg/(m²·s)] = 215.1844664",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2840379210025045,
+          "y": 215.1844664234605,
+          "source_index": 13278,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.284037921\n质量通量 / [kg/(m²·s)] = 215.1844664",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13306,
+      "source_indices": [
+        13306
+      ],
+      "x_display_bp": 81.65719237796038,
+      "y_display_bp": 99.69173084974473,
+      "x_normalized": 0.37508909982642386,
+      "y_normalized": 0.6370437107380991,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2867375365\n质量通量 / [kg/(m²·s)] = 190.7143652",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2867375364786046,
+          "y": 190.71436521803165,
+          "source_index": 13306,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2867375365\n质量通量 / [kg/(m²·s)] = 190.7143652",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13345,
+      "source_indices": [
+        13345
+      ],
+      "x_display_bp": 82.19048905375789,
+      "y_display_bp": 90.68471167493192,
+      "x_normalized": 0.37753877712048795,
+      "y_normalized": 0.5794876339310862,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2904973724\n质量通量 / [kg/(m²·s)] = 166.6008626",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2904973723767376,
+          "y": 166.60086258220565,
+          "source_index": 13345,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2904973724\n质量通量 / [kg/(m²·s)] = 166.6008626",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13411,
+      "source_indices": [
+        13411
+      ],
+      "x_display_bp": 83.09291642537467,
+      "y_display_bp": 81.66150181514824,
+      "x_normalized": 0.3816840417398214,
+      "y_normalized": 0.5218280964463891,
+      "tooltip": "非弛豫\n无量纲时间 = 0.296859645\n质量通量 / [kg/(m²·s)] = 142.4440144",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2968596449751717,
+          "y": 142.44401440473666,
+          "source_index": 13411,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.296859645\n质量通量 / [kg/(m²·s)] = 142.4440144",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14070,
+      "source_indices": [
+        14070
+      ],
+      "x_display_bp": 92.09595392711157,
+      "y_display_bp": 85.75617051564984,
+      "x_normalized": 0.4230391402178519,
+      "y_normalized": 0.5479935860108363,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3603326519\n质量通量 / [kg/(m²·s)] = 153.4062209",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3603326518913455,
+          "y": 153.40622094455247,
+          "source_index": 14070,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3603326519\n质量通量 / [kg/(m²·s)] = 153.4062209",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14729,
+      "source_indices": [
+        14729
+      ],
+      "x_display_bp": 101.09619950525224,
+      "y_display_bp": 93.62541902043937,
+      "x_normalized": 0.4643814141047104,
+      "y_normalized": 0.5982791535848112,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4237859753\n质量通量 / [kg/(m²·s)] = 174.4736952",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4237859752523082,
+          "y": 174.47369519761534,
+          "source_index": 14729,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4237859753\n质量通量 / [kg/(m²·s)] = 174.4736952",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15006,
+      "source_indices": [
+        15006
+      ],
+      "x_display_bp": 104.881118823587,
+      "y_display_bp": 102.66407976267337,
+      "x_normalized": 0.4817672920498968,
+      "y_normalized": 0.6560374243085287,
+      "tooltip": "非弛豫\n无量纲时间 = 0.450470326\n质量通量 / [kg/(m²·s)] = 198.6719083",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4504703259532214,
+          "y": 198.67190832473747,
+          "source_index": 15006,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.450470326\n质量通量 / [kg/(m²·s)] = 198.6719083",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15388,
+      "source_indices": [
+        15388
+      ],
+      "x_display_bp": 110.0995967723088,
+      "y_display_bp": 88.4818186895026,
+      "x_normalized": 0.5057381651505793,
+      "y_normalized": 0.5654108483257491,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4872615186\n质量通量 / [kg/(m²·s)] = 160.7032993",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4872615185776237,
+          "y": 160.7032992730106,
+          "source_index": 15388,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4872615186\n质量通量 / [kg/(m²·s)] = 160.7032993",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15717,
+      "source_indices": [
+        15717
+      ],
+      "x_display_bp": 114.59239762900995,
+      "y_display_bp": 79.43982204278531,
+      "x_normalized": 0.5263756690858022,
+      "y_normalized": 0.5076312607189503,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5189365593\n质量通量 / [kg/(m²·s)] = 136.4961553",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5189365593397405,
+          "y": 136.496155295405,
+          "source_index": 15717,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5189365593\n质量通量 / [kg/(m²·s)] = 136.4961553",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 16376,
+      "source_indices": [
+        16376
+      ],
+      "x_display_bp": 123.59296032846575,
+      "y_display_bp": 76.82776181949937,
+      "x_normalized": 0.5677193996569426,
+      "y_normalized": 0.4909398408476128,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5823921185\n质量通量 / [kg/(m²·s)] = 129.5031735",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5823921184620696,
+          "y": 129.50317350457297,
+          "source_index": 16376,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5823921185\n质量通量 / [kg/(m²·s)] = 129.5031735",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17035,
+      "source_indices": [
+        17035
+      ],
+      "x_display_bp": 132.59534240003057,
+      "y_display_bp": 74.16643297022243,
+      "x_normalized": 0.60907148744227,
+      "y_normalized": 0.47393358775934996,
+      "tooltip": "非弛豫\n无量纲时间 = 0.6458605045\n质量通量 / [kg/(m²·s)] = 122.3782902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6458605044795924,
+          "y": 122.37829023561146,
+          "source_index": 17035,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.6458605045\n质量通量 / [kg/(m²·s)] = 122.3782902",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17694,
+      "source_indices": [
+        17694
+      ],
+      "x_display_bp": 141.59824326569165,
+      "y_display_bp": 77.23776146704803,
+      "x_normalized": 0.6504259582878631,
+      "y_normalized": 0.49355979432469077,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7093325481\n质量通量 / [kg/(m²·s)] = 130.6008205",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7093325480872622,
+          "y": 130.6008205052032,
+          "source_index": 17694,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7093325481\n质量通量 / [kg/(m²·s)] = 130.6008205",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 18353,
+      "source_indices": [
+        18353
+      ],
+      "x_display_bp": 150.60140460666983,
+      "y_display_bp": 74.4322299265898,
+      "x_normalized": 0.6917816256165751,
+      "y_normalized": 0.4756320664390146,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7728064281\n质量通量 / [kg/(m²·s)] = 123.0898792",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7728064280919927,
+          "y": 123.08987921788894,
+          "source_index": 18353,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7728064281\n质量通量 / [kg/(m²·s)] = 123.0898792",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 19012,
+      "source_indices": [
+        19012
+      ],
+      "x_display_bp": 159.60365429744985,
+      "y_display_bp": 74.5303490169047,
+      "x_normalized": 0.7331331053159769,
+      "y_normalized": 0.4762590607629737,
+      "tooltip": "非弛豫\n无量纲时间 = 0.8362738808\n质量通量 / [kg/(m²·s)] = 123.3525627",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.836273880801566,
+          "y": 123.35256267586904,
+          "source_index": 19012,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.8362738808\n质量通量 / [kg/(m²·s)] = 123.3525627",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 19671,
+      "source_indices": [
+        19671
+      ],
+      "x_display_bp": 168.60561735767007,
+      "y_display_bp": 75.12012644747541,
+      "x_normalized": 0.7744832683891817,
+      "y_normalized": 0.4800278187098753,
+      "tooltip": "非弛豫\n无量纲时间 = 0.8997393127\n质量通量 / [kg/(m²·s)] = 124.931509",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8997393127149913,
+          "y": 124.93150897881318,
+          "source_index": 19671,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.8997393127\n质量通量 / [kg/(m²·s)] = 124.931509",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 20712,
+      "source_indices": [
+        20712
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 78.443290181826,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.50126328667373,
+      "tooltip": "非弛豫\n无量纲时间 = 1\n质量通量 / [kg/(m²·s)] = 133.8282501",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 133.82825005510932,
+          "source_index": 20712,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "质量通量 / [kg/(m²·s)]",
+      "source_file": "3-4a.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 1\n质量通量 / [kg/(m²·s)] = 133.8282501",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}

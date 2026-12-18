@@ -1,0 +1,317 @@
+[
+  {
+    "figure": "JFM_AST_spreading_combined-redrawn",
+    "series": "原始 Liu 模型",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 320
+  },
+  {
+    "figure": "JFM_AST_spreading_combined-redrawn",
+    "series": "表面能修正模型",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 320
+  },
+  {
+    "figure": "JFM_AST_spreading_combined-redrawn",
+    "series": "Li 等实验",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 21
+  },
+  {
+    "figure": "JFM_AST_spreading_combined-redrawn",
+    "series": "原始 Liu 模型",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 21
+  },
+  {
+    "figure": "JFM_AST_spreading_combined-redrawn",
+    "series": "表面能修正模型",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 21
+  },
+  {
+    "figure": "single_drop_spreading_comparison-redrawn",
+    "series": "实验结果",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 7
+  },
+  {
+    "figure": "single_drop_spreading_comparison-redrawn",
+    "series": "计算结果",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 201
+  },
+  {
+    "figure": "single_drop_temperature_comparison-redrawn",
+    "series": "实验表面温度",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 41
+  },
+  {
+    "figure": "single_drop_temperature_comparison-redrawn",
+    "series": "计算自由表面",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 201
+  },
+  {
+    "figure": "single_drop_temperature_comparison-redrawn",
+    "series": "计算接触层",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 201
+  },
+  {
+    "figure": "single_drop_temperature_comparison-redrawn",
+    "series": "计算体平均",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 201
+  },
+  {
+    "figure": "3-4a-redrawn",
+    "series": "_nolegend_",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 10336
+  },
+  {
+    "figure": "3-4a-redrawn",
+    "series": "弛豫",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 10336
+  },
+  {
+    "figure": "3-4a-redrawn",
+    "series": "_nolegend_",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 10377
+  },
+  {
+    "figure": "3-4a-redrawn",
+    "series": "非弛豫",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 10377
+  },
+  {
+    "figure": "3-4b-redrawn",
+    "series": "_nolegend_",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 10336
+  },
+  {
+    "figure": "3-4b-redrawn",
+    "series": "弛豫",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 10336
+  },
+  {
+    "figure": "3-4b-redrawn",
+    "series": "_nolegend_",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 10377
+  },
+  {
+    "figure": "3-4b-redrawn",
+    "series": "非弛豫",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 10377
+  },
+  {
+    "figure": "3-11a-redrawn",
+    "series": "$h/\\lambda_p=$0.45",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1318
+  },
+  {
+    "figure": "3-11a-redrawn",
+    "series": "$h/\\lambda_p=$0.54",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1318
+  },
+  {
+    "figure": "3-11a-redrawn",
+    "series": "$h/\\lambda_p=$0.78",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1318
+  },
+  {
+    "figure": "3-11a-redrawn",
+    "series": "$h/\\lambda_p=$1.08",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1318
+  },
+  {
+    "figure": "3-11a-redrawn",
+    "series": "$h/\\lambda_p=$1.25",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1318
+  },
+  {
+    "figure": "3-11a-redrawn",
+    "series": "$h/\\lambda_p=$1.51",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1318
+  },
+  {
+    "figure": "3-11a-redrawn",
+    "series": "$h/\\lambda_p=$1.92",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1318
+  },
+  {
+    "figure": "3-11a-redrawn",
+    "series": "$h/\\lambda_p=$2.25",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1318
+  },
+  {
+    "figure": "3-13a-redrawn",
+    "series": "$h/\\lambda_p=$1.25 fullcell",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1308
+  },
+  {
+    "figure": "3-13a-redrawn",
+    "series": "$h/\\lambda_p=$1.25 subcell",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1308
+  },
+  {
+    "figure": "3-13a-redrawn",
+    "series": "$h/\\lambda_p=$1.51 subcell",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1308
+  },
+  {
+    "figure": "3-13a-redrawn",
+    "series": "$h/\\lambda_p=$1.92 subcell",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1308
+  },
+  {
+    "figure": "3-13a-redrawn",
+    "series": "$h/\\lambda_p=$2.25 subcell",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1308
+  },
+  {
+    "figure": "3-12a-redrawn",
+    "series": "稳态偏差及波动幅值",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 8
+  },
+  {
+    "figure": "3-14a-redrawn",
+    "series": "稳态偏差及波动幅值",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 4
+  },
+  {
+    "figure": "ch5_inlet_particle_size_distribution-redrawn",
+    "series": "截断对数正态分布",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 1001
+  },
+  {
+    "figure": "bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn",
+    "series": "计算值",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 117
+  },
+  {
+    "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+    "series": "总热流",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 113
+  },
+  {
+    "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+    "series": "辐射",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 113
+  },
+  {
+    "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+    "series": "反弹/有限接触",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 113
+  },
+  {
+    "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+    "series": "长期沉积",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 113
+  },
+  {
+    "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+    "series": "气相对流",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 113
+  },
+  {
+    "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+    "series": "TC1 实测（5 mm）",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 61
+  },
+  {
+    "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+    "series": "TC2 实测（10 mm）",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 61
+  },
+  {
+    "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+    "series": "TC1 计算（5 mm）",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 118
+  },
+  {
+    "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+    "series": "TC2 计算（10 mm）",
+    "x_equal": true,
+    "y_equal": true,
+    "count": 118
+  }
+]

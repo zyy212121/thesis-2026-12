@@ -1,0 +1,2010 @@
+{
+  "figure_id": "single_drop_temperature_comparison-redrawn",
+  "input_points": 644,
+  "mapped_source_points": 644,
+  "visible_source_points": 644,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 68,
+  "hotspots": 68,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "实验表面温度",
+      "input_points": 41,
+      "finite_source_points": 41,
+      "mapped_source_points": 41,
+      "visible_source_points": 41,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 15,
+      "hotspots": 15,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        3,
+        40
+      ],
+      "retained_required_source_indices": [
+        0,
+        3,
+        40
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "计算自由表面",
+      "input_points": 201,
+      "finite_source_points": 201,
+      "mapped_source_points": 201,
+      "visible_source_points": 201,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 16,
+      "hotspots": 16,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        41,
+        241
+      ],
+      "retained_required_source_indices": [
+        41,
+        241
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "计算接触层",
+      "input_points": 201,
+      "finite_source_points": 201,
+      "mapped_source_points": 201,
+      "visible_source_points": 201,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 20,
+      "hotspots": 20,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        41,
+        196,
+        241
+      ],
+      "retained_required_source_indices": [
+        41,
+        196,
+        241
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "计算体平均",
+      "input_points": 201,
+      "finite_source_points": 201,
+      "mapped_source_points": 201,
+      "visible_source_points": 201,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 17,
+      "hotspots": 17,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        41,
+        241
+      ],
+      "retained_required_source_indices": [
+        41,
+        241
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      15
+    ],
+    [
+      0,
+      31
+    ],
+    [
+      0,
+      51
+    ],
+    [
+      1,
+      33
+    ],
+    [
+      2,
+      34
+    ],
+    [
+      3,
+      54
+    ],
+    [
+      4,
+      55
+    ],
+    [
+      5,
+      56
+    ],
+    [
+      14,
+      30
+    ],
+    [
+      15,
+      31
+    ],
+    [
+      15,
+      51
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      16,
+      52
+    ],
+    [
+      31,
+      51
+    ],
+    [
+      32,
+      52
+    ],
+    [
+      32,
+      53
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.92729508978442,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069347071051376,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 0\n温度 T / °C = 2100",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 2100.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 0\n温度 T / °C = 2100",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 1,
+      "source_indices": [
+        1
+      ],
+      "x_display_bp": 44.53223216233429,
+      "y_display_bp": 121.8238739309285,
+      "x_normalized": 0.20455705601187985,
+      "y_normalized": 0.7784711133405683,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 0.25\n温度 T / °C = 1933.9",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.25,
+          "y": 1933.9,
+          "source_index": 1,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 0.25\n温度 T / °C = 1933.9",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 51.624252801617104,
+      "y_display_bp": 106.38018615326436,
+      "x_normalized": 0.23713397373427994,
+      "y_normalized": 0.6797838492565283,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 0.75\n温度 T / °C = 1806.3",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.75,
+          "y": 1806.3,
+          "source_index": 3,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 0.75\n温度 T / °C = 1806.3",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 62.26228376054135,
+      "y_display_bp": 117.39410141789946,
+      "x_normalized": 0.28599935031788015,
+      "y_normalized": 0.7501642648650523,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 1.5\n温度 T / °C = 1897.3",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 1897.3,
+          "source_index": 6,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 1.5\n温度 T / °C = 1897.3",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 72.90031471946557,
+      "y_display_bp": 121.24292015872797,
+      "x_normalized": 0.3348647269014802,
+      "y_normalized": 0.7747587397700088,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 2.25\n温度 T / °C = 1929.1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.25,
+          "y": 1929.1,
+          "source_index": 9,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 2.25\n温度 T / °C = 1929.1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 12,
+      "source_indices": [
+        12
+      ],
+      "x_display_bp": 83.5383456783898,
+      "y_display_bp": 122.69530458922931,
+      "x_normalized": 0.3837301034850804,
+      "y_normalized": 0.7840396736964076,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 3\n温度 T / °C = 1941.1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.0,
+          "y": 1941.1,
+          "source_index": 12,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 3\n温度 T / °C = 1941.1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 94.17637663731402,
+      "y_display_bp": 123.95403776233043,
+      "x_normalized": 0.43259548006868054,
+      "y_normalized": 0.792083149765953,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 3.75\n温度 T / °C = 1951.5",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.75,
+          "y": 1951.5,
+          "source_index": 15,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 3.75\n温度 T / °C = 1951.5",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 18,
+      "source_indices": [
+        18
+      ],
+      "x_display_bp": 104.81440759623827,
+      "y_display_bp": 125.0191196780314,
+      "x_normalized": 0.4814608566522807,
+      "y_normalized": 0.7988891679786454,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 4.5\n温度 T / °C = 1960.3",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.5,
+          "y": 1960.3,
+          "source_index": 18,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 4.5\n温度 T / °C = 1960.3",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 21,
+      "source_indices": [
+        21
+      ],
+      "x_display_bp": 115.4524385551625,
+      "y_display_bp": 126.48360731212028,
+      "x_normalized": 0.5303262332358809,
+      "y_normalized": 0.8082474430210977,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 5.25\n温度 T / °C = 1972.4",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.25,
+          "y": 1972.4,
+          "source_index": 21,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 5.25\n温度 T / °C = 1972.4",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 24,
+      "source_indices": [
+        24
+      ],
+      "x_display_bp": 126.09046951408673,
+      "y_display_bp": 126.50781371929526,
+      "x_normalized": 0.5791916098194811,
+      "y_normalized": 0.8084021252532041,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 6\n温度 T / °C = 1972.6",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.0,
+          "y": 1972.6,
+          "source_index": 24,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 6\n温度 T / °C = 1972.6",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 136.72850047301097,
+      "y_display_bp": 127.41555398835861,
+      "x_normalized": 0.6280569864030813,
+      "y_normalized": 0.8142027089572034,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 6.75\n温度 T / °C = 1980.1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.75,
+          "y": 1980.1,
+          "source_index": 27,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 6.75\n温度 T / °C = 1980.1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 30,
+      "source_indices": [
+        30
+      ],
+      "x_display_bp": 147.3665314319352,
+      "y_display_bp": 127.89968213185905,
+      "x_normalized": 0.6769223629866814,
+      "y_normalized": 0.8172963535993363,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 7.5\n温度 T / °C = 1984.1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.5,
+          "y": 1984.1,
+          "source_index": 30,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 7.5\n温度 T / °C = 1984.1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 33,
+      "source_indices": [
+        33
+      ],
+      "x_display_bp": 158.00456239085943,
+      "y_display_bp": 129.93302033456092,
+      "x_normalized": 0.7257877395702815,
+      "y_normalized": 0.8302896610962947,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 8.25\n温度 T / °C = 2000.9",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 8.25,
+          "y": 2000.9,
+          "source_index": 33,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 8.25\n温度 T / °C = 2000.9",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 36,
+      "source_indices": [
+        36
+      ],
+      "x_display_bp": 168.64259334978368,
+      "y_display_bp": 130.98599904667438,
+      "x_normalized": 0.7746531161538818,
+      "y_normalized": 0.8370183381929337,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 9\n温度 T / °C = 2009.6",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.0,
+          "y": 2009.6,
+          "source_index": 36,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 9\n温度 T / °C = 2009.6",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "实验表面温度",
+      "anchor_source_index": 40,
+      "source_indices": [
+        40
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 131.60326242963745,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.8409627351116531,
+      "tooltip": "实验表面温度\n撞击后时间 t / ms = 10\n温度 T / °C = 2014.7",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.0,
+          "y": 2014.7,
+          "source_index": 40,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "实验表面温度\n撞击后时间 t / ms = 10\n温度 T / °C = 2014.7",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 41,
+      "source_indices": [
+        41
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.92689429758386,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069321459884983,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 0\n温度 T / °C = 2099.996689",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 2099.996688544503,
+          "source_index": 41,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 0\n温度 T / °C = 2099.996689",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 50.191664632481974,
+      "y_display_bp": 141.92687666256302,
+      "x_normalized": 0.2305534363543551,
+      "y_normalized": 0.9069320332983181,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 0.649\n温度 T / °C = 2099.996543",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6489999999999999,
+          "y": 2099.9965428391056,
+          "source_index": 54,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 0.649\n温度 T / °C = 2099.996543",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 67,
+      "source_indices": [
+        67
+      ],
+      "x_display_bp": 59.411291463549645,
+      "y_display_bp": 141.92312171038498,
+      "x_normalized": 0.2729034293934753,
+      "y_normalized": 0.9069080386435081,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 1.299\n温度 T / °C = 2099.965518",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.299,
+          "y": 2099.9655183904883,
+          "source_index": 67,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 1.299\n温度 T / °C = 2099.965518",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 80,
+      "source_indices": [
+        80
+      ],
+      "x_display_bp": 68.6309182946173,
+      "y_display_bp": 141.88521061684406,
+      "x_normalized": 0.31525342243259535,
+      "y_normalized": 0.9066657816027126,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 1.949\n温度 T / °C = 2099.652286",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.949,
+          "y": 2099.6522864988924,
+          "source_index": 80,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 1.949\n温度 T / °C = 2099.652286",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 77.850545125685,
+      "y_display_bp": 141.77410644005369,
+      "x_normalized": 0.35760341547171565,
+      "y_normalized": 0.905955810811176,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 2.599\n温度 T / °C = 2098.734313",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.599,
+          "y": 2098.734313203747,
+          "source_index": 93,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 2.599\n温度 T / °C = 2098.734313",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 106,
+      "source_indices": [
+        106
+      ],
+      "x_display_bp": 87.07017195675265,
+      "y_display_bp": 141.6420558571515,
+      "x_normalized": 0.3999534085108357,
+      "y_normalized": 0.9051119896374428,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 3.249\n温度 T / °C = 2097.643275",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.249,
+          "y": 2097.643274934851,
+          "source_index": 106,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 3.249\n温度 T / °C = 2097.643275",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 119,
+      "source_indices": [
+        119
+      ],
+      "x_display_bp": 96.28979878782033,
+      "y_display_bp": 141.50154811373824,
+      "x_normalized": 0.4423034015499559,
+      "y_normalized": 0.9042141260585034,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 3.899\n温度 T / °C = 2096.482361",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.899000000000001,
+          "y": 2096.482361277592,
+          "source_index": 119,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 3.899\n温度 T / °C = 2096.482361",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 132,
+      "source_indices": [
+        132
+      ],
+      "x_display_bp": 105.50942561888797,
+      "y_display_bp": 141.33105480703045,
+      "x_normalized": 0.4846533945890759,
+      "y_normalized": 0.9031246506543212,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 4.549\n温度 T / °C = 2095.073699",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.549,
+          "y": 2095.073698641497,
+          "source_index": 132,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 4.549\n温度 T / °C = 2095.073699",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 145,
+      "source_indices": [
+        145
+      ],
+      "x_display_bp": 114.72905244995567,
+      "y_display_bp": 141.12924792681125,
+      "x_normalized": 0.5270033876281962,
+      "y_normalized": 0.9018350772591007,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 5.199\n温度 T / °C = 2093.406315",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.199000000000001,
+          "y": 2093.4063146405583,
+          "source_index": 145,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 5.199\n温度 T / °C = 2093.406315",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 158,
+      "source_indices": [
+        158
+      ],
+      "x_display_bp": 123.94867928102333,
+      "y_display_bp": 140.89799206850307,
+      "x_normalized": 0.5693533806673163,
+      "y_normalized": 0.9003573208910364,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 5.849\n温度 T / °C = 2091.495615",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.849,
+          "y": 2091.495615075471,
+          "source_index": 158,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 5.849\n温度 T / °C = 2091.495615",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 171,
+      "source_indices": [
+        171
+      ],
+      "x_display_bp": 133.168306112091,
+      "y_display_bp": 140.64260615460955,
+      "x_normalized": 0.6117033737064365,
+      "y_normalized": 0.8987253701879014,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 6.499\n温度 T / °C = 2089.385546",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.4990000000000006,
+          "y": 2089.3855463482373,
+          "source_index": 171,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 6.499\n温度 T / °C = 2089.385546",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 184,
+      "source_indices": [
+        184
+      ],
+      "x_display_bp": 142.3879329431587,
+      "y_display_bp": 140.3623037800062,
+      "x_normalized": 0.6540533667455567,
+      "y_normalized": 0.8969341999140584,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 7.149\n温度 T / °C = 2087.069611",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.149,
+          "y": 2087.069610963224,
+          "source_index": 184,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 7.149\n温度 T / °C = 2087.069611",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 197,
+      "source_indices": [
+        197
+      ],
+      "x_display_bp": 151.6075597742263,
+      "y_display_bp": 140.05653912295293,
+      "x_normalized": 0.6964033597846766,
+      "y_normalized": 0.8949803221943973,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 7.799\n温度 T / °C = 2084.543299",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.798999999999999,
+          "y": 2084.5432991909524,
+          "source_index": 197,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 7.799\n温度 T / °C = 2084.543299",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 210,
+      "source_indices": [
+        210
+      ],
+      "x_display_bp": 160.82718660529397,
+      "y_display_bp": 139.73016941902674,
+      "x_normalized": 0.7387533528237968,
+      "y_normalized": 0.892894775424475,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 8.449\n温度 T / °C = 2081.846743",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 8.449,
+          "y": 2081.846742848936,
+          "source_index": 210,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 8.449\n温度 T / °C = 2081.846743",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 223,
+      "source_indices": [
+        223
+      ],
+      "x_display_bp": 170.04681343636167,
+      "y_display_bp": 139.4090250212227,
+      "x_normalized": 0.781103345862917,
+      "y_normalized": 0.8908426190709237,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 9.099\n温度 T / °C = 2079.193359",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.099,
+          "y": 2079.193359424605,
+          "source_index": 223,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 9.099\n温度 T / °C = 2079.193359",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "计算自由表面",
+      "anchor_source_index": 241,
+      "source_indices": [
+        241
+      ],
+      "x_display_bp": 182.81245058707074,
+      "y_display_bp": 138.966501764999,
+      "x_normalized": 0.8397417977632371,
+      "y_normalized": 0.8880148353136377,
+      "tooltip": "计算自由表面\n撞击后时间 t / ms = 9.999\n温度 T / °C = 2075.53711",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.999,
+          "y": 2075.5371104569326,
+          "source_index": 241,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算自由表面\n撞击后时间 t / ms = 9.999\n温度 T / °C = 2075.53711",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 41,
+      "source_indices": [
+        41
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.92689429758386,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069321459884983,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 0\n温度 T / °C = 2099.996689",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 2099.996688544503,
+          "source_index": 41,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 0\n温度 T / °C = 2099.996689",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 50.191664632481974,
+      "y_display_bp": 135.14255293844977,
+      "x_normalized": 0.2305534363543551,
+      "y_normalized": 0.8635792825413711,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 0.649\n温度 T / °C = 2043.942593",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6489999999999999,
+          "y": 2043.942592535289,
+          "source_index": 54,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 0.649\n温度 T / °C = 2043.942593",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 55,
+      "source_indices": [
+        55
+      ],
+      "x_display_bp": 50.90086669641026,
+      "y_display_bp": 115.66722241491183,
+      "x_normalized": 0.23381112812659513,
+      "y_normalized": 0.7391292733097645,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 0.699\n温度 T / °C = 1883.03205",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.699,
+          "y": 1883.032050274941,
+          "source_index": 55,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 0.699\n温度 T / °C = 1883.03205",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 56,
+      "source_indices": [
+        56
+      ],
+      "x_display_bp": 51.61006876033854,
+      "y_display_bp": 99.51785987159785,
+      "x_normalized": 0.23706881989883516,
+      "y_normalized": 0.6359326515543108,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 0.749\n温度 T / °C = 1749.601571",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.749,
+          "y": 1749.601571091909,
+          "source_index": 56,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 0.749\n温度 T / °C = 1749.601571",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 52.319270824266816,
+      "y_display_bp": 86.12943962819462,
+      "x_normalized": 0.2403265116710751,
+      "y_normalized": 0.5503788263766379,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 0.799\n温度 T / °C = 1638.982757",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7989999999999999,
+          "y": 1638.9827572663005,
+          "source_index": 57,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 0.799\n温度 T / °C = 1638.982757",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 58,
+      "source_indices": [
+        58
+      ],
+      "x_display_bp": 53.0284728881951,
+      "y_display_bp": 74.85187798847569,
+      "x_normalized": 0.24358420344331513,
+      "y_normalized": 0.4783136745951692,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 0.849\n温度 T / °C = 1545.804438",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.849,
+          "y": 1545.8044383346428,
+          "source_index": 58,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 0.849\n温度 T / °C = 1545.804438",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 60,
+      "source_indices": [
+        60
+      ],
+      "x_display_bp": 54.44687701605166,
+      "y_display_bp": 61.34996050011877,
+      "x_normalized": 0.25009958698779516,
+      "y_normalized": 0.39203458659511814,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 0.949\n温度 T / °C = 1434.247879",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.949,
+          "y": 1434.2478790259229,
+          "source_index": 60,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 0.949\n温度 T / °C = 1434.247879",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 73,
+      "source_indices": [
+        73
+      ],
+      "x_display_bp": 63.666503847119344,
+      "y_display_bp": 53.14307573601531,
+      "x_normalized": 0.29244958002691535,
+      "y_normalized": 0.3395914774308858,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 1.599\n温度 T / °C = 1366.440338",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.599,
+          "y": 1366.4403377847602,
+          "source_index": 73,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 1.599\n温度 T / °C = 1366.440338",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 86,
+      "source_indices": [
+        86
+      ],
+      "x_display_bp": 72.886130678187,
+      "y_display_bp": 47.189307378956954,
+      "x_normalized": 0.33479957306603547,
+      "y_normalized": 0.3015460883627388,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 2.249\n温度 T / °C = 1317.248665",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.249,
+          "y": 1317.2486645718773,
+          "source_index": 86,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 2.249\n温度 T / °C = 1317.248665",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 99,
+      "source_indices": [
+        99
+      ],
+      "x_display_bp": 82.10575750925467,
+      "y_display_bp": 40.4694504452543,
+      "x_normalized": 0.3771495661051556,
+      "y_normalized": 0.2586052891591703,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 2.899\n温度 T / °C = 1261.727357",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.899,
+          "y": 1261.7273566378635,
+          "source_index": 99,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 2.899\n温度 T / °C = 1261.727357",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 91.32538434032234,
+      "y_display_bp": 33.48304731157055,
+      "x_normalized": 0.4194995591442758,
+      "y_normalized": 0.21396122350740437,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 3.549\n温度 T / °C = 1204.003771",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.549,
+          "y": 1204.0037706205812,
+          "source_index": 112,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 3.549\n温度 T / °C = 1204.003771",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 125,
+      "source_indices": [
+        125
+      ],
+      "x_display_bp": 100.54501117139002,
+      "y_display_bp": 31.02539817304369,
+      "x_normalized": 0.4618495521833959,
+      "y_normalized": 0.1982565114560191,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 4.199\n温度 T / °C = 1183.697997",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.199000000000001,
+          "y": 1183.6979968578162,
+          "source_index": 125,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 4.199\n温度 T / °C = 1183.697997",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 138,
+      "source_indices": [
+        138
+      ],
+      "x_display_bp": 109.76463800245766,
+      "y_display_bp": 30.951107986844214,
+      "x_normalized": 0.504199545222516,
+      "y_normalized": 0.19778178706830365,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 4.849\n温度 T / °C = 1183.084191",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.849,
+          "y": 1183.0841908876669,
+          "source_index": 138,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 4.849\n温度 T / °C = 1183.084191",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 151,
+      "source_indices": [
+        151
+      ],
+      "x_display_bp": 118.98426483352536,
+      "y_display_bp": 30.995936427468816,
+      "x_normalized": 0.5465495382616363,
+      "y_normalized": 0.19806824689720504,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 5.499\n温度 T / °C = 1183.454576",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.4990000000000006,
+          "y": 1183.4545758051845,
+          "source_index": 151,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 5.499\n温度 T / °C = 1183.454576",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 164,
+      "source_indices": [
+        164
+      ],
+      "x_display_bp": 128.20389166459302,
+      "y_display_bp": 30.05351710492124,
+      "x_normalized": 0.5888995313007563,
+      "y_normalized": 0.19204605932768778,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 6.149\n温度 T / °C = 1175.668048",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.149,
+          "y": 1175.6680479183033,
+          "source_index": 164,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 6.149\n温度 T / °C = 1175.668048",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 177,
+      "source_indices": [
+        177
+      ],
+      "x_display_bp": 137.4235184956607,
+      "y_display_bp": 29.050391611983812,
+      "x_normalized": 0.6312495243398765,
+      "y_normalized": 0.18563595107788725,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 6.799\n温度 T / °C = 1167.379949",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.799,
+          "y": 1167.3799489395128,
+          "source_index": 177,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 6.799\n温度 T / °C = 1167.379949",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 196,
+      "source_indices": [
+        196
+      ],
+      "x_display_bp": 150.89835771029803,
+      "y_display_bp": 28.454964861259256,
+      "x_normalized": 0.6931456680124366,
+      "y_normalized": 0.18183109320731822,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 7.749\n温度 T / °C = 1162.460369",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.749,
+          "y": 1162.4603692065984,
+          "source_index": 196,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 7.749\n温度 T / °C = 1162.460369",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 209,
+      "source_indices": [
+        209
+      ],
+      "x_display_bp": 160.11798454136567,
+      "y_display_bp": 28.716828557102982,
+      "x_normalized": 0.7354956610515567,
+      "y_normalized": 0.183504437817608,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 8.399\n温度 T / °C = 1164.623959",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 8.399,
+          "y": 1164.6239591516105,
+          "source_index": 209,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 8.399\n温度 T / °C = 1164.623959",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 222,
+      "source_indices": [
+        222
+      ],
+      "x_display_bp": 169.3376113724334,
+      "y_display_bp": 29.168072210887544,
+      "x_normalized": 0.7778456540906771,
+      "y_normalized": 0.18638794610062895,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 9.049\n温度 T / °C = 1168.352258",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.049,
+          "y": 1168.352258444619,
+          "source_index": 222,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 9.049\n温度 T / °C = 1168.352258",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "计算接触层",
+      "anchor_source_index": 241,
+      "source_indices": [
+        241
+      ],
+      "x_display_bp": 182.81245058707074,
+      "y_display_bp": 29.068408556837195,
+      "x_normalized": 0.8397417977632371,
+      "y_normalized": 0.18575108180445532,
+      "tooltip": "计算接触层\n撞击后时间 t / ms = 9.999\n温度 T / °C = 1167.52881",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.999,
+          "y": 1167.528809897879,
+          "source_index": 241,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算接触层\n撞击后时间 t / ms = 9.999\n温度 T / °C = 1167.52881",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 41,
+      "source_indices": [
+        41
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 141.92689429758386,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.9069321459884983,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 0\n温度 T / °C = 2099.996689",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 2099.996688544503,
+          "source_index": 41,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 0\n温度 T / °C = 2099.996689",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 50.191664632481974,
+      "y_display_bp": 140.87387260162532,
+      "x_normalized": 0.2305534363543551,
+      "y_normalized": 0.9002031942192465,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 0.649\n温度 T / °C = 2091.296333",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6489999999999999,
+          "y": 2091.296333400141,
+          "source_index": 54,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 0.649\n温度 T / °C = 2091.296333",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 59,
+      "source_indices": [
+        59
+      ],
+      "x_display_bp": 53.7376749521234,
+      "y_display_bp": 131.716354168941,
+      "x_normalized": 0.24684189521555522,
+      "y_normalized": 0.8416854066978084,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 0.899\n温度 T / °C = 2015.634395",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8989999999999999,
+          "y": 2015.634395083796,
+          "source_index": 59,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 0.899\n温度 T / °C = 2015.634395",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 72,
+      "source_indices": [
+        72
+      ],
+      "x_display_bp": 62.957301783191056,
+      "y_display_bp": 124.40225197949673,
+      "x_normalized": 0.28919188825467534,
+      "y_normalized": 0.7949472995372068,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 1.549\n温度 T / °C = 1955.203269",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.549,
+          "y": 1955.2032692536773,
+          "source_index": 72,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 1.549\n温度 T / °C = 1955.203269",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 85,
+      "source_indices": [
+        85
+      ],
+      "x_display_bp": 72.17692861425871,
+      "y_display_bp": 121.91328512120243,
+      "x_normalized": 0.33154188129379547,
+      "y_normalized": 0.7790424629996435,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 2.199\n温度 T / °C = 1934.63874",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1989999999999994,
+          "y": 1934.63873986856,
+          "source_index": 85,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 2.199\n温度 T / °C = 1934.63874",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 98,
+      "source_indices": [
+        98
+      ],
+      "x_display_bp": 81.39655544532638,
+      "y_display_bp": 115.42022758797879,
+      "x_normalized": 0.3738918743329156,
+      "y_normalized": 0.7375509427928664,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 2.849\n温度 T / °C = 1880.991311",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.849,
+          "y": 1880.991311018205,
+          "source_index": 98,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 2.849\n温度 T / °C = 1880.991311",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 111,
+      "source_indices": [
+        111
+      ],
+      "x_display_bp": 90.61618227639407,
+      "y_display_bp": 112.9196158829067,
+      "x_normalized": 0.41624186737203583,
+      "y_normalized": 0.7215716941015662,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 3.499\n温度 T / °C = 1860.330569",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.499000000000001,
+          "y": 1860.330568703233,
+          "source_index": 111,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 3.499\n温度 T / °C = 1860.330569",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 124,
+      "source_indices": [
+        124
+      ],
+      "x_display_bp": 99.83580910746173,
+      "y_display_bp": 111.76354163438842,
+      "x_normalized": 0.4585918604111559,
+      "y_normalized": 0.7141842225140295,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 4.149\n温度 T / °C = 1850.778765",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.149,
+          "y": 1850.778764999698,
+          "source_index": 124,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 4.149\n温度 T / °C = 1850.778765",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 137,
+      "source_indices": [
+        137
+      ],
+      "x_display_bp": 109.05543593852938,
+      "y_display_bp": 110.17762633645826,
+      "x_normalized": 0.500941853450276,
+      "y_normalized": 0.7040500081945643,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 4.799\n温度 T / °C = 1837.675496",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.799,
+          "y": 1837.6754962125265,
+          "source_index": 137,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 4.799\n温度 T / °C = 1837.675496",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 150,
+      "source_indices": [
+        150
+      ],
+      "x_display_bp": 118.27506276959707,
+      "y_display_bp": 107.1645510883738,
+      "x_normalized": 0.5432918464893962,
+      "y_normalized": 0.684796047806758,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 5.449\n温度 T / °C = 1812.780639",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.449,
+          "y": 1812.7806390261733,
+          "source_index": 150,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 5.449\n温度 T / °C = 1812.780639",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 163,
+      "source_indices": [
+        163
+      ],
+      "x_display_bp": 127.49468960066474,
+      "y_display_bp": 105.26614716143264,
+      "x_normalized": 0.5856418395285163,
+      "y_normalized": 0.6726649886728652,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 6.099\n温度 T / °C = 1797.095503",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.099,
+          "y": 1797.0955031593348,
+          "source_index": 163,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 6.099\n温度 T / °C = 1797.095503",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 176,
+      "source_indices": [
+        176
+      ],
+      "x_display_bp": 136.71431643173239,
+      "y_display_bp": 104.10651014539232,
+      "x_normalized": 0.6279918325676364,
+      "y_normalized": 0.6652547505165931,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 6.749\n温度 T / °C = 1787.514263",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.749,
+          "y": 1787.514262889718,
+          "source_index": 176,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 6.749\n温度 T / °C = 1787.514263",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 189,
+      "source_indices": [
+        189
+      ],
+      "x_display_bp": 145.93394326280008,
+      "y_display_bp": 103.4582247517747,
+      "x_normalized": 0.6703418256067567,
+      "y_normalized": 0.6611121187331211,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 7.399\n温度 T / °C = 1782.15795",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.399,
+          "y": 1782.1579504974638,
+          "source_index": 189,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 7.399\n温度 T / °C = 1782.15795",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 202,
+      "source_indices": [
+        202
+      ],
+      "x_display_bp": 155.15357009386773,
+      "y_display_bp": 103.16788832197292,
+      "x_normalized": 0.7126918186458767,
+      "y_normalized": 0.6592568294826804,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 8.049\n温度 T / °C = 1779.759111",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 8.049,
+          "y": 1779.7591109860691,
+          "source_index": 202,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 8.049\n温度 T / °C = 1779.759111",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 215,
+      "source_indices": [
+        215
+      ],
+      "x_display_bp": 164.3731969249354,
+      "y_display_bp": 100.85677543130485,
+      "x_normalized": 0.7550418116849968,
+      "y_normalized": 0.6444885039730666,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 8.699\n温度 T / °C = 1760.66406",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 8.699,
+          "y": 1760.6640600439132,
+          "source_index": 215,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 8.699\n温度 T / °C = 1760.66406",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 228,
+      "source_indices": [
+        228
+      ],
+      "x_display_bp": 173.59282375600307,
+      "y_display_bp": 99.0067645215261,
+      "x_normalized": 0.7973918047241171,
+      "y_normalized": 0.632666682796667,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 9.349\n温度 T / °C = 1745.378761",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.349,
+          "y": 1745.3787606072606,
+          "source_index": 228,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 9.349\n温度 T / °C = 1745.378761",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "计算体平均",
+      "anchor_source_index": 241,
+      "source_indices": [
+        241
+      ],
+      "x_display_bp": 182.81245058707074,
+      "y_display_bp": 97.71995749078751,
+      "x_normalized": 0.8397417977632371,
+      "y_normalized": 0.6244438109608764,
+      "tooltip": "计算体平均\n撞击后时间 t / ms = 9.999\n温度 T / °C = 1734.746807",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 9.999,
+          "y": 1734.7468066668475,
+          "source_index": 241,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "撞击后时间 t / ms",
+      "y_label": "温度 T / °C",
+      "source_file": "single_drop_temperature_comparison.csv",
+      "display_tooltip": "计算体平均\n撞击后时间 t / ms = 9.999\n温度 T / °C = 1734.746807",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}

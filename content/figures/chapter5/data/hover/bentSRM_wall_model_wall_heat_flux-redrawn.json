@@ -1,0 +1,2911 @@
+{
+  "figure_id": "bentSRM_wall_model_wall_heat_flux-redrawn",
+  "pdf_canvas_width_bp": 391.8,
+  "pdf_canvas_height_bp": 281.64,
+  "input_points": 626,
+  "interactive_original_points": 99,
+  "hotspots": 98,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "总热流",
+      "input_points": 113,
+      "interactive_original_points": 19,
+      "hotspots": 19,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        6,
+        112
+      ],
+      "retained_required_source_indices": [
+        0,
+        6,
+        112
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "辐射",
+      "input_points": 113,
+      "interactive_original_points": 16,
+      "hotspots": 16,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        47,
+        112
+      ],
+      "retained_required_source_indices": [
+        0,
+        47,
+        112
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "反弹/有限接触",
+      "input_points": 113,
+      "interactive_original_points": 17,
+      "hotspots": 16,
+      "grouped_endpoint_extrema_hotspots": 1,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        6,
+        112
+      ],
+      "retained_required_source_indices": [
+        0,
+        6,
+        112
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "长期沉积",
+      "input_points": 113,
+      "interactive_original_points": 17,
+      "hotspots": 17,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        6,
+        112
+      ],
+      "retained_required_source_indices": [
+        0,
+        6,
+        112
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "气相对流",
+      "input_points": 113,
+      "interactive_original_points": 18,
+      "hotspots": 18,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        7,
+        112
+      ],
+      "retained_required_source_indices": [
+        0,
+        7,
+        112
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "实测热流",
+      "input_points": 61,
+      "interactive_original_points": 12,
+      "hotspots": 12,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        21,
+        22,
+        32
+      ],
+      "retained_required_source_indices": [
+        21,
+        22,
+        32
+      ],
+      "same_series_overlap_pairs": 0,
+      "excluded_hidden_or_edge_points": 49
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      19
+    ],
+    [
+      0,
+      35
+    ],
+    [
+      0,
+      51
+    ],
+    [
+      0,
+      68
+    ],
+    [
+      1,
+      53
+    ],
+    [
+      1,
+      69
+    ],
+    [
+      5,
+      88
+    ],
+    [
+      6,
+      88
+    ],
+    [
+      6,
+      89
+    ],
+    [
+      7,
+      89
+    ],
+    [
+      8,
+      90
+    ],
+    [
+      9,
+      90
+    ],
+    [
+      9,
+      91
+    ],
+    [
+      10,
+      91
+    ],
+    [
+      11,
+      92
+    ],
+    [
+      12,
+      93
+    ],
+    [
+      13,
+      93
+    ],
+    [
+      14,
+      94
+    ],
+    [
+      19,
+      35
+    ],
+    [
+      19,
+      51
+    ],
+    [
+      19,
+      68
+    ],
+    [
+      20,
+      52
+    ],
+    [
+      35,
+      51
+    ],
+    [
+      35,
+      68
+    ],
+    [
+      37,
+      54
+    ],
+    [
+      38,
+      54
+    ],
+    [
+      38,
+      55
+    ],
+    [
+      39,
+      55
+    ],
+    [
+      39,
+      56
+    ],
+    [
+      40,
+      56
+    ],
+    [
+      40,
+      57
+    ],
+    [
+      41,
+      57
+    ],
+    [
+      41,
+      58
+    ],
+    [
+      42,
+      58
+    ],
+    [
+      42,
+      59
+    ],
+    [
+      43,
+      59
+    ],
+    [
+      43,
+      60
+    ],
+    [
+      44,
+      60
+    ],
+    [
+      44,
+      61
+    ],
+    [
+      45,
+      61
+    ],
+    [
+      45,
+      62
+    ],
+    [
+      46,
+      62
+    ],
+    [
+      46,
+      63
+    ],
+    [
+      47,
+      63
+    ],
+    [
+      47,
+      64
+    ],
+    [
+      48,
+      64
+    ],
+    [
+      48,
+      65
+    ],
+    [
+      49,
+      65
+    ],
+    [
+      49,
+      66
+    ],
+    [
+      50,
+      67
+    ],
+    [
+      51,
+      68
+    ],
+    [
+      53,
+      69
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269286,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067973,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "总热流\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 0.0,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 43.5651381419095,
+      "y_display_bp": 37.8562199377668,
+      "x_normalized": 0.20011474768599918,
+      "y_normalized": 0.24190639101271383,
+      "tooltip": "总热流\n时间 t / s = 1.519999998\n壁面热流 / (W/m²) = 389296.3486",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5199999981111438,
+          "y": 389296.34855361964,
+          "source_index": 2
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.519999998\n壁面热流 / (W/m²) = 389296.3486",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 48.72297055585181,
+      "y_display_bp": 132.1227639910595,
+      "x_normalized": 0.22380704790918615,
+      "y_normalized": 0.8442824207024403,
+      "tooltip": "总热流\n时间 t / s = 1.559999993\n壁面热流 / (W/m²) = 4292777.436",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5599999929026682,
+          "y": 4292777.436139262,
+          "source_index": 6
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.559999993\n壁面热流 / (W/m²) = 4292777.436",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 50.01242799649795,
+      "y_display_bp": 121.04765942621762,
+      "x_normalized": 0.22973011992025605,
+      "y_normalized": 0.7735109971484335,
+      "tooltip": "总热流\n时间 t / s = 1.569999986\n壁面热流 / (W/m²) = 3834168.694",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5699999864601004,
+          "y": 3834168.693811198,
+          "source_index": 7
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.569999986\n壁面热流 / (W/m²) = 3834168.694",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 9,
+      "source_indices": [
+        9
+      ],
+      "x_display_bp": 52.591346825170156,
+      "y_display_bp": 111.3251275685221,
+      "x_normalized": 0.2415762820745301,
+      "y_normalized": 0.7113826970416691,
+      "tooltip": "总热流\n时间 t / s = 1.590000004\n壁面热流 / (W/m²) = 3431568.603",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5900000041876647,
+          "y": 3431568.6026430344,
+          "source_index": 9
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.590000004\n壁面热流 / (W/m²) = 3431568.603",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 14,
+      "source_indices": [
+        14
+      ],
+      "x_display_bp": 59.038636852436944,
+      "y_display_bp": 102.08479936776196,
+      "x_normalized": 0.2711916551019781,
+      "y_normalized": 0.6523357438463007,
+      "tooltip": "总热流\n时间 t / s = 1.639999994\n壁面热流 / (W/m²) = 3048936.071",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6399999938757754,
+          "y": 3048936.0712715653,
+          "source_index": 14
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.639999994\n壁面热流 / (W/m²) = 3048936.071",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 21,
+      "source_indices": [
+        21
+      ],
+      "x_display_bp": 68.06484552493049,
+      "y_display_bp": 97.55997168113008,
+      "x_normalized": 0.31265318944105075,
+      "y_normalized": 0.6234214798910787,
+      "tooltip": "总热流\n时间 t / s = 1.71\n壁面热流 / (W/m²) = 2861567.589",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7099999998687954,
+          "y": 2861567.588882245,
+          "source_index": 21
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.71\n壁面热流 / (W/m²) = 2861567.589",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 28,
+      "source_indices": [
+        28
+      ],
+      "x_display_bp": 77.09105195212182,
+      "y_display_bp": 92.43262449357087,
+      "x_normalized": 0.354114713466416,
+      "y_normalized": 0.5906570344274092,
+      "tooltip": "总热流\n时间 t / s = 1.779999988\n壁面热流 / (W/m²) = 2649249.391",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7799999884490594,
+          "y": 2649249.3907651287,
+          "source_index": 28
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.779999988\n壁面热流 / (W/m²) = 2649249.391",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 35,
+      "source_indices": [
+        35
+      ],
+      "x_display_bp": 86.11725964468629,
+      "y_display_bp": 87.84012566317107,
+      "x_normalized": 0.395576243304223,
+      "y_normalized": 0.5613103426653034,
+      "tooltip": "总热流\n时间 t / s = 1.849999987\n壁面热流 / (W/m²) = 2459078.716",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8499999868425383,
+          "y": 2459078.715588047,
+          "source_index": 35
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.849999987\n壁面热流 / (W/m²) = 2459078.716",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 42,
+      "source_indices": [
+        42
+      ],
+      "x_display_bp": 95.14346936127053,
+      "y_display_bp": 85.02972249207484,
+      "x_normalized": 0.43703778243928515,
+      "y_normalized": 0.5433514843976737,
+      "tooltip": "总热流\n时间 t / s = 1.920000001\n壁面热流 / (W/m²) = 2342702.797",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.920000000932685,
+          "y": 2342702.7973124934,
+          "source_index": 42
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.920000001\n壁面热流 / (W/m²) = 2342702.797",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 50,
+      "source_indices": [
+        50
+      ],
+      "x_display_bp": 104.1696772147177,
+      "y_display_bp": 84.26861343840666,
+      "x_normalized": 0.47849931301610044,
+      "y_normalized": 0.5384878940909118,
+      "tooltip": "总热流\n时间 t / s = 1.990000001\n壁面热流 / (W/m²) = 2311186.051",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9900000005738405,
+          "y": 2311186.0505555077,
+          "source_index": 50
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 1.990000001\n壁面热流 / (W/m²) = 2311186.051",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 113.1958857300123,
+      "y_display_bp": 83.39343000862128,
+      "x_normalized": 0.519960846633086,
+      "y_normalized": 0.5328953530151902,
+      "tooltip": "总热流\n时间 t / s = 2.060000005\n壁面热流 / (W/m²) = 2274945.601",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.060000005347752,
+          "y": 2274945.6006626566,
+          "source_index": 57
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 2.060000005\n壁面热流 / (W/m²) = 2274945.601",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 122.22209471869722,
+      "y_display_bp": 81.49429216237994,
+      "x_normalized": 0.5614223824245712,
+      "y_normalized": 0.5207596040372112,
+      "tooltip": "总热流\n时间 t / s = 2.130000014\n壁面热流 / (W/m²) = 2196304.247",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.130000013792898,
+          "y": 2196304.2466173638,
+          "source_index": 64
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 2.130000014\n壁面热流 / (W/m²) = 2196304.247",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 71,
+      "source_indices": [
+        71
+      ],
+      "x_display_bp": 131.24829898942878,
+      "y_display_bp": 81.40351866804139,
+      "x_normalized": 0.6028838965443234,
+      "y_normalized": 0.5201795490699919,
+      "tooltip": "总热流\n时间 t / s = 2.199999986\n壁面热流 / (W/m²) = 2192545.409",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1999999856493964,
+          "y": 2192545.409142594,
+          "source_index": 71
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 2.199999986\n壁面热流 / (W/m²) = 2192545.409",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 78,
+      "source_indices": [
+        78
+      ],
+      "x_display_bp": 140.27450933956453,
+      "y_display_bp": 79.40099149001017,
+      "x_normalized": 0.6443454385895795,
+      "y_normalized": 0.5073831282086705,
+      "tooltip": "总热流\n时间 t / s = 2.270000005\n壁面热流 / (W/m²) = 2109622.809",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.270000004652858,
+          "y": 2109622.8087086366,
+          "source_index": 78
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 2.270000005\n壁面热流 / (W/m²) = 2109622.809",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 85,
+      "source_indices": [
+        85
+      ],
+      "x_display_bp": 149.30071652404993,
+      "y_display_bp": 80.07545114179527,
+      "x_normalized": 0.6858069660935453,
+      "y_normalized": 0.5116930170595712,
+      "tooltip": "总热流\n时间 t / s = 2.339999999\n壁面热流 / (W/m²) = 2137551.492",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.339999999106085,
+          "y": 2137551.492437557,
+          "source_index": 85
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 2.339999999\n壁面热流 / (W/m²) = 2137551.492",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 92,
+      "source_indices": [
+        92
+      ],
+      "x_display_bp": 158.32692443884528,
+      "y_display_bp": 80.09621499365153,
+      "x_normalized": 0.7272684969521611,
+      "y_normalized": 0.5118257008952612,
+      "tooltip": "总热流\n时间 t / s = 2.409999999\n壁面热流 / (W/m²) = 2138411.302",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.409999999223008,
+          "y": 2138411.3022867492,
+          "source_index": 92
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 2.409999999\n壁面热流 / (W/m²) = 2138411.302",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 99,
+      "source_indices": [
+        99
+      ],
+      "x_display_bp": 167.35313305855988,
+      "y_display_bp": 78.75873220531471,
+      "x_normalized": 0.7687300310487957,
+      "y_normalized": 0.5032790040803107,
+      "tooltip": "总热流\n时间 t / s = 2.480000005\n壁面热流 / (W/m²) = 2083027.509",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.480000004806717,
+          "y": 2083027.5092170413,
+          "source_index": 99
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 2.480000005\n壁面热流 / (W/m²) = 2083027.509",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "总热流",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 182.82663035023532,
+      "y_display_bp": 78.4913934711978,
+      "x_normalized": 0.8398069319473338,
+      "y_normalized": 0.50157067323126,
+      "tooltip": "总热流\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 2071957.286",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5999999895678747,
+          "y": 2071957.2859147582,
+          "source_index": 112
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "总热流\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 2071957.286",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269286,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067973,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "辐射\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 0.0,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 48.72297055585181,
+      "y_display_bp": 46.2198002015803,
+      "x_normalized": 0.22380704790918615,
+      "y_normalized": 0.2953508057189444,
+      "tooltip": "辐射\n时间 t / s = 1.559999993\n壁面热流 / (W/m²) = 735623.6454",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5599999929026682,
+          "y": 735623.645392292,
+          "source_index": 6
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 1.559999993\n壁面热流 / (W/m²) = 735623.6454",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 13,
+      "source_indices": [
+        13
+      ],
+      "x_display_bp": 57.74918004183191,
+      "y_display_bp": 47.6137441503177,
+      "x_normalized": 0.2652685859849773,
+      "y_normalized": 0.30425829702334345,
+      "tooltip": "辐射\n时间 t / s = 1.630000005\n壁面热流 / (W/m²) = 793345.4373",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6300000052044348,
+          "y": 793345.4373142994,
+          "source_index": 13
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 1.630000005\n壁面热流 / (W/m²) = 793345.4373",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 20,
+      "source_indices": [
+        20
+      ],
+      "x_display_bp": 66.77538692768313,
+      "y_display_bp": 47.64949431643116,
+      "x_normalized": 0.30673011211717865,
+      "y_normalized": 0.3044867454441533,
+      "tooltip": "辐射\n时间 t / s = 1.699999997\n壁面热流 / (W/m²) = 794825.8151",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6999999973416955,
+          "y": 794825.8150952336,
+          "source_index": 20
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 1.699999997\n壁面热流 / (W/m²) = 794825.8151",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 75.8015937946596,
+      "y_display_bp": 47.31906364973194,
+      "x_normalized": 0.3481916381626797,
+      "y_normalized": 0.30237524857012466,
+      "tooltip": "辐射\n时间 t / s = 1.769999989\n壁面热流 / (W/m²) = 781143.0195",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7699999893325788,
+          "y": 781143.0194525976,
+          "source_index": 27
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 1.769999989\n壁面热流 / (W/m²) = 781143.0195",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 34,
+      "source_indices": [
+        34
+      ],
+      "x_display_bp": 84.82780164201147,
+      "y_display_bp": 47.370179786221215,
+      "x_normalized": 0.38965316871149647,
+      "y_normalized": 0.302701887630257,
+      "tooltip": "辐射\n时间 t / s = 1.839999989\n壁面热流 / (W/m²) = 783259.6863",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8399999889264642,
+          "y": 783259.6863364875,
+          "source_index": 34
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 1.839999989\n壁面热流 / (W/m²) = 783259.6863",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 47,
+      "source_indices": [
+        47
+      ],
+      "x_display_bp": 100.30130026923844,
+      "y_display_bp": 48.0605294657895,
+      "x_normalized": 0.460730075744838,
+      "y_normalized": 0.3071133159185458,
+      "tooltip": "辐射\n时间 t / s = 1.959999984\n壁面热流 / (W/m²) = 811846.3598",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9599999840450846,
+          "y": 811846.3598491193,
+          "source_index": 47
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 1.959999984\n壁面热流 / (W/m²) = 811846.3598",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 54,
+      "source_indices": [
+        54
+      ],
+      "x_display_bp": 109.32750828596515,
+      "y_display_bp": 46.59036680227324,
+      "x_normalized": 0.5021916070716715,
+      "y_normalized": 0.29771877666667357,
+      "tooltip": "辐射\n时间 t / s = 2.029999985\n壁面热流 / (W/m²) = 750968.429",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.029999984952505,
+          "y": 750968.4289740262,
+          "source_index": 54
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.029999985\n壁面热流 / (W/m²) = 750968.429",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 61,
+      "source_indices": [
+        61
+      ],
+      "x_display_bp": 118.35371931086263,
+      "y_display_bp": 46.43281493328095,
+      "x_normalized": 0.543653152216419,
+      "y_normalized": 0.2967119988085597,
+      "tooltip": "辐射\n时间 t / s = 2.100000009\n壁面热流 / (W/m²) = 744444.3674",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1000000091888755,
+          "y": 744444.3673665755,
+          "source_index": 61
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.100000009\n壁面热流 / (W/m²) = 744444.3674",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 68,
+      "source_indices": [
+        68
+      ],
+      "x_display_bp": 127.3799276616833,
+      "y_display_bp": 47.53351527881968,
+      "x_normalized": 0.5851146850778999,
+      "y_normalized": 0.3037456236293539,
+      "tooltip": "辐射\n时间 t / s = 2.170000013\n壁面热流 / (W/m²) = 790023.2419",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1700000126872596,
+          "y": 790023.2418767132,
+          "source_index": 68
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.170000013\n壁面热流 / (W/m²) = 790023.2419",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 75,
+      "source_indices": [
+        75
+      ],
+      "x_display_bp": 136.40613334806574,
+      "y_display_bp": 46.77876583730239,
+      "x_normalized": 0.6265762057003887,
+      "y_normalized": 0.298922672108667,
+      "tooltip": "辐射\n时间 t / s = 2.239999996\n壁面热流 / (W/m²) = 758769.8401",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.2399999955224064,
+          "y": 758769.8401484925,
+          "source_index": 75
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.239999996\n壁面热流 / (W/m²) = 758769.8401",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 82,
+      "source_indices": [
+        82
+      ],
+      "x_display_bp": 145.43234296182462,
+      "y_display_bp": 46.62112777982507,
+      "x_normalized": 0.6680377443631266,
+      "y_normalized": 0.29791534349441867,
+      "tooltip": "辐射\n时间 t / s = 2.310000009\n壁面热流 / (W/m²) = 752242.2096",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.310000008815122,
+          "y": 752242.2095641085,
+          "source_index": 82
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.310000009\n壁面热流 / (W/m²) = 752242.2096",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 89,
+      "source_indices": [
+        89
+      ],
+      "x_display_bp": 154.45854981488552,
+      "y_display_bp": 46.52949223829466,
+      "x_normalized": 0.709499270344707,
+      "y_normalized": 0.29732977992846943,
+      "tooltip": "辐射\n时间 t / s = 2.380000001\n壁面热流 / (W/m²) = 748447.6756",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.3800000006980873,
+          "y": 748447.6755976107,
+          "source_index": 89
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.380000001\n壁面热流 / (W/m²) = 748447.6756",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 96,
+      "source_indices": [
+        96
+      ],
+      "x_display_bp": 163.48475642938357,
+      "y_display_bp": 46.6630918073522,
+      "x_normalized": 0.7509607952304582,
+      "y_normalized": 0.29818349933428157,
+      "tooltip": "辐射\n时间 t / s = 2.449999991\n壁面热流 / (W/m²) = 753979.897",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4499999907309515,
+          "y": 753979.8969849868,
+          "source_index": 96
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.449999991\n壁面热流 / (W/m²) = 753979.897",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 103,
+      "source_indices": [
+        103
+      ],
+      "x_display_bp": 172.5109659761652,
+      "y_display_bp": 46.486060184772505,
+      "x_normalized": 0.7924223335855389,
+      "y_normalized": 0.29705224320295676,
+      "tooltip": "辐射\n时间 t / s = 2.520000004\n壁面热流 / (W/m²) = 746649.1987",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.520000003504246,
+          "y": 746649.1987231121,
+          "source_index": 103
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.520000004\n壁面热流 / (W/m²) = 746649.1987",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "辐射",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 182.82663035023532,
+      "y_display_bp": 46.34952222823322,
+      "x_normalized": 0.8398069319473338,
+      "y_normalized": 0.29617974710173567,
+      "tooltip": "辐射\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 740995.3017",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5999999895678747,
+          "y": 740995.301718175,
+          "source_index": 112
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "辐射\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 740995.3017",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0,
+        6
+      ],
+      "x_display_bp": 40.98622184269286,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067973,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 0.0,
+          "source_index": 0
+        },
+        {
+          "x": 1.5599999929026682,
+          "y": 296608.9082808506,
+          "source_index": 6
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 50.01242799649795,
+      "y_display_bp": 29.304922837915935,
+      "x_normalized": 0.22973011992025605,
+      "y_normalized": 0.1872624402087752,
+      "tooltip": "反弹/有限接触\n时间 t / s = 1.569999986\n壁面热流 / (W/m²) = 35195.8897",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5699999864601004,
+          "y": 35195.88970235543,
+          "source_index": 7
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 1.569999986\n壁面热流 / (W/m²) = 35195.8897",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 14,
+      "source_indices": [
+        14
+      ],
+      "x_display_bp": 59.038636852436944,
+      "y_display_bp": 28.85879967121358,
+      "x_normalized": 0.2711916551019781,
+      "y_normalized": 0.1844116525342122,
+      "tooltip": "反弹/有限接触\n时间 t / s = 1.639999994\n壁面热流 / (W/m²) = 16722.38607",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6399999938757754,
+          "y": 16722.386070229408,
+          "source_index": 14
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 1.639999994\n壁面热流 / (W/m²) = 16722.38607",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 21,
+      "source_indices": [
+        21
+      ],
+      "x_display_bp": 68.06484552493049,
+      "y_display_bp": 28.51585559060767,
+      "x_normalized": 0.31265318944105075,
+      "y_normalized": 0.1822201932444329,
+      "tooltip": "反弹/有限接触\n时间 t / s = 1.71\n壁面热流 / (W/m²) = 2521.422768",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7099999998687954,
+          "y": 2521.422767832392,
+          "source_index": 21
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 1.71\n壁面热流 / (W/m²) = 2521.422768",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 28,
+      "source_indices": [
+        28
+      ],
+      "x_display_bp": 77.09105195212182,
+      "y_display_bp": 28.528564670292738,
+      "x_normalized": 0.354114713466416,
+      "y_normalized": 0.18230140599110337,
+      "tooltip": "反弹/有限接触\n时间 t / s = 1.779999988\n壁面热流 / (W/m²) = 3047.692747",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7799999884490594,
+          "y": 3047.6927471714107,
+          "source_index": 28
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 1.779999988\n壁面热流 / (W/m²) = 3047.692747",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 35,
+      "source_indices": [
+        35
+      ],
+      "x_display_bp": 86.11725964468629,
+      "y_display_bp": 28.549672017233732,
+      "x_normalized": 0.395576243304223,
+      "y_normalized": 0.18243628480707452,
+      "tooltip": "反弹/有限接触\n时间 t / s = 1.849999987\n壁面热流 / (W/m²) = 3921.726376",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8499999868425383,
+          "y": 3921.7263761829176,
+          "source_index": 35
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 1.849999987\n壁面热流 / (W/m²) = 3921.726376",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 42,
+      "source_indices": [
+        42
+      ],
+      "x_display_bp": 95.14346936127053,
+      "y_display_bp": 28.47936828529433,
+      "x_normalized": 0.43703778243928515,
+      "y_normalized": 0.18198703440394012,
+      "tooltip": "反弹/有限接触\n时间 t / s = 1.920000001\n壁面热流 / (W/m²) = 1010.520807",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.920000000932685,
+          "y": 1010.52080724866,
+          "source_index": 42
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 1.920000001\n壁面热流 / (W/m²) = 1010.520807",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 50,
+      "source_indices": [
+        50
+      ],
+      "x_display_bp": 104.1696772147177,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.47849931301610044,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 1.990000001\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9900000005738405,
+          "y": 0.0,
+          "source_index": 50
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 1.990000001\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 113.1958857300123,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.519960846633086,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 2.060000005\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.060000005347752,
+          "y": 0.0,
+          "source_index": 57
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 2.060000005\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 122.22209471869722,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.5614223824245712,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 2.130000014\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.130000013792898,
+          "y": 0.0,
+          "source_index": 64
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 2.130000014\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 71,
+      "source_indices": [
+        71
+      ],
+      "x_display_bp": 131.24829898942878,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.6028838965443234,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 2.199999986\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1999999856493964,
+          "y": 0.0,
+          "source_index": 71
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 2.199999986\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 78,
+      "source_indices": [
+        78
+      ],
+      "x_display_bp": 140.27450933956453,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.6443454385895795,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 2.270000005\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.270000004652858,
+          "y": 0.0,
+          "source_index": 78
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 2.270000005\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 85,
+      "source_indices": [
+        85
+      ],
+      "x_display_bp": 149.30071652404993,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.6858069660935453,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 2.339999999\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.339999999106085,
+          "y": 0.0,
+          "source_index": 85
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 2.339999999\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 92,
+      "source_indices": [
+        92
+      ],
+      "x_display_bp": 158.32692443884528,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.7272684969521611,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 2.409999999\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.409999999223008,
+          "y": 0.0,
+          "source_index": 92
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 2.409999999\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 99,
+      "source_indices": [
+        99
+      ],
+      "x_display_bp": 167.35313305855988,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.7687300310487957,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "反弹/有限接触\n时间 t / s = 2.480000005\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.480000004806717,
+          "y": 0.0,
+          "source_index": 99
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 2.480000005\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "反弹/有限接触",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 182.82663035023532,
+      "y_display_bp": 28.484004855660668,
+      "x_normalized": 0.8398069319473338,
+      "y_normalized": 0.1820166627188073,
+      "tooltip": "反弹/有限接触\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 1202.51644",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5999999895678747,
+          "y": 1202.516439612289,
+          "source_index": 112
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "反弹/有限接触\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 1202.51644",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269286,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067973,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "长期沉积\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 0.0,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 48.72297055585181,
+      "y_display_bp": 47.89228433052212,
+      "x_normalized": 0.22380704790918615,
+      "y_normalized": 0.30603820663545084,
+      "tooltip": "长期沉积\n时间 t / s = 1.559999993\n壁面热流 / (W/m²) = 804879.501",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5599999929026682,
+          "y": 804879.5010320271,
+          "source_index": 6
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.559999993\n壁面热流 / (W/m²) = 804879.501",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 8,
+      "source_indices": [
+        8
+      ],
+      "x_display_bp": 51.30188654941535,
+      "y_display_bp": 37.66635606972986,
+      "x_normalized": 0.2356531970405002,
+      "y_normalized": 0.24069313508869297,
+      "tooltip": "长期沉积\n时间 t / s = 1.579999989\n壁面热流 / (W/m²) = 381434.2801",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5799999886434128,
+          "y": 381434.28014386556,
+          "source_index": 8
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.579999989\n壁面热流 / (W/m²) = 381434.2801",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 60.32809388670556,
+      "y_display_bp": 33.06648420196413,
+      "x_normalized": 0.2771147252463688,
+      "y_normalized": 0.21129932861563808,
+      "tooltip": "长期沉积\n时间 t / s = 1.649999984\n壁面热流 / (W/m²) = 190958.295",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6499999842816708,
+          "y": 190958.2950373169,
+          "source_index": 15
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.649999984\n壁面热流 / (W/m²) = 190958.295",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 22,
+      "source_indices": [
+        22
+      ],
+      "x_display_bp": 69.35430274873569,
+      "y_display_bp": 31.721156881345703,
+      "x_normalized": 0.3185762604560703,
+      "y_normalized": 0.2027025041731392,
+      "tooltip": "长期沉积\n时间 t / s = 1.719999992\n壁面热流 / (W/m²) = 135249.6679",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7199999917445838,
+          "y": 135249.6679163585,
+          "source_index": 22
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.719999992\n壁面热流 / (W/m²) = 135249.6679",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 29,
+      "source_indices": [
+        29
+      ],
+      "x_display_bp": 78.38051131340623,
+      "y_display_bp": 30.883337785421688,
+      "x_normalized": 0.3600377942998622,
+      "y_normalized": 0.1973487262695425,
+      "tooltip": "长期沉积\n时间 t / s = 1.789999997\n壁面热流 / (W/m²) = 100556.4368",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7899999969014153,
+          "y": 100556.43683844164,
+          "source_index": 29
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.789999997\n壁面热流 / (W/m²) = 100556.4368",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 36,
+      "source_indices": [
+        36
+      ],
+      "x_display_bp": 87.40672053477232,
+      "y_display_bp": 30.318545123855582,
+      "x_normalized": 0.4014993311601593,
+      "y_normalized": 0.19373962439263753,
+      "tooltip": "长期沉积\n时间 t / s = 1.860000007\n壁面热流 / (W/m²) = 77168.95091",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8600000071510487,
+          "y": 77168.9509072288,
+          "source_index": 36
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.860000007\n壁面热流 / (W/m²) = 77168.95091",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 44,
+      "source_indices": [
+        44
+      ],
+      "x_display_bp": 96.43292543832955,
+      "y_display_bp": 29.977795497246422,
+      "x_normalized": 0.4429608481867712,
+      "y_normalized": 0.19156218796217878,
+      "tooltip": "长期沉积\n时间 t / s = 1.929999984\n壁面热流 / (W/m²) = 63058.8577",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9299999839152335,
+          "y": 63058.85769835105,
+          "source_index": 44
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.929999984\n壁面热流 / (W/m²) = 63058.8577",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 51,
+      "source_indices": [
+        51
+      ],
+      "x_display_bp": 105.4591337029898,
+      "y_display_bp": 29.81857241780902,
+      "x_normalized": 0.48442238065247767,
+      "y_normalized": 0.1905447308421612,
+      "tooltip": "长期沉积\n时间 t / s = 1.999999987\n壁面热流 / (W/m²) = 56465.59298",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9999999867454268,
+          "y": 56465.592977203836,
+          "source_index": 51
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 1.999999987\n壁面热流 / (W/m²) = 56465.59298",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 58,
+      "source_indices": [
+        58
+      ],
+      "x_display_bp": 114.48534470681837,
+      "y_display_bp": 29.670511607961696,
+      "x_normalized": 0.525883925700446,
+      "y_normalized": 0.1895986021420568,
+      "tooltip": "长期沉积\n时间 t / s = 2.070000011\n壁面热流 / (W/m²) = 50334.54641",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.070000010818404,
+          "y": 50334.54641284801,
+          "source_index": 58
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 2.070000011\n壁面热流 / (W/m²) = 50334.54641",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 65,
+      "source_indices": [
+        65
+      ],
+      "x_display_bp": 123.51154975173895,
+      "y_display_bp": 29.513172340157006,
+      "x_normalized": 0.567345443376405,
+      "y_normalized": 0.1885931828344295,
+      "tooltip": "长期沉积\n时间 t / s = 2.139999989\n壁面热流 / (W/m²) = 43819.2884",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.139999988678889,
+          "y": 43819.28840293337,
+          "source_index": 65
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 2.139999989\n壁面热流 / (W/m²) = 43819.2884",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 72,
+      "source_indices": [
+        72
+      ],
+      "x_display_bp": 132.53775749991925,
+      "y_display_bp": 29.432148195951186,
+      "x_normalized": 0.6088069734696812,
+      "y_normalized": 0.18807542753973963,
+      "tooltip": "长期沉积\n时间 t / s = 2.209999988\n壁面热流 / (W/m²) = 40464.16154",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.2099999875036795,
+          "y": 40464.16153664652,
+          "source_index": 72
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 2.209999988\n壁面热流 / (W/m²) = 40464.16154",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 79,
+      "source_indices": [
+        79
+      ],
+      "x_display_bp": 141.56396568812534,
+      "y_display_bp": 29.349447695975503,
+      "x_normalized": 0.6502685055841984,
+      "y_normalized": 0.1875469601038215,
+      "tooltip": "长期沉积\n时间 t / s = 2.27999999\n壁面热流 / (W/m²) = 37039.61849",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.279999989740956,
+          "y": 37039.618494032635,
+          "source_index": 79
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 2.27999999\n壁面热流 / (W/m²) = 37039.61849",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 86,
+      "source_indices": [
+        86
+      ],
+      "x_display_bp": 150.59017582703464,
+      "y_display_bp": 29.339039977965474,
+      "x_normalized": 0.691730046659194,
+      "y_normalized": 0.18748045337106733,
+      "tooltip": "长期沉积\n时间 t / s = 2.350000007\n壁面热流 / (W/m²) = 36608.64555",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.3500000071063156,
+          "y": 36608.645545728694,
+          "source_index": 86
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 2.350000007\n壁面热流 / (W/m²) = 36608.64555",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 159.61638239871445,
+      "y_display_bp": 29.22282051246363,
+      "x_normalized": 0.7331915713482615,
+      "y_normalized": 0.18673779518936837,
+      "tooltip": "长期沉积\n时间 t / s = 2.419999997\n壁面热流 / (W/m²) = 31796.11645",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4199999968071157,
+          "y": 31796.1164543971,
+          "source_index": 93
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 2.419999997\n壁面热流 / (W/m²) = 31796.11645",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 100,
+      "source_indices": [
+        100
+      ],
+      "x_display_bp": 168.6425912285134,
+      "y_display_bp": 29.17092998589582,
+      "x_normalized": 0.7746531064099104,
+      "y_normalized": 0.1864062076713752,
+      "tooltip": "长期沉积\n时间 t / s = 2.490000004\n壁面热流 / (W/m²) = 29647.38287",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.49000000402007,
+          "y": 29647.38287010665,
+          "source_index": 100
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 2.490000004\n壁面热流 / (W/m²) = 29647.38287",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "长期沉积",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 182.82663035023532,
+      "y_display_bp": 29.102314050611366,
+      "x_normalized": 0.8398069319473338,
+      "y_normalized": 0.18596774251827983,
+      "tooltip": "长期沉积\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 26806.06723",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5999999895678747,
+          "y": 26806.067232838315,
+          "source_index": 112
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "长期沉积\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 26806.06723",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269286,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067973,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "气相对流\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5,
+          "y": 0.0,
+          "source_index": 0
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.5\n壁面热流 / (W/m²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 43.5651381419095,
+      "y_display_bp": 37.8562199377668,
+      "x_normalized": 0.20011474768599918,
+      "y_normalized": 0.24190639101271383,
+      "tooltip": "气相对流\n时间 t / s = 1.519999998\n壁面热流 / (W/m²) = 389296.3486",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5199999981111438,
+          "y": 389296.34855361964,
+          "source_index": 2
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.519999998\n壁面热流 / (W/m²) = 389296.3486",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 50.01242799649795,
+      "y_display_bp": 90.00226646135907,
+      "x_normalized": 0.22973011992025605,
+      "y_normalized": 0.5751267162549235,
+      "tooltip": "气相对流\n时间 t / s = 1.569999986\n壁面热流 / (W/m²) = 2548610.753",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5699999864601004,
+          "y": 2548610.752634539,
+          "source_index": 7
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.569999986\n壁面热流 / (W/m²) = 2548610.753",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 12,
+      "source_indices": [
+        12
+      ],
+      "x_display_bp": 56.45972159843398,
+      "y_display_bp": 79.38658744851519,
+      "x_normalized": 0.25934550936780654,
+      "y_normalized": 0.5072910844256469,
+      "tooltip": "气相对流\n时间 t / s = 1.620000004\n壁面热流 / (W/m²) = 2109026.352",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6200000038704672,
+          "y": 2109026.3520958996,
+          "source_index": 12
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.620000004\n壁面热流 / (W/m²) = 2109026.352",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 19,
+      "source_indices": [
+        19
+      ],
+      "x_display_bp": 65.48592889341454,
+      "y_display_bp": 74.81994911526344,
+      "x_normalized": 0.30080703737932746,
+      "y_normalized": 0.47810964475540774,
+      "tooltip": "气相对流\n时间 t / s = 1.689999999\n壁面热流 / (W/m²) = 1919926.534",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6899999991806056,
+          "y": 1919926.533632054,
+          "source_index": 19
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.689999999\n壁面热流 / (W/m²) = 1919926.534",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 26,
+      "source_indices": [
+        26
+      ],
+      "x_display_bp": 74.51213826851486,
+      "y_display_bp": 72.70996134853448,
+      "x_normalized": 0.34226857494579666,
+      "y_normalized": 0.4646265361257168,
+      "tooltip": "气相对流\n时间 t / s = 1.760000011\n壁面热流 / (W/m²) = 1832554.1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7600000106224778,
+          "y": 1832554.1002286684,
+          "source_index": 26
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.760000011\n壁面热流 / (W/m²) = 1832554.1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 33,
+      "source_indices": [
+        33
+      ],
+      "x_display_bp": 83.53834440756384,
+      "y_display_bp": 67.1469528068054,
+      "x_normalized": 0.38373009764759136,
+      "y_normalized": 0.42907815539158994,
+      "tooltip": "气相对流\n时间 t / s = 1.829999997\n壁面热流 / (W/m²) = 1602195.611",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8299999969681418,
+          "y": 1602195.6114265288,
+          "source_index": 33
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.829999997\n壁面热流 / (W/m²) = 1602195.611",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 40,
+      "source_indices": [
+        40
+      ],
+      "x_display_bp": 92.56455061546482,
+      "y_display_bp": 65.57535249524297,
+      "x_normalized": 0.4251916206656551,
+      "y_normalized": 0.41903541578078046,
+      "tooltip": "气相对流\n时间 t / s = 1.899999984\n壁面热流 / (W/m²) = 1537117.251",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8999999838477664,
+          "y": 1537117.2513886404,
+          "source_index": 40
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.899999984\n壁面热流 / (W/m²) = 1537117.251",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 48,
+      "source_indices": [
+        48
+      ],
+      "x_display_bp": 101.59076024556745,
+      "y_display_bp": 63.3297274521634,
+      "x_normalized": 0.46665315940346735,
+      "y_normalized": 0.4046855665186992,
+      "tooltip": "气相对流\n时间 t / s = 1.969999997\n壁面热流 / (W/m²) = 1444128.217",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9699999972672313,
+          "y": 1444128.2172248953,
+          "source_index": 48
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 1.969999997\n壁面热流 / (W/m²) = 1444128.217",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 55,
+      "source_indices": [
+        55
+      ],
+      "x_display_bp": 110.61696872702532,
+      "y_display_bp": 64.15874352204816,
+      "x_normalized": 0.5081146928650252,
+      "y_normalized": 0.40998309188935295,
+      "tooltip": "气相对流\n时间 t / s = 2.040000002\n壁面热流 / (W/m²) = 1478456.924",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0400000017787323,
+          "y": 1478456.9240062777,
+          "source_index": 55
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.040000002\n壁面热流 / (W/m²) = 1478456.924",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 62,
+      "source_indices": [
+        62
+      ],
+      "x_display_bp": 119.64317553225645,
+      "y_display_bp": 61.729632302881626,
+      "x_normalized": 0.5495762186269013,
+      "y_normalized": 0.3944607410216996,
+      "tooltip": "气相对流\n时间 t / s = 2.109999993\n壁面热流 / (W/m²) = 1377869.915",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1099999932907685,
+          "y": 1377869.915127517,
+          "source_index": 62
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.109999993\n壁面热流 / (W/m²) = 1377869.915",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 128.66938377434596,
+      "y_display_bp": 61.355725858314656,
+      "x_normalized": 0.59103775098893,
+      "y_normalized": 0.3920714280176468,
+      "tooltip": "气相对流\n时间 t / s = 2.179999996\n壁面热流 / (W/m²) = 1362386.832",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1799999959459213,
+          "y": 1362386.8320299925,
+          "source_index": 69
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.179999996\n壁面热流 / (W/m²) = 1362386.832",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 76,
+      "source_indices": [
+        76
+      ],
+      "x_display_bp": 137.69559053800566,
+      "y_display_bp": 61.50545465801758,
+      "x_normalized": 0.6324992765598494,
+      "y_normalized": 0.3930282153996501,
+      "tooltip": "气相对流\n时间 t / s = 2.249999987\n壁面热流 / (W/m²) = 1368586.948",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.249999987135563,
+          "y": 1368586.9483467294,
+          "source_index": 76
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.249999987\n壁面热流 / (W/m²) = 1368586.948",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 83,
+      "source_indices": [
+        83
+      ],
+      "x_display_bp": 146.72180068401423,
+      "y_display_bp": 60.59223694153545,
+      "x_normalized": 0.6739608176674553,
+      "y_normalized": 0.3871926300621222,
+      "tooltip": "气相对流\n时间 t / s = 2.320000005\n壁面热流 / (W/m²) = 1330771.538",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.3200000045559785,
+          "y": 1330771.5375778694,
+          "source_index": 83
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.320000005\n壁面热流 / (W/m²) = 1330771.538",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 90,
+      "source_indices": [
+        90
+      ],
+      "x_display_bp": 155.7480099065606,
+      "y_display_bp": 60.589363285408886,
+      "x_normalized": 0.715422354533174,
+      "y_normalized": 0.3871742670088715,
+      "tooltip": "气相对流\n时间 t / s = 2.390000015\n壁面热流 / (W/m²) = 1330652.542",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.3900000148147655,
+          "y": 1330652.5424194606,
+          "source_index": 90
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.390000015\n壁面热流 / (W/m²) = 1330652.542",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 97,
+      "source_indices": [
+        97
+      ],
+      "x_display_bp": 164.77421543526592,
+      "y_display_bp": 60.9509861730245,
+      "x_normalized": 0.7568838744313791,
+      "y_normalized": 0.3894850864143615,
+      "tooltip": "气相对流\n时间 t / s = 2.459999996\n壁面热流 / (W/m²) = 1345626.976",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4599999964270953,
+          "y": 1345626.9759984368,
+          "source_index": 97
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.459999996\n壁面热流 / (W/m²) = 1345626.976",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 104,
+      "source_indices": [
+        104
+      ],
+      "x_display_bp": 173.80042257468617,
+      "y_display_bp": 59.86995411596921,
+      "x_normalized": 0.7983454017283399,
+      "y_normalized": 0.3825771446303905,
+      "tooltip": "气相对流\n时间 t / s = 2.529999991\n壁面热流 / (W/m²) = 1300862.545",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5299999905308335,
+          "y": 1300862.5451797624,
+          "source_index": 104
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.529999991\n壁面热流 / (W/m²) = 1300862.545",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "气相对流",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 182.82663035023532,
+      "y_display_bp": 59.920446920470305,
+      "x_normalized": 0.8398069319473338,
+      "y_normalized": 0.3828998005143918,
+      "tooltip": "气相对流\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 1302953.401",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5999999895678747,
+          "y": 1302953.400524133,
+          "source_index": 112
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_wall_heat_flux.csv",
+      "display_tooltip": "气相对流\n时间 t / s = 2.59999999\n壁面热流 / (W/m²) = 1302953.401",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 21,
+      "source_indices": [
+        21
+      ],
+      "x_display_bp": 35.82838784196802,
+      "y_display_bp": 94.689637769671,
+      "x_normalized": 0.16457628963866966,
+      "y_normalized": 0.6050796560464385,
+      "tooltip": "实测热流\n时间 t / s = 1.459999993\n壁面热流 / (W/m²) = 2742710",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.4599999929026681,
+          "y": 2742710.0,
+          "source_index": 21
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 1.459999993\n壁面热流 / (W/m²) = 2742710",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 22,
+      "source_indices": [
+        22
+      ],
+      "x_display_bp": 48.72297055585181,
+      "y_display_bp": 99.062844166623,
+      "x_normalized": 0.22380704790918615,
+      "y_normalized": 0.6330250393514675,
+      "tooltip": "实测热流\n时间 t / s = 1.559999993\n壁面热流 / (W/m²) = 2923800",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.5599999929026682,
+          "y": 2923800.0,
+          "source_index": 22
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 1.559999993\n壁面热流 / (W/m²) = 2923800",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 23,
+      "source_indices": [
+        23
+      ],
+      "x_display_bp": 61.61755326973559,
+      "y_display_bp": 96.47886335888174,
+      "x_normalized": 0.28303780617970264,
+      "y_normalized": 0.6165130507621578,
+      "tooltip": "实测热流\n时间 t / s = 1.659999993\n壁面热流 / (W/m²) = 2816800",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6599999929026683,
+          "y": 2816800.0,
+          "source_index": 23
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 1.659999993\n壁面热流 / (W/m²) = 2816800",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 24,
+      "source_indices": [
+        24
+      ],
+      "x_display_bp": 74.51213598361937,
+      "y_display_bp": 89.72018383867099,
+      "x_normalized": 0.3422685644502192,
+      "y_normalized": 0.5733241699538387,
+      "tooltip": "实测热流\n时间 t / s = 1.759999993\n壁面热流 / (W/m²) = 2536930",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7599999929026684,
+          "y": 2536930.0,
+          "source_index": 24
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 1.759999993\n壁面热流 / (W/m²) = 2536930",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 25,
+      "source_indices": [
+        25
+      ],
+      "x_display_bp": 87.40671869750311,
+      "y_display_bp": 84.35299005810562,
+      "x_normalized": 0.4014993227207354,
+      "y_normalized": 0.5390270721596883,
+      "tooltip": "实测热流\n时间 t / s = 1.859999993\n壁面热流 / (W/m²) = 2314680",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.859999992902668,
+          "y": 2314680.0,
+          "source_index": 25
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 1.859999993\n壁面热流 / (W/m²) = 2314680",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 26,
+      "source_indices": [
+        26
+      ],
+      "x_display_bp": 100.30130141138687,
+      "y_display_bp": 80.32777584283164,
+      "x_normalized": 0.4607300809912519,
+      "y_normalized": 0.5133054061964532,
+      "tooltip": "实测热流\n时间 t / s = 1.959999993\n壁面热流 / (W/m²) = 2148000",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9599999929026681,
+          "y": 2148000.0,
+          "source_index": 26
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 1.959999993\n壁面热流 / (W/m²) = 2148000",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 113.19588412527064,
+      "y_display_bp": 76.89880916160564,
+      "x_normalized": 0.5199608392617683,
+      "y_normalized": 0.4913938430207887,
+      "tooltip": "实测热流\n时间 t / s = 2.059999993\n壁面热流 / (W/m²) = 2006010",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.059999992902668,
+          "y": 2006009.9999999998,
+          "source_index": 27
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 2.059999993\n壁面热流 / (W/m²) = 2006010",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 28,
+      "source_indices": [
+        28
+      ],
+      "x_display_bp": 126.09046683915446,
+      "y_display_bp": 74.01634234654023,
+      "x_normalized": 0.579191597532285,
+      "y_normalized": 0.47297448827293803,
+      "tooltip": "实测热流\n时间 t / s = 2.159999993\n壁面热流 / (W/m²) = 1886650",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1599999929026685,
+          "y": 1886650.0,
+          "source_index": 28
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 2.159999993\n壁面热流 / (W/m²) = 1886650",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 29,
+      "source_indices": [
+        29
+      ],
+      "x_display_bp": 138.98504955303818,
+      "y_display_bp": 72.42610742887891,
+      "x_normalized": 0.6384223558028012,
+      "y_normalized": 0.46281267099624607,
+      "tooltip": "实测热流\n时间 t / s = 2.259999993\n壁面热流 / (W/m²) = 1820800",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.259999992902668,
+          "y": 1820800.0,
+          "source_index": 29
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 2.259999993\n壁面热流 / (W/m²) = 1820800",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 30,
+      "source_indices": [
+        30
+      ],
+      "x_display_bp": 151.8796322669219,
+      "y_display_bp": 71.23337086724955,
+      "x_normalized": 0.6976531140733174,
+      "y_normalized": 0.455190922244601,
+      "tooltip": "实测热流\n时间 t / s = 2.359999993\n壁面热流 / (W/m²) = 1771410",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.359999992902668,
+          "y": 1771410.0,
+          "source_index": 30
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 2.359999993\n壁面热流 / (W/m²) = 1771410",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 31,
+      "source_indices": [
+        31
+      ],
+      "x_display_bp": 164.77421498080577,
+      "y_display_bp": 70.53762799742688,
+      "x_normalized": 0.7568838723438343,
+      "y_normalized": 0.4507450307375168,
+      "tooltip": "实测热流\n时间 t / s = 2.459999993\n壁面热流 / (W/m²) = 1742600",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4599999929026684,
+          "y": 1742600.0,
+          "source_index": 31
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 2.459999993\n壁面热流 / (W/m²) = 1742600",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 5,
+      "series_label": "实测热流",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 177.6687976946895,
+      "y_display_bp": 69.8418851276042,
+      "x_normalized": 0.8161146306143505,
+      "y_normalized": 0.4462991392304325,
+      "tooltip": "实测热流\n时间 t / s = 2.559999993\n壁面热流 / (W/m²) = 1713790",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.559999992902668,
+          "y": 1713790.0,
+          "source_index": 32
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "壁面热流 / (W/m²)",
+      "source_file": "bentSRM_wall_model_experimental_heat_flux_aligned.csv",
+      "display_tooltip": "实测热流\n时间 t / s = 2.559999993\n壁面热流 / (W/m²) = 1713790",
+      "overlapping_hotspot_indices": []
+    }
+  ],
+  "mapped_source_points": 626,
+  "visible_source_points": 577,
+  "excluded_invalid_display_points": 0,
+  "tooltip_schema": [
+    "legend",
+    "x_axis_value",
+    "y_axis_value"
+  ],
+  "tooltip_line_count": 3,
+  "point_map": "plot_data/chapter5/point_maps/bentSRM_wall_model_wall_heat_flux-redrawn.json",
+  "pdf_filename": "content/figures/chapter5/redrawn/bentSRM_wall_model_wall_heat_flux-redrawn.pdf"
+}

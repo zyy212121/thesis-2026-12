@@ -1,0 +1,2145 @@
+{
+  "figure_id": "JFM_AST_spreading_combined-redrawn",
+  "input_points": 703,
+  "mapped_source_points": 703,
+  "visible_source_points": 692,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 71,
+  "hotspots": 70,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 281.1968503937008,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "原始 Liu 模型",
+      "input_points": 320,
+      "finite_source_points": 320,
+      "mapped_source_points": 320,
+      "visible_source_points": 314,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 22,
+      "hotspots": 22,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        319
+      ],
+      "retained_required_source_indices": [
+        0,
+        319
+      ],
+      "same_series_overlap_pairs": 0,
+      "excluded_hidden_or_edge_points": 6
+    },
+    {
+      "label": "表面能修正模型",
+      "input_points": 320,
+      "finite_source_points": 320,
+      "mapped_source_points": 320,
+      "visible_source_points": 315,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 22,
+      "hotspots": 22,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        319
+      ],
+      "retained_required_source_indices": [
+        0,
+        319
+      ],
+      "same_series_overlap_pairs": 0,
+      "excluded_hidden_or_edge_points": 5
+    },
+    {
+      "label": "Li 等实验",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 21,
+      "visible_source_points": 21,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 12,
+      "hotspots": 12,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        320,
+        340
+      ],
+      "retained_required_source_indices": [
+        320,
+        340
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "原始 Liu 模型",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 21,
+      "visible_source_points": 21,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 8,
+      "hotspots": 7,
+      "grouped_endpoint_extrema_hotspots": 1,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        320,
+        321,
+        340
+      ],
+      "retained_required_source_indices": [
+        320,
+        321,
+        340
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "表面能修正模型",
+      "input_points": 21,
+      "finite_source_points": 21,
+      "mapped_source_points": 21,
+      "visible_source_points": 21,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 7,
+      "hotspots": 7,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        320,
+        340
+      ],
+      "retained_required_source_indices": [
+        320,
+        340
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      22
+    ],
+    [
+      1,
+      23
+    ],
+    [
+      2,
+      24
+    ],
+    [
+      3,
+      25
+    ],
+    [
+      4,
+      26
+    ],
+    [
+      5,
+      27
+    ],
+    [
+      6,
+      28
+    ],
+    [
+      7,
+      29
+    ],
+    [
+      8,
+      30
+    ],
+    [
+      9,
+      31
+    ],
+    [
+      10,
+      32
+    ],
+    [
+      11,
+      33
+    ],
+    [
+      12,
+      34
+    ],
+    [
+      13,
+      35
+    ],
+    [
+      14,
+      36
+    ],
+    [
+      15,
+      37
+    ],
+    [
+      16,
+      38
+    ],
+    [
+      17,
+      39
+    ],
+    [
+      18,
+      40
+    ],
+    [
+      19,
+      41
+    ],
+    [
+      20,
+      42
+    ],
+    [
+      21,
+      43
+    ],
+    [
+      47,
+      57
+    ],
+    [
+      49,
+      58
+    ],
+    [
+      50,
+      65
+    ],
+    [
+      50,
+      66
+    ],
+    [
+      53,
+      68
+    ],
+    [
+      54,
+      61
+    ],
+    [
+      55,
+      69
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 52.94053654681162,
+      "y_display_bp": 38.9747314227067,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.19281586949826762,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 10\n最大铺展因子 βmax = 1.556331732",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.0,
+          "y": 1.5563317322199757,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 10\n最大铺展因子 βmax = 1.556331732",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 16,
+      "source_indices": [
+        16
+      ],
+      "x_display_bp": 62.129779590396474,
+      "y_display_bp": 41.35258441342852,
+      "x_normalized": 0.2209476368722097,
+      "y_normalized": 0.20457958858519298,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 17.81491272\n最大铺展因子 βmax = 1.702810305",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 17.814912723757335,
+          "y": 1.7028103053723662,
+          "source_index": 16,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 17.81491272\n最大铺展因子 βmax = 1.702810305",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 71.31902263398132,
+      "y_display_bp": 44.03460246855381,
+      "x_normalized": 0.25362667659373955,
+      "y_normalized": 0.2178480736890506,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 31.73711154\n最大铺展因子 βmax = 1.868025808",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 31.737111535509097,
+          "y": 1.8680258083561925,
+          "source_index": 32,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 31.73711154\n最大铺展因子 βmax = 1.868025808",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 48,
+      "source_indices": [
+        48
+      ],
+      "x_display_bp": 80.50826567756617,
+      "y_display_bp": 47.028821751523054,
+      "x_normalized": 0.2863057163152695,
+      "y_normalized": 0.23266108133373806,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 56.53938721\n最大铺展因子 βmax = 2.052473278",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 56.53938721092467,
+          "y": 2.0524732783999866,
+          "source_index": 48,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 56.53938721\n最大铺展因子 βmax = 2.052473278",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 89.697508721151,
+      "y_display_bp": 50.35166097730601,
+      "x_normalized": 0.3189847560367993,
+      "y_normalized": 0.2490998382188983,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 100.7244249\n最大铺展因子 βmax = 2.257164128",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 100.72442486173446,
+          "y": 2.257164127879176,
+          "source_index": 64,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 100.7244249\n最大铺展因子 βmax = 2.257164128",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 80,
+      "source_indices": [
+        80
+      ],
+      "x_display_bp": 98.88675176473585,
+      "y_display_bp": 54.02656612407828,
+      "x_normalized": 0.3516637957583292,
+      "y_normalized": 0.26728033633480663,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 179.4396838\n最大铺展因子 βmax = 2.483542657",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 179.4396838062453,
+          "y": 2.483542656942982,
+          "source_index": 80,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 179.4396838\n最大铺展因子 βmax = 2.483542657",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 96,
+      "source_indices": [
+        96
+      ],
+      "x_display_bp": 108.0759948083207,
+      "y_display_bp": 58.08293018732999,
+      "x_normalized": 0.3843428354798591,
+      "y_normalized": 0.28734798876772977,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 319.6702306\n最大铺展因子 βmax = 2.733419509",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 319.67023061868724,
+          "y": 2.733419509082347,
+          "source_index": 96,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 319.6702306\n最大铺展因子 βmax = 2.733419509",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 117.26523785190555,
+      "y_display_bp": 62.555421965541676,
+      "x_normalized": 0.41702187520138906,
+      "y_normalized": 0.30947430906707435,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 569.4897259\n最大铺展因子 βmax = 3.008930324",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 569.4897258855293,
+          "y": 3.0089303235290275,
+          "source_index": 112,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 569.4897259\n最大铺展因子 βmax = 3.008930324",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 128,
+      "source_indices": [
+        128
+      ],
+      "x_display_bp": 126.45448089549038,
+      "y_display_bp": 67.48367189411515,
+      "x_normalized": 0.44970091492291886,
+      "y_normalized": 0.3338553570023799,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 1014.540976\n最大铺展因子 βmax = 3.312516382",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1014.5409763727192,
+          "y": 3.3125163822519763,
+          "source_index": 128,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 1014.540976\n最大铺展因子 βmax = 3.312516382",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 144,
+      "source_indices": [
+        144
+      ],
+      "x_display_bp": 135.64372393907524,
+      "y_display_bp": 72.91222783403433,
+      "x_normalized": 0.48237995464444877,
+      "y_normalized": 0.36071151984089234,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 1807.395895\n最大铺展因子 βmax = 3.646921886",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1807.3958948755544,
+          "y": 3.646921886486244,
+          "source_index": 144,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 1807.395895\n最大铺展因子 βmax = 3.646921886",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 160,
+      "source_indices": [
+        160
+      ],
+      "x_display_bp": 144.83296698266008,
+      "y_display_bp": 78.89070700186124,
+      "x_normalized": 0.5150589943659787,
+      "y_normalized": 0.39028826397594596,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 3219.860012\n最大铺展因子 βmax = 4.015203316",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3219.860012448529,
+          "y": 4.015203315801497,
+          "source_index": 160,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 3219.860012\n最大铺展因子 βmax = 4.015203316",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 176,
+      "source_indices": [
+        176
+      ],
+      "x_display_bp": 154.02221002624492,
+      "y_display_bp": 85.47409225687717,
+      "x_normalized": 0.5477380340875085,
+      "y_normalized": 0.42285760071930134,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 5736.15251\n最大铺展因子 βmax = 4.42074768",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5736.152510448676,
+          "y": 4.420747679742384,
+          "source_index": 176,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 5736.15251\n最大铺展因子 βmax = 4.42074768",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 192,
+      "source_indices": [
+        192
+      ],
+      "x_display_bp": 163.2114530698298,
+      "y_display_bp": 92.72313981905492,
+      "x_normalized": 0.5804170738090385,
+      "y_normalized": 0.4587201033643172,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 10218.90563\n最大铺展因子 βmax = 4.867297634",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10218.90563438047,
+          "y": 4.8672976337407095,
+          "source_index": 192,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 10218.90563\n最大铺展因子 βmax = 4.867297634",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 208,
+      "source_indices": [
+        208
+      ],
+      "x_display_bp": 172.4006961134146,
+      "y_display_bp": 100.70487916313016,
+      "x_normalized": 0.6130961135305683,
+      "y_normalized": 0.4982073802629021,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 18204.8912\n最大铺展因子 βmax = 5.358982273",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 18204.89120088,
+          "y": 5.358982273184937,
+          "source_index": 208,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 18204.8912\n最大铺展因子 βmax = 5.358982273",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 224,
+      "source_indices": [
+        224
+      ],
+      "x_display_bp": 181.58993915699943,
+      "y_display_bp": 109.49319514102164,
+      "x_normalized": 0.6457751532520982,
+      "y_normalized": 0.5416849547027207,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 32431.85479\n最大铺展因子 βmax = 5.900352993",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 32431.85478891753,
+          "y": 5.90035299285383,
+          "source_index": 224,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 32431.85479\n最大铺展因子 βmax = 5.900352993",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 239,
+      "source_indices": [
+        239
+      ],
+      "x_display_bp": 190.20485451036026,
+      "y_display_bp": 118.537052742354,
+      "x_normalized": 0.6764117529910325,
+      "y_normalized": 0.5864267451747771,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 55729.03266\n最大铺展因子 βmax = 6.457465381",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 55729.03266368744,
+          "y": 6.457465380543712,
+          "source_index": 239,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 55729.03266\n最大铺展因子 βmax = 6.457465381",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 253,
+      "source_indices": [
+        253
+      ],
+      "x_display_bp": 198.24544217349697,
+      "y_display_bp": 127.7469233084425,
+      "x_normalized": 0.7050059127473711,
+      "y_normalized": 0.6319898353191845,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 92367.08572\n最大铺展因子 βmax = 7.024804364",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 92367.08571873848,
+          "y": 7.024804364367656,
+          "source_index": 253,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 92367.08572\n最大铺展因子 βmax = 7.024804364",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 266,
+      "source_indices": [
+        266
+      ],
+      "x_display_bp": 205.71170214640966,
+      "y_display_bp": 137.0220411463936,
+      "x_normalized": 0.7315576325211142,
+      "y_normalized": 0.6778757168978712,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 147665.4852\n最大铺展因子 βmax = 7.596162658",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 147665.48524205657,
+          "y": 7.596162657762802,
+          "source_index": 266,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 147665.4852\n最大铺展因子 βmax = 7.596162658",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 278,
+      "source_indices": [
+        278
+      ],
+      "x_display_bp": 212.60363442909835,
+      "y_display_bp": 146.25192288910677,
+      "x_normalized": 0.7560669123122618,
+      "y_normalized": 0.7235378063754291,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 227701.9612\n最大铺展因子 βmax = 8.164734354",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 227701.96117090777,
+          "y": 8.164734353874053,
+          "source_index": 278,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 227701.9612\n最大铺展因子 βmax = 8.164734354",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 289,
+      "source_indices": [
+        289
+      ],
+      "x_display_bp": 218.92123902156294,
+      "y_display_bp": 155.31832419649024,
+      "x_normalized": 0.7785337521208135,
+      "y_normalized": 0.7683911251152961,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 338672.9918\n最大铺展因子 βmax = 8.723235461",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 338672.9917824151,
+          "y": 8.72323546067686,
+          "source_index": 289,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 338672.9918\n最大铺展因子 βmax = 8.723235461",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 300,
+      "source_indices": [
+        300
+      ],
+      "x_display_bp": 225.23884361402747,
+      "y_display_bp": 165.00491527537494,
+      "x_normalized": 0.8010005919293652,
+      "y_normalized": 0.8163126479371616,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 503725.988\n最大铺展因子 βmax = 9.319940995",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 503725.9880109723,
+          "y": 9.319940995241884,
+          "source_index": 300,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 503725.988\n最大铺展因子 βmax = 9.319940995",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 319,
+      "source_indices": [
+        319
+      ],
+      "x_display_bp": 236.15106972828448,
+      "y_display_bp": 183.32275615763817,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "原始 Liu 模型\nWeber 数 We = 1000000\n最大铺展因子 βmax = 10.44834179",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1000000.0,
+          "y": 10.448341786264688,
+          "source_index": 319,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWeber 数 We = 1000000\n最大铺展因子 βmax = 10.44834179",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 52.94053654681162,
+      "y_display_bp": 36.75432961245986,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "表面能修正模型\nWeber 数 We = 10\n最大铺展因子 βmax = 1.419552339",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.0,
+          "y": 1.4195523391039993,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 10\n最大铺展因子 βmax = 1.419552339",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 16,
+      "source_indices": [
+        16
+      ],
+      "x_display_bp": 62.129779590396474,
+      "y_display_bp": 39.38410118778621,
+      "x_normalized": 0.2209476368722097,
+      "y_normalized": 0.19484110442148048,
+      "tooltip": "表面能修正模型\nWeber 数 We = 17.81491272\n最大铺展因子 βmax = 1.581549397",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 17.814912723757335,
+          "y": 1.5815493967747438,
+          "source_index": 16,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 17.81491272\n最大铺展因子 βmax = 1.581549397",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 32,
+      "source_indices": [
+        32
+      ],
+      "x_display_bp": 71.31902263398132,
+      "y_display_bp": 42.34324184903644,
+      "x_normalized": 0.25362667659373955,
+      "y_normalized": 0.20948057103841342,
+      "tooltip": "表面能修正模型\nWeber 数 We = 31.73711154\n最大铺展因子 βmax = 1.763835982",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 31.737111535509097,
+          "y": 1.7638359819877254,
+          "source_index": 32,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 31.73711154\n最大铺展因子 βmax = 1.763835982",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 48,
+      "source_indices": [
+        48
+      ],
+      "x_display_bp": 80.50826567756617,
+      "y_display_bp": 45.61624041410286,
+      "x_normalized": 0.2863057163152695,
+      "y_normalized": 0.2256727561068702,
+      "tooltip": "表面能修正模型\nWeber 数 We = 56.53938721\n最大铺展因子 βmax = 1.965456587",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 56.53938721092467,
+          "y": 1.9654565874715055,
+          "source_index": 48,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 56.53938721\n最大铺展因子 βmax = 1.965456587",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 64,
+      "source_indices": [
+        64
+      ],
+      "x_display_bp": 89.697508721151,
+      "y_display_bp": 49.19876556648721,
+      "x_normalized": 0.3189847560367993,
+      "y_normalized": 0.2433962317291797,
+      "tooltip": "表面能修正模型\nWeber 数 We = 100.7244249\n最大铺展因子 βmax = 2.186144399",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 100.72442486173446,
+          "y": 2.1861443989768388,
+          "source_index": 64,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 100.7244249\n最大铺展因子 βmax = 2.186144399",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 80,
+      "source_indices": [
+        80
+      ],
+      "x_display_bp": 98.88675176473585,
+      "y_display_bp": 53.10219743074339,
+      "x_normalized": 0.3516637957583292,
+      "y_normalized": 0.2627072976803695,
+      "tooltip": "表面能修正模型\nWeber 数 We = 179.4396838\n最大铺展因子 βmax = 2.426600446",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 179.4396838062453,
+          "y": 2.4266004457151418,
+          "source_index": 80,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 179.4396838\n最大铺展因子 βmax = 2.426600446",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 96,
+      "source_indices": [
+        96
+      ],
+      "x_display_bp": 108.0759948083207,
+      "y_display_bp": 57.35175737331615,
+      "x_normalized": 0.3843428354798591,
+      "y_normalized": 0.28373072915512243,
+      "tooltip": "表面能修正模型\nWeber 数 We = 319.6702306\n最大铺展因子 βmax = 2.688378394",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 319.67023061868724,
+          "y": 2.688378393865189,
+          "source_index": 96,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 319.6702306\n最大铺展因子 βmax = 2.688378394",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 112,
+      "source_indices": [
+        112
+      ],
+      "x_display_bp": 117.26523785190555,
+      "y_display_bp": 61.98303530679563,
+      "x_normalized": 0.41702187520138906,
+      "y_normalized": 0.3066425966404166,
+      "tooltip": "表面能修正模型\nWeber 数 We = 569.4897259\n最大铺展因子 βmax = 2.973670624",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 569.4897258855293,
+          "y": 2.973670624383736,
+          "source_index": 112,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 569.4897259\n最大铺展因子 βmax = 2.973670624",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 128,
+      "source_indices": [
+        128
+      ],
+      "x_display_bp": 126.45448089549038,
+      "y_display_bp": 67.03918753627833,
+      "x_normalized": 0.44970091492291886,
+      "y_normalized": 0.3316564030954197,
+      "tooltip": "表面能修正模型\nWeber 数 We = 1014.540976\n最大铺展因子 βmax = 3.285135617",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1014.5409763727192,
+          "y": 3.285135617007641,
+          "source_index": 128,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 1014.540976\n最大铺展因子 βmax = 3.285135617",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 144,
+      "source_indices": [
+        144
+      ],
+      "x_display_bp": 135.64372393907524,
+      "y_display_bp": 72.56925875737511,
+      "x_normalized": 0.48237995464444877,
+      "y_normalized": 0.3590147825366672,
+      "tooltip": "表面能修正模型\nWeber 数 We = 1807.395895\n最大铺展因子 βmax = 3.625794583",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1807.3958948755544,
+          "y": 3.625794583334848,
+          "source_index": 144,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 1807.395895\n最大铺展因子 βmax = 3.625794583",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 160,
+      "source_indices": [
+        160
+      ],
+      "x_display_bp": 144.83296698266008,
+      "y_display_bp": 78.62741866005722,
+      "x_normalized": 0.5150589943659787,
+      "y_normalized": 0.38898572336307785,
+      "tooltip": "表面能修正模型\nWeber 数 We = 3219.860012\n最大铺展因子 βmax = 3.998984441",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3219.860012448529,
+          "y": 3.998984440713089,
+          "source_index": 160,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 3219.860012\n最大铺展因子 βmax = 3.998984441",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 176,
+      "source_indices": [
+        176
+      ],
+      "x_display_bp": 154.02221002624492,
+      "y_display_bp": 85.27281115147971,
+      "x_normalized": 0.5477380340875085,
+      "y_normalized": 0.42186182243080306,
+      "tooltip": "表面能修正模型\nWeber 数 We = 5736.15251\n最大铺展因子 βmax = 4.408348524",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5736.152510448676,
+          "y": 4.408348524186428,
+          "source_index": 176,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 5736.15251\n最大铺展因子 βmax = 4.408348524",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 192,
+      "source_indices": [
+        192
+      ],
+      "x_display_bp": 163.2114530698298,
+      "y_display_bp": 92.56978629185747,
+      "x_normalized": 0.5804170738090385,
+      "y_normalized": 0.45796143248685794,
+      "tooltip": "表面能修正模型\nWeber 数 We = 10218.90563\n最大铺展因子 βmax = 4.857850874",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10218.90563438047,
+          "y": 4.857850874021156,
+          "source_index": 192,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 10218.90563\n最大铺展因子 βmax = 4.857850874",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 208,
+      "source_indices": [
+        208
+      ],
+      "x_display_bp": 172.4006961134146,
+      "y_display_bp": 100.58836946888164,
+      "x_normalized": 0.6130961135305683,
+      "y_normalized": 0.497630983269736,
+      "tooltip": "表面能修正模型\nWeber 数 We = 18204.8912\n最大铺展因子 βmax = 5.351805137",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 18204.89120088,
+          "y": 5.351805137408027,
+          "source_index": 208,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 18204.8912\n最大铺展因子 βmax = 5.351805137",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 224,
+      "source_indices": [
+        224
+      ],
+      "x_display_bp": 181.58993915699943,
+      "y_display_bp": 109.40488380454202,
+      "x_normalized": 0.6457751532520982,
+      "y_normalized": 0.5412480606816896,
+      "tooltip": "表面能修正模型\nWeber 数 We = 32431.85479\n最大铺展因子 βmax = 5.894912909",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 32431.85478891753,
+          "y": 5.894912909462977,
+          "source_index": 224,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 32431.85479\n最大铺展因子 βmax = 5.894912909",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 239,
+      "source_indices": [
+        239
+      ],
+      "x_display_bp": 190.20485451036026,
+      "y_display_bp": 118.4690660795147,
+      "x_normalized": 0.6764117529910325,
+      "y_normalized": 0.5860904014199614,
+      "tooltip": "表面能修正模型\nWeber 数 We = 55729.03266\n最大铺展因子 βmax = 6.453277321",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 55729.03266368744,
+          "y": 6.453277321229301,
+          "source_index": 239,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 55729.03266\n最大铺展因子 βmax = 6.453277321",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 253,
+      "source_indices": [
+        253
+      ],
+      "x_display_bp": 198.24544217349697,
+      "y_display_bp": 127.6937322794409,
+      "x_normalized": 0.7050059127473711,
+      "y_normalized": 0.6317266885537786,
+      "tooltip": "表面能修正模型\nWeber 数 We = 92367.08572\n最大铺展因子 βmax = 7.021527734",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 92367.08571873848,
+          "y": 7.021527733699964,
+          "source_index": 253,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 92367.08572\n最大铺展因子 βmax = 7.021527734",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 266,
+      "source_indices": [
+        266
+      ],
+      "x_display_bp": 205.71170214640966,
+      "y_display_bp": 136.97973052434912,
+      "x_normalized": 0.7315576325211142,
+      "y_normalized": 0.6776663977035953,
+      "tooltip": "表面能修正模型\nWeber 数 We = 147665.4852\n最大铺展因子 βmax = 7.593556273",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 147665.48524205657,
+          "y": 7.593556273108051,
+          "source_index": 266,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 147665.4852\n最大铺展因子 βmax = 7.593556273",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 278,
+      "source_indices": [
+        278
+      ],
+      "x_display_bp": 212.60363442909835,
+      "y_display_bp": 146.21769356648815,
+      "x_normalized": 0.7560669123122618,
+      "y_normalized": 0.7233684670018882,
+      "tooltip": "表面能修正模型\nWeber 数 We = 227701.9612\n最大铺展因子 βmax = 8.162625787",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 227701.96117090777,
+          "y": 8.162625786878236,
+          "source_index": 278,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 227701.9612\n最大铺展因子 βmax = 8.162625787",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 289,
+      "source_indices": [
+        289
+      ],
+      "x_display_bp": 218.92123902156294,
+      "y_display_bp": 155.29015387104346,
+      "x_normalized": 0.7785337521208135,
+      "y_normalized": 0.7682517608247212,
+      "tooltip": "表面能修正模型\nWeber 数 We = 338672.9918\n最大铺展因子 βmax = 8.721500135",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 338672.9917824151,
+          "y": 8.721500135115194,
+          "source_index": 289,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 338672.9918\n最大铺展因子 βmax = 8.721500135",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 300,
+      "source_indices": [
+        300
+      ],
+      "x_display_bp": 225.23884361402747,
+      "y_display_bp": 164.98174158969564,
+      "x_normalized": 0.8010005919293652,
+      "y_normalized": 0.8161980030328703,
+      "tooltip": "表面能修正模型\nWeber 数 We = 503725.988\n最大铺展因子 βmax = 9.318513469",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 503725.9880109723,
+          "y": 9.31851346863438,
+          "source_index": 300,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 503725.988\n最大铺展因子 βmax = 9.318513469",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 319,
+      "source_indices": [
+        319
+      ],
+      "x_display_bp": 236.15106972828448,
+      "y_display_bp": 183.30623107247106,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.9068529541706408,
+      "tooltip": "表面能修正模型\nWeber 数 We = 1000000\n最大铺展因子 βmax = 10.44732382",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1000000.0,
+          "y": 10.447323821358554,
+          "source_index": 319,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "Weber 数 We",
+      "y_label": "最大铺展因子 βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWeber 数 We = 1000000\n最大铺展因子 βmax = 10.44732382",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 320,
+      "source_indices": [
+        320
+      ],
+      "x_display_bp": 68.69664240041831,
+      "y_display_bp": 104.98193216924034,
+      "x_normalized": 0.24430089563320803,
+      "y_normalized": 0.519366825476753,
+      "tooltip": "Li 等实验\nWe = 1.695269023\nβmax = 0.975",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6952690225035008,
+          "y": 0.975,
+          "source_index": 320,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 1.695269023\nβmax = 0.975",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 321,
+      "source_indices": [
+        321
+      ],
+      "x_display_bp": 70.0906536564146,
+      "y_display_bp": 129.9196670963378,
+      "x_normalized": 0.24925831693449413,
+      "y_normalized": 0.6427388377463293,
+      "tooltip": "Li 等实验\nWe = 1.823239227\nβmax = 1.162",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8232392269445368,
+          "y": 1.162,
+          "source_index": 321,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 1.823239227\nβmax = 1.162",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 322,
+      "source_indices": [
+        322
+      ],
+      "x_display_bp": 83.30613765936316,
+      "y_display_bp": 139.38800495635874,
+      "x_normalized": 0.2962555858741914,
+      "y_normalized": 0.6895806178059011,
+      "tooltip": "Li 等实验\nWe = 3.036420385\nβmax = 1.233",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.036420384822562,
+          "y": 1.233,
+          "source_index": 322,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 3.036420385\nβmax = 1.233",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 323,
+      "source_indices": [
+        323
+      ],
+      "x_display_bp": 85.79246461918979,
+      "y_display_bp": 151.52348024173773,
+      "x_normalized": 0.30509753042778626,
+      "y_normalized": 0.7496172654878874,
+      "tooltip": "Li 等实验\nWe = 3.264665148\nβmax = 1.324",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.2646651482616336,
+          "y": 1.324,
+          "source_index": 323,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 3.264665148\nβmax = 1.324",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 326,
+      "source_indices": [
+        326
+      ],
+      "x_display_bp": 91.98477956190133,
+      "y_display_bp": 128.85281212619458,
+      "x_normalized": 0.3271188117260716,
+      "y_normalized": 0.6374608906973634,
+      "tooltip": "Li 等实验\nWe = 3.833119532\nβmax = 1.154",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.833119531806577,
+          "y": 1.154,
+          "source_index": 326,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 3.833119532\nβmax = 1.154",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 327,
+      "source_indices": [
+        327
+      ],
+      "x_display_bp": 95.86915688203555,
+      "y_display_bp": 156.19097073611428,
+      "x_normalized": 0.340932541555178,
+      "y_normalized": 0.7727082838271131,
+      "tooltip": "Li 等实验\nWe = 4.189705289\nβmax = 1.359",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.189705289378842,
+          "y": 1.359,
+          "source_index": 327,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 4.189705289\nβmax = 1.359",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 330,
+      "source_indices": [
+        330
+      ],
+      "x_display_bp": 102.7581231925216,
+      "y_display_bp": 145.6557779059501,
+      "x_normalized": 0.365431273674122,
+      "y_normalized": 0.7205885567185754,
+      "tooltip": "Li 等实验\nWe = 4.822112254\nβmax = 1.28",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.822112254063107,
+          "y": 1.28,
+          "source_index": 330,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 4.822112254\nβmax = 1.28",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 332,
+      "source_indices": [
+        332
+      ],
+      "x_display_bp": 107.04959428187618,
+      "y_display_bp": 129.1195258687304,
+      "x_normalized": 0.3806927216005342,
+      "y_normalized": 0.6387803774596049,
+      "tooltip": "Li 等实验\nWe = 5.216069211\nβmax = 1.156",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.216069211221971,
+          "y": 1.156,
+          "source_index": 332,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 5.216069211\nβmax = 1.156",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 335,
+      "source_indices": [
+        335
+      ],
+      "x_display_bp": 115.18119152331512,
+      "y_display_bp": 140.18814618396615,
+      "x_normalized": 0.409610532130965,
+      "y_normalized": 0.6935390780926254,
+      "tooltip": "Li 等实验\nWe = 5.96254967\nβmax = 1.239",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.962549669642228,
+          "y": 1.239,
+          "source_index": 335,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 5.96254967\nβmax = 1.239",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 338,
+      "source_indices": [
+        338
+      ],
+      "x_display_bp": 129.62039471804937,
+      "y_display_bp": 154.9907588947032,
+      "x_normalized": 0.46095962503338567,
+      "y_normalized": 0.7667705933970266,
+      "tooltip": "Li 等实验\nWe = 7.288068224\nβmax = 1.35",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.288068223992216,
+          "y": 1.35,
+          "source_index": 338,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 7.288068224\nβmax = 1.35",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 339,
+      "source_indices": [
+        339
+      ],
+      "x_display_bp": 130.90524044061192,
+      "y_display_bp": 166.59280669501052,
+      "x_normalized": 0.46552882885186253,
+      "y_normalized": 0.8241682675545299,
+      "tooltip": "Li 等实验\nWe = 7.406017035\nβmax = 1.437",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.4060170347240275,
+          "y": 1.437,
+          "source_index": 339,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 7.406017035\nβmax = 1.437",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "Li 等实验",
+      "anchor_source_index": 340,
+      "source_indices": [
+        340
+      ],
+      "x_display_bp": 163.96611965478417,
+      "y_display_bp": 169.66001473417225,
+      "x_normalized": 0.5831008399461691,
+      "y_normalized": 0.8393423653203066,
+      "tooltip": "Li 等实验\nWe = 10.44100506\nβmax = 1.46",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.441005062144452,
+          "y": 1.46,
+          "source_index": 340,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "Li 等实验\nWe = 10.44100506\nβmax = 1.46",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 320,
+      "source_indices": [
+        320,
+        321
+      ],
+      "x_display_bp": 68.69664240041831,
+      "y_display_bp": 149.0465417699695,
+      "x_normalized": 0.24430089563320803,
+      "y_normalized": 0.7373633505103115,
+      "tooltip": "原始 Liu 模型\nWe = 1.695269023\nβmax = 1.30542624",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6952690225035008,
+          "y": 1.3054262403712795,
+          "source_index": 320,
+          "hover_values": {}
+        },
+        {
+          "x": 1.8232392269445368,
+          "y": 1.2747223089288295,
+          "source_index": 321,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWe = 1.695269023\nβmax = 1.30542624",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 322,
+      "source_indices": [
+        322
+      ],
+      "x_display_bp": 83.30613765936316,
+      "y_display_bp": 150.04179665653518,
+      "x_normalized": 0.2962555858741914,
+      "y_normalized": 0.7422870774821352,
+      "tooltip": "原始 Liu 模型\nWe = 3.036420385\nβmax = 1.312889335",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.036420384822562,
+          "y": 1.3128893345268575,
+          "source_index": 322,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWe = 3.036420385\nβmax = 1.312889335",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 327,
+      "source_indices": [
+        327
+      ],
+      "x_display_bp": 95.86915688203555,
+      "y_display_bp": 163.5081734948995,
+      "x_normalized": 0.340932541555178,
+      "y_normalized": 0.8089079639975405,
+      "tooltip": "原始 Liu 模型\nWe = 4.189705289\nβmax = 1.413869334",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.189705289378842,
+          "y": 1.4138693343598747,
+          "source_index": 327,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWe = 4.189705289\nβmax = 1.413869334",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 332,
+      "source_indices": [
+        332
+      ],
+      "x_display_bp": 107.04959428187618,
+      "y_display_bp": 165.11310803352956,
+      "x_normalized": 0.3806927216005342,
+      "y_normalized": 0.8168478993673958,
+      "tooltip": "原始 Liu 模型\nWe = 5.216069211\nβmax = 1.425904219",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.216069211221971,
+          "y": 1.4259042188271769,
+          "source_index": 332,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWe = 5.216069211\nβmax = 1.425904219",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 336,
+      "source_indices": [
+        336
+      ],
+      "x_display_bp": 116.46958892884797,
+      "y_display_bp": 171.27368117287463,
+      "x_normalized": 0.41419236654244207,
+      "y_normalized": 0.8473254991637205,
+      "tooltip": "原始 Liu 模型\nWe = 6.080824525\nβmax = 1.472100362",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.080824524797184,
+          "y": 1.4721003621587725,
+          "source_index": 336,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWe = 6.080824525\nβmax = 1.472100362",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 338,
+      "source_indices": [
+        338
+      ],
+      "x_display_bp": 129.62039471804937,
+      "y_display_bp": 170.0833869111608,
+      "x_normalized": 0.46095962503338567,
+      "y_normalized": 0.8414368730038121,
+      "tooltip": "原始 Liu 模型\nWe = 7.288068224\nβmax = 1.463174731",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.288068223992216,
+          "y": 1.4631747308778569,
+          "source_index": 338,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWe = 7.288068224\nβmax = 1.463174731",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "原始 Liu 模型",
+      "anchor_source_index": 340,
+      "source_indices": [
+        340
+      ],
+      "x_display_bp": 163.96611965478417,
+      "y_display_bp": 181.19751397273305,
+      "x_normalized": 0.5831008399461691,
+      "y_normalized": 0.896420704703619,
+      "tooltip": "原始 Liu 模型\nWe = 10.44100506\nβmax = 1.546515971",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.441005062144452,
+          "y": 1.5465159712346814,
+          "source_index": 340,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "原始 Liu 模型\nWe = 10.44100506\nβmax = 1.546515971",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 320,
+      "source_indices": [
+        320
+      ],
+      "x_display_bp": 68.69664240041831,
+      "y_display_bp": 114.91769453665506,
+      "x_normalized": 0.24430089563320803,
+      "y_normalized": 0.5685210489972031,
+      "tooltip": "表面能修正模型\nWe = 1.695269023\nβmax = 1.049505065",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.6952690225035008,
+          "y": 1.0495050650405164,
+          "source_index": 320,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWe = 1.695269023\nβmax = 1.049505065",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 322,
+      "source_indices": [
+        322
+      ],
+      "x_display_bp": 83.30613765936316,
+      "y_display_bp": 128.3255342273452,
+      "x_normalized": 0.2962555858741914,
+      "y_normalized": 0.6348523404181784,
+      "tooltip": "表面能修正模型\nWe = 3.036420385\nβmax = 1.150046114",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 3.036420384822562,
+          "y": 1.1500461137559972,
+          "source_index": 322,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWe = 3.036420385\nβmax = 1.150046114",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 327,
+      "source_indices": [
+        327
+      ],
+      "x_display_bp": 95.86915688203555,
+      "y_display_bp": 139.22165285209076,
+      "x_normalized": 0.340932541555178,
+      "y_normalized": 0.6887576403418765,
+      "tooltip": "表面能修正模型\nWe = 4.189705289\nβmax = 1.231752579",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 4.189705289378842,
+          "y": 1.231752579430768,
+          "source_index": 327,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWe = 4.189705289\nβmax = 1.231752579",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 332,
+      "source_indices": [
+        332
+      ],
+      "x_display_bp": 107.04959428187618,
+      "y_display_bp": 144.01057235537428,
+      "x_normalized": 0.3806927216005342,
+      "y_normalized": 0.7124493925176172,
+      "tooltip": "表面能修正模型\nWe = 5.216069211\nβmax = 1.267663136",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 5.216069211221971,
+          "y": 1.267663136252869,
+          "source_index": 332,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWe = 5.216069211\nβmax = 1.267663136",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 336,
+      "source_indices": [
+        336
+      ],
+      "x_display_bp": 116.46958892884797,
+      "y_display_bp": 149.64622923329364,
+      "x_normalized": 0.41419236654244207,
+      "y_normalized": 0.7403301255321579,
+      "tooltip": "表面能修正模型\nWe = 6.080824525\nβmax = 1.309923102",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 6.080824524797184,
+          "y": 1.3099231024948623,
+          "source_index": 336,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWe = 6.080824525\nβmax = 1.309923102",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 338,
+      "source_indices": [
+        338
+      ],
+      "x_display_bp": 129.62039471804937,
+      "y_display_bp": 152.11407272979784,
+      "x_normalized": 0.46095962503338567,
+      "y_normalized": 0.7525390458298582,
+      "tooltip": "表面能修正模型\nWe = 7.288068224\nβmax = 1.328428662",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 7.288068223992216,
+          "y": 1.3284286618488048,
+          "source_index": 338,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWe = 7.288068224\nβmax = 1.328428662",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "表面能修正模型",
+      "anchor_source_index": 340,
+      "source_indices": [
+        340
+      ],
+      "x_display_bp": 163.96611965478417,
+      "y_display_bp": 164.1559945460873,
+      "x_normalized": 0.5831008399461691,
+      "y_normalized": 0.8121128656018474,
+      "tooltip": "表面能修正模型\nWe = 10.44100506\nβmax = 1.418727135",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 10.441005062144452,
+          "y": 1.418727134674389,
+          "source_index": 340,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "We",
+      "y_label": "βmax",
+      "source_file": "JFM_AST_spreading_combined.csv",
+      "display_tooltip": "表面能修正模型\nWe = 10.44100506\nβmax = 1.418727135",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}

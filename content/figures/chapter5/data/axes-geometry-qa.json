@@ -1,0 +1,964 @@
+{
+  "master_style_sha256": "c2f95e606155b951549aa185ca1f4ed1384f4ec869760a2e6f92d92523134d90",
+  "master_module_sha256": "40131394f6c815d9ad26b75fc5260bcd2c3cdf4b92c02983f3fd5c727b131037",
+  "cartesian_axes_box_requirement": 1.25,
+  "canvas_used_as_axes_ratio_evidence": false,
+  "canvas_bp": [
+    391.8,
+    281.64
+  ],
+  "source_csv_bytes_unchanged": true,
+  "complete_chapter_tex_bytes_unchanged": true,
+  "source_points": 103518,
+  "series": 45,
+  "errorbar_endpoints_preserved": 24,
+  "total_rectangular_axes": 14,
+  "plot_geometry": [
+    {
+      "figure_id": "JFM_AST_spreading_combined-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/JFM_AST_spreading_combined-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.79999196114176,
+          "height_source_bp": 224.64002333261996,
+          "actual_compiled_ratio": 1.2499998343811016,
+          "margins_source_bp": {
+            "left": 60.99999377154578,
+            "right": 50.000008138513515,
+            "top": 15.999990698841698,
+            "bottom": 40.99999476809845
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            8.4,
+            12.0
+          ]
+        },
+        {
+          "role": "labelled_zoom_inset",
+          "width_source_bp": 146.01598221352785,
+          "height_source_bp": 116.81281128257076,
+          "actual_compiled_ratio": 1.2499997270018137,
+          "margins_source_bp": {
+            "left": 89.08000997549227,
+            "right": 156.70400168218092,
+            "top": 23.862413944562274,
+            "bottom": 140.96478357242708
+          },
+          "axis_label_font_sizes_source_bp": [
+            5.096,
+            7.28
+          ],
+          "tick_font_sizes_source_bp": [
+            6.24
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "single_drop_spreading_comparison-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/single_drop_spreading_comparison-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.8000141601654,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.249999938875231,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "single_drop_temperature_comparison-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/single_drop_temperature_comparison-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.79998669802643,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.2499998166256927,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "3-4a-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/3-4a-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.8000141601654,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.249999938875231,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "3-4b-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/3-4b-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.79998669802643,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.2499998166256927,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "3-11a-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/3-11a-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.8000141601654,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.249999938875231,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "3-12a-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/3-12a-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.79998669802643,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.2499998166256927,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            9.8,
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "3-13a-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/3-13a-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.8000141601654,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.249999938875231,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "3-14a-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/3-14a-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.79998669802643,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.2499998166256927,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            9.8,
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "ch5_inlet_particle_size_distribution-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/ch5_inlet_particle_size_distribution-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.79999196114176,
+          "height_source_bp": 224.64002333261996,
+          "actual_compiled_ratio": 1.2499998343811016,
+          "margins_source_bp": {
+            "left": 60.99999377154578,
+            "right": 50.000008138513515,
+            "top": 15.999990698841698,
+            "bottom": 40.99999476809845
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.79999196114176,
+          "height_source_bp": 224.64002333261996,
+          "actual_compiled_ratio": 1.2499998343811016,
+          "margins_source_bp": {
+            "left": 60.99999377154578,
+            "right": 50.000008138513515,
+            "top": 15.999990698841698,
+            "bottom": 40.99999476809845
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/bentSRM_wall_model_wall_heat_flux-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.8000141601654,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.249999938875231,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    },
+    {
+      "figure_id": "bentSRM_wall_model_temperature_comparison-redrawn",
+      "source_pdf": "content/figures/chapter5/redrawn/bentSRM_wall_model_temperature_comparison-redrawn.pdf",
+      "axes": [
+        {
+          "role": "main",
+          "width_source_bp": 280.79998669802643,
+          "height_source_bp": 224.64002231298792,
+          "actual_compiled_ratio": 1.2499998166256927,
+          "margins_source_bp": {
+            "left": 61.00000160910971,
+            "right": 49.999986912574386,
+            "top": 16.000046342359546,
+            "bottom": 40.99998487436876
+          },
+          "axis_label_font_sizes_source_bp": [
+            14.0
+          ],
+          "tick_font_sizes_source_bp": [
+            12.0
+          ]
+        }
+      ],
+      "legend_intersections_detected": false
+    }
+  ],
+  "native_fields_local_probe": 927,
+  "max_widget_center_error_bp": 0.008109375000003638,
+  "text_stroke_intersections": 0,
+  "validation_stage": "Current data-fitted local complete figure-environment probe; whole-chapter Overleaf compilation pending",
+  "data_fit_each_end_fraction": 0.05,
+  "datafit_axes": [
+    {
+      "figure": "3-11a-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        0.0045146726862302,
+        0.9954853273137696
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0.0,
+        23.27226169609002
+      ],
+      "x_limits": [
+        -0.04503386004514677,
+        1.0450338600451465
+      ],
+      "y_limits": [
+        -1.163613084804501,
+        24.435874780894522
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05,
+        0.04999999999999997,
+        0.05,
+        0.05000000000000008
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 3230,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.960906970500947,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "3-12a-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        0.45,
+        2.25
+      ],
+      "data_y_extent_including_errorbars_references": [
+        -4.018840125304871,
+        5.262654654121381
+      ],
+      "x_limits": [
+        0.36,
+        2.34
+      ],
+      "y_limits": [
+        -4.482914864276184,
+        5.726729393092693
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05000000000000001,
+        0.04999999999999992,
+        0.05000000000000001,
+        0.05000000000000001
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 2080,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 9.260906982421876,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "3-13a-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        0.0045489006823351,
+        0.9954510993176648
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0.0,
+        23.82436313668328
+      ],
+      "x_limits": [
+        -0.04499620924943139,
+        1.0449962092494314
+      ],
+      "y_limits": [
+        -1.1912181568341642,
+        25.015581293517446
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05,
+        0.050000000000000044,
+        0.05,
+        0.05000000000000002
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 1961,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.960906970500947,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "3-14a-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        1.25,
+        2.25
+      ],
+      "data_y_extent_including_errorbars_references": [
+        -5.908520604863343,
+        6.107278178727244
+      ],
+      "x_limits": [
+        1.2,
+        2.3
+      ],
+      "y_limits": [
+        -6.509310544042872,
+        6.708068117906773
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.050000000000000044,
+        0.04999999999999982,
+        0.05000000000000002,
+        0.05000000000000002
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 1040,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 9.260906982421876,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "3-4a-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        0.0,
+        1.0
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0.0,
+        303.787
+      ],
+      "x_limits": [
+        -0.05,
+        1.05
+      ],
+      "y_limits": [
+        -15.18935,
+        318.97634999999997
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05,
+        0.050000000000000044,
+        0.05,
+        0.049999999999999975
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 9692,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.960906970500947,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "3-4b-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        0.0,
+        1.0
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0.0,
+        11.0422
+      ],
+      "x_limits": [
+        -0.05,
+        1.05
+      ],
+      "y_limits": [
+        -0.55211,
+        11.59431
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05,
+        0.050000000000000044,
+        0.05,
+        0.05000000000000007
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 9552,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.960906970500947,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "JFM_AST_spreading_combined-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        10.0,
+        1000000.0
+      ],
+      "data_y_extent_including_errorbars_references": [
+        1.4195523391039993,
+        10.448341786264688
+      ],
+      "x_limits": [
+        5.62341325190349,
+        1778279.410038923
+      ],
+      "y_limits": [
+        0.9681128667459649,
+        10.899781258622722
+      ],
+      "x_scale": "log",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05,
+        0.05,
+        0.049999999999999996,
+        0.04999999999999997
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 70,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.960906970500947,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "JFM_AST_spreading_combined-redrawn",
+      "role": "inset",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        1.6952690225035008,
+        10.441005062144452
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0.975,
+        1.5465159712346814
+      ],
+      "x_limits": [
+        1.2579822205214533,
+        10.8782918641265
+      ],
+      "y_limits": [
+        0.9464242014382659,
+        1.5750917697964155
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.049999999999999996,
+        0.04999999999999997,
+        0.05000000000000003,
+        0.05000000000000003
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        146.01600000000002,
+        116.81280000000001
+      ],
+      "actual_pdf_scientific_segment_count": 10876,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 3.957664586162574,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        1.5099999951214076,
+        2.600000022745482
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0.4054790974363426,
+        1.0
+      ],
+      "x_limits": [
+        1.4554999937402038,
+        2.6545000241266856
+      ],
+      "y_limits": [
+        0.3757530523081597,
+        1.0297260451281829
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05000000000000008,
+        0.04999999999999988,
+        0.05000000000000003,
+        0.05000000000000003
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 109,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.960906970500947,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "bentSRM_wall_model_temperature_comparison-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        1.6,
+        2.6000001
+      ],
+      "data_y_extent_including_errorbars_references": [
+        337.82,
+        542.382259039
+      ],
+      "x_limits": [
+        1.549999995,
+        2.6500001049999997
+      ],
+      "y_limits": [
+        327.59188704805,
+        552.6103719909501
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": [
+        1.6,
+        2.6000001
+      ],
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.050000000000000024,
+        0.0499999999999998,
+        0.049999999999999906,
+        0.05000000000000018
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 226,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.960906970500947,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "bentSRM_wall_model_wall_heat_flux-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        1.5,
+        2.600000022745482
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0.0,
+        4698773.03193496
+      ],
+      "x_limits": [
+        1.444999998862726,
+        2.655000023882756
+      ],
+      "y_limits": [
+        -234938.651596748,
+        4933711.683531708
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.0499999999999999,
+        0.0499999999999999,
+        0.05,
+        0.05000000000000006
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 552,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.960906970500947,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "ch5_inlet_particle_size_distribution-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        10.0,
+        400.0
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0,
+        0.00678570248747
+      ],
+      "x_limits": [
+        -9.5,
+        419.5
+      ],
+      "y_limits": [
+        -0.00033928512437350004,
+        0.0071249876118435005
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05,
+        0.05,
+        0.05,
+        0.05000000000000002
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 80,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 8.966690661907183,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "single_drop_spreading_comparison-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        0.0,
+        10.0
+      ],
+      "data_y_extent_including_errorbars_references": [
+        0.0,
+        4.652459999960301
+      ],
+      "x_limits": [
+        -0.5,
+        10.5
+      ],
+      "y_limits": [
+        -0.23262299999801506,
+        4.885082999958316
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05,
+        0.05,
+        0.05,
+        0.05000000000000003
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 5425,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 7.61090697646141,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    },
+    {
+      "figure": "single_drop_temperature_comparison-redrawn",
+      "role": "main",
+      "padding_per_end_of_data_span": 0.05,
+      "data_x_extent": [
+        0.0,
+        10.0
+      ],
+      "data_y_extent_including_errorbars_references": [
+        1162.4603692065984,
+        2100.0
+      ],
+      "x_limits": [
+        -0.5,
+        10.5
+      ],
+      "y_limits": [
+        1115.5833876669283,
+        2146.87698153967
+      ],
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "preserved_observation_window_x": null,
+      "constant_extent_fallback": false,
+      "legend_used_to_determine_limits": false,
+      "padding_fractions_independent": [
+        0.05,
+        0.05,
+        0.0500000000000001,
+        0.04999999999999986
+      ],
+      "all_four_equal_5_percent": true,
+      "data_extents_match_original_values_errors_reference_and_window": true,
+      "axes_frame_width_height_bp": [
+        280.8,
+        224.64
+      ],
+      "actual_pdf_scientific_segment_count": 416,
+      "actual_pdf_stroke_to_spine_clearance_min_bp": 6.886750253438936,
+      "actual_pdf_clip_paths_respected": true,
+      "no_scientific_stroke_touches_frame": true
+    }
+  ],
+  "source_values_labels_units_styles_unchanged": true
+}

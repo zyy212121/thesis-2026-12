@@ -1,0 +1,237 @@
+{
+  "figure_id": "3-12a-redrawn",
+  "input_points": 8,
+  "mapped_source_points": 8,
+  "visible_source_points": 8,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 8,
+  "hotspots": 7,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "稳态偏差及波动幅值",
+      "input_points": 8,
+      "finite_source_points": 8,
+      "mapped_source_points": 8,
+      "visible_source_points": 8,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 8,
+      "hotspots": 7,
+      "grouped_endpoint_extrema_hotspots": 1,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        1,
+        7
+      ],
+      "retained_required_source_indices": [
+        0,
+        1,
+        7
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "稳态偏差及波动幅值",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0,
+        1
+      ],
+      "x_display_bp": 40.98622184269288,
+      "y_display_bp": 99.3031710445516,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.6345607607678856,
+      "tooltip": "稳态偏差及波动幅值\nh/λp = 0.45\n动理学温度偏差 / (m²/s²) = 1.776204838",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.45,
+          "y": 1.7762048384993374,
+          "source_index": 0,
+          "hover_values": {}
+        },
+        {
+          "x": 0.54,
+          "y": 1.8115404785225333,
+          "source_index": 1,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "h/λp",
+      "y_label": "动理学温度偏差 / (m²/s²)",
+      "source_file": "3-12a.csv",
+      "display_tooltip": "稳态偏差及波动幅值\nh/λp = 0.45\n动理学温度偏差 / (m²/s²) = 1.776204838",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "稳态偏差及波动幅值",
+      "anchor_source_index": 2,
+      "source_indices": [
+        2
+      ],
+      "x_display_bp": 66.99029752006324,
+      "y_display_bp": 90.95114673839113,
+      "x_normalized": 0.3077172954661469,
+      "y_normalized": 0.5811901902018025,
+      "tooltip": "稳态偏差及波动幅值\nh/λp = 0.78\n动理学温度偏差 / (m²/s²) = 1.093049131",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.78,
+          "y": 1.0930491313842072,
+          "source_index": 2,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "h/λp",
+      "y_label": "动理学温度偏差 / (m²/s²)",
+      "source_file": "3-12a.csv",
+      "display_tooltip": "稳态偏差及波动幅值\nh/λp = 0.78\n动理学温度偏差 / (m²/s²) = 1.093049131",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "稳态偏差及波动幅值",
+      "anchor_source_index": 3,
+      "source_indices": [
+        3
+      ],
+      "x_display_bp": 90.63036631767265,
+      "y_display_bp": 78.56711069822214,
+      "x_normalized": 0.41630702120748064,
+      "y_normalized": 0.5020545166038171,
+      "tooltip": "稳态偏差及波动幅值\nh/λp = 1.08\n动理学温度偏差 / (m²/s²) = 0.08009411739",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.08,
+          "y": 0.0800941173859106,
+          "source_index": 3,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "h/λp",
+      "y_label": "动理学温度偏差 / (m²/s²)",
+      "source_file": "3-12a.csv",
+      "display_tooltip": "稳态偏差及波动幅值\nh/λp = 1.08\n动理学温度偏差 / (m²/s²) = 0.08009411739",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "稳态偏差及波动幅值",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 104.02640530298466,
+      "y_display_bp": 77.70310818379174,
+      "x_normalized": 0.4778411991275698,
+      "y_normalized": 0.4965334230969809,
+      "tooltip": "稳态偏差及波动幅值\nh/λp = 1.25\n动理学温度偏差 / (m²/s²) = 0.00942283734",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.25,
+          "y": 0.0094228373395175,
+          "source_index": 4,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "h/λp",
+      "y_label": "动理学温度偏差 / (m²/s²)",
+      "source_file": "3-12a.csv",
+      "display_tooltip": "稳态偏差及波动幅值\nh/λp = 1.25\n动理学温度偏差 / (m²/s²) = 0.00942283734",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "稳态偏差及波动幅值",
+      "anchor_source_index": 5,
+      "source_indices": [
+        5
+      ],
+      "x_display_bp": 124.51446492757945,
+      "y_display_bp": 63.59106711476196,
+      "x_normalized": 0.5719522947700589,
+      "y_normalized": 0.4063555624853232,
+      "tooltip": "稳态偏差及波动幅值\nh/λp = 1.51\n动理学温度偏差 / (m²/s²) = -1.144874737",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.51,
+          "y": -1.1448747367515644,
+          "source_index": 5,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "h/λp",
+      "y_label": "动理学温度偏差 / (m²/s²)",
+      "source_file": "3-12a.csv",
+      "display_tooltip": "稳态偏差及波动幅值\nh/λp = 1.51\n动理学温度偏差 / (m²/s²) = -1.144874737",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "稳态偏差及波动幅值",
+      "anchor_source_index": 6,
+      "source_indices": [
+        6
+      ],
+      "x_display_bp": 156.822558950979,
+      "y_display_bp": 66.83107654387594,
+      "x_normalized": 0.720358253283215,
+      "y_normalized": 0.42705966313595883,
+      "tooltip": "稳态偏差及波动幅值\nh/λp = 1.92\n动理学温度偏差 / (m²/s²) = -0.8798574366",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.92,
+          "y": -0.8798574365775922,
+          "source_index": 6,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "h/λp",
+      "y_label": "动理学温度偏差 / (m²/s²)",
+      "source_file": "3-12a.csv",
+      "display_tooltip": "稳态偏差及波动幅值\nh/λp = 1.92\n动理学温度偏差 / (m²/s²) = -0.8798574366",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "稳态偏差及波动幅值",
+      "anchor_source_index": 7,
+      "source_indices": [
+        7
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 58.623052656787195,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.3746092748210151,
+      "tooltip": "稳态偏差及波动幅值\nh/λp = 2.25\n动理学温度偏差 / (m²/s²) = -1.551234597",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.25,
+          "y": -1.5512345970183237,
+          "source_index": 7,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "h/λp",
+      "y_label": "动理学温度偏差 / (m²/s²)",
+      "source_file": "3-12a.csv",
+      "display_tooltip": "稳态偏差及波动幅值\nh/λp = 2.25\n动理学温度偏差 / (m²/s²) = -1.551234597",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}

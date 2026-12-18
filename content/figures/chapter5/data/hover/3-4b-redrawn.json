@@ -1,0 +1,3145 @@
+{
+  "figure_id": "3-4b-redrawn",
+  "input_points": 41426,
+  "mapped_source_points": 41426,
+  "visible_source_points": 41426,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 97,
+  "hotspots": 97,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "弛豫",
+      "input_points": 10336,
+      "finite_source_points": 10336,
+      "mapped_source_points": 10336,
+      "visible_source_points": 10336,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 30,
+      "hotspots": 30,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        1900,
+        10335
+      ],
+      "retained_required_source_indices": [
+        0,
+        1900,
+        10335
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "弛豫",
+      "input_points": 10336,
+      "finite_source_points": 10336,
+      "mapped_source_points": 10336,
+      "visible_source_points": 10336,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 25,
+      "hotspots": 25,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        1942,
+        10335
+      ],
+      "retained_required_source_indices": [
+        0,
+        1942,
+        10335
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "非弛豫",
+      "input_points": 10377,
+      "finite_source_points": 10377,
+      "mapped_source_points": 10377,
+      "visible_source_points": 10377,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 17,
+      "hotspots": 17,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        10336,
+        12264,
+        20712
+      ],
+      "retained_required_source_indices": [
+        10336,
+        12264,
+        20712
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "非弛豫",
+      "input_points": 10377,
+      "finite_source_points": 10377,
+      "mapped_source_points": 10377,
+      "visible_source_points": 10377,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 25,
+      "hotspots": 25,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        10336,
+        12574,
+        20712
+      ],
+      "retained_required_source_indices": [
+        10336,
+        12574,
+        20712
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      30
+    ],
+    [
+      0,
+      55
+    ],
+    [
+      0,
+      72
+    ],
+    [
+      1,
+      31
+    ],
+    [
+      1,
+      56
+    ],
+    [
+      1,
+      73
+    ],
+    [
+      2,
+      32
+    ],
+    [
+      2,
+      57
+    ],
+    [
+      2,
+      74
+    ],
+    [
+      3,
+      42
+    ],
+    [
+      3,
+      59
+    ],
+    [
+      3,
+      84
+    ],
+    [
+      4,
+      58
+    ],
+    [
+      5,
+      41
+    ],
+    [
+      5,
+      83
+    ],
+    [
+      6,
+      40
+    ],
+    [
+      6,
+      43
+    ],
+    [
+      6,
+      82
+    ],
+    [
+      7,
+      39
+    ],
+    [
+      7,
+      43
+    ],
+    [
+      7,
+      81
+    ],
+    [
+      9,
+      43
+    ],
+    [
+      9,
+      44
+    ],
+    [
+      10,
+      44
+    ],
+    [
+      10,
+      45
+    ],
+    [
+      11,
+      45
+    ],
+    [
+      12,
+      45
+    ],
+    [
+      12,
+      46
+    ],
+    [
+      13,
+      46
+    ],
+    [
+      13,
+      47
+    ],
+    [
+      14,
+      46
+    ],
+    [
+      14,
+      47
+    ],
+    [
+      15,
+      47
+    ],
+    [
+      15,
+      48
+    ],
+    [
+      16,
+      47
+    ],
+    [
+      16,
+      48
+    ],
+    [
+      17,
+      48
+    ],
+    [
+      18,
+      48
+    ],
+    [
+      18,
+      49
+    ],
+    [
+      19,
+      49
+    ],
+    [
+      19,
+      50
+    ],
+    [
+      20,
+      49
+    ],
+    [
+      20,
+      50
+    ],
+    [
+      21,
+      50
+    ],
+    [
+      21,
+      51
+    ],
+    [
+      22,
+      50
+    ],
+    [
+      22,
+      51
+    ],
+    [
+      23,
+      51
+    ],
+    [
+      23,
+      52
+    ],
+    [
+      24,
+      51
+    ],
+    [
+      24,
+      52
+    ],
+    [
+      25,
+      52
+    ],
+    [
+      25,
+      53
+    ],
+    [
+      26,
+      52
+    ],
+    [
+      26,
+      53
+    ],
+    [
+      28,
+      53
+    ],
+    [
+      29,
+      54
+    ],
+    [
+      30,
+      55
+    ],
+    [
+      30,
+      72
+    ],
+    [
+      31,
+      56
+    ],
+    [
+      31,
+      73
+    ],
+    [
+      32,
+      57
+    ],
+    [
+      32,
+      74
+    ],
+    [
+      33,
+      75
+    ],
+    [
+      34,
+      76
+    ],
+    [
+      35,
+      77
+    ],
+    [
+      36,
+      78
+    ],
+    [
+      37,
+      79
+    ],
+    [
+      38,
+      80
+    ],
+    [
+      39,
+      81
+    ],
+    [
+      40,
+      82
+    ],
+    [
+      41,
+      83
+    ],
+    [
+      42,
+      58
+    ],
+    [
+      42,
+      59
+    ],
+    [
+      42,
+      84
+    ],
+    [
+      55,
+      72
+    ],
+    [
+      56,
+      73
+    ],
+    [
+      57,
+      74
+    ],
+    [
+      58,
+      84
+    ],
+    [
+      59,
+      84
+    ],
+    [
+      60,
+      84
+    ],
+    [
+      60,
+      85
+    ],
+    [
+      61,
+      85
+    ],
+    [
+      61,
+      86
+    ],
+    [
+      62,
+      86
+    ],
+    [
+      62,
+      87
+    ],
+    [
+      63,
+      87
+    ],
+    [
+      63,
+      88
+    ],
+    [
+      64,
+      88
+    ],
+    [
+      64,
+      89
+    ],
+    [
+      65,
+      89
+    ],
+    [
+      65,
+      90
+    ],
+    [
+      66,
+      90
+    ],
+    [
+      66,
+      91
+    ],
+    [
+      67,
+      91
+    ],
+    [
+      67,
+      92
+    ],
+    [
+      68,
+      92
+    ],
+    [
+      68,
+      93
+    ],
+    [
+      69,
+      93
+    ],
+    [
+      69,
+      94
+    ],
+    [
+      70,
+      94
+    ],
+    [
+      70,
+      95
+    ],
+    [
+      71,
+      96
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 656,
+      "source_indices": [
+        656
+      ],
+      "x_display_bp": 49.98907041117153,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.22962282777122336,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0.0634716749\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.063471674903283,
+          "y": 0.0,
+          "source_index": 656,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.0634716749\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 1312,
+      "source_indices": [
+        1312
+      ],
+      "x_display_bp": 58.99164603269744,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2709758046206805,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0.1269414255\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1269414254822682,
+          "y": 0.0,
+          "source_index": 1312,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1269414255\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 1899,
+      "source_indices": [
+        1899
+      ],
+      "x_display_bp": 67.04747893159316,
+      "y_display_bp": 127.34808088744106,
+      "x_normalized": 0.3079799560298152,
+      "y_normalized": 0.8137715466710523,
+      "tooltip": "弛豫\n无量纲时间 = 0.1837364724\n法向速度 / (m/s) = 9.62347",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1837364723993225,
+          "y": 9.62347,
+          "source_index": 1899,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1837364724\n法向速度 / (m/s) = 9.62347",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 1900,
+      "source_indices": [
+        1900
+      ],
+      "x_display_bp": 67.06120251230055,
+      "y_display_bp": 141.9272950897844,
+      "x_normalized": 0.3080429947577463,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "弛豫\n无量纲时间 = 0.1838332261\n法向速度 / (m/s) = 11.0422",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.183833226070846,
+          "y": 11.0422,
+          "source_index": 1900,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1838332261\n法向速度 / (m/s) = 11.0422",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 1926,
+      "source_indices": [
+        1926
+      ],
+      "x_display_bp": 67.41801504134612,
+      "y_display_bp": 117.25650199425685,
+      "x_normalized": 0.3096819990686833,
+      "y_normalized": 0.7492849858447609,
+      "tooltip": "弛豫\n无量纲时间 = 0.1863488175\n法向速度 / (m/s) = 8.64144",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1863488175164571,
+          "y": 8.64144,
+          "source_index": 1926,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1863488175\n法向速度 / (m/s) = 8.64144",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2125,
+      "source_indices": [
+        2125
+      ],
+      "x_display_bp": 70.14896636619702,
+      "y_display_bp": 105.6931595815449,
+      "x_normalized": 0.32222651651139395,
+      "y_normalized": 0.6753936560790873,
+      "tooltip": "弛豫\n无量纲时间 = 0.2056025074\n法向速度 / (m/s) = 7.51619",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2056025074290619,
+          "y": 7.51619,
+          "source_index": 2125,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2056025074\n法向速度 / (m/s) = 7.51619",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2222,
+      "source_indices": [
+        2222
+      ],
+      "x_display_bp": 71.48010952902617,
+      "y_display_bp": 95.65563372643304,
+      "x_normalized": 0.3283410702469011,
+      "y_normalized": 0.6112525015132425,
+      "tooltip": "弛豫\n无量纲时间 = 0.2149873022\n法向速度 / (m/s) = 6.53942",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2149873021902046,
+          "y": 6.53942,
+          "source_index": 2222,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2149873022\n法向速度 / (m/s) = 6.53942",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2775,
+      "source_indices": [
+        2775
+      ],
+      "x_display_bp": 79.0681215012151,
+      "y_display_bp": 84.47621175143618,
+      "x_normalized": 0.363196304638828,
+      "y_normalized": 0.5398144755289913,
+      "tooltip": "弛豫\n无量纲时间 = 0.2684841288\n法向速度 / (m/s) = 5.45153",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2684841288220873,
+          "y": 5.45153,
+          "source_index": 2775,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2684841288\n法向速度 / (m/s) = 5.45153",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 2882,
+      "source_indices": [
+        2882
+      ],
+      "x_display_bp": 80.53591949979005,
+      "y_display_bp": 94.49832324207877,
+      "x_normalized": 0.36993857698471266,
+      "y_normalized": 0.6038571302106784,
+      "tooltip": "弛豫\n无量纲时间 = 0.2788323643\n法向速度 / (m/s) = 6.4268",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2788323643478328,
+          "y": 6.4268,
+          "source_index": 2882,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2788323643\n法向速度 / (m/s) = 6.4268",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 3539,
+      "source_indices": [
+        3539
+      ],
+      "x_display_bp": 89.54789972492776,
+      "y_display_bp": 92.47349232539293,
+      "x_normalized": 0.41133475351077203,
+      "y_normalized": 0.5909181854277162,
+      "tooltip": "弛豫\n无量纲时间 = 0.342368419\n法向速度 / (m/s) = 6.22976",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3423684190458423,
+          "y": 6.22976,
+          "source_index": 3539,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.342368419\n法向速度 / (m/s) = 6.22976",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 3940,
+      "source_indices": [
+        3940
+      ],
+      "x_display_bp": 95.04953753327243,
+      "y_display_bp": 102.7579562993028,
+      "x_normalized": 0.4366063102837673,
+      "y_normalized": 0.6566373081377682,
+      "tooltip": "弛豫\n无量纲时间 = 0.3811559388\n法向速度 / (m/s) = 7.23056",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3811559387681554,
+          "y": 7.23056,
+          "source_index": 3940,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.3811559388\n法向速度 / (m/s) = 7.23056",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 4197,
+      "source_indices": [
+        4197
+      ],
+      "x_display_bp": 98.57599701287154,
+      "y_display_bp": 92.558271329974,
+      "x_normalized": 0.45280496313059476,
+      "y_normalized": 0.5914599347905838,
+      "tooltip": "弛豫\n无量纲时间 = 0.4060181019\n法向速度 / (m/s) = 6.23801",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.406018101887549,
+          "y": 6.23801,
+          "source_index": 4197,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.4060181019\n法向速度 / (m/s) = 6.23801",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 4625,
+      "source_indices": [
+        4625
+      ],
+      "x_display_bp": 104.44950996143942,
+      "y_display_bp": 101.73279829966528,
+      "x_normalized": 0.4797847137262299,
+      "y_normalized": 0.6500864091753833,
+      "tooltip": "弛豫\n无量纲时间 = 0.4474274071\n法向速度 / (m/s) = 7.1308",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4474274071286701,
+          "y": 7.1308,
+          "source_index": 4625,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.4474274071\n法向速度 / (m/s) = 7.1308",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 4857,
+      "source_indices": [
+        4857
+      ],
+      "x_display_bp": 107.6334556745092,
+      "y_display_bp": 91.12144703657664,
+      "x_normalized": 0.4944100430650559,
+      "y_normalized": 0.5822784322552925,
+      "tooltip": "弛豫\n无量纲时间 = 0.4698747876\n法向速度 / (m/s) = 6.09819",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4698747876074708,
+          "y": 6.09819,
+          "source_index": 4857,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.4698747876\n法向速度 / (m/s) = 6.09819",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 5290,
+      "source_indices": [
+        5290
+      ],
+      "x_display_bp": 113.57608986004612,
+      "y_display_bp": 100.12220273748412,
+      "x_normalized": 0.5217072993426598,
+      "y_normalized": 0.639794484612687,
+      "tooltip": "弛豫\n无量纲时间 = 0.5117714098\n法向速度 / (m/s) = 6.97407",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5117714097959385,
+          "y": 6.97407,
+          "source_index": 5290,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5117714098\n法向速度 / (m/s) = 6.97407",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 5539,
+      "source_indices": [
+        5539
+      ],
+      "x_display_bp": 116.9936424672649,
+      "y_display_bp": 87.9314956908721,
+      "x_normalized": 0.5374056927568953,
+      "y_normalized": 0.5618942095617929,
+      "tooltip": "弛豫\n无量纲时间 = 0.5358657602\n法向速度 / (m/s) = 5.78777",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5358657602007364,
+          "y": 5.78777,
+          "source_index": 5539,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5358657602\n法向速度 / (m/s) = 5.78777",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 5947,
+      "source_indices": [
+        5947
+      ],
+      "x_display_bp": 122.59367377084519,
+      "y_display_bp": 102.04807343427713,
+      "x_normalized": 0.563129216178289,
+      "y_normalized": 0.6521010601393564,
+      "tooltip": "弛豫\n无量纲时间 = 0.5753469715\n法向速度 / (m/s) = 7.16148",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5753469714690851,
+          "y": 7.16148,
+          "source_index": 5947,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5753469715\n法向速度 / (m/s) = 7.16148",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 6199,
+      "source_indices": [
+        6199
+      ],
+      "x_display_bp": 126.05251773079134,
+      "y_display_bp": 88.89951777954349,
+      "x_normalized": 0.5790172797963866,
+      "y_normalized": 0.5680800022868998,
+      "tooltip": "弛豫\n无量纲时间 = 0.5997324332\n法向速度 / (m/s) = 5.88197",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5997324332145538,
+          "y": 5.88197,
+          "source_index": 6199,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5997324332\n法向速度 / (m/s) = 5.88197",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 6604,
+      "source_indices": [
+        6604
+      ],
+      "x_display_bp": 131.6114802056102,
+      "y_display_bp": 97.96049226431096,
+      "x_normalized": 0.6045521551689993,
+      "y_normalized": 0.6259808608584038,
+      "tooltip": "弛豫\n无量纲时间 = 0.638924102\n法向速度 / (m/s) = 6.76371",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6389241019755533,
+          "y": 6.76371,
+          "source_index": 6604,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.638924102\n法向速度 / (m/s) = 6.76371",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 6925,
+      "source_indices": [
+        6925
+      ],
+      "x_display_bp": 136.01746973459004,
+      "y_display_bp": 88.29928242710933,
+      "x_normalized": 0.624790894686521,
+      "y_normalized": 0.5642444167977969,
+      "tooltip": "弛豫\n无量纲时间 = 0.6699871075\n法向速度 / (m/s) = 5.82356",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6699871075213562,
+          "y": 5.82356,
+          "source_index": 6925,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.6699871075\n法向速度 / (m/s) = 5.82356",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 7267,
+      "source_indices": [
+        7267
+      ],
+      "x_display_bp": 140.71202907069392,
+      "y_display_bp": 99.04073092631879,
+      "x_normalized": 0.6463551682573107,
+      "y_normalized": 0.6328837327401792,
+      "tooltip": "弛豫\n无量纲时间 = 0.7030845813\n法向速度 / (m/s) = 6.86883",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7030845812519081,
+          "y": 6.86883,
+          "source_index": 7267,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7030845813\n法向速度 / (m/s) = 6.86883",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 7583,
+      "source_indices": [
+        7583
+      ],
+      "x_display_bp": 145.05003328303138,
+      "y_display_bp": 89.62491777146822,
+      "x_normalized": 0.6662816198981837,
+      "y_normalized": 0.5727154068353635,
+      "tooltip": "弛豫\n无量纲时间 = 0.7336682783\n法向速度 / (m/s) = 5.95256",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7336682782895984,
+          "y": 5.95256,
+          "source_index": 7583,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7336682783\n法向速度 / (m/s) = 5.95256",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 7974,
+      "source_indices": [
+        7974
+      ],
+      "x_display_bp": 150.41736915383743,
+      "y_display_bp": 100.41969997174144,
+      "x_normalized": 0.6909362660061253,
+      "y_normalized": 0.6416955323769318,
+      "tooltip": "弛豫\n无量纲时间 = 0.7715089456\n法向速度 / (m/s) = 7.00302",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7715089455958688,
+          "y": 7.00302,
+          "source_index": 7974,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7715089456\n法向速度 / (m/s) = 7.00302",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 8245,
+      "source_indices": [
+        8245
+      ],
+      "x_display_bp": 154.1373218309495,
+      "y_display_bp": 90.49243820379984,
+      "x_normalized": 0.708023722241413,
+      "y_normalized": 0.5782589803157618,
+      "tooltip": "弛豫\n无量纲时间 = 0.79773527\n法向速度 / (m/s) = 6.03698",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7977352699843452,
+          "y": 6.03698,
+          "source_index": 8245,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.79773527\n法向速度 / (m/s) = 6.03698",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 8664,
+      "source_indices": [
+        8664
+      ],
+      "x_display_bp": 159.88882189643058,
+      "y_display_bp": 102.65087784745617,
+      "x_normalized": 0.7344430114600218,
+      "y_normalized": 0.6559530622758192,
+      "tooltip": "弛豫\n无量纲时间 = 0.8382843628\n法向速度 / (m/s) = 7.22014",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8382843628170947,
+          "y": 7.22014,
+          "source_index": 8664,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8382843628\n法向速度 / (m/s) = 7.22014",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 8901,
+      "source_indices": [
+        8901
+      ],
+      "x_display_bp": 163.14203747537303,
+      "y_display_bp": 93.26188568678216,
+      "x_normalized": 0.7493865292018363,
+      "y_normalized": 0.5959561261694379,
+      "tooltip": "弛豫\n无量纲时间 = 0.8612201081\n法向速度 / (m/s) = 6.30648",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.861220108103303,
+          "y": 6.30648,
+          "source_index": 8901,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8612201081\n法向速度 / (m/s) = 6.30648",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 9402,
+      "source_indices": [
+        9402
+      ],
+      "x_display_bp": 170.0191228064239,
+      "y_display_bp": 104.48436511986324,
+      "x_normalized": 0.7809761500439754,
+      "y_normalized": 0.6676692951634365,
+      "tooltip": "弛豫\n无量纲时间 = 0.9097047762\n法向速度 / (m/s) = 7.39856",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9097047761607996,
+          "y": 7.39856,
+          "source_index": 9402,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.9097047762\n法向速度 / (m/s) = 7.39856",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 9557,
+      "source_indices": [
+        9557
+      ],
+      "x_display_bp": 172.14690176764248,
+      "y_display_bp": 92.1333486827706,
+      "x_normalized": 0.7907500189702905,
+      "y_normalized": 0.5887446213173018,
+      "tooltip": "弛豫\n无量纲时间 = 0.9247059942\n法向速度 / (m/s) = 6.19666",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9247059942158684,
+          "y": 6.19666,
+          "source_index": 9557,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.9247059942\n法向速度 / (m/s) = 6.19666",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "弛豫",
+      "anchor_source_index": 10335,
+      "source_indices": [
+        10335
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 95.4520613530086,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.6099516463764657,
+      "tooltip": "弛豫\n无量纲时间 = 1\n法向速度 / (m/s) = 6.51961",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 6.51961,
+          "source_index": 10335,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 1\n法向速度 / (m/s) = 6.51961",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 656,
+      "source_indices": [
+        656
+      ],
+      "x_display_bp": 49.98907041117153,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.22962282777122336,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0.0634716749\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.063471674903283,
+          "y": 0.0,
+          "source_index": 656,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.0634716749\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1312,
+      "source_indices": [
+        1312
+      ],
+      "x_display_bp": 58.99164603269744,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2709758046206805,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "弛豫\n无量纲时间 = 0.1269414255\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1269414254822682,
+          "y": 0.0,
+          "source_index": 1312,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1269414255\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1853,
+      "source_indices": [
+        1853
+      ],
+      "x_display_bp": 66.41619237234259,
+      "y_display_bp": 37.86128936423143,
+      "x_normalized": 0.30508016606219285,
+      "y_normalized": 0.24193878533688506,
+      "tooltip": "弛豫\n无量纲时间 = 0.1792857905\n法向速度 / (m/s) = 0.9153466419",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1792857904896151,
+          "y": 0.9153466419305888,
+          "source_index": 1853,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1792857905\n法向速度 / (m/s) = 0.9153466419",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1863,
+      "source_indices": [
+        1863
+      ],
+      "x_display_bp": 66.55342888766707,
+      "y_display_bp": 47.53102057710874,
+      "x_normalized": 0.3057105565948248,
+      "y_normalized": 0.30372968214632845,
+      "tooltip": "弛豫\n无量纲时间 = 0.1802533322\n法向速度 / (m/s) = 1.856325873",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1802533321981396,
+          "y": 1.8563258725835283,
+          "source_index": 1863,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1802533322\n法向速度 / (m/s) = 1.856325873",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1870,
+      "source_indices": [
+        1870
+      ],
+      "x_display_bp": 66.64949435016004,
+      "y_display_bp": 57.17635358457352,
+      "x_normalized": 0.30615182951643244,
+      "y_normalized": 0.36536467110685733,
+      "tooltip": "弛豫\n无量纲时间 = 0.1809306107\n法向速度 / (m/s) = 2.794930869",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1809306107015387,
+          "y": 2.794930869242473,
+          "source_index": 1870,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1809306107\n法向速度 / (m/s) = 2.794930869",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1876,
+      "source_indices": [
+        1876
+      ],
+      "x_display_bp": 66.73183610758842,
+      "y_display_bp": 67.07702653911632,
+      "x_normalized": 0.3065300631388791,
+      "y_normalized": 0.4286313170363219,
+      "tooltip": "弛豫\n无量纲时间 = 0.1815111347\n法向速度 / (m/s) = 3.758383463",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1815111346566743,
+          "y": 3.758383463178629,
+          "source_index": 1876,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1815111347\n法向速度 / (m/s) = 3.758383463",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1881,
+      "source_indices": [
+        1881
+      ],
+      "x_display_bp": 66.80045419043128,
+      "y_display_bp": 76.09128265618664,
+      "x_normalized": 0.30684525760216913,
+      "y_normalized": 0.4862336388880424,
+      "tooltip": "弛豫\n无量纲时间 = 0.1819949043\n法向速度 / (m/s) = 4.635577213",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1819949042784291,
+          "y": 4.635577213368239,
+          "source_index": 1881,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1819949043\n法向速度 / (m/s) = 4.635577213",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1886,
+      "source_indices": [
+        1886
+      ],
+      "x_display_bp": 66.86907222977804,
+      "y_display_bp": 85.35443915898094,
+      "x_normalized": 0.30716045186566154,
+      "y_normalized": 0.5454264680363482,
+      "tooltip": "弛豫\n无量纲时间 = 0.1824786736\n法向速度 / (m/s) = 5.536991915",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1824786735935286,
+          "y": 5.53699191534148,
+          "source_index": 1886,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1824786736\n法向速度 / (m/s) = 5.536991915",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1891,
+      "source_indices": [
+        1891
+      ],
+      "x_display_bp": 66.93769022596553,
+      "y_display_bp": 94.39941336354185,
+      "x_normalized": 0.30747564593090354,
+      "y_normalized": 0.6032250826424926,
+      "tooltip": "弛豫\n无量纲时间 = 0.1829624426\n法向速度 / (m/s) = 6.417174899",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1829624426043477,
+          "y": 6.41717489880942,
+          "source_index": 1891,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1829624426\n法向速度 / (m/s) = 6.417174899",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1897,
+      "source_indices": [
+        1897
+      ],
+      "x_display_bp": 67.02003176523436,
+      "y_display_bp": 104.34819088015793,
+      "x_normalized": 0.3078538785512429,
+      "y_normalized": 0.6667991232622228,
+      "tooltip": "弛豫\n无量纲时间 = 0.183542965\n法向速度 / (m/s) = 7.385308636",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1835429650214198,
+          "y": 7.385308635666108,
+          "source_index": 1897,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.183542965\n法向速度 / (m/s) = 7.385308636",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1904,
+      "source_indices": [
+        1904
+      ],
+      "x_display_bp": 67.11609681874681,
+      "y_display_bp": 113.99357863364705,
+      "x_normalized": 0.30829514959421456,
+      "y_normalized": 0.7284344620572886,
+      "tooltip": "弛豫\n无量纲时间 = 0.1842202406\n法向速度 / (m/s) = 8.32391896",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1842202406414338,
+          "y": 8.323918959760814,
+          "source_index": 1904,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.1842202406\n法向速度 / (m/s) = 8.32391896",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 1942,
+      "source_indices": [
+        1942
+      ],
+      "x_display_bp": 67.63759143976857,
+      "y_display_bp": 130.47135868832473,
+      "x_normalized": 0.31069061461409897,
+      "y_normalized": 0.8337297163505385,
+      "tooltip": "弛豫\n无量纲时间 = 0.18789687\n法向速度 / (m/s) = 9.927401875",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1878968699657564,
+          "y": 9.92740187540488,
+          "source_index": 1942,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.18789687\n法向速度 / (m/s) = 9.927401875",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 2553,
+      "source_indices": [
+        2553
+      ],
+      "x_display_bp": 76.02226760636331,
+      "y_display_bp": 98.33184679859433,
+      "x_normalized": 0.3492052946328175,
+      "y_normalized": 0.6283538668088757,
+      "tooltip": "弛豫\n无量纲时间 = 0.2470103201\n法向速度 / (m/s) = 6.799847189",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2470103200885033,
+          "y": 6.799847188953513,
+          "source_index": 2553,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.2470103201\n法向速度 / (m/s) = 6.799847189",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 3210,
+      "source_indices": [
+        3210
+      ],
+      "x_display_bp": 85.03495901016895,
+      "y_display_bp": 93.647419743546,
+      "x_normalized": 0.3906047379301018,
+      "y_normalized": 0.598419741195913,
+      "tooltip": "弛豫\n无量纲时间 = 0.3105513887\n法向速度 / (m/s) = 6.343997024",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3105513887219207,
+          "y": 6.343997024221006,
+          "source_index": 3210,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.3105513887\n法向速度 / (m/s) = 6.343997024",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 3867,
+      "source_indices": [
+        3867
+      ],
+      "x_display_bp": 94.04791570577146,
+      "y_display_bp": 95.5253807638623,
+      "x_normalized": 0.4320053998348153,
+      "y_normalized": 0.6104201673777688,
+      "tooltip": "弛豫\n无量纲时间 = 0.3740943277\n法向速度 / (m/s) = 6.526744846",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3740943277094327,
+          "y": 6.526744845974329,
+          "source_index": 3867,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.3740943277\n法向速度 / (m/s) = 6.526744846",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 4523,
+      "source_indices": [
+        4523
+      ],
+      "x_display_bp": 103.04972486792956,
+      "y_display_bp": 95.3739638340407,
+      "x_normalized": 0.473354855983328,
+      "y_normalized": 0.6094525926148479,
+      "tooltip": "弛豫\n无量纲时间 = 0.4375586746\n法向速度 / (m/s) = 6.512010188",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4375586746142975,
+          "y": 6.512010187585726,
+          "source_index": 4523,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.4375586746\n法向速度 / (m/s) = 6.512010188",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 5179,
+      "source_indices": [
+        5179
+      ],
+      "x_display_bp": 112.05269067484456,
+      "y_display_bp": 94.30233676203558,
+      "x_normalized": 0.5147096251340154,
+      "y_normalized": 0.6026047499637209,
+      "tooltip": "弛豫\n无量纲时间 = 0.5010311761\n法向速度 / (m/s) = 6.407728197",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5010311760692948,
+          "y": 6.40772819715983,
+          "source_index": 5179,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5010311761\n法向速度 / (m/s) = 6.407728197",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 5835,
+      "source_indices": [
+        5835
+      ],
+      "x_display_bp": 121.05642265935643,
+      "y_display_bp": 95.54515241828963,
+      "x_normalized": 0.5560679136913435,
+      "y_normalized": 0.6105465109370236,
+      "tooltip": "弛豫\n无量纲时间 = 0.5645090792\n法向速度 / (m/s) = 6.528668862",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5645090792118777,
+          "y": 6.528668861829805,
+          "source_index": 5835,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.5645090792\n法向速度 / (m/s) = 6.528668862",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 6491,
+      "source_indices": [
+        6491
+      ],
+      "x_display_bp": 130.0603878260307,
+      "y_display_bp": 93.82683037430198,
+      "x_normalized": 0.5974272733617585,
+      "y_normalized": 0.5995661995128512,
+      "tooltip": "弛豫\n无量纲时间 = 0.6279886263\n法向速度 / (m/s) = 6.361455801",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6279886263299528,
+          "y": 6.3614558008491375,
+          "source_index": 6491,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.6279886263\n法向速度 / (m/s) = 6.361455801",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 7147,
+      "source_indices": [
+        7147
+      ],
+      "x_display_bp": 139.06477096924965,
+      "y_display_bp": 94.43049185104083,
+      "x_normalized": 0.6387885529909832,
+      "y_normalized": 0.6034236784019575,
+      "tooltip": "弛豫\n无量纲时间 = 0.6914711203\n法向速度 / (m/s) = 6.420199203",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6914711202566024,
+          "y": 6.4201992032717525,
+          "source_index": 7147,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.6914711203\n法向速度 / (m/s) = 6.420199203",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 7803,
+      "source_indices": [
+        7803
+      ],
+      "x_display_bp": 148.07004812175498,
+      "y_display_bp": 94.85177173740296,
+      "x_normalized": 0.680153939216684,
+      "y_normalized": 0.6061157141383211,
+      "tooltip": "弛豫\n无量纲时间 = 0.7549599171\n法向速度 / (m/s) = 6.46119472",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7549599171068608,
+          "y": 6.46119471955153,
+          "source_index": 7803,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.7549599171\n法向速度 / (m/s) = 6.46119472",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 8459,
+      "source_indices": [
+        8459
+      ],
+      "x_display_bp": 157.07487543895178,
+      "y_display_bp": 95.31735582450204,
+      "x_normalized": 0.7215172591415969,
+      "y_normalized": 0.6090908597394468,
+      "tooltip": "弛豫\n无量纲时间 = 0.8184455425\n法向速度 / (m/s) = 6.506501559",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8184455425386236,
+          "y": 6.50650155863919,
+          "source_index": 8459,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8184455425\n法向速度 / (m/s) = 6.506501559",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 9115,
+      "source_indices": [
+        9115
+      ],
+      "x_display_bp": 166.07955054101592,
+      "y_display_bp": 95.3015502037352,
+      "x_normalized": 0.762879879872288,
+      "y_normalized": 0.608989859674366,
+      "tooltip": "弛豫\n无量纲时间 = 0.8819300948\n法向速度 / (m/s) = 6.504963485",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.881930094826776,
+          "y": 6.50496348477325,
+          "source_index": 9115,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 0.8819300948\n法向速度 / (m/s) = 6.504963485",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "弛豫",
+      "anchor_source_index": 10335,
+      "source_indices": [
+        10335
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 95.98229431713297,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.6133399070891877,
+      "tooltip": "弛豫\n无量纲时间 = 1\n法向速度 / (m/s) = 6.57120794",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 6.5712079395563885,
+          "source_index": 10335,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "弛豫\n无量纲时间 = 1\n法向速度 / (m/s) = 6.57120794",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 10336,
+      "source_indices": [
+        10336
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 10336,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 10994,
+      "source_indices": [
+        10994
+      ],
+      "x_display_bp": 49.99889760215602,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.22966796858629246,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.06354095834\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0635409583380354,
+          "y": 0.0,
+          "source_index": 10994,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.06354095834\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 11652,
+      "source_indices": [
+        11652
+      ],
+      "x_display_bp": 59.01130385300511,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2710661020446921,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1270800166\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1270800165926689,
+          "y": 0.0,
+          "source_index": 11652,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1270800166\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12264,
+      "source_indices": [
+        12264
+      ],
+      "x_display_bp": 67.39384584927612,
+      "y_display_bp": 137.34306309661773,
+      "x_normalized": 0.30957097883601226,
+      "y_normalized": 0.877640841556622,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1861784204\n法向速度 / (m/s) = 10.5961",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1861784204371245,
+          "y": 10.5961,
+          "source_index": 12264,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1861784204\n法向速度 / (m/s) = 10.5961",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12389,
+      "source_indices": [
+        12389
+      ],
+      "x_display_bp": 69.10593454668351,
+      "y_display_bp": 127.64002895048941,
+      "x_normalized": 0.3174353908936923,
+      "y_normalized": 0.8156371344770004,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1982489486\n法向速度 / (m/s) = 9.65188",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.198248948601722,
+          "y": 9.65188,
+          "source_index": 12389,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1982489486\n法向速度 / (m/s) = 9.65188",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13047,
+      "source_indices": [
+        13047
+      ],
+      "x_display_bp": 78.11525037357764,
+      "y_display_bp": 127.95787314584614,
+      "x_normalized": 0.35881932861126875,
+      "y_normalized": 0.817668202088333,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2617662188\n法向速度 / (m/s) = 9.68281",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2617662188208142,
+          "y": 9.68281,
+          "source_index": 13047,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2617662188\n法向速度 / (m/s) = 9.68281",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13706,
+      "source_indices": [
+        13706
+      ],
+      "x_display_bp": 87.12408693861555,
+      "y_display_bp": 125.23538809328025,
+      "x_normalized": 0.40020106485836854,
+      "y_normalized": 0.8002711525483909,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3252801102\n法向速度 / (m/s) = 9.41788",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3252801101590445,
+          "y": 9.41788,
+          "source_index": 13706,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3252801102\n法向速度 / (m/s) = 9.41788",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14365,
+      "source_indices": [
+        14365
+      ],
+      "x_display_bp": 96.12426185821208,
+      "y_display_bp": 127.4489935935,
+      "x_normalized": 0.44154301417798514,
+      "y_normalized": 0.8144163925793385,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3887329354\n法向速度 / (m/s) = 9.63329",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3887329353647722,
+          "y": 9.63329,
+          "source_index": 14365,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3887329354\n法向速度 / (m/s) = 9.63329",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15024,
+      "source_indices": [
+        15024
+      ],
+      "x_display_bp": 105.12709901944712,
+      "y_display_bp": 125.68415162419616,
+      "x_normalized": 0.482897192399804,
+      "y_normalized": 0.8031388125091703,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4522045298\n法向速度 / (m/s) = 9.46155",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4522045298449699,
+          "y": 9.46155,
+          "source_index": 15024,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4522045298\n法向速度 / (m/s) = 9.46155",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15683,
+      "source_indices": [
+        15683
+      ],
+      "x_display_bp": 114.12803394623444,
+      "y_display_bp": 124.1913218065604,
+      "x_normalized": 0.5242426327825438,
+      "y_normalized": 0.7935994270614393,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5156627132\n法向速度 / (m/s) = 9.31628",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5156627132358289,
+          "y": 9.31628,
+          "source_index": 15683,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5156627132\n法向速度 / (m/s) = 9.31628",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 16342,
+      "source_indices": [
+        16342
+      ],
+      "x_display_bp": 123.12854583730031,
+      "y_display_bp": 129.35492837891275,
+      "x_normalized": 0.5655861299673444,
+      "y_normalized": 0.8265955749224972,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5791179142\n法向速度 / (m/s) = 9.81876",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5791179141500217,
+          "y": 9.81876,
+          "source_index": 16342,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5791179142\n法向速度 / (m/s) = 9.81876",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17001,
+      "source_indices": [
+        17001
+      ],
+      "x_display_bp": 132.13090215961702,
+      "y_display_bp": 128.5614996584635,
+      "x_normalized": 0.6069380994745138,
+      "y_normalized": 0.8215254575519506,
+      "tooltip": "非弛豫\n无量纲时间 = 0.6425861186\n法向速度 / (m/s) = 9.74155",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6425861186307906,
+          "y": 9.74155,
+          "source_index": 17001,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.6425861186\n法向速度 / (m/s) = 9.74155",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17660,
+      "source_indices": [
+        17660
+      ],
+      "x_display_bp": 141.13370942251632,
+      "y_display_bp": 127.79756375536554,
+      "x_normalized": 0.6482921403595041,
+      "y_normalized": 0.8166438032930925,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7060575023\n法向速度 / (m/s) = 9.66721",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7060575023224327,
+          "y": 9.66721,
+          "source_index": 17660,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7060575023\n法向速度 / (m/s) = 9.66721",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 18319,
+      "source_indices": [
+        18319
+      ],
+      "x_display_bp": 150.1369285802502,
+      "y_display_bp": 128.5651991059362,
+      "x_normalized": 0.6896480732672083,
+      "y_normalized": 0.8215490975241486,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7695317899\n法向速度 / (m/s) = 9.74191",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.769531789945518,
+          "y": 9.74191,
+          "source_index": 18319,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7695317899\n法向速度 / (m/s) = 9.74191",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 18978,
+      "source_indices": [
+        18978
+      ],
+      "x_display_bp": 159.1391874807732,
+      "y_display_bp": 128.24026430292352,
+      "x_normalized": 0.7309995952712021,
+      "y_normalized": 0.819472719966103,
+      "tooltip": "非弛豫\n无量纲时间 = 0.8329993076\n法向速度 / (m/s) = 9.71029",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8329993075854084,
+          "y": 9.71029,
+          "source_index": 18978,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.8329993076\n法向速度 / (m/s) = 9.71029",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 19637,
+      "source_indices": [
+        19637
+      ],
+      "x_display_bp": 168.14118604033052,
+      "y_display_bp": 124.33375053425661,
+      "x_normalized": 0.7723499214092149,
+      "y_normalized": 0.7945095659910568,
+      "tooltip": "非弛豫\n无量纲时间 = 0.8964649898\n法向速度 / (m/s) = 9.33014",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8964649897754398,
+          "y": 9.33014,
+          "source_index": 19637,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.8964649898\n法向速度 / (m/s) = 9.33014",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "非弛豫",
+      "anchor_source_index": 20712,
+      "source_indices": [
+        20712
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 123.32297927479041,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.7880506002538858,
+      "tooltip": "非弛豫\n无量纲时间 = 1\n法向速度 / (m/s) = 9.23178",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 9.23178,
+          "source_index": 20712,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 1\n法向速度 / (m/s) = 9.23178",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 10336,
+      "source_indices": [
+        10336
+      ],
+      "x_display_bp": 40.98622184269287,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.18826859715067978,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "source_index": 10336,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 10994,
+      "source_indices": [
+        10994
+      ],
+      "x_display_bp": 49.99889760215602,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.22966796858629246,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.06354095834\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0635409583380354,
+          "y": 0.0,
+          "source_index": 10994,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.06354095834\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 11652,
+      "source_indices": [
+        11652
+      ],
+      "x_display_bp": 59.01130385300511,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2710661020446921,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1270800166\n法向速度 / (m/s) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1270800165926689,
+          "y": 0.0,
+          "source_index": 11652,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1270800166\n法向速度 / (m/s) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12193,
+      "source_indices": [
+        12193
+      ],
+      "x_display_bp": 66.42137020338465,
+      "y_display_bp": 37.51976449199123,
+      "x_normalized": 0.3051039502253273,
+      "y_normalized": 0.23975639498146864,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1793222951\n法向速度 / (m/s) = 0.882112232",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1793222951143575,
+          "y": 0.8821122319501487,
+          "source_index": 12193,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1793222951\n法向速度 / (m/s) = 0.882112232",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12202,
+      "source_indices": [
+        12202
+      ],
+      "x_display_bp": 66.54464217589818,
+      "y_display_bp": 46.52576635075107,
+      "x_normalized": 0.3056701951800878,
+      "y_normalized": 0.2973059710006243,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1801913843\n法向速度 / (m/s) = 1.758502745",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1801913843259056,
+          "y": 1.7585027451661956,
+          "source_index": 12202,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1801913843\n法向速度 / (m/s) = 1.758502745",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12209,
+      "source_indices": [
+        12209
+      ],
+      "x_display_bp": 66.6405202928304,
+      "y_display_bp": 56.52496378220038,
+      "x_normalized": 0.3061106075372345,
+      "y_normalized": 0.3612022017294706,
+      "tooltip": "非弛豫\n无量纲时间 = 0.180867342\n法向速度 / (m/s) = 2.731542936",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1808673420099621,
+          "y": 2.73154293615536,
+          "source_index": 12209,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.180867342\n法向速度 / (m/s) = 2.731542936",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12215,
+      "source_indices": [
+        12215
+      ],
+      "x_display_bp": 66.72270147662712,
+      "y_display_bp": 66.8896124842519,
+      "x_normalized": 0.306488103571023,
+      "y_normalized": 0.4274337157514646,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1814467339\n法向速度 / (m/s) = 3.740145859",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1814467338925909,
+          "y": 3.7401458587119176,
+          "source_index": 12215,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1814467339\n法向速度 / (m/s) = 3.740145859",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12220,
+      "source_indices": [
+        12220
+      ],
+      "x_display_bp": 66.79118575468331,
+      "y_display_bp": 76.34433317702161,
+      "x_normalized": 0.3068026834072909,
+      "y_normalized": 0.4878506661120946,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1819295602\n法向速度 / (m/s) = 4.660202022",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1819295601669311,
+          "y": 4.660202022390286,
+          "source_index": 12220,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1819295602\n法向速度 / (m/s) = 4.660202022",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12225,
+      "source_indices": [
+        12225
+      ],
+      "x_display_bp": 66.85966999514956,
+      "y_display_bp": 86.03637657037243,
+      "x_normalized": 0.30711726307089093,
+      "y_normalized": 0.5497841407875489,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1824123862\n法向速度 / (m/s) = 5.603352492",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1824123861762557,
+          "y": 5.603352492134977,
+          "source_index": 12225,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1824123862\n法向速度 / (m/s) = 5.603352492",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12230,
+      "source_indices": [
+        12230
+      ],
+      "x_display_bp": 66.92815419881772,
+      "y_display_bp": 95.4467885473811,
+      "x_normalized": 0.3074318425654604,
+      "y_normalized": 0.6099179524317994,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1828952119\n法向速度 / (m/s) = 6.519096894",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1828952119261473,
+          "y": 6.519096893640214,
+          "source_index": 12230,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1828952119\n法向速度 / (m/s) = 6.519096894",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12236,
+      "source_indices": [
+        12236
+      ],
+      "x_display_bp": 67.01033519561113,
+      "y_display_bp": 105.70205599195046,
+      "x_normalized": 0.30780933774025654,
+      "y_normalized": 0.6754505053508243,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1834746025\n法向速度 / (m/s) = 7.517055726",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1834746024903696,
+          "y": 7.517055725968457,
+          "source_index": 12236,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1834746025\n法向速度 / (m/s) = 7.517055726",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12243,
+      "source_indices": [
+        12243
+      ],
+      "x_display_bp": 67.10621296167265,
+      "y_display_bp": 115.50379213023668,
+      "x_normalized": 0.30824974848569253,
+      "y_normalized": 0.7380849315764129,
+      "tooltip": "非弛豫\n无量纲时间 = 0.1841505577\n法向速度 / (m/s) = 8.470880597",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1841505577007258,
+          "y": 8.47088059735526,
+          "source_index": 12243,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.1841505577\n法向速度 / (m/s) = 8.470880597",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 12574,
+      "source_indices": [
+        12574
+      ],
+      "x_display_bp": 71.63977893409562,
+      "y_display_bp": 132.04269026907428,
+      "x_normalized": 0.32907450537580085,
+      "y_normalized": 0.8437707387349265,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2161129997\n法向速度 / (m/s) = 10.08031103",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2161129997395394,
+          "y": 10.08031102555637,
+          "source_index": 12574,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2161129997\n法向速度 / (m/s) = 10.08031103",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13232,
+      "source_indices": [
+        13232
+      ],
+      "x_display_bp": 80.64528900103649,
+      "y_display_bp": 126.22235136157946,
+      "x_normalized": 0.3704409614847957,
+      "y_normalized": 0.8065779819859012,
+      "tooltip": "非弛豫\n无量纲时间 = 0.2796034387\n法向速度 / (m/s) = 9.513923201",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2796034386777681,
+          "y": 9.513923200833764,
+          "source_index": 13232,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.2796034387\n法向速度 / (m/s) = 9.513923201",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 13891,
+      "source_indices": [
+        13891
+      ],
+      "x_display_bp": 89.65112528051799,
+      "y_display_bp": 125.2966493677117,
+      "x_normalized": 0.4118089160382589,
+      "y_normalized": 0.8006626204189525,
+      "tooltip": "非弛豫\n无量纲时间 = 0.3430961775\n法向速度 / (m/s) = 9.423841447",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3430961774721113,
+          "y": 9.42384144666426,
+          "source_index": 13891,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.3430961775\n法向速度 / (m/s) = 9.423841447",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 14551,
+      "source_indices": [
+        14551
+      ],
+      "x_display_bp": 98.66466503694993,
+      "y_display_bp": 126.40666451543366,
+      "x_normalized": 0.4532122562099479,
+      "y_normalized": 0.807755768091813,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4066432271\n法向速度 / (m/s) = 9.531859051",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4066432271416074,
+          "y": 9.5318590509515,
+          "source_index": 14551,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4066432271\n法向速度 / (m/s) = 9.531859051",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15210,
+      "source_indices": [
+        15210
+      ],
+      "x_display_bp": 107.66837075031977,
+      "y_display_bp": 123.7677744342143,
+      "x_normalized": 0.4945704240918189,
+      "y_normalized": 0.7908929017814299,
+      "tooltip": "非弛豫\n无量纲时间 = 0.4701209451\n法向速度 / (m/s) = 9.275063831",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4701209450679919,
+          "y": 9.2750638305118,
+          "source_index": 15210,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.4701209451\n法向速度 / (m/s) = 9.275063831",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 15870,
+      "source_indices": [
+        15870
+      ],
+      "x_display_bp": 116.68194194822827,
+      "y_display_bp": 126.15264431278236,
+      "x_normalized": 0.5359739086886932,
+      "y_normalized": 0.8061325444691504,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5336682164\n法向速度 / (m/s) = 9.50713988",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5336682164054594,
+          "y": 9.50713988041832,
+          "source_index": 15870,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5336682164\n法向速度 / (m/s) = 9.50713988",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 16529,
+      "source_indices": [
+        16529
+      ],
+      "x_display_bp": 125.6829766288295,
+      "y_display_bp": 123.74225041985717,
+      "x_normalized": 0.5773198072866517,
+      "y_normalized": 0.7907297998603338,
+      "tooltip": "非弛豫\n无量纲时间 = 0.5971271031\n法向速度 / (m/s) = 9.272580042",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5971271030783517,
+          "y": 9.272580041990258,
+          "source_index": 16529,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.5971271031\n法向速度 / (m/s) = 9.272580042",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17188,
+      "source_indices": [
+        17188
+      ],
+      "x_display_bp": 134.68547858098188,
+      "y_display_bp": 126.79287201343288,
+      "x_normalized": 0.6186724457387405,
+      "y_normalized": 0.8102236864993199,
+      "tooltip": "非弛豫\n无量纲时间 = 0.6605963343\n法向速度 / (m/s) = 9.569441609",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6605963342752222,
+          "y": 9.569441608970871,
+          "source_index": 17188,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.6605963343\n法向速度 / (m/s) = 9.569441609",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 17847,
+      "source_indices": [
+        17847
+      ],
+      "x_display_bp": 143.68863010858297,
+      "y_display_bp": 127.28569315345122,
+      "x_normalized": 0.6600280679900911,
+      "y_normalized": 0.8133728805707986,
+      "tooltip": "非弛豫\n无量纲时间 = 0.7240701451\n法向速度 / (m/s) = 9.617398935",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7240701450939082,
+          "y": 9.617398935495771,
+          "source_index": 17847,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.7240701451\n法向速度 / (m/s) = 9.617398935",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 18506,
+      "source_indices": [
+        18506
+      ],
+      "x_display_bp": 152.69147328560317,
+      "y_display_bp": 128.72689940147347,
+      "x_normalized": 0.7013822738451823,
+      "y_normalized": 0.8225823843917605,
+      "tooltip": "非弛豫\n无量纲时间 = 0.787541782\n法向速度 / (m/s) = 9.757645352",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7875417819864554,
+          "y": 9.75764535151509,
+          "source_index": 18506,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.787541782\n法向速度 / (m/s) = 9.757645352",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 19165,
+      "source_indices": [
+        19165
+      ],
+      "x_display_bp": 161.69367644590102,
+      "y_display_bp": 128.41633196369932,
+      "x_normalized": 0.7427335398086454,
+      "y_normalized": 0.8205978162504743,
+      "tooltip": "非弛豫\n无量纲时间 = 0.8510089066\n法向速度 / (m/s) = 9.727423466",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8510089066478991,
+          "y": 9.727423466104934,
+          "source_index": 19165,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.8510089066\n法向速度 / (m/s) = 9.727423466",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 19824,
+      "source_indices": [
+        19824
+      ],
+      "x_display_bp": 170.69564935510635,
+      "y_display_bp": 129.0029310818349,
+      "x_normalized": 0.7840837481227758,
+      "y_normalized": 0.824346264348903,
+      "tooltip": "非弛豫\n无量纲时间 = 0.914474408\n法向速度 / (m/s) = 9.784506499",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9144744079984114,
+          "y": 9.784506499204122,
+          "source_index": 19824,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 0.914474408\n法向速度 / (m/s) = 9.784506499",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "非弛豫",
+      "anchor_source_index": 20712,
+      "source_indices": [
+        20712
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 123.46048467086084,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.7889292784252102,
+      "tooltip": "非弛豫\n无量纲时间 = 1\n法向速度 / (m/s) = 9.245160902",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.0,
+          "y": 9.24516090159452,
+          "source_index": 20712,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "法向速度 / (m/s)",
+      "source_file": "3-4b.csv",
+      "display_tooltip": "非弛豫\n无量纲时间 = 1\n法向速度 / (m/s) = 9.245160902",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "figure_id": "bentSRM_wall_model_coupled_wall_radiating_area_fraction-redrawn",
+  "input_points": 117,
+  "mapped_source_points": 117,
+  "visible_source_points": 117,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 18,
+  "hotspots": 18,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 281.1968503937008,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "计算值",
+      "input_points": 117,
+      "finite_source_points": 117,
+      "mapped_source_points": 117,
+      "visible_source_points": 117,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 18,
+      "hotspots": 18,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        15,
+        116
+      ],
+      "retained_required_source_indices": [
+        0,
+        15,
+        116
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 52.94053668984182,
+      "y_display_bp": 183.32275615763814,
+      "x_normalized": 0.1882685976593277,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "计算值\n时间 t / s = 1.509999996\n归一化有效辐射面积 = 1",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.509999995972357,
+          "y": 1.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 1.509999996\n归一化有效辐射面积 = 1",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 4,
+      "source_indices": [
+        4
+      ],
+      "x_display_bp": 59.66386061641647,
+      "y_display_bp": 158.0810637110558,
+      "x_normalized": 0.21217826776111368,
+      "y_normalized": 0.7820589555852665,
+      "tooltip": "计算值\n时间 t / s = 1.550000007\n归一化有效辐射面积 = 0.8976129162",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.550000006552715,
+          "y": 0.8976129161695631,
+          "source_index": 4,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 1.550000007\n归一化有效辐射面积 = 0.8976129162",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 15,
+      "source_indices": [
+        15
+      ],
+      "x_display_bp": 78.15299546900113,
+      "y_display_bp": 153.10325317059335,
+      "x_normalized": 0.27792983939748944,
+      "y_normalized": 0.7574327212913791,
+      "tooltip": "计算值\n时间 t / s = 1.66\n归一化有效辐射面积 = 0.8774215797",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.660000000276332,
+          "y": 0.8774215797060144,
+          "source_index": 15,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 1.66\n归一化有效辐射面积 = 0.8774215797",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 21,
+      "source_indices": [
+        21
+      ],
+      "x_display_bp": 88.2379772572525,
+      "y_display_bp": 153.46147668512242,
+      "x_normalized": 0.31379432996390755,
+      "y_normalized": 0.7592049253812424,
+      "tooltip": "计算值\n时间 t / s = 1.719999992\n归一化有效辐射面积 = 0.8788746305",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7199999917445838,
+          "y": 0.8788746304905346,
+          "source_index": 21,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 1.719999992\n归一化有效辐射面积 = 0.8788746305",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 27,
+      "source_indices": [
+        27
+      ],
+      "x_display_bp": 98.3229599256243,
+      "y_display_bp": 153.58947306801417,
+      "x_normalized": 0.34965882366023426,
+      "y_normalized": 0.7598381493435127,
+      "tooltip": "计算值\n时间 t / s = 1.779999988\n归一化有效辐射面积 = 0.8793938182",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.7799999884490594,
+          "y": 0.8793938181960682,
+          "source_index": 27,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 1.779999988\n归一化有效辐射面积 = 0.8793938182",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 33,
+      "source_indices": [
+        33
+      ],
+      "x_display_bp": 108.40794322816159,
+      "y_display_bp": 153.82726952043004,
+      "x_normalized": 0.38552331961179775,
+      "y_normalized": 0.7610145764300495,
+      "tooltip": "计算值\n时间 t / s = 1.839999989\n归一化有效辐射面积 = 0.8803583845",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8399999889264642,
+          "y": 0.8803583844730566,
+          "source_index": 33,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 1.839999989\n归一化有效辐射面积 = 0.8803583845",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 39,
+      "source_indices": [
+        39
+      ],
+      "x_display_bp": 118.49292559681213,
+      "y_display_bp": 154.3531992742177,
+      "x_normalized": 0.4213878122422474,
+      "y_normalized": 0.7636164571632801,
+      "tooltip": "计算值\n时间 t / s = 1.899999984\n归一化有效辐射面积 = 0.8824916968",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.8999999838477664,
+          "y": 0.8824916968055769,
+          "source_index": 39,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 1.899999984\n归一化有效辐射面积 = 0.8824916968",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 51,
+      "source_indices": [
+        51
+      ],
+      "x_display_bp": 128.57790885227163,
+      "y_display_bp": 154.95654268872846,
+      "x_normalized": 0.45725230802639166,
+      "y_normalized": 0.7666013189141727,
+      "tooltip": "计算值\n时间 t / s = 1.959999984\n归一化有效辐射面积 = 0.8849390197",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 1.9599999840450846,
+          "y": 0.8849390197373013,
+          "source_index": 51,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 1.959999984\n归一化有效辐射面积 = 0.8849390197",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 57,
+      "source_indices": [
+        57
+      ],
+      "x_display_bp": 138.66289378961548,
+      "y_display_bp": 155.26021790864647,
+      "x_normalized": 0.49311680979169936,
+      "y_normalized": 0.7681036615714836,
+      "tooltip": "计算值\n时间 t / s = 2.019999994\n归一化有效辐射面积 = 0.886170808",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0199999942486726,
+          "y": 0.8861708079886149,
+          "source_index": 57,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.019999994\n归一化有效辐射面积 = 0.886170808",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 63,
+      "source_indices": [
+        63
+      ],
+      "x_display_bp": 148.74787761225372,
+      "y_display_bp": 155.67627155636785,
+      "x_normalized": 0.5289813075928602,
+      "y_normalized": 0.7701619630123138,
+      "tooltip": "计算值\n时间 t / s = 2.079999998\n归一化有效辐射面积 = 0.8878584333",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.0799999978203867,
+          "y": 0.8878584333250443,
+          "source_index": 63,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.079999998\n归一化有效辐射面积 = 0.8878584333",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 69,
+      "source_indices": [
+        69
+      ],
+      "x_display_bp": 158.83285929801647,
+      "y_display_bp": 156.09617474708944,
+      "x_normalized": 0.5648457977948055,
+      "y_normalized": 0.7722393089199987,
+      "tooltip": "计算值\n时间 t / s = 2.139999989\n归一化有效辐射面积 = 0.8895616734",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.139999988678889,
+          "y": 0.8895616734417702,
+          "source_index": 69,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.139999989\n归一化有效辐射面积 = 0.8895616734",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 75,
+      "source_indices": [
+        75
+      ],
+      "x_display_bp": 168.91784201110372,
+      "y_display_bp": 156.5296597881105,
+      "x_normalized": 0.6007102916501504,
+      "y_normalized": 0.7743838469847375,
+      "tooltip": "计算值\n时间 t / s = 2.199999986\n归一化有效辐射面积 = 0.8913200052",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.1999999856493964,
+          "y": 0.8913200051910453,
+          "source_index": 75,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.199999986\n归一化有效辐射面积 = 0.8913200052",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 81,
+      "source_indices": [
+        81
+      ],
+      "x_display_bp": 179.00282902161476,
+      "y_display_bp": 156.89422245815013,
+      "x_normalized": 0.6365748007881126,
+      "y_normalized": 0.7761874121574623,
+      "tooltip": "计算值\n时间 t / s = 2.260000008\n归一化有效辐射面积 = 0.8927987693",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.2600000081871676,
+          "y": 0.8927987692928497,
+          "source_index": 81,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.260000008\n归一化有效辐射面积 = 0.8927987693",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 87,
+      "source_indices": [
+        87
+      ],
+      "x_display_bp": 189.08781163356704,
+      "y_display_bp": 157.3134272727155,
+      "x_normalized": 0.6724392942837986,
+      "y_normalized": 0.7782613030572261,
+      "tooltip": "计算值\n时间 t / s = 2.320000005\n归一化有效辐射面积 = 0.8944991766",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.3200000045559785,
+          "y": 0.8944991766083206,
+          "source_index": 87,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.320000005\n归一化有效辐射面积 = 0.8944991766",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 93,
+      "source_indices": [
+        93
+      ],
+      "x_display_bp": 199.1727942074145,
+      "y_display_bp": 157.64695690221214,
+      "x_normalized": 0.7083037876439753,
+      "y_normalized": 0.779911341509508,
+      "tooltip": "计算值\n时间 t / s = 2.380000001\n归一化有效辐射面积 = 0.8958520624",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.3800000006980873,
+          "y": 0.8958520623630088,
+          "source_index": 93,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.380000001\n归一化有效辐射面积 = 0.8958520624",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 99,
+      "source_indices": [
+        99
+      ],
+      "x_display_bp": 209.2577773279092,
+      "y_display_bp": 158.06360803264764,
+      "x_normalized": 0.7441682829481538,
+      "y_normalized": 0.7819725988180203,
+      "tooltip": "计算值\n时间 t / s = 2.44\n归一化有效辐射面积 = 0.8975421112",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.4400000000924407,
+          "y": 0.8975421112497951,
+          "source_index": 99,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.44\n归一化有效辐射面积 = 0.8975421112",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 105,
+      "source_indices": [
+        105
+      ],
+      "x_display_bp": 219.34276025452962,
+      "y_display_bp": 158.4975619284354,
+      "x_normalized": 0.7800327775628714,
+      "y_normalized": 0.7841194564020018,
+      "tooltip": "计算值\n时间 t / s = 2.499999998\n归一化有效辐射面积 = 0.8993023448",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.499999998333351,
+          "y": 0.8993023447999262,
+          "source_index": 105,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.499999998\n归一化有效辐射面积 = 0.8993023448",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "计算值",
+      "anchor_source_index": 116,
+      "source_indices": [
+        116
+      ],
+      "x_display_bp": 236.15106415169095,
+      "y_display_bp": 159.10316045599654,
+      "x_normalized": 0.8398069317670461,
+      "y_normalized": 0.787115474652702,
+      "tooltip": "计算值\n时间 t / s = 2.59999999\n归一化有效辐射面积 = 0.9017588151",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 2.5999999895678747,
+          "y": 0.901758815075848,
+          "source_index": 116,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "时间 t / s",
+      "y_label": "归一化有效辐射面积",
+      "source_file": "bentSRM_wall_model_coupled_wall_radiating_area_fraction.csv",
+      "display_tooltip": "计算值\n时间 t / s = 2.59999999\n归一化有效辐射面积 = 0.9017588151",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}

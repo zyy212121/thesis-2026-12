@@ -1,0 +1,4633 @@
+{
+  "figure_id": "3-13a-redrawn",
+  "input_points": 6540,
+  "mapped_source_points": 6540,
+  "visible_source_points": 6540,
+  "excluded_invalid_display_points": 0,
+  "interactive_original_points": 117,
+  "hotspots": 117,
+  "min_distance_bp": 9.0,
+  "display_width_bp": 217.70078740157481,
+  "hotspot_size_bp": 8.0,
+  "series": [
+    {
+      "label": "h/λp = 1.25 fullcell",
+      "input_points": 1308,
+      "finite_source_points": 1308,
+      "mapped_source_points": 1308,
+      "visible_source_points": 1308,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 22,
+      "hotspots": 22,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        0,
+        385,
+        1307
+      ],
+      "retained_required_source_indices": [
+        0,
+        385,
+        1307
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "h/λp = 1.25 subcell",
+      "input_points": 1308,
+      "finite_source_points": 1308,
+      "mapped_source_points": 1308,
+      "visible_source_points": 1308,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 24,
+      "hotspots": 24,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        1308,
+        1725,
+        2615
+      ],
+      "retained_required_source_indices": [
+        1308,
+        1725,
+        2615
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "h/λp = 1.51 subcell",
+      "input_points": 1308,
+      "finite_source_points": 1308,
+      "mapped_source_points": 1308,
+      "visible_source_points": 1308,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 25,
+      "hotspots": 25,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        2616,
+        3020,
+        3923
+      ],
+      "retained_required_source_indices": [
+        2616,
+        3020,
+        3923
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "h/λp = 1.92 subcell",
+      "input_points": 1308,
+      "finite_source_points": 1308,
+      "mapped_source_points": 1308,
+      "visible_source_points": 1308,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 24,
+      "hotspots": 24,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        3924,
+        4316,
+        5231
+      ],
+      "retained_required_source_indices": [
+        3924,
+        4316,
+        5231
+      ],
+      "same_series_overlap_pairs": 0
+    },
+    {
+      "label": "h/λp = 2.25 subcell",
+      "input_points": 1308,
+      "finite_source_points": 1308,
+      "mapped_source_points": 1308,
+      "visible_source_points": 1308,
+      "excluded_invalid_display_points": 0,
+      "interactive_original_points": 22,
+      "hotspots": 22,
+      "grouped_endpoint_extrema_hotspots": 0,
+      "hotspot_size_bp": 8.0,
+      "all_points_retained": false,
+      "required_source_indices": [
+        5232,
+        5644,
+        6539
+      ],
+      "retained_required_source_indices": [
+        5232,
+        5644,
+        6539
+      ],
+      "same_series_overlap_pairs": 0
+    }
+  ],
+  "cross_series_overlap_pairs": [
+    [
+      0,
+      22
+    ],
+    [
+      0,
+      46
+    ],
+    [
+      0,
+      71
+    ],
+    [
+      0,
+      95
+    ],
+    [
+      1,
+      23
+    ],
+    [
+      1,
+      47
+    ],
+    [
+      1,
+      72
+    ],
+    [
+      1,
+      96
+    ],
+    [
+      2,
+      26
+    ],
+    [
+      2,
+      49
+    ],
+    [
+      2,
+      50
+    ],
+    [
+      2,
+      73
+    ],
+    [
+      2,
+      74
+    ],
+    [
+      2,
+      98
+    ],
+    [
+      3,
+      26
+    ],
+    [
+      3,
+      27
+    ],
+    [
+      3,
+      50
+    ],
+    [
+      3,
+      51
+    ],
+    [
+      3,
+      75
+    ],
+    [
+      3,
+      99
+    ],
+    [
+      4,
+      27
+    ],
+    [
+      4,
+      28
+    ],
+    [
+      4,
+      51
+    ],
+    [
+      4,
+      52
+    ],
+    [
+      4,
+      75
+    ],
+    [
+      4,
+      76
+    ],
+    [
+      4,
+      99
+    ],
+    [
+      4,
+      100
+    ],
+    [
+      5,
+      29
+    ],
+    [
+      5,
+      52
+    ],
+    [
+      5,
+      53
+    ],
+    [
+      5,
+      76
+    ],
+    [
+      5,
+      77
+    ],
+    [
+      5,
+      100
+    ],
+    [
+      5,
+      101
+    ],
+    [
+      6,
+      30
+    ],
+    [
+      6,
+      53
+    ],
+    [
+      6,
+      78
+    ],
+    [
+      6,
+      101
+    ],
+    [
+      6,
+      102
+    ],
+    [
+      7,
+      31
+    ],
+    [
+      7,
+      32
+    ],
+    [
+      7,
+      56
+    ],
+    [
+      7,
+      79
+    ],
+    [
+      7,
+      80
+    ],
+    [
+      7,
+      102
+    ],
+    [
+      7,
+      103
+    ],
+    [
+      8,
+      31
+    ],
+    [
+      8,
+      54
+    ],
+    [
+      8,
+      56
+    ],
+    [
+      8,
+      80
+    ],
+    [
+      8,
+      103
+    ],
+    [
+      8,
+      104
+    ],
+    [
+      9,
+      33
+    ],
+    [
+      9,
+      57
+    ],
+    [
+      10,
+      35
+    ],
+    [
+      10,
+      59
+    ],
+    [
+      10,
+      83
+    ],
+    [
+      10,
+      84
+    ],
+    [
+      10,
+      106
+    ],
+    [
+      11,
+      35
+    ],
+    [
+      11,
+      36
+    ],
+    [
+      11,
+      59
+    ],
+    [
+      11,
+      60
+    ],
+    [
+      11,
+      84
+    ],
+    [
+      11,
+      85
+    ],
+    [
+      11,
+      106
+    ],
+    [
+      11,
+      107
+    ],
+    [
+      12,
+      36
+    ],
+    [
+      12,
+      37
+    ],
+    [
+      12,
+      61
+    ],
+    [
+      12,
+      85
+    ],
+    [
+      12,
+      86
+    ],
+    [
+      12,
+      107
+    ],
+    [
+      12,
+      108
+    ],
+    [
+      13,
+      37
+    ],
+    [
+      13,
+      38
+    ],
+    [
+      13,
+      62
+    ],
+    [
+      13,
+      86
+    ],
+    [
+      13,
+      87
+    ],
+    [
+      13,
+      108
+    ],
+    [
+      13,
+      109
+    ],
+    [
+      14,
+      38
+    ],
+    [
+      14,
+      39
+    ],
+    [
+      14,
+      63
+    ],
+    [
+      14,
+      87
+    ],
+    [
+      14,
+      88
+    ],
+    [
+      14,
+      109
+    ],
+    [
+      14,
+      110
+    ],
+    [
+      15,
+      39
+    ],
+    [
+      15,
+      40
+    ],
+    [
+      15,
+      64
+    ],
+    [
+      15,
+      88
+    ],
+    [
+      15,
+      89
+    ],
+    [
+      15,
+      110
+    ],
+    [
+      15,
+      111
+    ],
+    [
+      16,
+      40
+    ],
+    [
+      16,
+      41
+    ],
+    [
+      16,
+      65
+    ],
+    [
+      16,
+      89
+    ],
+    [
+      16,
+      90
+    ],
+    [
+      16,
+      111
+    ],
+    [
+      16,
+      112
+    ],
+    [
+      17,
+      41
+    ],
+    [
+      17,
+      42
+    ],
+    [
+      17,
+      66
+    ],
+    [
+      17,
+      90
+    ],
+    [
+      17,
+      91
+    ],
+    [
+      17,
+      112
+    ],
+    [
+      17,
+      113
+    ],
+    [
+      18,
+      42
+    ],
+    [
+      18,
+      43
+    ],
+    [
+      18,
+      67
+    ],
+    [
+      18,
+      91
+    ],
+    [
+      18,
+      92
+    ],
+    [
+      18,
+      113
+    ],
+    [
+      18,
+      114
+    ],
+    [
+      19,
+      43
+    ],
+    [
+      19,
+      44
+    ],
+    [
+      19,
+      68
+    ],
+    [
+      19,
+      92
+    ],
+    [
+      19,
+      93
+    ],
+    [
+      19,
+      114
+    ],
+    [
+      19,
+      115
+    ],
+    [
+      20,
+      44
+    ],
+    [
+      20,
+      69
+    ],
+    [
+      20,
+      93
+    ],
+    [
+      20,
+      115
+    ],
+    [
+      21,
+      45
+    ],
+    [
+      21,
+      70
+    ],
+    [
+      21,
+      94
+    ],
+    [
+      21,
+      116
+    ],
+    [
+      22,
+      46
+    ],
+    [
+      22,
+      71
+    ],
+    [
+      22,
+      95
+    ],
+    [
+      23,
+      47
+    ],
+    [
+      23,
+      72
+    ],
+    [
+      23,
+      96
+    ],
+    [
+      24,
+      48
+    ],
+    [
+      25,
+      48
+    ],
+    [
+      25,
+      49
+    ],
+    [
+      25,
+      73
+    ],
+    [
+      25,
+      97
+    ],
+    [
+      26,
+      49
+    ],
+    [
+      26,
+      50
+    ],
+    [
+      26,
+      74
+    ],
+    [
+      26,
+      98
+    ],
+    [
+      27,
+      51
+    ],
+    [
+      27,
+      75
+    ],
+    [
+      27,
+      99
+    ],
+    [
+      28,
+      51
+    ],
+    [
+      28,
+      52
+    ],
+    [
+      28,
+      75
+    ],
+    [
+      28,
+      76
+    ],
+    [
+      28,
+      100
+    ],
+    [
+      29,
+      52
+    ],
+    [
+      29,
+      53
+    ],
+    [
+      29,
+      77
+    ],
+    [
+      29,
+      101
+    ],
+    [
+      30,
+      53
+    ],
+    [
+      30,
+      78
+    ],
+    [
+      30,
+      101
+    ],
+    [
+      30,
+      102
+    ],
+    [
+      31,
+      56
+    ],
+    [
+      31,
+      80
+    ],
+    [
+      31,
+      103
+    ],
+    [
+      32,
+      79
+    ],
+    [
+      32,
+      102
+    ],
+    [
+      33,
+      57
+    ],
+    [
+      34,
+      57
+    ],
+    [
+      34,
+      58
+    ],
+    [
+      34,
+      82
+    ],
+    [
+      34,
+      105
+    ],
+    [
+      35,
+      59
+    ],
+    [
+      35,
+      83
+    ],
+    [
+      35,
+      84
+    ],
+    [
+      35,
+      106
+    ],
+    [
+      36,
+      60
+    ],
+    [
+      36,
+      61
+    ],
+    [
+      36,
+      84
+    ],
+    [
+      36,
+      85
+    ],
+    [
+      36,
+      107
+    ],
+    [
+      37,
+      61
+    ],
+    [
+      37,
+      62
+    ],
+    [
+      37,
+      85
+    ],
+    [
+      37,
+      86
+    ],
+    [
+      37,
+      108
+    ],
+    [
+      38,
+      62
+    ],
+    [
+      38,
+      63
+    ],
+    [
+      38,
+      86
+    ],
+    [
+      38,
+      87
+    ],
+    [
+      38,
+      109
+    ],
+    [
+      39,
+      63
+    ],
+    [
+      39,
+      64
+    ],
+    [
+      39,
+      87
+    ],
+    [
+      39,
+      88
+    ],
+    [
+      39,
+      110
+    ],
+    [
+      40,
+      64
+    ],
+    [
+      40,
+      65
+    ],
+    [
+      40,
+      88
+    ],
+    [
+      40,
+      89
+    ],
+    [
+      40,
+      111
+    ],
+    [
+      41,
+      65
+    ],
+    [
+      41,
+      66
+    ],
+    [
+      41,
+      89
+    ],
+    [
+      41,
+      90
+    ],
+    [
+      41,
+      112
+    ],
+    [
+      42,
+      66
+    ],
+    [
+      42,
+      67
+    ],
+    [
+      42,
+      90
+    ],
+    [
+      42,
+      91
+    ],
+    [
+      42,
+      113
+    ],
+    [
+      43,
+      67
+    ],
+    [
+      43,
+      68
+    ],
+    [
+      43,
+      91
+    ],
+    [
+      43,
+      92
+    ],
+    [
+      43,
+      114
+    ],
+    [
+      44,
+      68
+    ],
+    [
+      44,
+      69
+    ],
+    [
+      44,
+      92
+    ],
+    [
+      44,
+      93
+    ],
+    [
+      44,
+      115
+    ],
+    [
+      45,
+      70
+    ],
+    [
+      45,
+      94
+    ],
+    [
+      45,
+      116
+    ],
+    [
+      46,
+      71
+    ],
+    [
+      46,
+      95
+    ],
+    [
+      47,
+      72
+    ],
+    [
+      47,
+      96
+    ],
+    [
+      48,
+      73
+    ],
+    [
+      48,
+      97
+    ],
+    [
+      49,
+      73
+    ],
+    [
+      49,
+      74
+    ],
+    [
+      49,
+      97
+    ],
+    [
+      49,
+      98
+    ],
+    [
+      50,
+      74
+    ],
+    [
+      50,
+      98
+    ],
+    [
+      50,
+      99
+    ],
+    [
+      51,
+      75
+    ],
+    [
+      51,
+      99
+    ],
+    [
+      52,
+      76
+    ],
+    [
+      52,
+      77
+    ],
+    [
+      52,
+      100
+    ],
+    [
+      53,
+      77
+    ],
+    [
+      53,
+      78
+    ],
+    [
+      53,
+      101
+    ],
+    [
+      54,
+      81
+    ],
+    [
+      54,
+      104
+    ],
+    [
+      55,
+      81
+    ],
+    [
+      55,
+      105
+    ],
+    [
+      56,
+      80
+    ],
+    [
+      56,
+      103
+    ],
+    [
+      57,
+      82
+    ],
+    [
+      57,
+      105
+    ],
+    [
+      58,
+      82
+    ],
+    [
+      58,
+      105
+    ],
+    [
+      59,
+      83
+    ],
+    [
+      59,
+      84
+    ],
+    [
+      59,
+      106
+    ],
+    [
+      60,
+      84
+    ],
+    [
+      60,
+      85
+    ],
+    [
+      60,
+      106
+    ],
+    [
+      60,
+      107
+    ],
+    [
+      61,
+      85
+    ],
+    [
+      61,
+      86
+    ],
+    [
+      61,
+      107
+    ],
+    [
+      61,
+      108
+    ],
+    [
+      62,
+      86
+    ],
+    [
+      62,
+      87
+    ],
+    [
+      62,
+      108
+    ],
+    [
+      62,
+      109
+    ],
+    [
+      63,
+      87
+    ],
+    [
+      63,
+      88
+    ],
+    [
+      63,
+      109
+    ],
+    [
+      63,
+      110
+    ],
+    [
+      64,
+      88
+    ],
+    [
+      64,
+      89
+    ],
+    [
+      64,
+      110
+    ],
+    [
+      64,
+      111
+    ],
+    [
+      65,
+      89
+    ],
+    [
+      65,
+      90
+    ],
+    [
+      65,
+      111
+    ],
+    [
+      65,
+      112
+    ],
+    [
+      66,
+      90
+    ],
+    [
+      66,
+      91
+    ],
+    [
+      66,
+      112
+    ],
+    [
+      66,
+      113
+    ],
+    [
+      67,
+      91
+    ],
+    [
+      67,
+      92
+    ],
+    [
+      67,
+      113
+    ],
+    [
+      67,
+      114
+    ],
+    [
+      68,
+      92
+    ],
+    [
+      68,
+      93
+    ],
+    [
+      68,
+      114
+    ],
+    [
+      68,
+      115
+    ],
+    [
+      69,
+      93
+    ],
+    [
+      69,
+      115
+    ],
+    [
+      70,
+      94
+    ],
+    [
+      70,
+      116
+    ],
+    [
+      71,
+      95
+    ],
+    [
+      72,
+      96
+    ],
+    [
+      73,
+      97
+    ],
+    [
+      74,
+      98
+    ],
+    [
+      75,
+      99
+    ],
+    [
+      76,
+      100
+    ],
+    [
+      77,
+      101
+    ],
+    [
+      78,
+      101
+    ],
+    [
+      78,
+      102
+    ],
+    [
+      79,
+      102
+    ],
+    [
+      80,
+      103
+    ],
+    [
+      81,
+      104
+    ],
+    [
+      81,
+      105
+    ],
+    [
+      82,
+      105
+    ],
+    [
+      83,
+      106
+    ],
+    [
+      84,
+      106
+    ],
+    [
+      84,
+      107
+    ],
+    [
+      85,
+      107
+    ],
+    [
+      85,
+      108
+    ],
+    [
+      86,
+      108
+    ],
+    [
+      86,
+      109
+    ],
+    [
+      87,
+      109
+    ],
+    [
+      87,
+      110
+    ],
+    [
+      88,
+      110
+    ],
+    [
+      88,
+      111
+    ],
+    [
+      89,
+      111
+    ],
+    [
+      89,
+      112
+    ],
+    [
+      90,
+      112
+    ],
+    [
+      90,
+      113
+    ],
+    [
+      91,
+      113
+    ],
+    [
+      91,
+      114
+    ],
+    [
+      92,
+      114
+    ],
+    [
+      92,
+      115
+    ],
+    [
+      93,
+      115
+    ],
+    [
+      94,
+      116
+    ]
+  ],
+  "hotspot_records": [
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 0,
+      "source_indices": [
+        0
+      ],
+      "x_display_bp": 40.98622184269288,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0045489006823351,
+          "y": 0.0,
+          "source_index": 0,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 83,
+      "source_indices": [
+        83
+      ],
+      "x_display_bp": 49.99368493466647,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2296440244033073,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.067475360121304,
+          "y": 0.0,
+          "source_index": 83,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 163,
+      "source_indices": [
+        163
+      ],
+      "x_display_bp": 58.67557707150848,
+      "y_display_bp": 48.06320662281938,
+      "x_normalized": 0.2695239542853579,
+      "y_normalized": 0.30713042331585955,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1281273692\n动理学温度 / (m²/s²) = 4.116896791",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1281273692191054,
+          "y": 4.116896791124958,
+          "source_index": 163,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1281273692\n动理学温度 / (m²/s²) = 4.116896791",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 165,
+      "source_indices": [
+        165
+      ],
+      "x_display_bp": 58.89262437492953,
+      "y_display_bp": 59.68029089486187,
+      "x_normalized": 0.2705209525324092,
+      "y_normalized": 0.38136517086752275,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1296436694\n动理学温度 / (m²/s²) = 6.55599039",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1296436694465504,
+          "y": 6.555990389795205,
+          "source_index": 165,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1296436694\n动理学温度 / (m²/s²) = 6.55599039",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 167,
+      "source_indices": [
+        167
+      ],
+      "x_display_bp": 59.10967167835058,
+      "y_display_bp": 69.5157635033348,
+      "x_normalized": 0.27151795077946045,
+      "y_normalized": 0.44421517772323743,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1311599697\n动理学温度 / (m²/s²) = 8.621021315",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1311599696739954,
+          "y": 8.621021314719801,
+          "source_index": 167,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1311599697\n动理学温度 / (m²/s²) = 8.621021315",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 169,
+      "source_indices": [
+        169
+      ],
+      "x_display_bp": 59.32671898177164,
+      "y_display_bp": 80.79116882619954,
+      "x_normalized": 0.2725149490265118,
+      "y_normalized": 0.5162665503469105,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1326762699\n动理学温度 / (m²/s²) = 10.98837687",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1326762699014405,
+          "y": 10.988376866370333,
+          "source_index": 169,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1326762699\n动理学温度 / (m²/s²) = 10.98837687",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 171,
+      "source_indices": [
+        171
+      ],
+      "x_display_bp": 59.54376628519268,
+      "y_display_bp": 93.31126174964028,
+      "x_normalized": 0.27351194727356304,
+      "y_normalized": 0.5962716459225474,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1341925701\n动理学温度 / (m²/s²) = 13.61706388",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1341925701288855,
+          "y": 13.617063875021248,
+          "source_index": 171,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1341925701\n动理学温度 / (m²/s²) = 13.61706388",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 173,
+      "source_indices": [
+        173
+      ],
+      "x_display_bp": 59.76081358861373,
+      "y_display_bp": 104.9527516609097,
+      "x_normalized": 0.2745089455206142,
+      "y_normalized": 0.6706623488262097,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1357088704\n动理学温度 / (m²/s²) = 16.06128162",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1357088703563305,
+          "y": 16.061281619907184,
+          "source_index": 173,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1357088704\n动理学温度 / (m²/s²) = 16.06128162",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 177,
+      "source_indices": [
+        177
+      ],
+      "x_display_bp": 60.194908195455845,
+      "y_display_bp": 114.6906017124747,
+      "x_normalized": 0.27650294201471687,
+      "y_normalized": 0.7328885342739272,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1387414708\n动理学温度 / (m²/s²) = 18.10581596",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1387414708112206,
+          "y": 18.105815959969007,
+          "source_index": 177,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.1387414708\n动理学温度 / (m²/s²) = 18.10581596",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 260,
+      "source_indices": [
+        260
+      ],
+      "x_display_bp": 69.20237128742943,
+      "y_display_bp": 121.86585964520684,
+      "x_normalized": 0.31787836926734436,
+      "y_normalized": 0.7787394077617192,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.2016679303\n动理学温度 / (m²/s²) = 19.61231495",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2016679302501895,
+          "y": 19.612314947382984,
+          "source_index": 260,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.2016679303\n动理学温度 / (m²/s²) = 19.61231495",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 385,
+      "source_indices": [
+        385
+      ],
+      "x_display_bp": 82.7678277512451,
+      "y_display_bp": 136.21637551067107,
+      "x_normalized": 0.3801907597080485,
+      "y_normalized": 0.8704411547373031,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.2964366945\n动理学温度 / (m²/s²) = 22.62531292",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2964366944655042,
+          "y": 22.62531292221093,
+          "source_index": 385,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.2964366945\n动理学温度 / (m²/s²) = 22.62531292",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 468,
+      "source_indices": [
+        468
+      ],
+      "x_display_bp": 91.77529084321867,
+      "y_display_bp": 132.55552962662406,
+      "x_normalized": 0.421566186960676,
+      "y_normalized": 0.8470478519374092,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.3593631539\n动理学温度 / (m²/s²) = 21.85669099",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3593631539044731,
+          "y": 21.85669098985686,
+          "source_index": 468,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.3593631539\n动理学温度 / (m²/s²) = 21.85669099",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 551,
+      "source_indices": [
+        551
+      ],
+      "x_display_bp": 100.78275393519228,
+      "y_display_bp": 125.01418710548725,
+      "x_normalized": 0.4629416142133036,
+      "y_normalized": 0.7988576481696279,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.4222896133\n动理学温度 / (m²/s²) = 20.27332981",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.422289613343442,
+          "y": 20.27332980920748,
+          "source_index": 551,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.4222896133\n动理学温度 / (m²/s²) = 20.27332981",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 634,
+      "source_indices": [
+        634
+      ],
+      "x_display_bp": 109.79021702716585,
+      "y_display_bp": 127.41204115953808,
+      "x_normalized": 0.504317041465931,
+      "y_normalized": 0.8141802615035586,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.4852160728\n动理学温度 / (m²/s²) = 20.77677717",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4852160727824109,
+          "y": 20.7767771748994,
+          "source_index": 634,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.4852160728\n动理学温度 / (m²/s²) = 20.77677717",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 717,
+      "source_indices": [
+        717
+      ],
+      "x_display_bp": 118.79768011913946,
+      "y_display_bp": 127.43034538895827,
+      "x_normalized": 0.5456924687185587,
+      "y_normalized": 0.8142972280175578,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.5481425322\n动理学温度 / (m²/s²) = 20.78062028",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5481425322213799,
+          "y": 20.780620284561166,
+          "source_index": 717,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.5481425322\n动理学温度 / (m²/s²) = 20.78062028",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 800,
+      "source_indices": [
+        800
+      ],
+      "x_display_bp": 127.80514321111305,
+      "y_display_bp": 126.77139312982982,
+      "x_normalized": 0.5870678959711862,
+      "y_normalized": 0.8100864335135769,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.6110689917\n动理学温度 / (m²/s²) = 20.64226834",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6110689916603488,
+          "y": 20.642268336737438,
+          "source_index": 800,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.6110689917\n动理学温度 / (m²/s²) = 20.64226834",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 883,
+      "source_indices": [
+        883
+      ],
+      "x_display_bp": 136.81260630308662,
+      "y_display_bp": 127.26926817006022,
+      "x_normalized": 0.6284433232238137,
+      "y_normalized": 0.8132679226943625,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.6739954511\n动理学温度 / (m²/s²) = 20.74680092",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6739954510993177,
+          "y": 20.746800919537588,
+          "source_index": 883,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.6739954511\n动理学温度 / (m²/s²) = 20.74680092",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 966,
+      "source_indices": [
+        966
+      ],
+      "x_display_bp": 145.82006939506022,
+      "y_display_bp": 124.94097018780633,
+      "x_normalized": 0.6698187504764411,
+      "y_normalized": 0.7983897821136301,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.7369219105\n动理学温度 / (m²/s²) = 20.25795737",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7369219105382866,
+          "y": 20.2579573705604,
+          "source_index": 966,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.7369219105\n动理学温度 / (m²/s²) = 20.25795737",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 1049,
+      "source_indices": [
+        1049
+      ],
+      "x_display_bp": 154.8275324870338,
+      "y_display_bp": 125.74635628229663,
+      "x_normalized": 0.7111941777290687,
+      "y_normalized": 0.8035363087296065,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.79984837\n动理学温度 / (m²/s²) = 20.4270542",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7998483699772555,
+          "y": 20.42705419567829,
+          "source_index": 1049,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.79984837\n动理学温度 / (m²/s²) = 20.4270542",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 1132,
+      "source_indices": [
+        1132
+      ],
+      "x_display_bp": 163.8349955790074,
+      "y_display_bp": 124.20880101099692,
+      "x_normalized": 0.7525696049816962,
+      "y_normalized": 0.7937111215536512,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.8627748294\n动理学温度 / (m²/s²) = 20.10423298",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8627748294162244,
+          "y": 20.104232984089585,
+          "source_index": 1132,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.8627748294\n动理学温度 / (m²/s²) = 20.10423298",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 1215,
+      "source_indices": [
+        1215
+      ],
+      "x_display_bp": 172.84245867098096,
+      "y_display_bp": 124.57488559940163,
+      "x_normalized": 0.7939450322343237,
+      "y_normalized": 0.7960504518336408,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.9257012889\n动理学温度 / (m²/s²) = 20.18109518",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9257012888551932,
+          "y": 20.18109517732499,
+          "source_index": 1215,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.9257012889\n动理学温度 / (m²/s²) = 20.18109518",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 0,
+      "series_label": "h/λp = 1.25 fullcell",
+      "anchor_source_index": 1307,
+      "source_indices": [
+        1307
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 125.16062094084913,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.7997933802816236,
+      "tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 20.30407469",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9954510993176648,
+          "y": 20.304074686501643,
+          "source_index": 1307,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 fullcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 20.30407469",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1308,
+      "source_indices": [
+        1308
+      ],
+      "x_display_bp": 40.98622184269288,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0045489006823351,
+          "y": 0.0,
+          "source_index": 1308,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1391,
+      "source_indices": [
+        1391
+      ],
+      "x_display_bp": 49.99368493466647,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2296440244033073,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.067475360121304,
+          "y": 0.0,
+          "source_index": 1391,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1474,
+      "source_indices": [
+        1474
+      ],
+      "x_display_bp": 59.00114802664005,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.27101945165593483,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1304018196\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1304018195602729,
+          "y": 0.0,
+          "source_index": 1474,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1304018196\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1500,
+      "source_indices": [
+        1500
+      ],
+      "x_display_bp": 61.822762971113704,
+      "y_display_bp": 39.86291184255411,
+      "x_normalized": 0.2839804288676013,
+      "y_normalized": 0.2547294250440974,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1501137225\n动理学温度 / (m²/s²) = 2.395183663",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1501137225170583,
+          "y": 2.3951836626518457,
+          "source_index": 1500,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1501137225\n动理学温度 / (m²/s²) = 2.395183663",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1504,
+      "source_indices": [
+        1504
+      ],
+      "x_display_bp": 62.25685757795581,
+      "y_display_bp": 52.4562216836758,
+      "x_normalized": 0.2859744253617038,
+      "y_normalized": 0.3352023866757323,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.153146323\n动理学温度 / (m²/s²) = 5.03924311",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1531463229719484,
+          "y": 5.039243109949844,
+          "source_index": 1504,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.153146323\n动理学温度 / (m²/s²) = 5.03924311",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1506,
+      "source_indices": [
+        1506
+      ],
+      "x_display_bp": 62.47390488137686,
+      "y_display_bp": 62.706590159007376,
+      "x_normalized": 0.28697142360875505,
+      "y_normalized": 0.40070363451543495,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1546626232\n动理学温度 / (m²/s²) = 7.191384521",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1546626231993934,
+          "y": 7.191384520541234,
+          "source_index": 1506,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1546626232\n动理学温度 / (m²/s²) = 7.191384521",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1508,
+      "source_indices": [
+        1508
+      ],
+      "x_display_bp": 62.69095218479792,
+      "y_display_bp": 72.44444021057238,
+      "x_normalized": 0.2879684218558064,
+      "y_normalized": 0.46292981996315247,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1561789234\n动理学温度 / (m²/s²) = 9.235918861",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1561789234268385,
+          "y": 9.235918860603055,
+          "source_index": 1508,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1561789234\n动理学温度 / (m²/s²) = 9.235918861",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1510,
+      "source_indices": [
+        1510
+      ],
+      "x_display_bp": 62.90799948821896,
+      "y_display_bp": 84.15914703952278,
+      "x_normalized": 0.2889654201028576,
+      "y_normalized": 0.5377883889228128,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1576952237\n动理学温度 / (m²/s²) = 11.69550904",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1576952236542835,
+          "y": 11.695509044136076,
+          "source_index": 1510,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1576952237\n动理学温度 / (m²/s²) = 11.69550904",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1513,
+      "source_indices": [
+        1513
+      ],
+      "x_display_bp": 63.23357044335055,
+      "y_display_bp": 94.48273243253531,
+      "x_normalized": 0.29046091747343455,
+      "y_normalized": 0.6037575028185134,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.159969674\n动理学温度 / (m²/s²) = 13.86302289",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1599696739954511,
+          "y": 13.86302289337455,
+          "source_index": 1513,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.159969674\n动理学温度 / (m²/s²) = 13.86302289",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1515,
+      "source_indices": [
+        1515
+      ],
+      "x_display_bp": 63.450617746771584,
+      "y_display_bp": 112.64052801740841,
+      "x_normalized": 0.29145791572048574,
+      "y_normalized": 0.7197882847059868,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1614859742\n动理学温度 / (m²/s²) = 17.67538768",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1614859742228961,
+          "y": 17.67538767785073,
+          "source_index": 1515,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1614859742\n动理学温度 / (m²/s²) = 17.67538768",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1535,
+      "source_indices": [
+        1535
+      ],
+      "x_display_bp": 65.62109078098209,
+      "y_display_bp": 103.48841330729093,
+      "x_normalized": 0.3014278981909984,
+      "y_normalized": 0.6613050277062522,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1766489765\n动理学温度 / (m²/s²) = 15.75383285",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1766489764973464,
+          "y": 15.753832846965558,
+          "source_index": 1535,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.1766489765\n动理学温度 / (m²/s²) = 15.75383285",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1583,
+      "source_indices": [
+        1583
+      ],
+      "x_display_bp": 70.8302260630873,
+      "y_display_bp": 121.71942580984496,
+      "x_normalized": 0.32535585612022877,
+      "y_normalized": 0.7778036756497234,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.213040182\n动理学温度 / (m²/s²) = 19.58157007",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2130401819560272,
+          "y": 19.58157007008882,
+          "source_index": 1583,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.213040182\n动理学温度 / (m²/s²) = 19.58157007",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1599,
+      "source_indices": [
+        1599
+      ],
+      "x_display_bp": 72.5666044904557,
+      "y_display_bp": 130.79832360228153,
+      "x_normalized": 0.3333318420966389,
+      "y_normalized": 0.8358190665934602,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.2251705838\n动理学温度 / (m²/s²) = 21.48775246",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2251705837755875,
+          "y": 21.48775246232691,
+          "source_index": 1599,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.2251705838\n动理学温度 / (m²/s²) = 21.48775246",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1725,
+      "source_indices": [
+        1725
+      ],
+      "x_display_bp": 86.2405846059819,
+      "y_display_bp": 139.8040044770371,
+      "x_normalized": 0.3961427316608688,
+      "y_normalized": 0.8933665914811989,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.3206974981\n动理学温度 / (m²/s²) = 23.37856242",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3206974981046247,
+          "y": 23.37856241591792,
+          "source_index": 1725,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.3206974981\n动理学温度 / (m²/s²) = 23.37856242",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1802,
+      "source_indices": [
+        1802
+      ],
+      "x_display_bp": 94.59690578769232,
+      "y_display_bp": 130.72510668460058,
+      "x_normalized": 0.43452716417234244,
+      "y_normalized": 0.8353512005374623,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.3790750569\n动理学温度 / (m²/s²) = 21.47238002",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3790750568612585,
+          "y": 21.47238002367983,
+          "source_index": 1802,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.3790750569\n动理学温度 / (m²/s²) = 21.47238002",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1885,
+      "source_indices": [
+        1885
+      ],
+      "x_display_bp": 103.6043688796659,
+      "y_display_bp": 126.77139312982982,
+      "x_normalized": 0.47590259142496993,
+      "y_normalized": 0.8100864335135769,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.4420015163\n动理学温度 / (m²/s²) = 20.64226834",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4420015163002274,
+          "y": 20.642268336737438,
+          "source_index": 1885,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.4420015163\n动理学温度 / (m²/s²) = 20.64226834",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 1968,
+      "source_indices": [
+        1968
+      ],
+      "x_display_bp": 112.61183197163952,
+      "y_display_bp": 132.18944503821936,
+      "x_normalized": 0.5172780186775975,
+      "y_normalized": 0.8447085216574197,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.5049279757\n动理学温度 / (m²/s²) = 21.7798288",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5049279757391963,
+          "y": 21.77982879662145,
+          "source_index": 1968,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.5049279757\n动理学温度 / (m²/s²) = 21.7798288",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 2051,
+      "source_indices": [
+        2051
+      ],
+      "x_display_bp": 121.61929506361311,
+      "y_display_bp": 124.34059146282259,
+      "x_normalized": 0.558653445930225,
+      "y_normalized": 0.7945532804544473,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.5678544352\n动理学温度 / (m²/s²) = 20.13190337",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5678544351781653,
+          "y": 20.13190337365433,
+          "source_index": 2051,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.5678544352\n动理学温度 / (m²/s²) = 20.13190337",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 2134,
+      "source_indices": [
+        2134
+      ],
+      "x_display_bp": 130.62675815558669,
+      "y_display_bp": 122.97457297008967,
+      "x_normalized": 0.6000288731828526,
+      "y_normalized": 0.7858242366096871,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.6307808946\n动理学温度 / (m²/s²) = 19.84509759",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6307808946171342,
+          "y": 19.845097589753077,
+          "source_index": 2134,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.6307808946\n动理学温度 / (m²/s²) = 19.84509759",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 2217,
+      "source_indices": [
+        2217
+      ],
+      "x_display_bp": 139.63422124756025,
+      "y_display_bp": 127.55093795925627,
+      "x_normalized": 0.64140430043548,
+      "y_normalized": 0.8150678309333189,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.6937073541\n动理学温度 / (m²/s²) = 20.8059396",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6937073540561031,
+          "y": 20.805939595274005,
+          "source_index": 2217,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.6937073541\n动理学温度 / (m²/s²) = 20.8059396",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 2300,
+      "source_indices": [
+        2300
+      ],
+      "x_display_bp": 148.64168433953387,
+      "y_display_bp": 126.47852545910605,
+      "x_normalized": 0.6827797276881076,
+      "y_normalized": 0.8082149692895855,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.7566338135\n动理学温度 / (m²/s²) = 20.58077858",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.756633813495072,
+          "y": 20.580778582149108,
+          "source_index": 2300,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.7566338135\n动理学温度 / (m²/s²) = 20.58077858",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 2383,
+      "source_indices": [
+        2383
+      ],
+      "x_display_bp": 157.64914743150746,
+      "y_display_bp": 127.0349740334812,
+      "x_normalized": 0.7241551549407351,
+      "y_normalized": 0.8117707513151693,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.8195602729\n动理学温度 / (m²/s²) = 20.69760912",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.819560272934041,
+          "y": 20.69760911586693,
+          "source_index": 2383,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.8195602729\n动理学温度 / (m²/s²) = 20.69760912",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 2466,
+      "source_indices": [
+        2466
+      ],
+      "x_display_bp": 166.65661052348108,
+      "y_display_bp": 126.25887470606321,
+      "x_normalized": 0.7655305821933628,
+      "y_normalized": 0.8068113711215916,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.8824867324\n动理学温度 / (m²/s²) = 20.53466127",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8824867323730099,
+          "y": 20.534661266207863,
+          "source_index": 2466,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.8824867324\n动理学温度 / (m²/s²) = 20.53466127",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 1,
+      "series_label": "h/λp = 1.25 subcell",
+      "anchor_source_index": 2615,
+      "source_indices": [
+        2615
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 122.45159498665436,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.7824823362097022,
+      "tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 19.73529446",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9954510993176648,
+          "y": 19.735294456559632,
+          "source_index": 2615,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.25 subcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 19.73529446",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2616,
+      "source_indices": [
+        2616
+      ],
+      "x_display_bp": 40.98622184269288,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0045489006823351,
+          "y": 0.0,
+          "source_index": 2616,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2699,
+      "source_indices": [
+        2699
+      ],
+      "x_display_bp": 49.99368493466647,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2296440244033073,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.067475360121304,
+          "y": 0.0,
+          "source_index": 2699,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2782,
+      "source_indices": [
+        2782
+      ],
+      "x_display_bp": 59.00114802664005,
+      "y_display_bp": 33.27338925126953,
+      "x_normalized": 0.27101945165593483,
+      "y_normalized": 0.2126214800042886,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1304018196\n动理学温度 / (m²/s²) = 1.011664184",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1304018195602729,
+          "y": 1.0116641844145242,
+          "source_index": 2782,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1304018196\n动理学温度 / (m²/s²) = 1.011664184",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2786,
+      "source_indices": [
+        2786
+      ],
+      "x_display_bp": 59.43524263348216,
+      "y_display_bp": 44.6220114918152,
+      "x_normalized": 0.2730134481500374,
+      "y_normalized": 0.28514071868395935,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.13343442\n动理学温度 / (m²/s²) = 3.394392175",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.133434420015163,
+          "y": 3.3943921747121344,
+          "source_index": 2786,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.13343442\n动理学温度 / (m²/s²) = 3.394392175",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2788,
+      "source_indices": [
+        2788
+      ],
+      "x_display_bp": 59.652289936903216,
+      "y_display_bp": 54.50629537874212,
+      "x_normalized": 0.27401044639708866,
+      "y_normalized": 0.3483026362436728,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1349507202\n动理学温度 / (m²/s²) = 5.469671392",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.134950720242608,
+          "y": 5.469671392068122,
+          "source_index": 2788,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1349507202\n动理学温度 / (m²/s²) = 5.469671392",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2790,
+      "source_indices": [
+        2790
+      ],
+      "x_display_bp": 59.86933724032425,
+      "y_display_bp": 64.97631460711654,
+      "x_normalized": 0.27500744464413984,
+      "y_normalized": 0.4152074822513692,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1364670205\n动理学温度 / (m²/s²) = 7.667930119",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.136467020470053,
+          "y": 7.667930118600758,
+          "source_index": 2790,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1364670205\n动理学温度 / (m²/s²) = 7.667930119",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2792,
+      "source_indices": [
+        2792
+      ],
+      "x_display_bp": 60.08638454374531,
+      "y_display_bp": 76.61780451838597,
+      "x_normalized": 0.2760044428911912,
+      "y_normalized": 0.48959818515503145,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1379833207\n动理学温度 / (m²/s²) = 10.11214786",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1379833206974981,
+          "y": 10.112147863486694,
+          "source_index": 2792,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1379833207\n动理学温度 / (m²/s²) = 10.11214786",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2794,
+      "source_indices": [
+        2794
+      ],
+      "x_display_bp": 60.30343184716636,
+      "y_display_bp": 88.69859593574105,
+      "x_normalized": 0.27700144113824243,
+      "y_normalized": 0.5667960843946811,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1394996209\n动理学温度 / (m²/s²) = 12.64860024",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1394996209249431,
+          "y": 12.64860024025512,
+          "source_index": 2794,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1394996209\n动理学温度 / (m²/s²) = 12.64860024",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2796,
+      "source_indices": [
+        2796
+      ],
+      "x_display_bp": 60.52047915058741,
+      "y_display_bp": 120.98725663303554,
+      "x_normalized": 0.2779984393852937,
+      "y_normalized": 0.7731250150897446,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1410159212\n动理学温度 / (m²/s²) = 19.42784568",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1410159211523881,
+          "y": 19.427845683618006,
+          "source_index": 2796,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1410159212\n动理学温度 / (m²/s²) = 19.42784568",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2804,
+      "source_indices": [
+        2804
+      ],
+      "x_display_bp": 61.388668364271616,
+      "y_display_bp": 130.06615442547212,
+      "x_normalized": 0.2819864323734988,
+      "y_normalized": 0.8311404060334814,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1470811221\n动理学温度 / (m²/s²) = 21.33402808",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1470811220621683,
+          "y": 21.334028075856097,
+          "source_index": 2804,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1470811221\n动理学温度 / (m²/s²) = 21.33402808",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2822,
+      "source_indices": [
+        2822
+      ],
+      "x_display_bp": 63.34209409506107,
+      "y_display_bp": 111.83514192291807,
+      "x_normalized": 0.2909594165969602,
+      "y_normalized": 0.7146417580900101,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1607278241\n动理学温度 / (m²/s²) = 17.50629085",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1607278241091736,
+          "y": 17.506290852732835,
+          "source_index": 2822,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.1607278241\n动理学温度 / (m²/s²) = 17.50629085",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2887,
+      "source_indices": [
+        2887
+      ],
+      "x_display_bp": 70.3961314562452,
+      "y_display_bp": 128.7482499072152,
+      "x_normalized": 0.3233618596261263,
+      "y_normalized": 0.8227188170255196,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.2100075815\n动理学温度 / (m²/s²) = 21.05732418",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2100075815011372,
+          "y": 21.05732418020863,
+          "source_index": 2887,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.2100075815\n动理学温度 / (m²/s²) = 21.05732418",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 2924,
+      "source_indices": [
+        2924
+      ],
+      "x_display_bp": 74.41150656953464,
+      "y_display_bp": 137.7539307819708,
+      "x_normalized": 0.3418063271965747,
+      "y_normalized": 0.8802663419132585,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.2380591357\n动理学温度 / (m²/s²) = 22.94813413",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2380591357088703,
+          "y": 22.94813413379964,
+          "source_index": 2924,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.2380591357\n动理学温度 / (m²/s²) = 22.94813413",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3020,
+      "source_indices": [
+        3020
+      ],
+      "x_display_bp": 84.82977713374507,
+      "y_display_bp": 140.09687214776088,
+      "x_normalized": 0.38966224305503555,
+      "y_normalized": 0.8952380557051904,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.3108415466\n动理学温度 / (m²/s²) = 23.44005217",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.310841546626232,
+          "y": 23.440052170506245,
+          "source_index": 3020,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.3108415466\n动理学温度 / (m²/s²) = 23.44005217",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3084,
+      "source_indices": [
+        3084
+      ],
+      "x_display_bp": 91.77529084321867,
+      "y_display_bp": 130.98351933523918,
+      "x_normalized": 0.421566186960676,
+      "y_normalized": 0.8370024924998076,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.3593631539\n动理学温度 / (m²/s²) = 21.52663569",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3593631539044731,
+          "y": 21.52663568949305,
+          "source_index": 3084,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.3593631539\n动理学温度 / (m²/s²) = 21.52663569",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3167,
+      "source_indices": [
+        3167
+      ],
+      "x_display_bp": 100.78275393519228,
+      "y_display_bp": 126.33209162374418,
+      "x_normalized": 0.4629416142133036,
+      "y_normalized": 0.8072792371775896,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.4222896133\n动理学温度 / (m²/s²) = 20.5500337",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.422289613343442,
+          "y": 20.550033704854947,
+          "source_index": 3167,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.4222896133\n动理学温度 / (m²/s²) = 20.5500337",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3250,
+      "source_indices": [
+        3250
+      ],
+      "x_display_bp": 109.79021702716585,
+      "y_display_bp": 129.6268529193865,
+      "x_normalized": 0.504317041465931,
+      "y_normalized": 0.8283332096974942,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.4852160728\n动理学温度 / (m²/s²) = 21.24179344",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4852160727824109,
+          "y": 21.24179344397361,
+          "source_index": 3250,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.4852160728\n动理学温度 / (m²/s²) = 21.24179344",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3333,
+      "source_indices": [
+        3333
+      ],
+      "x_display_bp": 118.79768011913946,
+      "y_display_bp": 125.52670552925383,
+      "x_normalized": 0.5456924687185587,
+      "y_normalized": 0.802132710561613,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.5481425322\n动理学温度 / (m²/s²) = 20.38093688",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5481425322213799,
+          "y": 20.38093687973705,
+          "source_index": 3333,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.5481425322\n动理学温度 / (m²/s²) = 20.38093688",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3416,
+      "source_indices": [
+        3416
+      ],
+      "x_display_bp": 127.80514321111305,
+      "y_display_bp": 124.13558409331598,
+      "x_normalized": 0.5870678959711862,
+      "y_normalized": 0.7932432554976534,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.6110689917\n动理学温度 / (m²/s²) = 20.08886055",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6110689916603488,
+          "y": 20.088860545442504,
+          "source_index": 3416,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.6110689917\n动理学温度 / (m²/s²) = 20.08886055",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3499,
+      "source_indices": [
+        3499
+      ],
+      "x_display_bp": 136.81260630308662,
+      "y_display_bp": 125.16062094084913,
+      "x_normalized": 0.6284433232238137,
+      "y_normalized": 0.7997933802816236,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.6739954511\n动理学温度 / (m²/s²) = 20.30407469",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6739954510993177,
+          "y": 20.304074686501643,
+          "source_index": 3499,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.6739954511\n动理学温度 / (m²/s²) = 20.30407469",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3582,
+      "source_indices": [
+        3582
+      ],
+      "x_display_bp": 145.82006939506022,
+      "y_display_bp": 126.11244087070135,
+      "x_normalized": 0.6698187504764411,
+      "y_normalized": 0.8058756390095959,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.7369219105\n动理学温度 / (m²/s²) = 20.50391639",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7369219105382866,
+          "y": 20.5039163889137,
+          "source_index": 3582,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.7369219105\n动理学温度 / (m²/s²) = 20.50391639",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3665,
+      "source_indices": [
+        3665
+      ],
+      "x_display_bp": 154.8275324870338,
+      "y_display_bp": 127.50356230663922,
+      "x_normalized": 0.7111941777290687,
+      "y_normalized": 0.8147650940735558,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.79984837\n动理学温度 / (m²/s²) = 20.79599272",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7998483699772555,
+          "y": 20.795992723208247,
+          "source_index": 3665,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.79984837\n动理学温度 / (m²/s²) = 20.79599272",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3748,
+      "source_indices": [
+        3748
+      ],
+      "x_display_bp": 163.8349955790074,
+      "y_display_bp": 123.76949950491128,
+      "x_normalized": 0.7525696049816962,
+      "y_normalized": 0.790903925217664,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.8627748294\n动理学温度 / (m²/s²) = 20.01199835",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8627748294162244,
+          "y": 20.011998352207097,
+          "source_index": 3748,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.8627748294\n动理学温度 / (m²/s²) = 20.01199835",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3831,
+      "source_indices": [
+        3831
+      ],
+      "x_display_bp": 172.84245867098096,
+      "y_display_bp": 123.9891502579541,
+      "x_normalized": 0.7939450322343237,
+      "y_normalized": 0.7923075233856576,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.9257012889\n动理学温度 / (m²/s²) = 20.05811567",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9257012888551932,
+          "y": 20.058115668148343,
+          "source_index": 3831,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.9257012889\n动理学温度 / (m²/s²) = 20.05811567",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 2,
+      "series_label": "h/λp = 1.51 subcell",
+      "anchor_source_index": 3923,
+      "source_indices": [
+        3923
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 126.11244087070135,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.8058756390095959,
+      "tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 20.50391639",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9954510993176648,
+          "y": 20.5039163889137,
+          "source_index": 3923,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.51 subcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 20.50391639",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 3924,
+      "source_indices": [
+        3924
+      ],
+      "x_display_bp": 40.98622184269288,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0045489006823351,
+          "y": 0.0,
+          "source_index": 3924,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4007,
+      "source_indices": [
+        4007
+      ],
+      "x_display_bp": 49.99368493466647,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2296440244033073,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.067475360121304,
+          "y": 0.0,
+          "source_index": 4007,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4087,
+      "source_indices": [
+        4087
+      ],
+      "x_display_bp": 58.67557707150848,
+      "y_display_bp": 40.74151485472541,
+      "x_normalized": 0.2695239542853579,
+      "y_normalized": 0.26034381771607207,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1281273692\n动理学温度 / (m²/s²) = 2.579652926",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1281273692191054,
+          "y": 2.5796529264168235,
+          "source_index": 4087,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1281273692\n动理学温度 / (m²/s²) = 2.579652926",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4089,
+      "source_indices": [
+        4089
+      ],
+      "x_display_bp": 58.89262437492953,
+      "y_display_bp": 51.57761867150451,
+      "x_normalized": 0.2705209525324092,
+      "y_normalized": 0.3295879940037577,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1296436694\n动理学温度 / (m²/s²) = 4.854773846",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1296436694465504,
+          "y": 4.854773846184866,
+          "source_index": 4089,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1296436694\n动理学温度 / (m²/s²) = 4.854773846",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4093,
+      "source_indices": [
+        4093
+      ],
+      "x_display_bp": 59.32671898177164,
+      "y_display_bp": 64.90309768943555,
+      "x_normalized": 0.2725149490265118,
+      "y_normalized": 0.41473961619537114,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1326762699\n动理学温度 / (m²/s²) = 7.65255768",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1326762699014405,
+          "y": 7.652557679953674,
+          "source_index": 4093,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1326762699\n动理学温度 / (m²/s²) = 7.65255768",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4095,
+      "source_indices": [
+        4095
+      ],
+      "x_display_bp": 59.54376628519268,
+      "y_display_bp": 74.20164623491495,
+      "x_normalized": 0.27351194727356304,
+      "y_normalized": 0.4741586053071015,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1341925701\n动理学温度 / (m²/s²) = 9.604857388",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1341925701288855,
+          "y": 9.60485738813301,
+          "source_index": 4095,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1341925701\n动理学温度 / (m²/s²) = 9.604857388",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4097,
+      "source_indices": [
+        4097
+      ],
+      "x_display_bp": 59.76081358861373,
+      "y_display_bp": 83.71984553343714,
+      "x_normalized": 0.2745089455206142,
+      "y_normalized": 0.5349811925868255,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1357088704\n动理学温度 / (m²/s²) = 11.60327441",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1357088703563305,
+          "y": 11.603274412253588,
+          "source_index": 4097,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1357088704\n动理学温度 / (m²/s²) = 11.60327441",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4100,
+      "source_indices": [
+        4100
+      ],
+      "x_display_bp": 60.08638454374531,
+      "y_display_bp": 93.23804483195931,
+      "x_normalized": 0.2760044428911912,
+      "y_normalized": 0.5958037798665494,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1379833207\n动理学温度 / (m²/s²) = 13.60169144",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1379833206974981,
+          "y": 13.601691436374166,
+          "source_index": 4100,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1379833207\n动理学温度 / (m²/s²) = 13.60169144",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4102,
+      "source_indices": [
+        4102
+      ],
+      "x_display_bp": 60.30343184716636,
+      "y_display_bp": 102.7562441304815,
+      "x_normalized": 0.27700144113824243,
+      "y_normalized": 0.6566263671462733,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1394996209\n动理学温度 / (m²/s²) = 15.60010846",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1394996209249431,
+          "y": 15.600108460494743,
+          "source_index": 4102,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1394996209\n动理学温度 / (m²/s²) = 15.60010846",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4106,
+      "source_indices": [
+        4106
+      ],
+      "x_display_bp": 60.737526454008474,
+      "y_display_bp": 112.86017877045121,
+      "x_normalized": 0.278995437632345,
+      "y_normalized": 0.7211918828739803,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1425322214\n动理学温度 / (m²/s²) = 17.72150499",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1425322213798332,
+          "y": 17.721504993791974,
+          "source_index": 4106,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1425322214\n动理学温度 / (m²/s²) = 17.72150499",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4109,
+      "source_indices": [
+        4109
+      ],
+      "x_display_bp": 61.063097409140035,
+      "y_display_bp": 126.47852545910605,
+      "x_normalized": 0.2804909350029219,
+      "y_normalized": 0.8082149692895855,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1448066717\n动理学温度 / (m²/s²) = 20.58077858",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1448066717210007,
+          "y": 20.580778582149108,
+          "source_index": 4109,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.1448066717\n动理学温度 / (m²/s²) = 20.58077858",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4192,
+      "source_indices": [
+        4192
+      ],
+      "x_display_bp": 70.07056050111362,
+      "y_display_bp": 130.06615442547212,
+      "x_normalized": 0.3218663622555494,
+      "y_normalized": 0.8311404060334814,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.2077331312\n动理学温度 / (m²/s²) = 21.33402808",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.2077331311599696,
+          "y": 21.334028075856097,
+          "source_index": 4192,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.2077331312\n动理学温度 / (m²/s²) = 21.33402808",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4316,
+      "source_indices": [
+        4316
+      ],
+      "x_display_bp": 83.52749331321874,
+      "y_display_bp": 141.9272950897844,
+      "x_normalized": 0.38368025357272784,
+      "y_normalized": 0.9069347071051375,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.3017437453\n动理学温度 / (m²/s²) = 23.82436314",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3017437452615618,
+          "y": 23.82436313668328,
+          "source_index": 4316,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.3017437453\n动理学温度 / (m²/s²) = 23.82436314",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4369,
+      "source_indices": [
+        4369
+      ],
+      "x_display_bp": 89.2792468538766,
+      "y_display_bp": 132.84839729734782,
+      "x_normalized": 0.41010070711958646,
+      "y_normalized": 0.8489193161614007,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.3419257013\n动理学温度 / (m²/s²) = 21.91818074",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3419257012888552,
+          "y": 21.918180744445188,
+          "source_index": 4369,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.3419257013\n动理学温度 / (m²/s²) = 21.91818074",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4452,
+      "source_indices": [
+        4452
+      ],
+      "x_display_bp": 98.28670994585018,
+      "y_display_bp": 130.13937134315307,
+      "x_normalized": 0.4514761343722139,
+      "y_normalized": 0.8316082720894793,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.4048521607\n动理学温度 / (m²/s²) = 21.34940051",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4048521607278241,
+          "y": 21.349400514503177,
+          "source_index": 4452,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.4048521607\n动理学温度 / (m²/s²) = 21.34940051",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4535,
+      "source_indices": [
+        4535
+      ],
+      "x_display_bp": 107.29417303782378,
+      "y_display_bp": 131.38405894372906,
+      "x_normalized": 0.49285156162484156,
+      "y_normalized": 0.8395619950414432,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.4677786202\n动理学温度 / (m²/s²) = 21.61073197",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.467778620166793,
+          "y": 21.61073197150356,
+          "source_index": 4535,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.4677786202\n动理学温度 / (m²/s²) = 21.61073197",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4618,
+      "source_indices": [
+        4618
+      ],
+      "x_display_bp": 116.30163612979736,
+      "y_display_bp": 124.20880101099692,
+      "x_normalized": 0.534226988877469,
+      "y_normalized": 0.7937111215536512,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.5307050796\n动理学温度 / (m²/s²) = 20.10423298",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.530705079605762,
+          "y": 20.104232984089585,
+          "source_index": 4618,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.5307050796\n动理学温度 / (m²/s²) = 20.10423298",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4701,
+      "source_indices": [
+        4701
+      ],
+      "x_display_bp": 125.30909922177095,
+      "y_display_bp": 124.28201792867787,
+      "x_normalized": 0.5756024161300966,
+      "y_normalized": 0.7941789876096492,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.593631539\n动理学温度 / (m²/s²) = 20.11960542",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5936315390447309,
+          "y": 20.11960542273667,
+          "source_index": 4701,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.593631539\n动理学温度 / (m²/s²) = 20.11960542",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4784,
+      "source_indices": [
+        4784
+      ],
+      "x_display_bp": 134.31656231374456,
+      "y_display_bp": 127.33272283205037,
+      "x_normalized": 0.6169778433827242,
+      "y_normalized": 0.8136734066095607,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.6565579985\n动理学温度 / (m²/s²) = 20.7601237",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6565579984836998,
+          "y": 20.76012369969839,
+          "source_index": 4784,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.6565579985\n动理学温度 / (m²/s²) = 20.7601237",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4867,
+      "source_indices": [
+        4867
+      ],
+      "x_display_bp": 143.32402540571817,
+      "y_display_bp": 127.72321305968202,
+      "x_normalized": 0.6583532706353518,
+      "y_normalized": 0.8161686922415493,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.7194844579\n动理学温度 / (m²/s²) = 20.84211004",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7194844579226687,
+          "y": 20.84211003914949,
+          "source_index": 4867,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.7194844579\n动理学温度 / (m²/s²) = 20.84211004",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 4950,
+      "source_indices": [
+        4950
+      ],
+      "x_display_bp": 152.33148849769174,
+      "y_display_bp": 123.03733032810189,
+      "x_normalized": 0.6997286978879792,
+      "y_normalized": 0.7862252646576853,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.7824109174\n动理学温度 / (m²/s²) = 19.85827397",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.7824109173616376,
+          "y": 19.858273965736284,
+          "source_index": 4950,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.7824109174\n动理学温度 / (m²/s²) = 19.85827397",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 5033,
+      "source_indices": [
+        5033
+      ],
+      "x_display_bp": 161.3389515896653,
+      "y_display_bp": 125.78296474113716,
+      "x_normalized": 0.7411041251406065,
+      "y_normalized": 0.8037702417576058,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.8453373768\n动理学温度 / (m²/s²) = 20.43474042",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8453373768006065,
+          "y": 20.43474041500184,
+          "source_index": 5033,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.8453373768\n动理学温度 / (m²/s²) = 20.43474042",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 5116,
+      "source_indices": [
+        5116
+      ],
+      "x_display_bp": 170.34641468163892,
+      "y_display_bp": 126.03922395302043,
+      "x_normalized": 0.7824795523932343,
+      "y_normalized": 0.8054077729535982,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.9082638362\n动理学温度 / (m²/s²) = 20.48854395",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9082638362395754,
+          "y": 20.48854395026662,
+          "source_index": 5116,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.9082638362\n动理学温度 / (m²/s²) = 20.48854395",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 3,
+      "series_label": "h/λp = 1.92 subcell",
+      "anchor_source_index": 5231,
+      "source_indices": [
+        5231
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 121.2801243037593,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.7749964793137359,
+      "tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 19.48933544",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9954510993176648,
+          "y": 19.48933543820633,
+          "source_index": 5231,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 1.92 subcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 19.48933544",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5232,
+      "source_indices": [
+        5232
+      ],
+      "x_display_bp": 40.98622184269288,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.1882685971506798,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.0045489006823351,
+          "y": 0.0,
+          "source_index": 5232,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.004548900682\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5315,
+      "source_indices": [
+        5315
+      ],
+      "x_display_bp": 49.99368493466647,
+      "y_display_bp": 28.454964861259253,
+      "x_normalized": 0.2296440244033073,
+      "y_normalized": 0.1818310932073182,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.067475360121304,
+          "y": 0.0,
+          "source_index": 5315,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.06747536012\n动理学温度 / (m²/s²) = 0",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5390,
+      "source_indices": [
+        5390
+      ],
+      "x_display_bp": 58.132958812955856,
+      "y_display_bp": 39.71647800719224,
+      "x_normalized": 0.26703145866772976,
+      "y_normalized": 0.2537936929321017,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1243366187\n动理学温度 / (m²/s²) = 2.364438785",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1243366186504928,
+          "y": 2.3644387853576845,
+          "source_index": 5390,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1243366187\n动理学温度 / (m²/s²) = 2.364438785",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5392,
+      "source_indices": [
+        5392
+      ],
+      "x_display_bp": 58.3500061163769,
+      "y_display_bp": 51.43118483614262,
+      "x_normalized": 0.26802845691478105,
+      "y_normalized": 0.32865226189176194,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1258529189\n动理学温度 / (m²/s²) = 4.824028969",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1258529188779378,
+          "y": 4.824028968890701,
+          "source_index": 5392,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1258529189\n动理学温度 / (m²/s²) = 4.824028969",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5394,
+      "source_indices": [
+        5394
+      ],
+      "x_display_bp": 58.56705341979796,
+      "y_display_bp": 62.19407173524079,
+      "x_normalized": 0.2690254551618323,
+      "y_normalized": 0.3974285721234498,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1273692191\n动理学温度 / (m²/s²) = 7.08377745",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1273692191053828,
+          "y": 7.083777450011663,
+          "source_index": 5394,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1273692191\n动理学温度 / (m²/s²) = 7.08377745",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5396,
+      "source_indices": [
+        5396
+      ],
+      "x_display_bp": 58.78410072321902,
+      "y_display_bp": 74.71416465868154,
+      "x_normalized": 0.27002245340888364,
+      "y_normalized": 0.47743366769908674,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1288855193\n动理学温度 / (m²/s²) = 9.712464459",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1288855193328279,
+          "y": 9.71246445866258,
+          "source_index": 5396,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1288855193\n动理学温度 / (m²/s²) = 9.712464459",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5398,
+      "source_indices": [
+        5398
+      ],
+      "x_display_bp": 59.00114802664005,
+      "y_display_bp": 87.38069141748413,
+      "x_normalized": 0.27101945165593483,
+      "y_normalized": 0.5583744953867193,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1304018196\n动理学温度 / (m²/s²) = 12.37189634",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1304018195602729,
+          "y": 12.371896344607656,
+          "source_index": 5398,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1304018196\n动理学温度 / (m²/s²) = 12.37189634",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5400,
+      "source_indices": [
+        5400
+      ],
+      "x_display_bp": 59.21819533006111,
+      "y_display_bp": 99.68113358788204,
+      "x_normalized": 0.27201644990298607,
+      "y_normalized": 0.6369759927943626,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1319181198\n动理学温度 / (m²/s²) = 14.95446604",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1319181197877179,
+          "y": 14.954466037317326,
+          "source_index": 5400,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1319181198\n动理学温度 / (m²/s²) = 14.95446604",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5402,
+      "source_indices": [
+        5402
+      ],
+      "x_display_bp": 59.43524263348216,
+      "y_display_bp": 111.68870808755618,
+      "x_normalized": 0.2730134481500374,
+      "y_normalized": 0.7137060259780144,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.13343442\n动理学温度 / (m²/s²) = 17.47554598",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.133434420015163,
+          "y": 17.47554597543867,
+          "source_index": 5402,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.13343442\n动理学温度 / (m²/s²) = 17.47554598",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5405,
+      "source_indices": [
+        5405
+      ],
+      "x_display_bp": 59.76081358861373,
+      "y_display_bp": 121.64620889216404,
+      "x_normalized": 0.2745089455206142,
+      "y_normalized": 0.7773358095937256,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1357088704\n动理学温度 / (m²/s²) = 19.56619763",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1357088703563305,
+          "y": 19.56619763144174,
+          "source_index": 5405,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1357088704\n动理学温度 / (m²/s²) = 19.56619763",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5488,
+      "source_indices": [
+        5488
+      ],
+      "x_display_bp": 68.76827668058732,
+      "y_display_bp": 130.212588260834,
+      "x_normalized": 0.3158843727732418,
+      "y_normalized": 0.8320761381454771,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1986353298\n动理学温度 / (m²/s²) = 21.36477295",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.1986353297952994,
+          "y": 21.364772953150258,
+          "source_index": 5488,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.1986353298\n动理学温度 / (m²/s²) = 21.36477295",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5644,
+      "source_indices": [
+        5644
+      ],
+      "x_display_bp": 85.69796634742926,
+      "y_display_bp": 138.4860999587802,
+      "x_normalized": 0.39365023604324056,
+      "y_normalized": 0.8849450024732372,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.3169067475\n动理学温度 / (m²/s²) = 23.10185852",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3169067475360121,
+          "y": 23.10185852027045,
+          "source_index": 5644,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.3169067475\n动理学温度 / (m²/s²) = 23.10185852",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5726,
+      "source_indices": [
+        5726
+      ],
+      "x_display_bp": 94.59690578769232,
+      "y_display_bp": 129.4804190840246,
+      "x_normalized": 0.43452716417234244,
+      "y_normalized": 0.8273974775854983,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.3790750569\n动理学温度 / (m²/s²) = 21.21104857",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.3790750568612585,
+          "y": 21.211048566679445,
+          "source_index": 5726,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.3790750569\n动理学温度 / (m²/s²) = 21.21104857",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5809,
+      "source_indices": [
+        5809
+      ],
+      "x_display_bp": 103.6043688796659,
+      "y_display_bp": 130.87154051996245,
+      "x_normalized": 0.47590259142496993,
+      "y_normalized": 0.8362869326494581,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.4420015163\n动理学温度 / (m²/s²) = 21.5031249",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.4420015163002274,
+          "y": 21.50312490097399,
+          "source_index": 5809,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.4420015163\n动理学温度 / (m²/s²) = 21.5031249",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5892,
+      "source_indices": [
+        5892
+      ],
+      "x_display_bp": 112.61183197163952,
+      "y_display_bp": 128.3821653188105,
+      "x_normalized": 0.5172780186775975,
+      "y_normalized": 0.8203794867455303,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.5049279757\n动理学温度 / (m²/s²) = 20.98046199",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5049279757391963,
+          "y": 20.980461986973225,
+          "source_index": 5892,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.5049279757\n动理学温度 / (m²/s²) = 20.98046199",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 5975,
+      "source_indices": [
+        5975
+      ],
+      "x_display_bp": 121.61929506361311,
+      "y_display_bp": 124.86775327012538,
+      "x_normalized": 0.558653445930225,
+      "y_normalized": 0.7979219160576321,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.5678544352\n动理学温度 / (m²/s²) = 20.24258493",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.5678544351781653,
+          "y": 20.24258493191332,
+          "source_index": 5975,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.5678544352\n动理学温度 / (m²/s²) = 20.24258493",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 6058,
+      "source_indices": [
+        6058
+      ],
+      "x_display_bp": 130.62675815558669,
+      "y_display_bp": 128.67503298953423,
+      "x_normalized": 0.6000288731828526,
+      "y_normalized": 0.8222509509695216,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.6307808946\n动理学温度 / (m²/s²) = 21.04195174",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6307808946171342,
+          "y": 21.04195174156155,
+          "source_index": 6058,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.6307808946\n动理学温度 / (m²/s²) = 21.04195174",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 6141,
+      "source_indices": [
+        6141
+      ],
+      "x_display_bp": 139.63422124756025,
+      "y_display_bp": 126.91782696519171,
+      "x_normalized": 0.64140430043548,
+      "y_normalized": 0.8110221656255728,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.6937073541\n动理学温度 / (m²/s²) = 20.67301321",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.6937073540561031,
+          "y": 20.6730132140316,
+          "source_index": 6141,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.6937073541\n动理学温度 / (m²/s²) = 20.67301321",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 6224,
+      "source_indices": [
+        6224
+      ],
+      "x_display_bp": 148.64168433953387,
+      "y_display_bp": 123.40341491650659,
+      "x_normalized": 0.6827797276881076,
+      "y_normalized": 0.7885645949376746,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.7566338135\n动理学温度 / (m²/s²) = 19.93513616",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.756633813495072,
+          "y": 19.93513615897169,
+          "source_index": 6224,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.7566338135\n动理学温度 / (m²/s²) = 19.93513616",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 6307,
+      "source_indices": [
+        6307
+      ],
+      "x_display_bp": 157.64914743150746,
+      "y_display_bp": 126.47852545910605,
+      "x_normalized": 0.7241551549407351,
+      "y_normalized": 0.8082149692895855,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.8195602729\n动理学温度 / (m²/s²) = 20.58077858",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.819560272934041,
+          "y": 20.580778582149108,
+          "source_index": 6307,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.8195602729\n动理学温度 / (m²/s²) = 20.58077858",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 6390,
+      "source_indices": [
+        6390
+      ],
+      "x_display_bp": 166.65661052348108,
+      "y_display_bp": 125.30705477621103,
+      "x_normalized": 0.7655305821933628,
+      "y_normalized": 0.8007291123936194,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.8824867324\n动理学温度 / (m²/s²) = 20.33481956",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.8824867323730099,
+          "y": 20.334819563795808,
+          "source_index": 6390,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.8824867324\n动理学温度 / (m²/s²) = 20.33481956",
+      "overlapping_hotspot_indices": []
+    },
+    {
+      "series_index": 4,
+      "series_label": "h/λp = 2.25 subcell",
+      "anchor_source_index": 6539,
+      "source_indices": [
+        6539
+      ],
+      "x_display_bp": 182.8266346283493,
+      "y_display_bp": 123.11054724578281,
+      "x_normalized": 0.839806951598682,
+      "y_normalized": 0.7866931307136831,
+      "tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 19.8736464",
+      "hotspot_size_bp": 8.0,
+      "samples": [
+        {
+          "x": 0.9954510993176648,
+          "y": 19.873646404383365,
+          "source_index": 6539,
+          "hover_values": {}
+        }
+      ],
+      "x_label": "无量纲时间",
+      "y_label": "动理学温度 / (m²/s²)",
+      "source_file": "3-13a.csv",
+      "display_tooltip": "h/λp = 2.25 subcell\n无量纲时间 = 0.9954510993\n动理学温度 / (m²/s²) = 19.8736464",
+      "overlapping_hotspot_indices": []
+    }
+  ]
+}
